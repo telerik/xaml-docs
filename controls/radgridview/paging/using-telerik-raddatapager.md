@@ -23,7 +23,6 @@ Here is a list of the most important features of the __RadDataPager__:
 
 <snippet id='radgridview-paging-using-telerik-raddatapager-block_1-xaml' />
 
-
 <snippet id='radgridview-paging-using-telerik-raddatapager-block_2-cs' />
 
 <snippet id='radgridview-paging-using-telerik-raddatapager-block_2-vb' />
@@ -72,15 +71,6 @@ Here is a list of the most important features of the __RadDataPager__:
 ## Integrating RadDataPager with RadGridView
 
 See this [article]({%slug raddatapager-getting-started%}) for more information.
-
-## Using RadDataPager together with DomainDataSource
-
-__RadDataPager__ can be used together with __DomainDataSource__ provided by the __WCF RIA Services__. Here is an example of __RadGridView__ and __RadDataPager__ bound to __DomainDataSource__.
-
-
-
-<snippet id='radgridview-paging-using-telerik-raddatapager-block_3-xaml' />
-
 
 ## See Also
 

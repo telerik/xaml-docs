@@ -1,0 +1,56 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.PopulatingWithDataDataDatabinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataDataDatabinding" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-populating-with-data-data-databinding-example_6_declaring_the_raddiagram_in_xaml_and_adding_the_necessary_styles-xaml -->
+        <Grid x:Name="LayoutRoot">
+            <Grid.Resources>
+                <Style x:Key="pascalNodeStyle" TargetType="telerik:RadDiagramShape">
+                    <Setter Property="Position" Value="{Binding Position, Mode=TwoWay}" />
+                    <Setter Property="Content" Value="{Binding}" />
+                    <Setter Property="Geometry" Value="{telerik:CommonShape ShapeType=EllipseShape}" />
+                    <Setter Property="Width" Value="40" />
+                    <Setter Property="Height" Value="40" />
+                    <Setter Property="ContentTemplate">
+                        <Setter.Value>
+                            <DataTemplate >
+                                <TextBlock FontSize="14" 
+                                           FontWeight="Bold" 
+                                           Foreground="Black"
+                                           Text="{Binding PascalNumber}" />
+                            </DataTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+
+                <Style x:Key="pascalEdgeStyle" TargetType="telerik:RadDiagramConnection">
+                    <Setter Property="TargetCapType" Value="Arrow1" />
+                    <Setter Property="ContentTemplate">
+                        <Setter.Value>
+                            <DataTemplate />
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </Grid.Resources>
+
+            <telerik:RadDiagram ConnectionStyle="{StaticResource pascalEdgeStyle}"
+                                ShapeStyle="{StaticResource pascalNodeStyle}" />
+        </Grid>
+        <!-- << raddiagram-populating-with-data-data-databinding-example_6_declaring_the_raddiagram_in_xaml_and_adding_the_necessary_styles-xaml -->
+
+        <!-- >> raddiagram-populating-with-data-data-databinding-example_10_showing_the_items_in_a_radtreeview-xaml -->
+        <telerik:RadDiagram x:Name="diagram" GraphSource="{Binding }" />
+
+        <telerik:RadTreeView x:Name="tree" Grid.Column="1" Width="300" ItemsSource="{Binding Items}">
+            <telerik:RadTreeView.ItemTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding Name}" />
+                </DataTemplate>
+            </telerik:RadTreeView.ItemTemplate>
+        </telerik:RadTreeView>
+        <!-- << raddiagram-populating-with-data-data-databinding-example_10_showing_the_items_in_a_radtreeview-xaml -->
+
+    </Grid>
+</Window>

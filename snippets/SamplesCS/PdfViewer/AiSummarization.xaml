@@ -1,0 +1,81 @@
+<Window x:Class="WpfApplication.SamplesCS.PdfViewer.AiSummarization"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:conversationalUI="clr-namespace:Telerik.Windows.Controls.ConversationalUI;assembly=Telerik.Windows.Controls.ConversationalUI"
+        Title="AiSummarization" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpdfviewer-ai-summarization-block_1-xaml -->
+        <telerik:RadPdfViewerNavigationPane x:Name="navigationPane"
+  RadPdfViewer="{Binding ElementName=pdfViewer, Mode=OneTime}"                                                
+  EnableAISummary="True"/>
+        <!-- << radpdfviewer-ai-summarization-block_1-xaml -->
+
+        <!-- >> radpdfviewer-ai-summarization-block_2-xaml -->
+        <telerik:RadPdfViewerToolBar HasAISummary="True" 
+    RadPdfViewerNavigationPane="{Binding ElementName=navigationPane}"                             
+	RadPdfViewer="{Binding ElementName=pdfViewer, Mode=OneTime}"/>
+        <!-- << radpdfviewer-ai-summarization-block_2-xaml -->
+
+        <!-- >> radpdfviewer-ai-summarization-block_3-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <telerik:RadPdfViewerToolBar HasAISummary="True" 
+                                 Grid.ColumnSpan="2"                                                                                                   
+                                 RadPdfViewerNavigationPane="{Binding ElementName=navigationPane}"                                     
+                                 RadPdfViewer="{Binding ElementName=pdfViewer, Mode=OneTime}"/>
+            <telerik:RadPdfViewerNavigationPane x:Name="navigationPane1" Grid.Row="1"
+                                        RadPdfViewer="{Binding ElementName=pdfViewer, Mode=OneTime}"
+                                        EnableAISummary="True" />
+            <telerik:RadPdfViewer x:Name="pdfViewer" 
+                          Grid.Column="1" 
+                          Grid.Row="1"
+                          DataContext="{Binding CommandDescriptors, ElementName=pdfViewer}"/>
+        </Grid>
+        <!-- << radpdfviewer-ai-summarization-block_3-xaml -->
+
+        <!-- >> radpdfviewer-ai-summarization-block_14-xaml -->
+        <telerik:RadPdfViewerNavigationPane RadPdfViewer="{Binding ElementName=pdfViewer, Mode=OneTime}"
+									EnableAISummary="True">
+            <telerik:RadPdfViewerNavigationPane.Resources>
+                <!-- xmlns:conversationalUI="clr-namespace:Telerik.Windows.Controls.ConversationalUI;assembly=Telerik.Windows.Controls.ConversationalUI"  -->
+                <Style TargetType="conversationalUI:PdfChat">
+                    <Setter Property="AdditionalContentTemplate">
+                        <Setter.Value>
+                            <DataTemplate>
+                                <telerik:RadExpander DataContext="{Binding DataContext, RelativeSource={RelativeSource AncestorType={x:Type conversationalUI:PdfChat}}}"                                                
+											 IsExpanded="True"
+											 Header="Prompt Suggestions">
+                                    <telerik:RadExpander.Content>
+                                        <StackPanel>
+                                            <telerik:RadButton Command="{Binding SendMessageCommand}"
+													   Content ="Prepare a brief overview for the document." 
+													   CommandParameter="{Binding Content, RelativeSource={RelativeSource Self}}"                                                                                         
+													   HorizontalAlignment="Left"
+													   Background="#320078D4"/>
+                                            <telerik:RadButton Command="{Binding SendMessageCommand}" 
+									  				   Content="What is the subject of this document?"                                                                
+													   HorizontalAlignment="Left"
+													   Background="#320078D4"/>
+                                        </StackPanel>
+                                    </telerik:RadExpander.Content>
+                                </telerik:RadExpander>
+                            </DataTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </telerik:RadPdfViewerNavigationPane.Resources>
+        </telerik:RadPdfViewerNavigationPane>
+        <!-- << radpdfviewer-ai-summarization-block_14-xaml -->
+
+    </Grid>
+</Window>

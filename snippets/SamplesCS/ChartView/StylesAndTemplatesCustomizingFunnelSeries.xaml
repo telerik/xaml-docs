@@ -1,0 +1,40 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.StylesAndTemplatesCustomizingFunnelSeries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesCustomizingFunnelSeries" Height="450" Width="800">
+    <Grid>
+        <telerik:FunnelSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-funnel-series-example_1_setting_defaultsegmentstyle_property_in_xaml-xaml -->
+            <telerik:FunnelSeries.DefaultSegmentStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="YellowGreen"/>
+                </Style>
+            </telerik:FunnelSeries.DefaultSegmentStyle>
+            <!-- << radchartview-styles-and-templates-customizing-funnel-series-example_1_setting_defaultsegmentstyle_property_in_xaml-xaml -->
+        </telerik:FunnelSeries>
+
+        <telerik:FunnelSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-funnel-series-example_2_setting_segmentstyles_property_in_xaml-xaml -->
+            <telerik:FunnelSeries.SegmentStyles>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="YellowGreen"/>
+                </Style>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Orange"/>
+                </Style>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Red"/>
+                </Style>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Yellow"/>
+                </Style>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Green"/>
+                </Style>
+            </telerik:FunnelSeries.SegmentStyles>
+            <!-- << radchartview-styles-and-templates-customizing-funnel-series-example_2_setting_segmentstyles_property_in_xaml-xaml -->
+        </telerik:FunnelSeries>
+
+    </Grid>
+</Window>

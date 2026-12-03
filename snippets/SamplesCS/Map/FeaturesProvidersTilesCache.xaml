@@ -1,0 +1,65 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesProvidersTilesCache"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Map"
+        Title="FeaturesProvidersTilesCache" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-providers-tiles-cache-block_1-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Provider>
+                <telerik:OpenStreetMapProvider IsTileCachingEnabled="True">
+                    <telerik:OpenStreetMapProvider.CacheStorage>
+                        <telerik:FileSystemCache CachePath="C:\temp\OSMCache" />
+                    </telerik:OpenStreetMapProvider.CacheStorage>
+                </telerik:OpenStreetMapProvider>
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-tiles-cache-block_1-xaml -->
+
+        <!-- >> radmap-features-providers-tiles-cache-block_2-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Provider>
+                <telerik:OpenStreetMapProvider IsTileCachingEnabled="True">
+                    <telerik:OpenStreetMapProvider.CacheStorage>
+                        <telerik:MemoryCache />
+                    </telerik:OpenStreetMapProvider.CacheStorage>
+                </telerik:OpenStreetMapProvider>
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-tiles-cache-block_2-xaml -->
+
+        <!-- >> radmap-features-providers-tiles-cache-block_3-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Provider>
+                <telerik:OpenStreetMapProvider IsTileCachingEnabled="True">
+                    <telerik:OpenStreetMapProvider.CacheStorage>
+                        <telerik:IsolatedStorageCache />
+                    </telerik:OpenStreetMapProvider.CacheStorage>
+                </telerik:OpenStreetMapProvider>
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-tiles-cache-block_3-xaml -->
+
+        <!-- >> radmap-features-providers-tiles-cache-block_5-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Provider>
+                <telerik:OpenStreetMapProvider IsTileCachingEnabled="True">
+                    <telerik:OpenStreetMapProvider.CacheStorage>
+                        <local:CustomCacheStorage />
+                    </telerik:OpenStreetMapProvider.CacheStorage>
+                </telerik:OpenStreetMapProvider>
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-tiles-cache-block_5-xaml -->
+
+        <!-- >> radmap-features-providers-tiles-cache-block_6-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Provider>
+                <telerik:OpenStreetMapProvider RequestCacheLevel="Revalidate" />
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-tiles-cache-block_6-xaml -->
+
+    </Grid>
+</Window>

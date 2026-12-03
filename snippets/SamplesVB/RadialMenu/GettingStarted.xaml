@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.RadialMenu.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radradialmenu-getting-started-block_1-xaml -->
+        <telerik:RadRadialMenu>
+            <telerik:RadRadialMenuItem Header="Item 1" />
+            <telerik:RadRadialMenuItem Header="Item 2" />
+            <telerik:RadRadialMenuItem Header="Item 3" />
+        </telerik:RadRadialMenu>
+        <!-- << radradialmenu-getting-started-block_1-xaml -->
+        <TextBlock>
+<!-- >> radradialmenu-getting-started-block_2-xaml -->
+	xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+<!-- << radradialmenu-getting-started-block_2-xaml -->
+        </TextBlock>
+        <!-- >> radradialmenu-getting-started-block_4-xaml -->
+        <TextBox Text="Some Text">
+            <telerik:RadRadialMenu.RadialContextMenu>
+                <telerik:RadRadialMenu ShowEventName="GotFocus" HideEventName="LostFocus">
+                    <telerik:RadRadialMenuItem Header="Item 1" />
+                    <telerik:RadRadialMenuItem Header="Item 2" />
+                    <telerik:RadRadialMenuItem Header="Item 3" />
+                </telerik:RadRadialMenu>
+            </telerik:RadRadialMenu.RadialContextMenu>
+        </TextBox>
+        <!-- << radradialmenu-getting-started-block_4-xaml -->
+
+
+
+    </Grid>
+</Window>

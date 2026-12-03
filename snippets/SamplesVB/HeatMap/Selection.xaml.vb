@@ -1,0 +1,10 @@
+Imports System.Windows
+
+Namespace WpfApplication.SamplesCS.HeatMap
+    Public Partial Class Selection
+        Inherits Window
+        Public Sub New()
+            Me.InitializeComponent()
+        End Sub
+    End Class
+End Namespace

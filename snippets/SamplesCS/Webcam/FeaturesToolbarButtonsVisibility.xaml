@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.Webcam.FeaturesToolbarButtonsVisibility"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesToolbarButtonsVisibility" Height="450" Width="800">
+    <Grid>
+        <!-- >> radwebcam-features-toolbar-buttons-visibility-block_1-xaml -->
+        <telerik:RadWebCam ToolbarPanelVisibility="Collapsed" />
+        <!-- << radwebcam-features-toolbar-buttons-visibility-block_1-xaml -->
+
+        <!-- >> radwebcam-features-toolbar-buttons-visibility-block_2-xaml -->
+        <telerik:RadWebCam RecordingButtonVisibility="Collapsed" />
+        <!-- << radwebcam-features-toolbar-buttons-visibility-block_2-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,27 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.FeaturesSaveLoadLayoutSaveLoadTheContentOfThePanes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSaveLoadLayoutSaveLoadTheContentOfThePanes" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-features-save-load-layout-save-load-the-content-of-the-panes-example_2_raddocking_declaration-xaml -->
+        <telerik:RadDocking x:Name="radDocking">
+            <telerik:RadSplitContainer>
+                <telerik:RadPaneGroup x:Name="Group1"
+            telerik:RadDocking.SerializationTag="Group1">
+                    <telerik:RadPane Header="static pane 1"
+                telerik:RadDocking.SerializationTag="staticpane1">
+                        <TextBox Text="Some content" />
+                    </telerik:RadPane>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+        </telerik:RadDocking>
+        <!-- << raddocking-features-save-load-layout-save-load-the-content-of-the-panes-example_2_raddocking_declaration-xaml -->
+
+        <!-- >> raddocking-features-save-load-layout-save-load-the-content-of-the-panes-example_3_attaching_to_the_elementloaded_event-xaml -->
+        <telerik:RadDocking x:Name="radDocking1" ElementLoaded="radDocking_ElementLoaded">
+            <!-- << raddocking-features-save-load-layout-save-load-the-content-of-the-panes-example_3_attaching_to_the_elementloaded_event-xaml -->
+        </telerik:RadDocking>
+
+    </Grid>
+</Window>

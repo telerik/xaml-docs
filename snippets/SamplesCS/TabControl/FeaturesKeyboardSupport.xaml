@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.TabControl.FeaturesKeyboardSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesKeyboardSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtabcontrol-features-keyboard-support-block_1-xaml -->
+        <telerik:RadTabControl x:Name="tabControl" KeyDown="tabControl_KeyDown" KeyUp="tabControl_KeyUp"/>
+        <!-- << radtabcontrol-features-keyboard-support-block_1-xaml -->
+
+    </Grid>
+</Window>

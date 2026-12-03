@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.FilePathPicker.FeaturesIcontemplateselector"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesIcontemplateselector" Height="450" Width="800">
+    <Grid>
+        <!-- >> radfilepathpicker-features-icontemplateselector-example_1_custom_filepathpickericontemplateselector-xaml -->
+
+        <StackPanel>
+            <StackPanel.Resources>
+                <DataTemplate x:Key="MyEmptyTemplate">
+                    <Rectangle Fill="Red" />
+                </DataTemplate>
+
+                <DataTemplate x:Key="MyNonEmptyTemplate">
+                    <Rectangle Fill="Green" />
+                </DataTemplate>
+                <telerik:FilePathPickerIconTemplateSelector x:Key="MyItemTemplateSelector" EmptyTemplate="{StaticResource MyEmptyTemplate}" NonEmptyTemplate="{StaticResource MyNonEmptyTemplate}" />
+            </StackPanel.Resources>
+            <telerik:RadFilePathPicker IconTemplateSelector="{StaticResource MyItemTemplateSelector}" />
+        </StackPanel>
+        <!-- << radfilepathpicker-features-icontemplateselector-example_1_custom_filepathpickericontemplateselector-xaml -->
+
+    </Grid>
+</Window>

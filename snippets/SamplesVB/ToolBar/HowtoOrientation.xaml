@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.ToolBar.HowtoOrientation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoOrientation" Height="450" Width="800">
+
+    <!-- >> radtoolbar-howto-orientation-block_1-xaml -->
+    <Grid xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+        <telerik:RadToolBar x:Name="myToolbar" Orientation="Horizontal" HorizontalAlignment="Stretch" VerticalAlignment="Top" />
+        <telerik:RadToolBarTray x:Name="myToolbarTray" Orientation="Vertical" HorizontalAlignment="Left" VerticalAlignment="Top" />
+    </Grid>
+    <!-- << radtoolbar-howto-orientation-block_1-xaml -->
+
+</Window>

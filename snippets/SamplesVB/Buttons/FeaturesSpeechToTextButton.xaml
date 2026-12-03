@@ -1,0 +1,52 @@
+<Window x:Class="WpfApplication.SamplesCS.Buttons.FeaturesSpeechToTextButton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Buttons"
+        Title="FeaturesSpeechToTextButton" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbuttons-features-speech-to-text-button-setting_up_a_radspeechtotextbutton-xaml -->
+        <telerik:RadSpeechToTextButton SpeechRecognized="RadSpeechToTextButton_SpeechRecognized"/>
+        <!-- << radbuttons-features-speech-to-text-button-setting_up_a_radspeechtotextbutton-xaml -->
+
+        <!-- >> radbuttons-features-speech-to-text-button-disabling_continuous_speech_recognition-xaml -->
+        <telerik:RadSpeechToTextButton IsContinuousRecognition="False" />
+        <!-- << radbuttons-features-speech-to-text-button-disabling_continuous_speech_recognition-xaml -->
+
+        <!-- >> radbuttons-features-speech-to-text-button-setting_the_language_of_the_default_speech_recognizer_to_german-xaml -->
+        <telerik:RadSpeechToTextButton LanguageTag="de-DE"/>
+        <!-- << radbuttons-features-speech-to-text-button-setting_the_language_of_the_default_speech_recognizer_to_german-xaml -->
+
+        <!-- >> radbuttons-features-speech-to-text-button-defining_custom_content-xaml -->
+        <telerik:RadSpeechToTextButton>
+            <telerik:RadSpeechToTextButton.ContentTemplateSelector>
+                <local:CustomContentTemplateSelector>
+                    <local:CustomContentTemplateSelector.ReadyTemplate>
+                        <DataTemplate>
+                            <telerik:RadGlyph Glyph="&#xe655;" Foreground="Green" />
+                        </DataTemplate>
+                    </local:CustomContentTemplateSelector.ReadyTemplate>
+                    <local:CustomContentTemplateSelector.ListeningTemplate>
+                        <DataTemplate>
+                            <telerik:RadGlyph Glyph="&#xe20e;" Foreground="#ffffff" />
+                        </DataTemplate>
+                    </local:CustomContentTemplateSelector.ListeningTemplate>
+                    <local:CustomContentTemplateSelector.StartingListeningTemplate>
+                        <DataTemplate>
+                            <telerik:RadGlyph Glyph="&#xe032;"/>
+                        </DataTemplate>
+                    </local:CustomContentTemplateSelector.StartingListeningTemplate>
+                </local:CustomContentTemplateSelector>
+            </telerik:RadSpeechToTextButton.ContentTemplateSelector>
+        </telerik:RadSpeechToTextButton>
+        <!-- << radbuttons-features-speech-to-text-button-defining_custom_content-xaml -->
+
+        <!-- >> radbuttons-features-speech-to-text-button-defining_example_view_with_radspeechtotextbutton-xaml -->
+        <StackPanel Orientation="Horizontal">
+            <telerik:RadWatermarkTextBox x:Name="tbInput" Width="200" TextWrapping="Wrap" AcceptsReturn="True"/>
+            <telerik:RadSpeechToTextButton x:Name="speechToTextButton" SpeechRecognized="RadSpeechToTextButton_SpeechRecognized" Focusable="False"/>
+        </StackPanel>
+        <!-- << radbuttons-features-speech-to-text-button-defining_example_view_with_radspeechtotextbutton-xaml -->
+
+    </Grid>
+</Window>

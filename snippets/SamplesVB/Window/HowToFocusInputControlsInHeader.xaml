@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.RadWindowCode.HowToFocusInputControlsInHeader"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToFocusInputControlsInHeader" Height="450" Width="800">
+    <Grid>
+        <telerik:RadWindow>
+            <!-- >> radwindow-how-to-focus-input-controls-in-header-block_1-xaml -->
+            <telerik:RadWindow.Header>
+                <TextBox Text="{Binding Text}" telerik:WindowHost.HitTestable="True" />
+            </telerik:RadWindow.Header>
+            <!-- << radwindow-how-to-focus-input-controls-in-header-block_1-xaml -->
+        </telerik:RadWindow>
+
+
+    </Grid>
+</Window>

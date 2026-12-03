@@ -1,0 +1,53 @@
+<Window x:Class="WpfApplication.SamplesCS.CircularProgressBar.AnimationCustomization"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.CircularProgressBar"
+        Title="AnimationCustomization" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcircularprogressbar-animation-customization-setting_a_custom_raddoubleanimation-xaml -->
+        <telerik:RadCircularProgressBar Name="circularProgressBar" 
+                                        IsIndeterminate="True"
+                                        IndeterminateIndicatorRatio="0.25">
+            <telerik:AnimationManager.AnimationSelector>
+                <telerik:AnimationSelector>
+                    <telerik:RadDoubleAnimation AnimationName="IndeterminateIndicatorAnimation"
+                                                Direction="Out" 
+                                                RepeatBehavior="Forever" 
+                                                Duration="00:00:01" 
+                                                StartValue="0"
+                                                TargetValue="360"
+                                                SpeedRatio="0.3"
+                                                TargetElementName="PART_IndicatorPath"
+                                                PropertyName="(UIElement.RenderTransform).(TransformGroup.Children)[2].(RotateTransform.Angle)">
+                    </telerik:RadDoubleAnimation>
+                </telerik:AnimationSelector>
+            </telerik:AnimationManager.AnimationSelector>
+        </telerik:RadCircularProgressBar>
+        <!-- << radcircularprogressbar-animation-customization-setting_a_custom_raddoubleanimation-xaml -->
+
+        <!-- >> radcircularprogressbar-animation-customization-applying_a_bounceease_animation_easing-xaml -->
+        <telerik:RadCircularProgressBar IsIndeterminate="True"
+                                        IndeterminateIndicatorRatio="0.25">
+            <telerik:AnimationManager.AnimationSelector>
+                <telerik:AnimationSelector>
+                    <telerik:RadDoubleAnimation AnimationName="IndeterminateIndicatorAnimation"
+                                                Direction="Out" 
+                                                RepeatBehavior="Forever" 
+                                                Duration="00:00:01" 
+                                                StartValue="0"
+                                                TargetValue="360"
+                                                SpeedRatio="0.3"
+                                                TargetElementName="PART_IndicatorPath"
+                                                PropertyName="(UIElement.RenderTransform).(TransformGroup.Children)[2].(RotateTransform.Angle)">
+                        <telerik:RadDoubleAnimation.Easing>
+                            <BounceEase Bounces="25" Bounciness="5" EasingMode="EaseOut"/>
+                        </telerik:RadDoubleAnimation.Easing>
+                    </telerik:RadDoubleAnimation>
+                </telerik:AnimationSelector>
+            </telerik:AnimationManager.AnimationSelector>
+        </telerik:RadCircularProgressBar>
+        <!-- << radcircularprogressbar-animation-customization-applying_a_bounceease_animation_easing-xaml -->
+
+    </Grid>
+</Window>

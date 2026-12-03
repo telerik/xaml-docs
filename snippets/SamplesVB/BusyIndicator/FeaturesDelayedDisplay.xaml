@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.BusyIndicator.FeaturesDelayedDisplay"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDelayedDisplay" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbusyindicator-features-delayed-display-defining_radbusyindicator_and_a_button_as_content-xaml -->
+        <telerik:RadBusyIndicator x:Name="radBusyIndicator"
+        	                          DisplayAfter="00:00:05">
+            <Grid>
+                <Button Content="Show RadBusyIndicator"
+        	                VerticalAlignment="Bottom"
+        	                Click="showIndicatorButton_Click"/>
+            </Grid>
+        </telerik:RadBusyIndicator>
+        <!-- << radbusyindicator-features-delayed-display-defining_radbusyindicator_and_a_button_as_content-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,48 @@
+<Window x:Class="WpfApplication.SamplesCS.RichTextBox.FeaturesKeyboardSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:telerikDocs="clr-namespace:Telerik.Windows.Documents.RichTextBoxCommands;assembly=Telerik.Windows.Documents"
+        Title="FeaturesKeyboardSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radrichtextbox-features-keyboard-support-block_1-xaml -->
+        <telerik:RadRichTextBox Grid.Row="1" Name="editor"/>
+        <!-- << radrichtextbox-features-keyboard-support-block_1-xaml -->
+
+<!-- >> radrichtextbox-features-keyboard-support-block_2-xaml -->        
+    <telerik:RadRichTextBox Name="radRichTextBox">
+      <telerik:RadRichTextBox.InputBindings>
+        <!-- Bind Spell Checking to Ctrl+Shift+S -->
+                <KeyBinding Gesture="Ctrl+Shift+S" Command="telerikDocs:RichTextBoxCommands.ShowSpellCheckingDialog"/>
+        <!-- Stop Toggle Bold on Ctrl+Shift+B -->
+        <KeyBinding Gesture="Ctrl+Shift+B"/>
+        <!-- Re-map Ctrl+Space from Clear Formating to ShowManageBookmarksDialog -->
+        <KeyBinding Gesture="Ctrl+Space" Command="telerikDocs:RichTextBoxCommands.ShowManageBookmarksDialog"/>
+      </telerik:RadRichTextBox.InputBindings>
+    </telerik:RadRichTextBox>
+<!-- << radrichtextbox-features-keyboard-support-block_2-xaml -->
+
+        <TextBlock>
+            <!-- >> radrichtextbox-features-keyboard-support-block_3-xaml -->
+	        xmlns:telerikDocs="clr-namespace:Telerik.Windows.Documents.RichTextBoxCommands;assembly=Telerik.Windows.Documents"
+            <!-- << radrichtextbox-features-keyboard-support-block_3-xaml -->
+        </TextBlock>
+
+        <!-- >> radrichtextbox-features-keyboard-support-block_5-xaml -->
+        <telerik:RadRichTextBox>
+            <telerik:RadRichTextBox.InputBindings>
+                <KeyBinding Gesture="Tab" Command="telerikDocs:RichTextBoxCommands.InsertText" CommandParameter="&#x09;" />
+            </telerik:RadRichTextBox.InputBindings>
+        </telerik:RadRichTextBox>
+        <!-- << radrichtextbox-features-keyboard-support-block_5-xaml -->
+
+        <telerik:RadRichTextBox>
+            <!-- >> radrichtextbox-features-keyboard-support-block_6-xaml -->
+            <telerik:RadRichTextBox.InputBindings>
+                <KeyBinding Gesture="Tab" Command="telerikDocs:RichTextBoxCommands.TabForward"
+                            CommandParameter="InsertTabSymbol, ChangeParagraphListLevel, ChangeParagraphLeftIndent, NavigateInTable, AppendTableRow" />
+            </telerik:RadRichTextBox.InputBindings>
+            <!-- << radrichtextbox-features-keyboard-support-block_6-xaml -->
+        </telerik:RadRichTextBox>
+    </Grid>
+</Window>

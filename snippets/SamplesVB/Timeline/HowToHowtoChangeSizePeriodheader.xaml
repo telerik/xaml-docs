@@ -1,0 +1,58 @@
+<Window x:Class="WpfApplication.SamplesCS.Timeline.HowToHowtoChangeSizePeriodheader"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoChangeSizePeriodheader" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtimeline-how-to-howto-change-size-periodheader-block_1-xaml -->
+        <telerik:RadTimeline PeriodStart="2019-2-24" PeriodEnd="2020-2-24" Height="200">
+            <telerik:RadTimeline.Intervals>
+                <telerik:YearInterval />
+                <telerik:QuarterInterval />
+                <telerik:MonthInterval />
+                <telerik:WeekInterval />
+                <telerik:DayInterval />
+            </telerik:RadTimeline.Intervals>
+        </telerik:RadTimeline>
+        <!-- << radtimeline-how-to-howto-change-size-periodheader-block_1-xaml -->
+
+        <!-- >> radtimeline-how-to-howto-change-size-periodheader-block_2-xaml -->
+        <telerik:RadTimeline PeriodStart="2019-2-24"
+						PeriodEnd="2020-2-24" 
+						Height="200">
+            <telerik:RadTimeline.PeriodHeaderStyle>
+                <Style TargetType="Border">
+                    <Setter Property="VerticalAlignment" Value="Top"/>
+                    <Setter Property="BorderBrush" Value="Bisque" />
+                    <Setter Property="BorderThickness" Value="2" />
+                    <Setter Property="Height" Value="50" />
+                </Style>
+            </telerik:RadTimeline.PeriodHeaderStyle>
+            <telerik:RadTimeline.Intervals>
+                <telerik:YearInterval />
+                <telerik:QuarterInterval />
+                <telerik:MonthInterval />
+                <telerik:WeekInterval />
+                <telerik:DayInterval />
+            </telerik:RadTimeline.Intervals>
+        </telerik:RadTimeline>
+        <!-- << radtimeline-how-to-howto-change-size-periodheader-block_2-xaml -->
+
+        <Window>
+            <!-- >> radtimeline-how-to-howto-change-size-periodheader-block_3-xaml -->
+            <Window.Resources>
+                <Style TargetType="telerik:TimelineItemContainer" >
+                    <Setter Property="ItemsPanel">
+                        <Setter.Value>
+                            <ItemsPanelTemplate>
+                                <telerik:TimelineItemGroupsPanel Padding="0 70 0 5" />
+                            </ItemsPanelTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </Window.Resources>
+            <!-- << radtimeline-how-to-howto-change-size-periodheader-block_3-xaml -->
+        </Window>
+
+    </Grid>
+</Window>

@@ -1,0 +1,81 @@
+<Window x:Class="WpfApplication.SamplesCS.MaskedInput.FeaturesMaskedinputControlsDatetime"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesMaskedinputControlsDatetime" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmaskedinput-features-maskedinput-controls-datetime-block_1-xaml -->
+        <telerik:RadMaskedDateTimeInput Width="200"
+	                                Margin="20 20 20 10"
+	                                Culture="en-US"
+	                                EmptyContent="Enter digits"
+	                                InputBehavior="Replace"
+	                                Mask="dd-MM-yyyy"
+	                                SelectionOnFocus="SelectAll"
+	                                TextMode="PlainText"
+	                                UpdateValueEvent="LostFocus" />
+        <!-- << radmaskedinput-features-maskedinput-controls-datetime-block_1-xaml -->
+
+        <!-- >> radmaskedinput-features-maskedinput-controls-datetime-block_2-xaml -->
+        public class ViewModel : ViewModelBase
+	{
+		private DateTime startDate;
+
+		public ViewModel()
+		{
+			this.StartDate = DateTime.Now;
+		}
+
+		public DateTime StartDate
+		{
+			get { return this.startDate; }
+			set
+			{
+				if (this.startDate != value)
+				{
+					this.startDate = value;
+					this.OnPropertyChanged("StartDate");
+				}
+			}
+		}
+	}
+        <!-- << radmaskedinput-features-maskedinput-controls-datetime-block_2-xaml -->
+
+        <!-- >> radmaskedinput-features-maskedinput-controls-datetime-block_3-cs -->
+        <telerik:RadMaskedDateTimeInput Width="200" x:Name="dateTime"
+	                        	Margin="20 20 20 10"
+	                        	Culture="en-US"
+	                        	EmptyContent="Enter digits"
+	                        	InputBehavior="Replace"
+	                        	Mask="dd-MM-yyyy"
+	                        	SelectionOnFocus="SelectAll"
+	                        	TextMode="PlainText"                                    
+	                        	UpdateValueEvent="LostFocus"
+                            		Value="{Binding StartDate}"/>
+        <!-- << radmaskedinput-features-maskedinput-controls-datetime-block_3-cs -->
+
+        <!-- >> radmaskedinput-features-maskedinput-controls-datetime-block_4-cs -->
+        <telerik:RadMaskedDateTimeInput HorizontalAlignment="Center" 
+	                                Culture="en-US"
+	                                FormatString="{}Day: {0:dd}, Month: {0:MM}, Year: {0:yyyy}, {0:tt}"
+	                                InputBehavior="Replace"
+	                                Mask="dd-MM-yyyy tt"
+	                                SelectionOnFocus="SelectAll"
+	                                TextMode="PlainText"
+	                                UpdateValueEvent="LostFocus" />
+        <!-- << radmaskedinput-features-maskedinput-controls-datetime-block_4-cs -->
+
+        <!-- >> radmaskedinput-features-maskedinput-controls-datetime-block_5-xaml -->
+        <telerik:RadMaskedDateTimeInput HorizontalAlignment="Center"
+                                	VerticalAlignment="Center"
+                            		Culture="en-US"
+                            		FormatString="{}Day: {0:dd}, Month: {0:MM}, Year: {0:yyyy}"
+                            		InputBehavior="Replace"
+                            		Mask="dd-MM-yyyy"
+                            		SelectionOnFocus="SelectAll"
+                            		TextMode="PlainText"
+                            		UpdateValueEvent="LostFocus" />
+        <!-- << radmaskedinput-features-maskedinput-controls-datetime-block_5-xaml -->
+
+    </Grid>
+</Window>

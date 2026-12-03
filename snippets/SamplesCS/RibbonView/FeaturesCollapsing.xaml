@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.RibbonView.FeaturesCollapsing"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCollapsing" Height="450" Width="800">
+    <Grid>
+        <!-- >> radribbonview-features-collapsing-block_1-xaml -->
+        <telerik:RadRibbonView x:Name="radRibbonView" CollapseThresholdSize="100,100"/>
+        <!-- << radribbonview-features-collapsing-block_1-xaml -->
+
+        <!-- >> radribbonview-features-collapsing-block_2-xaml -->
+        <telerik:RadRibbonView CollapseThresholdSize="100,100" CollapsedChanged="radRibbonView_CollapsedChanged"/>
+        <!-- << radribbonview-features-collapsing-block_2-xaml -->
+
+    </Grid>
+</Window>

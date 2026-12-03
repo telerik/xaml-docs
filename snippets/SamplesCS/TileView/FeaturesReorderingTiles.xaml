@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.TileView.FeaturesReorderingTiles"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesReorderingTiles" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtileview-features-reordering-tiles-block_1-xaml -->
+        <telerik:RadTileView IsItemDraggingEnabled="False"/>
+        <!-- << radtileview-features-reordering-tiles-block_1-xaml -->
+
+        <!-- >> radtileview-features-reordering-tiles-block_2-xaml -->
+        <telerik:RadTileView DragMode="Swap" />
+        <!-- << radtileview-features-reordering-tiles-block_2-xaml -->
+
+        <!-- >> radtileview-features-reordering-tiles-block_3-xaml -->
+        <telerik:RadTileView IsAutoScrollingEnabled="True"/>
+        <!-- << radtileview-features-reordering-tiles-block_3-xaml -->
+
+    </Grid>
+</Window>

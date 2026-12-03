@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.RichTextBox.DocumentElementsFeaturesSpan"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="DocumentElementsFeaturesSpan" Height="450" Width="800">
+    <Grid>
+<!-- >> radrichtextbox-document-elements-features-span-block_1-xaml -->
+	<telerik:RadRichTextBox x:Name="radRichTextBox">
+	    <telerik:RadDocument>
+	        <telerik:Section>
+	            <telerik:Paragraph>
+	                <telerik:Span Text="Span declared in XAML" />
+	            </telerik:Paragraph>
+	        </telerik:Section>
+	    </telerik:RadDocument>
+	</telerik:RadRichTextBox>
+<!-- << radrichtextbox-document-elements-features-span-block_1-xaml -->
+
+<!-- >> radrichtextbox-document-elements-features-span-block_4-xaml -->
+	<telerik:Span Text="Thank you for choosing Telerik RadRichTextBox!" />
+<!-- << radrichtextbox-document-elements-features-span-block_4-xaml -->
+
+    </Grid>
+</Window>

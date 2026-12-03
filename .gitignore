@@ -20,7 +20,13 @@
 /fonts/
 /LICENSE
 /styles/
-/snippets/
+# Documentation snippet solution build and IDE output
+/snippets/**/[Bb]in/
+/snippets/**/[Oo]bj/
+/snippets/**/.vs/
+/snippets/packages/
+/snippets/**/*.user
+/snippets/**/*.suo
 _site
 _site_SL
 _tempconfig.yml

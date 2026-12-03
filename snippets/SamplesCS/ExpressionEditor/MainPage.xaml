@@ -1,0 +1,25 @@
+<!-- >> radexpressioneditor-getting-started-example_4-xaml -->
+<Window x:Class="RadExpressionEditor_WPF.MainPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+             xmlns:my="clr-namespace:RadExpressionEditor_WPF"
+             mc:Ignorable="d" d:DesignHeight="700" d:DesignWidth="700">
+    <Window.Resources>
+        <my:MyViewModel x:Key="MyViewModel" />
+    </Window.Resources>
+    <Grid DataContext="{StaticResource MyViewModel}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <telerik:RadGridView x:Name="GridView" ItemsSource="{Binding Employees}" CanUserFreezeColumns="False"             RowIndicatorVisibility="Collapsed" />
+        <telerik:RadExpressionEditor Item="{Binding Employees[0]}" Grid.Row="1"
+                                     x:Name="ExpressionEditor" 
+                                     ExpressionChanged="ExpressionEditor_ExpressionChanged"/>
+    </Grid>
+</Window>
+<!-- << radexpressioneditor-getting-started-example_4-xaml -->

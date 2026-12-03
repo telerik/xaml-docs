@@ -1,0 +1,74 @@
+<Window x:Class="WpfApplication.SamplesCS.TabControl.FeaturesControllingBehavior"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesControllingBehavior" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtabcontrol-features-controlling-behavior-block_1-xaml -->
+        <telerik:RadTabControl x:Name="radTabControl" ReorderTabRows="True">
+            <telerik:RadTabItem Header="Calendar"/>
+            <telerik:RadTabItem Header="Colors" IsBreak="True"/>
+            <telerik:RadTabItem Header="Quote"/>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-features-controlling-behavior-block_1-xaml -->
+
+        <!-- >> radtabcontrol-features-controlling-behavior-block_2-xaml -->
+        <telerik:RadTabControl  AllowDragReorder="True">
+            <telerik:RadTabItem Header="Calendar"/>
+            <telerik:RadTabItem Header="Colors"/>
+            <telerik:RadTabItem Header="Quote"/>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-features-controlling-behavior-block_2-xaml -->
+
+        <!-- >> radtabcontrol-features-controlling-behavior-block_3-xaml -->
+        <telerik:RadTabControl >
+            <telerik:RadTabItem Header="Calendar"/>
+            <telerik:RadTabItem Header="Colors" />
+            <telerik:RadTabItem Header="Disabled Item" IsEnabled="False"/>
+            <telerik:RadTabItem Header="Quote"/>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-features-controlling-behavior-block_3-xaml -->
+
+        <!-- >> radtabcontrol-features-controlling-behavior-block_4-xaml -->
+        <telerik:RadTabControl InvertMouseWheelScrollDirection="True">
+            <!-- large number of items -->
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-features-controlling-behavior-block_4-xaml -->
+
+        <!-- >> radtabcontrol-features-controlling-behavior-block_5-xaml -->
+        <telerik:RadTabControl OverflowMode="Wrap">
+            <!-- large number of items -->
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-features-controlling-behavior-block_5-xaml -->
+
+        <!-- >> radtabcontrol-features-controlling-behavior-block_6-xaml -->
+        <telerik:RadTabControl  OverflowMode="Wrap"/>
+        <!-- << radtabcontrol-features-controlling-behavior-block_6-xaml -->
+
+        <!-- >> radtabcontrol-features-controlling-behavior-block_7-xaml -->
+        <telerik:RadTabControl  TabOrientation="Vertical" >
+            <telerik:RadTabItem Header="Calendar" />
+            <telerik:RadTabItem Header="Colors" />
+            <telerik:RadTabItem Header="Quote"/>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-features-controlling-behavior-block_7-xaml -->
+
+        <!-- >> radtabcontrol-features-controlling-behavior-block_8-xaml -->
+        <telerik:RadTabControl  >
+            <telerik:RadTabControl.AdditionalContent>
+                <TextBlock Text="Sample Text" VerticalAlignment="Center"/>
+            </telerik:RadTabControl.AdditionalContent>
+            <telerik:RadTabItem Header="Calendar" />
+            <telerik:RadTabItem Header="Colors" />
+            <telerik:RadTabItem Header="Quote"/>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-features-controlling-behavior-block_8-xaml -->
+
+        <!-- >> radtabcontrol-features-controlling-behavior-block_9-xaml -->
+        <telerik:RadTabControl  DropDownDisplayMode="Visible">
+            <!-- large number of items -->
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-features-controlling-behavior-block_9-xaml -->
+
+    </Grid>
+</Window>

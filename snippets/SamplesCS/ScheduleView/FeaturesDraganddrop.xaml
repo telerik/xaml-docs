@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.FeaturesDraganddrop"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ScheduleView"
+        Title="FeaturesDraganddrop" Height="450" Width="800">
+    <Grid>
+        <telerik:RadScheduleView>
+            <!-- >> radscheduleview-features-draganddrop-block_9-xaml -->
+            <telerik:RadScheduleView.DragDropBehavior>
+                <local:CustomDragDropBehavior />
+            </telerik:RadScheduleView.DragDropBehavior>
+            <!-- << radscheduleview-features-draganddrop-block_9-xaml -->
+        </telerik:RadScheduleView>
+
+    </Grid>
+</Window>

@@ -1,0 +1,54 @@
+<Window x:Class="WpfApplication.SamplesCS.RibbonView.FeaturesLayoutControlsCollapsiblePanel"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesLayoutControlsCollapsiblePanel" Height="450" Width="800">
+    <Grid>
+        <!-- >> radribbonview-features-layout-controls-collapsible-panel-block_1-xaml -->
+        <telerik:RadRibbonView>
+            <telerik:RadRibbonTab Header="Home">
+                <telerik:RadRibbonGroup Header="Options">
+                    <telerik:RadCollapsiblePanel>
+                        <telerik:RadRibbonButton Text="Save"
+											 Size="Large"
+											 SmallImage="Images/save16.png" 
+											 LargeImage="Images/save32.png" 
+											 CollapseToSmall="WhenGroupIsSmall" 
+											 CollapseToMedium="WhenGroupIsMedium" />
+                        <telerik:RadRibbonButton Text="Paste"
+											 SmallImage="Images/paste16.png" 
+											 LargeImage="Images/paste16.png"
+											 CollapseToSmall="WhenGroupIsSmall" 
+											 CollapseToMedium="WhenGroupIsMedium"/>
+                        <telerik:RadRibbonButton Text="Open" 
+											 SmallImage="Images/open16.png" 
+											 LargeImage="Images/open16.png"
+											 CollapseToSmall="WhenGroupIsSmall" 
+											 CollapseToMedium="WhenGroupIsMedium"/>
+                        <telerik:RadRibbonButton Text="Help" 
+											 SmallImage="Images/help16.png" 
+											 LargeImage="Images/help16.png"
+											 CollapseToSmall="WhenGroupIsSmall" 
+											 CollapseToMedium="WhenGroupIsMedium"/>
+                        <telerik:RadRibbonButton Text="Change Style" 
+											 SmallImage="Images/change-style16.png" 
+											 LargeImage="Images/change-style16.png"
+											 CollapseToSmall="WhenGroupIsSmall" 
+											 CollapseToMedium="WhenGroupIsMedium"/>
+                    </telerik:RadCollapsiblePanel>
+                </telerik:RadRibbonGroup>
+                <!-- add other groups here -->
+            </telerik:RadRibbonTab>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-features-layout-controls-collapsible-panel-block_1-xaml -->
+
+        <!-- >> radribbonview-features-layout-controls-collapsible-panel-block_2-xaml -->
+        <telerik:RadRibbonView telerik:RadCollapsiblePanel.SmallButtonsPerColumn="2"/>
+        <!-- << radribbonview-features-layout-controls-collapsible-panel-block_2-xaml -->
+
+        <!-- >> radribbonview-features-layout-controls-collapsible-panel-block_3-xaml -->
+        <telerik:RadRibbonView ContentHeight="110" Margin="10" telerik:RadCollapsiblePanel.ItemSpacing="10" />
+        <!-- << radribbonview-features-layout-controls-collapsible-panel-block_3-xaml -->
+
+    </Grid>
+</Window>

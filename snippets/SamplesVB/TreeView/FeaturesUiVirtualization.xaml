@@ -1,0 +1,59 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesUiVirtualization"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:sampleData="clr-namespace:WpfApplication.SamplesCS.TreeView"
+        
+        xmlns:telerikTreeView="clr-namespace:Telerik.Windows.Controls.TreeView;assembly=Telerik.Windows.Controls.Navigation"
+        Title="FeaturesUiVirtualization" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-ui-virtualization-block_1-xaml -->
+        <UserControl>
+            <UserControl.Resources>
+                <sampleData:RadTreeViewSampleData x:Key="DataSource"/>
+                <DataTemplate x:Key="TeamDataTemplate">
+                    <TextBlock Text="{Binding Name}"/>
+                </DataTemplate>
+
+            </UserControl.Resources>
+
+            <Grid x:Name="LayoutRoot">
+                <telerik:RadTreeView x:Name="radTreeView" ItemsSource="{Binding Source={StaticResource DataSource}, Path=VeryLargeDataSource}"
+	                ItemTemplate="{StaticResource TeamDataTemplate}">
+                </telerik:RadTreeView>
+            </Grid>
+        </UserControl>
+        <!-- << radtreeview-features-ui-virtualization-block_1-xaml -->
+
+        <!-- >> radtreeview-features-ui-virtualization-block_2-xaml -->
+        <telerik:RadTreeView>
+            <telerik:RadTreeView.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <telerik:TreeViewPanel ChildDefaultLength="48" />
+                </ItemsPanelTemplate>
+            </telerik:RadTreeView.ItemsPanel>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-ui-virtualization-block_2-xaml -->
+
+        <!-- >> radtreeview-features-ui-virtualization-block_3-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView3" IsVirtualizing="True">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-ui-virtualization-block_3-xaml -->
+
+        <!-- >> radtreeview-features-ui-virtualization-block_4-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView4" telerikTreeView:TreeViewPanel.IsVirtualizing="True" telerikTreeView:TreeViewPanel.TreeVirtualizationMode="Standard">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-ui-virtualization-block_4-xaml -->
+
+        <!-- >> radtreeview-features-ui-virtualization-block_5-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView5" telerikTreeView:TreeViewPanel.IsVirtualizing="True" telerikTreeView:TreeViewPanel.TreeVirtualizationMode="Recycling">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-ui-virtualization-block_5-xaml -->
+
+        <!-- >> radtreeview-features-ui-virtualization-block_6-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView6" telerikTreeView:TreeViewPanel.IsVirtualizing="True" telerikTreeView:TreeViewPanel.TreeVirtualizationMode="Hierarchical">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-ui-virtualization-block_6-xaml -->
+
+    </Grid>
+</Window>

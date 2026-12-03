@@ -1,0 +1,99 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.DiagramItemsFeaturesContainerShapes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="DiagramItemsFeaturesContainerShapes" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-diagram-items-features-container-shapes-example_1_specify_container_shape_element_in_xaml-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramContainerShape Content="Container" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-features-container-shapes-example_1_specify_container_shape_element_in_xaml-xaml -->
+
+        <!-- >> raddiagram-diagram-items-features-container-shapes-example_2_bind_content_property_of_the_container_shape-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramContainerShape Content="{Binding}">
+                    <telerik:RadDiagramContainerShape.ContentTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Header}" />
+                        </DataTemplate>
+                    </telerik:RadDiagramContainerShape.ContentTemplate>
+                </telerik:RadDiagramContainerShape>
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-features-container-shapes-example_2_bind_content_property_of_the_container_shape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-features-container-shapes-example_3_declarativity_populate_container_shape_with_items-xaml -->
+        <telerik:RadDiagram>
+            <telerik:RadDiagramContainerShape  x:Name="containerShape" Content="Container">
+                <telerik:RadDiagramShape Content="Shape1" />
+            </telerik:RadDiagramContainerShape>
+        </telerik:RadDiagram>
+        <!-- << raddiagram-diagram-items-features-container-shapes-example_3_declarativity_populate_container_shape_with_items-xaml -->
+
+        <!-- >> raddiagram-diagram-items-features-container-shapes-example_6_bind_itemssource_property_of_container_shape-xaml -->
+        <telerik:RadDiagram>
+            <telerik:RadDiagram.ShapeStyle>
+                <Style TargetType="telerik:RadDiagramShape">
+                    <Setter Property="Position" Value="{Binding Position, Mode=TwoWay}" />
+                </Style>
+            </telerik:RadDiagram.ShapeStyle>
+            <telerik:RadDiagram.ShapeTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding Content}" />
+                </DataTemplate>
+            </telerik:RadDiagram.ShapeTemplate>
+            <telerik:RadDiagramContainerShape x:Name="cShape"
+                                        Content="Container"
+                                        ItemsSource="{Binding Nodes}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-diagram-items-features-container-shapes-example_6_bind_itemssource_property_of_container_shape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-features-container-shapes-example_7_set_iscollapsible_in_xaml-xaml -->
+        <telerik:RadDiagram>
+            <telerik:RadDiagram.ShapeStyle>
+                <Style TargetType="telerik:RadDiagramShape">
+                    <Setter Property="Position" Value="{Binding Position, Mode=TwoWay}" />
+                </Style>
+            </telerik:RadDiagram.ShapeStyle>
+            <telerik:RadDiagram.ShapeTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding Content}" />
+                </DataTemplate>
+            </telerik:RadDiagram.ShapeTemplate>
+            <telerik:RadDiagramContainerShape x:Name="cShape2"
+                                              Content="Container"
+                                              IsCollapsible="True"
+                                              ItemsSource="{Binding Nodes}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-diagram-items-features-container-shapes-example_7_set_iscollapsible_in_xaml-xaml -->
+
+        <!-- >> raddiagram-diagram-items-features-container-shapes-example_8_set_collapsedcontent_property_in_xaml-xaml -->
+        <telerik:RadDiagram x:Name="xDiagram">
+            <telerik:RadDiagram.ShapeStyle>
+                <Style TargetType="telerik:RadDiagramShape">
+                    <Setter Property="Position" Value="{Binding Position, Mode=TwoWay}" />
+                </Style>
+            </telerik:RadDiagram.ShapeStyle>
+            <telerik:RadDiagram.ShapeTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding Content}" />
+                </DataTemplate>
+            </telerik:RadDiagram.ShapeTemplate>
+            <telerik:RadDiagramContainerShape x:Name="cShape3"
+                                              Content="Container"
+                                              CollapsedContent="Collapsed!"
+                                              IsCollapsible="True"
+                                              ItemsSource="{Binding Nodes}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-diagram-items-features-container-shapes-example_8_set_collapsedcontent_property_in_xaml-xaml -->
+
+        <!-- >> raddiagram-diagram-items-features-container-shapes-example_setting_isdropenabled_property_to_false-xaml -->
+        <telerik:RadDiagramContainerShape IsDropEnabled="False" />
+        <!-- << raddiagram-diagram-items-features-container-shapes-example_setting_isdropenabled_property_to_false-xaml -->
+
+    </Grid>
+</Window>

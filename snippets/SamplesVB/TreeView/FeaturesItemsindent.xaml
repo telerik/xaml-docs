@@ -1,0 +1,50 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesItemsindent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesItemsindent" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <HierarchicalDataTemplate x:Key="dataTemplate" ItemsSource="{Binding Children}" >
+                <TextBlock Text="{Binding Header}" />
+            </HierarchicalDataTemplate>
+        </Grid.Resources>
+        <!-- >> radtreeview-features-itemsindent-block_1-xaml -->
+        <telerik:RadTreeView ItemsIndent="0" ItemsSource="{Binding NodeColletion}" ItemTemplate="{StaticResource dataTemplate}"/>
+        <!-- << radtreeview-features-itemsindent-block_1-xaml -->
+
+        <UserControl>
+            <UserControl.Resources>
+                <!-- >> radtreeview-features-itemsindent-block_2-xaml -->
+                <Style TargetType="telerik:RadTreeViewItem" BasedOn="{StaticResource RadTreeViewItemStyle}">
+                    <Setter Property="ExpanderButtonMinWidth" Value="0" />
+                    <Setter Property="ExpanderStyle">
+                        <Setter.Value>
+                            <Style TargetType="ToggleButton">
+                                <Setter Property="Visibility" Value="Collapsed" />
+                            </Style>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+                <!-- << radtreeview-features-itemsindent-block_2-xaml -->
+            </UserControl.Resources>
+        </UserControl>
+
+        <Window>
+            <!-- >> radtreeview-features-itemsindent-block_3-xaml -->
+            <Window.Resources>
+                <HierarchicalDataTemplate x:Key="dataTemplate" ItemsSource="{Binding Children}" >
+                    <TextBlock Text="{Binding Header}" />
+                </HierarchicalDataTemplate>
+                <Style TargetType="telerik:RadTreeViewItem" BasedOn="{StaticResource RadTreeViewItemStyle}">
+                    <Setter Property="ExpanderButtonMinWidth" Value="17"/>
+                </Style>
+            </Window.Resources>
+            <Grid>
+                <telerik:RadTreeView Background="Bisque" Loaded="RadTreeView_Loaded" ItemsIndent="9"  IsLineEnabled="True" IsRootLinesEnabled="True"  ItemsSource="{Binding NodeColletion}" ItemTemplate="{StaticResource dataTemplate}"/>
+            </Grid>
+            <!-- << radtreeview-features-itemsindent-block_3-xaml -->
+        </Window>
+
+    </Grid>
+</Window>

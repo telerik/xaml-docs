@@ -1,0 +1,19 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- >> radgridview-styles-and-templates-styling-a-row-creating_styles_for_the_rowstyle_and_alternativerowstyle_properties-xaml -->
+    <Application.Resources>
+    	 <!-- If you use NoXaml dlls set the BasedOn property of the Style: BasedOn="{StaticResource GridViewRowStyle}" -->
+    	<Style x:Key="GridViewRowStyle" TargetType="telerik:GridViewRow">
+    		<Setter Property="Background" Value="Red"/>
+           	<Setter Property="Foreground" Value="White"/>
+    	</Style>
+    	 <!-- If you use NoXaml dlls set the BasedOn property of the Style: BasedOn="{StaticResource GridViewAlternateRowStyle}" -->
+    	<Style x:Key="GridViewAlternateRowStyle" TargetType="telerik:GridViewRow">
+    		<Setter Property="Background" Value="Blue"/>
+               <Setter Property="Foreground" Value="White"/>
+    	</Style>
+    </Application.Resources>
+    <!-- << radgridview-styles-and-templates-styling-a-row-creating_styles_for_the_rowstyle_and_alternativerowstyle_properties-xaml -->
+
+</ResourceDictionary>

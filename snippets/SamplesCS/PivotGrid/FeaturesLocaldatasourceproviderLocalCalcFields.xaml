@@ -1,0 +1,27 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesLocaldatasourceproviderLocalCalcFields"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.PivotGrid"
+        Title="FeaturesLocaldatasourceproviderLocalCalcFields" Height="450" Width="800">
+    <Grid>
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <!-- >> radpivotgrid-features-localdatasourceprovider-local-calc-fields-block_2-xaml -->
+                    <pivot:LocalDataSourceProvider.CalculatedFields>
+                        <local:CommissionCalculatedField Name="Commission" />
+                    </pivot:LocalDataSourceProvider.CalculatedFields>
+                    <!-- << radpivotgrid-features-localdatasourceprovider-local-calc-fields-block_2-xaml -->
+
+                    <!-- >> radpivotgrid-features-localdatasourceprovider-local-calc-fields-block_4-xaml -->
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <pivot:CalculatedAggregateDescription CalculatedFieldName="Commission" />
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                    <!-- << radpivotgrid-features-localdatasourceprovider-local-calc-fields-block_4-xaml -->
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+    </Grid>
+</Window>

@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.Touchmanager.GesturesCreatingCustomGesture"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GesturesCreatingCustomGesture" Height="450" Width="800">
+    <Grid>
+        <!-- >> touchmanager-gestures-creating-custom-gesture-block_15-xaml -->
+        <UserControl 
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             mc:Ignorable="d" 
+             d:DesignHeight="300" d:DesignWidth="300">
+            <StackPanel>
+                <TextBlock Text="Tap using two fingers to change the opacity of the rectangle" TextAlignment="Center"/>
+                <Rectangle x:Name="element"  Width="200" Height="200" Fill="Orange" Margin="30"/>
+            </StackPanel>
+        </UserControl>
+        <!-- << touchmanager-gestures-creating-custom-gesture-block_15-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsHowToWrapTextColumnHeader"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsHowToWrapTextColumnHeader" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-how-to-wrap-text-column-header-block_1-xaml -->
+                
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Established}" 
+                							DataFormatString="{}{0:yyyy}"
+                							Width="100"
+                							Header="Stadium Established Date"
+                							HeaderTextWrapping="Wrap" />
+                <!-- << radgridview-columns-how-to-wrap-text-column-header-block_1-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-how-to-wrap-text-column-header-block_2-xaml -->
+                
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Established}" 
+                                            DataFormatString="{}{0:yyyy}"
+                                            Width="100" >
+                    <telerik:GridViewDataColumn.Header>
+                        <TextBlock Text="Stadium Established Date" TextWrapping="Wrap" />
+                    </telerik:GridViewDataColumn.Header>
+                </telerik:GridViewDataColumn>
+                <!-- << radgridview-columns-how-to-wrap-text-column-header-block_2-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+    </Grid>
+</Window>

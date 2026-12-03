@@ -1,0 +1,79 @@
+<Window x:Class="WpfApplication.SamplesCS.TabControl.AppearanceCustomizingTabitems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AppearanceCustomizingTabitems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtabcontrol-appearance-customizing-tabitems-block_1-xaml -->
+        <telerik:RadTabControl TabOrientation="Vertical">
+            <telerik:RadTabItem Header="Home" Content="Home content" />
+            <telerik:RadTabItem Header="View" Content="View content"/>
+            <telerik:RadTabItem Header="Insert" Content="Insert content"/>
+            <telerik:RadTabItem Header="Settings" Content="Settings content" />
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-appearance-customizing-tabitems-block_1-xaml -->
+
+        <!-- >> radtabcontrol-appearance-customizing-tabitems-block_2-xaml -->
+        <telerik:RadTabControl>
+            <telerik:RadTabItem Header="Home" Content="Home content" Margin="10 0 0 0" Width="150" Height="100"/>
+            <telerik:RadTabItem Header="View" Content="View content" Margin="10 0 0 0"/>
+            <telerik:RadTabItem Header="Insert" Content="Insert content" Margin="10 0 0 0"/>
+            <telerik:RadTabItem Header="Settings" Content="Settings content" Margin="10 0 0 0"/>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-appearance-customizing-tabitems-block_2-xaml -->
+
+        <!-- >> radtabcontrol-appearance-customizing-tabitems-block_3-xaml -->
+        <telerik:RadTabControl>
+            <telerik:RadTabControl.ItemContainerStyle>
+                <Style TargetType="telerik:RadTabItem">
+                    <Setter Property="Width" Value="100" />
+                    <Setter Property="Height" Value="60" />
+                    <Setter Property="CloseButtonVisibility" Value="Visible" />
+                </Style>
+            </telerik:RadTabControl.ItemContainerStyle>
+            <telerik:RadTabItem Header="Home" Content="Home content" />
+            <telerik:RadTabItem Header="View" Content="View content"/>
+            <telerik:RadTabItem Header="Insert" Content="Insert content"/>
+            <telerik:RadTabItem Header="Settings" Content="Settings content"/>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-appearance-customizing-tabitems-block_3-xaml -->
+
+        <!-- >> radtabcontrol-appearance-customizing-tabitems-block_6-xaml -->
+        <telerik:RadTabControl ItemsSource="{Binding}">
+            <telerik:RadTabControl.ItemTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding Header}" FontWeight="Bold" FontStyle="Italic" Foreground="#0099BC"/>
+                </DataTemplate>
+            </telerik:RadTabControl.ItemTemplate>
+            <telerik:RadTabControl.ContentTemplate>
+                <DataTemplate>
+                    <Border>
+                        <TextBlock Text="{Binding Content}" VerticalAlignment="Center" TextAlignment="Center"/>
+                    </Border>
+                </DataTemplate>
+            </telerik:RadTabControl.ContentTemplate>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-appearance-customizing-tabitems-block_6-xaml -->
+
+        <!-- >> radtabcontrol-appearance-customizing-tabitems-block_7-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <DataTemplate x:Key="TabHeaderTemplate">
+                    <TextBlock Text="{Binding}" FontWeight="Bold" FontStyle="Italic" Foreground="#0099BC"/>
+                </DataTemplate>
+            </Grid.Resources>
+            <telerik:RadTabControl>
+                <telerik:RadTabItem Header="Home" Content="Home content" HeaderTemplate="{StaticResource TabHeaderTemplate}" />
+                <telerik:RadTabItem Header="View" Content="View content"/>
+                <telerik:RadTabItem Header="Insert" Content="Insert content"/>
+                <telerik:RadTabItem Header="Settings" Content="Settings content"/>
+            </telerik:RadTabControl>
+        </Grid>
+        <!-- << radtabcontrol-appearance-customizing-tabitems-block_7-xaml -->
+
+        <!-- >> radtabcontrol-appearance-customizing-tabitems-block_8-xaml -->
+        <telerik:RadTabControl HeaderBackground="#F6DC9D" />
+        <!-- << radtabcontrol-appearance-customizing-tabitems-block_8-xaml -->
+
+    </Grid>
+</Window>

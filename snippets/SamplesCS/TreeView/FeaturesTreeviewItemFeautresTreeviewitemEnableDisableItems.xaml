@@ -1,0 +1,46 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesTreeviewItemFeautresTreeviewitemEnableDisableItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesTreeviewItemFeautresTreeviewitemEnableDisableItems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-enable-disable-items-block_1-xaml -->
+        <telerik:RadTreeView Margin="8" >
+            <telerik:RadTreeViewItem Header="Sport Categories">
+                <telerik:RadTreeViewItem Header="Football">
+                    <telerik:RadTreeViewItem Header="Futsal"/>
+                    <telerik:RadTreeViewItem Header="Soccer"
+	                x:Name="radTreeViewItemSoccer1"/>
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Tennis"/>
+                <telerik:RadTreeViewItem Header="Cycling"/>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-enable-disable-items-block_1-xaml -->
+
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-enable-disable-items-block_2-xaml -->
+        <telerik:RadTreeViewItem IsEnabled="False"/>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-enable-disable-items-block_2-xaml -->
+
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-enable-disable-items-block_3-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView" IsEnabled="False">
+            <telerik:RadTreeViewItem Header="Sport Categories" IsExpanded="True">
+                <telerik:RadTreeViewItem Header="Football" IsExpanded="True">
+                    <telerik:RadTreeViewItem Header="Futsal"/>
+                    <telerik:RadTreeViewItem Header="Soccer"
+	                x:Name="radTreeViewItemSoccer2"/>
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Tennis"/>
+                <telerik:RadTreeViewItem Header="Cycling"/>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-enable-disable-items-block_3-xaml -->
+        <telerik:RadTreeView>
+            <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-enable-disable-items-block_8-xaml -->
+            <telerik:RadTreeViewItem Header="Soccer"
+	    x:Name="radTreeViewItemSoccer3" IsEnabledChanged="radTreeViewItemSoccer_IsEnabledChanged"/>
+            <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-enable-disable-items-block_8-xaml -->
+        </telerik:RadTreeView>
+
+    </Grid>
+</Window>

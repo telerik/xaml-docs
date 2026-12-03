@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.Rating.HowToHowtoMakeReadonly"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoMakeReadonly" Height="450" Width="800">
+    <Grid>
+        <!-- >> radrating-how-to-howto-make-readonly-block_1-xaml -->
+        <telerik:RadRating x:Name="radRating" Value="2.5" />
+        <!-- << radrating-how-to-howto-make-readonly-block_1-xaml -->
+
+        <!-- >> radrating-how-to-howto-make-readonly-block_2-xaml -->
+        <telerik:RadRating x:Name="radRating2" Value="2.5" IsReadOnly="True" />
+        <!-- << radrating-how-to-howto-make-readonly-block_2-xaml -->
+
+    </Grid>
+</Window>

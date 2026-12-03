@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.ComboBox.PopulatingWithDataDeclaratively"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataDeclaratively" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcombobox-populating-with-data-declaratively-block_1-xaml -->
+        <telerik:RadComboBox x:Name="radComboBox" Width="200">
+            <telerik:RadComboBox.Items>
+                <telerik:RadComboBoxItem Content="Alapattah" />
+                <telerik:RadComboBoxItem Content="Brickell Avenue" />
+                <telerik:RadComboBoxItem Content="Downtown Miami" />
+                <telerik:RadComboBoxItem Content="El Portal" />
+                <telerik:RadComboBoxItem Content="Cutler Ridge" />
+                <telerik:RadComboBoxItem Content="Florida City" />
+                <telerik:RadComboBoxItem Content="Homestead" />
+                <telerik:RadComboBoxItem Content="Kendall" />
+                <telerik:RadComboBoxItem Content="Leisure City" />
+                <telerik:RadComboBoxItem Content="Medley" />
+                <telerik:RadComboBoxItem Content="Pinecrest" />
+            </telerik:RadComboBox.Items>
+        </telerik:RadComboBox>
+        <!-- << radcombobox-populating-with-data-declaratively-block_1-xaml -->
+
+    </Grid>
+</Window>

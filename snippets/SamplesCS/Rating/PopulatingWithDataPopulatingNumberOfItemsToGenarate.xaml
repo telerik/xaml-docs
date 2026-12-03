@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.Rating.PopulatingWithDataPopulatingNumberOfItemsToGenarate"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataPopulatingNumberOfItemsToGenarate" Height="450" Width="800">
+    <Grid>
+        <!-- >> radrating-populating-with-data-populating-number-of-items-to-genarate-block_1-xaml -->
+        <telerik:RadRating x:Name="radRating"/>
+        <!-- << radrating-populating-with-data-populating-number-of-items-to-genarate-block_1-xaml -->
+
+        <!-- >> radrating-populating-with-data-populating-number-of-items-to-genarate-block_2-xaml -->
+        <telerik:RadRating x:Name="radRating2" NumberOfItemsToGenerate="3" />
+        <!-- << radrating-populating-with-data-populating-number-of-items-to-genarate-block_2-xaml -->
+
+    </Grid>
+</Window>

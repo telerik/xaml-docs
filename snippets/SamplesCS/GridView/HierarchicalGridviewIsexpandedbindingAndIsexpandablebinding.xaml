@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.HierarchicalGridviewIsexpandedbindingAndIsexpandablebinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HierarchicalGridviewIsexpandedbindingAndIsexpandablebinding" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-hierarchical-gridview-isexpandedbinding-and-isexpandablebinding-example_2_create_sample_data-xaml -->
+        <telerik:RadGridView x:Name="RadGridView"
+        							 ItemsSource="{Binding WarehouseData}"
+                                        IsExpandedBinding="{Binding IsExpanded, Mode=TwoWay}"
+        							 CanUserFreezeColumns="False"
+        							 RowIndicatorVisibility="Collapsed"
+        							 ColumnWidth="\*">
+                   <telerik:RadGridView.ChildTableDefinitions>
+                       <telerik:GridViewTableDefinition>
+                           <telerik:GridViewTableDefinition.Relation>
+                               <telerik:PropertyRelation ParentPropertyName="Items" />
+                           </telerik:GridViewTableDefinition.Relation>
+                       </telerik:GridViewTableDefinition>
+                   </telerik:RadGridView.ChildTableDefinitions>
+               </telerik:RadGridView>
+        <!-- << radgridview-hierarchical-gridview-isexpandedbinding-and-isexpandablebinding-example_2_create_sample_data-xaml -->
+
+        <!-- >> radgridview-hierarchical-gridview-isexpandedbinding-and-isexpandablebinding-example_2_create_sample_data-xaml -->
+        <telerik:RadGridView ItemsSource="{Binding WarehouseData}"
+                                        IsExpandableBinding="{Binding IsExpandable, Mode=TwoWay}"
+        							 CanUserFreezeColumns="False"
+        							 RowIndicatorVisibility="Collapsed"
+        							 ColumnWidth="\*">
+                   <telerik:RadGridView.ChildTableDefinitions>
+                       <telerik:GridViewTableDefinition>
+                           <telerik:GridViewTableDefinition.Relation>
+                               <telerik:PropertyRelation ParentPropertyName="Items" />
+                           </telerik:GridViewTableDefinition.Relation>
+                       </telerik:GridViewTableDefinition>
+                   </telerik:RadGridView.ChildTableDefinitions>
+               </telerik:RadGridView>
+        <!-- << radgridview-hierarchical-gridview-isexpandedbinding-and-isexpandablebinding-example_2_create_sample_data-xaml -->
+
+    </Grid>
+</Window>

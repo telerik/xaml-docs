@@ -1,0 +1,35 @@
+<Window x:Class="WpfApplication.SamplesCS.AIPrompt.Commands"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:SamplesCS.AIPrompt"
+        Title="Commands" Height="450" Width="800">
+    <Grid>
+        <!-- >> radaiprompt-commands-binding_the_view_model_icommand_to_the_promptrequestcommand_of_radaiprompt-xaml -->
+        <Grid>
+            <Grid.DataContext>
+                <local:MyViewModel/>
+            </Grid.DataContext>
+            <telerik:RadAIPrompt x:Name="aiPrompt"
+                                     PromptRequestCommand="{Binding PromptRequestCommand}">
+                <telerik:RadAIPromptInputItem />
+                <telerik:RadAIPromptOutputItem />
+            </telerik:RadAIPrompt>
+        </Grid>
+        <!-- << radaiprompt-commands-binding_the_view_model_icommand_to_the_promptrequestcommand_of_radaiprompt-xaml -->
+
+        <!-- >> radaiprompt-commands-binding_the_custom_commands_collection_to_radaiprompt-xaml -->
+        <Grid>
+            <Grid.DataContext>
+                <local:MyViewModel/>
+            </Grid.DataContext>
+            <telerik:RadAIPrompt x:Name="aiPrompt1" Commands="{Binding MyCommands}">
+                <telerik:RadAIPromptInputItem />
+                <telerik:RadAIPromptOutputItem />
+                <telerik:RadAIPromptCommandsItem />
+            </telerik:RadAIPrompt>
+        </Grid>
+        <!-- << radaiprompt-commands-binding_the_custom_commands_collection_to_radaiprompt-xaml -->
+
+    </Grid>
+</Window>

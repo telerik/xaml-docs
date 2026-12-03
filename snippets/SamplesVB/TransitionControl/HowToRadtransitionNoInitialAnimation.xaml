@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.TransitionControl.HowToRadtransitionNoInitialAnimation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToRadtransitionNoInitialAnimation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtransitioncontrol-how-to-radtransition-no-initial-animation-block_1-xaml -->
+        <telerik:RadTransitionControl x:Name="TransitionControl"
+	Duration="0:0:0" 		
+	TransitionStatusChanged="RadTransitionControl_TransitionStatusChanged">
+            ...
+        </telerik:RadTransitionControl>
+        <!-- << radtransitioncontrol-how-to-radtransition-no-initial-animation-block_1-xaml -->
+
+    </Grid>
+</Window>

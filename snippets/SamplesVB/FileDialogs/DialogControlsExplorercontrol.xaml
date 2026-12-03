@@ -1,0 +1,43 @@
+<Window x:Class="WpfApplication.SamplesCS.FileDialogs.DialogControlsExplorercontrol"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:fileDialogs="clr-namespace:Telerik.Windows.Controls.FileDialogs;assembly=Telerik.Windows.Controls.FileDialogs"
+        Title="DialogControlsExplorercontrol" Height="450" Width="800">
+    <Grid>
+        <!-- >> radfiledialogs-dialog-controls-explorercontrol-define_explorer_control-xaml -->
+        <fileDialogs:ExplorerControl CurrentDirectoryPath="C:\Program Files"  />
+        <!-- << radfiledialogs-dialog-controls-explorercontrol-define_explorer_control-xaml -->
+
+        <!-- >> radfiledialogs-dialog-controls-explorercontrol-allow_selecting_folders_only-xaml -->
+        <fileDialogs:ExplorerControl IsFolderBrowser="True" />
+        <!-- << radfiledialogs-dialog-controls-explorercontrol-allow_selecting_folders_only-xaml -->
+
+        <!-- >> radfiledialogs-dialog-controls-explorercontrol-enable_multi_selection-xaml -->
+        <fileDialogs:ExplorerControl Multiselect="True" />
+        <!-- << radfiledialogs-dialog-controls-explorercontrol-enable_multi_selection-xaml -->
+
+        <!-- >> radfiledialogs-dialog-controls-explorercontrol-filtering_explorercontrol-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <fileDialogs:ExplorerControl x:Name="explorer"
+                                            IsFolderBrowser="False"
+                                            Filter="{Binding Text, ElementName=filtertext}"
+                                            FilterIndex="{Binding SelectedIndex, ElementName=filterindex}" />
+
+
+            <StackPanel Orientation="Vertical" Margin="2 4" Grid.Row="1">
+                <TextBlock Text="Filter and FilterIndex " FontWeight="Bold" />
+                <TextBlock  TextWrapping="Wrap" Text="Office Files (*.doc, *.xls)|*.doc;*.xls;*.xlsx;*.ppt|Image Files (*.jpg, *.png)|*.jpg;*.png|Text Files (*.txt)|*.txt;|Archives Files (*.zip, *.rar)|*.zip;*.rar|All Files (*.*)|*.*" x:Name="filtertext"/>
+                <telerik:RadComboBox  x:Name="filterindex" SelectedIndex="4"
+                                                 ItemsSource="{Binding FilterDescriptors, ElementName=explorer}" DisplayMemberPath="FilterName"/>
+            </StackPanel>
+
+        </Grid>
+        <!-- << radfiledialogs-dialog-controls-explorercontrol-filtering_explorercontrol-xaml -->
+
+    </Grid>
+</Window>

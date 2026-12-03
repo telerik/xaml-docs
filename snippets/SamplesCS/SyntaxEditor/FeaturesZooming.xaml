@@ -1,0 +1,18 @@
+<Window x:Class="WpfApplication.SamplesCS.SyntaxEditor.FeaturesZooming"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesZooming" Height="450" Width="800">
+    <Grid>
+        <!-- >> radsyntaxeditor-features-zooming-block_1-xaml -->
+
+        <telerik:RadSyntaxEditor ScaleFactor="2" />
+        <!-- << radsyntaxeditor-features-zooming-block_1-xaml -->
+
+        <!-- >> radsyntaxeditor-features-zooming-block_4-xaml -->
+
+        <telerik:RadSyntaxEditor AllowScaling="False" />
+        <!-- << radsyntaxeditor-features-zooming-block_4-xaml -->
+
+    </Grid>
+</Window>

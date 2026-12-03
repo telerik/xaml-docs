@@ -1,0 +1,56 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesSearchAsYouType"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSearchAsYouType" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-search-as-you-type-showing_the_search_panel-xaml -->
+        <telerik:RadGridView x:Name="orderItemsDataGrid"
+        				     ItemsSource="{Binding Orders}"     
+        		     		 ShowSearchPanel="True"
+                           	 Margin="5" 
+        		     		 AutoGenerateColumns="False" 
+        		     		 ColumnWidth="*"/>
+        <!-- << radgridview-features-search-as-you-type-showing_the_search_panel-xaml -->
+
+        <!-- >> radgridview-features-search-as-you-type-disabling_the_search_panel-xaml -->
+        <telerik:RadGridView ItemsSource="{Binding Orders}"     
+        					 CanUserSearch="False"
+        					 Margin="5" 
+        					 AutoGenerateColumns="False" 
+        					 ColumnWidth="*"/>
+        <!-- << radgridview-features-search-as-you-type-disabling_the_search_panel-xaml -->
+
+        <!-- >> radgridview-features-search-as-you-type-collapse_the_close_button_in_xaml-xaml -->
+        <telerik:RadGridView SearchPanelCloseButtonVisibility="Collapsed" />
+        <!-- << radgridview-features-search-as-you-type-collapse_the_close_button_in_xaml-xaml -->
+
+        <!-- >> radgridview-features-search-as-you-type-setting_the_issearchingdeferred_to_true-xaml -->
+        <telerik:RadGridView ItemsSource="{Binding Orders}"
+        		             IsSearchingDeferred="True"
+                            	 Margin="5" 
+                            	 AutoGenerateColumns="False"/>
+        <!-- << radgridview-features-search-as-you-type-setting_the_issearchingdeferred_to_true-xaml -->
+
+        <!-- >> radgridview-features-search-as-you-type-setting_canusersearchinhiddencolumns_property_in_xaml-xaml -->
+        <telerik:RadGridView CanUserSearchInHiddenColumns="True"/>
+        <!-- << radgridview-features-search-as-you-type-setting_canusersearchinhiddencolumns_property_in_xaml-xaml -->
+
+        <!-- >> radgridview-features-search-as-you-type-excluding_a_column_from_the_search_mechanism-xaml -->
+        <telerik:RadGridView ItemsSource="{Binding Clubs}" 
+                             ShowSearchPanel="True" 
+                             AutoGenerateColumns="False" 
+                             GroupRenderMode="Flat">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"  
+                                            IsSearchable="False"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding City}"/>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-features-search-as-you-type-excluding_a_column_from_the_search_mechanism-xaml -->
+
+        <!--  radgridview-features-search-as-you-type-disabling_the_data_filtering_when_performing_search-cs -->
+        <telerik:RadGridView IsSearchFilteringEnabled="False" />
+        <!--  radgridview-features-search-as-you-type-disabling_the_data_filtering_when_performing_search-cs -->
+    </Grid>
+</Window>

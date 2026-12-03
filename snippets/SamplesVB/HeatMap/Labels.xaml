@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.HeatMap.Labels"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Labels" Height="450" Width="800">
+    <Grid>
+        <!-- >> radheatmap-labels-block_3-xaml -->
+        <telerik:RadHeatMap x:Name="heatMap"
+        					CellBorderColor="Black"
+        					CellBorderThickness="1">
+            <telerik:RadHeatMap.Definition>
+                <telerik:CategoricalDefinition RowGroupMemberPath="Row"
+        										   ColumnGroupMemberPath="Column"
+        										   ValuePath="Value"
+        										   ItemsSource="{Binding}" />
+            </telerik:RadHeatMap.Definition>
+            <telerik:RadHeatMap.CellLabelSettings>
+                <telerik:HeatMapCellLabelSettings Foreground="Yellow" />
+            </telerik:RadHeatMap.CellLabelSettings>
+        </telerik:RadHeatMap>
+        <!-- << radheatmap-labels-block_3-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.CardView.FeaturesFilteringWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesFiltering" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcardview-features-filtering-example_1_setting_the_isfilteringallowed_property-xaml -->
+        <telerik:RadCardView IsFilteringAllowed="False" />
+        <!-- << radcardview-features-filtering-example_1_setting_the_isfilteringallowed_property-xaml -->
+
+        <!-- >> radcardview-features-filtering-example_4_setting_up_the_view-xaml -->
+        <telerik:RadCardView ItemsSource="{Binding CollectionView}" CardHeaderBinding="{Binding Header}" />
+        <!-- << radcardview-features-filtering-example_4_setting_up_the_view-xaml -->
+
+        <telerik:RadCardView>
+            <!-- >> radcardview-features-filtering-example_5_setting_the_filtermemberpath_property-xaml -->
+            <telerik:RadCardView.DataFieldDescriptors>
+                <telerik:CardDataFieldDescriptor DataMemberBinding="{Binding Name}" FilterMemberPath="Category" />
+            </telerik:RadCardView.DataFieldDescriptors>
+            <!-- << radcardview-features-filtering-example_5_setting_the_filtermemberpath_property-xaml -->
+        </telerik:RadCardView>
+
+        <telerik:RadCardView>
+            <!-- >> radcardview-features-filtering-example_6_setting_the_isfilteringdeferred_property-xaml -->
+            <telerik:RadCardView.DataFieldDescriptors>
+                <telerik:CardDataFieldDescriptor DataMemberBinding="{Binding Name}" IsFilteringDeferred="True" />
+            </telerik:RadCardView.DataFieldDescriptors>
+            <!-- << radcardview-features-filtering-example_6_setting_the_isfilteringdeferred_property-xaml -->
+        </telerik:RadCardView>
+    </Grid>
+</Window>

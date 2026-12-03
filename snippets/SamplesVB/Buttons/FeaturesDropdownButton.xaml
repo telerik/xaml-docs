@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.Buttons.FeaturesDropdownButton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDropdownButton" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbuttons-features-dropdown-button-block_1-xaml -->
+        <telerik:RadDropDownButton Content="Click Me!" />
+        <!-- << radbuttons-features-dropdown-button-block_1-xaml -->
+
+        <!-- >> radbuttons-features-dropdown-button-drop_down_button-xaml -->
+        <telerik:RadDropDownButton AutoOpenDelay="0:0:0.0"
+        	                           Content="Choose an Item">
+            <telerik:RadDropDownButton.DropDownContent>
+                <ListBox>
+                    <ListBoxItem Content="Item 1" />
+                    <ListBoxItem Content="Item 2" />
+                    <ListBoxItem Content="Item 3" />
+                </ListBox>
+            </telerik:RadDropDownButton.DropDownContent>
+        </telerik:RadDropDownButton>
+        <!-- << radbuttons-features-dropdown-button-drop_down_button-xaml -->
+
+        <!-- >> radbuttons-features-dropdown-button-drop_down_content-xaml -->
+        <telerik:RadDropDownButton AutoOpenDelay="0:0:0.5" />
+        <!-- << radbuttons-features-dropdown-button-drop_down_content-xaml -->
+
+    </Grid>
+</Window>

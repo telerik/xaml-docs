@@ -1,0 +1,49 @@
+<Window x:Class="WpfApplication.SamplesCS.BulletGraph.FeaturesRadbulletgraphQualitativeScale"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRadbulletgraphQualitativeScale" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbulletgraph-features-radbulletgraph-qualitative-scale-example_1_setting_the_scale_range_manually-xaml -->
+        <telerik:RadHorizontalBulletGraph AutoRange="False"
+        									  Minimum="0"
+        									  Maximum="120"
+        									  Step="10" 
+        									  
+        									  FeaturedMeasure="50" 
+        									  ComparativeMeasure="72" 
+        									  ProjectedValue="81"/>
+        <!-- << radbulletgraph-features-radbulletgraph-qualitative-scale-example_1_setting_the_scale_range_manually-xaml -->
+
+        <!-- >> radbulletgraph-features-radbulletgraph-qualitative-scale-example_2_hiding_the_scale-xaml -->
+        <telerik:RadHorizontalBulletGraph FeaturedMeasure="50" 
+                                              ComparativeMeasure="72" 
+                                              ProjectedValue="81" 
+        									  
+                                              QuantitativeScaleVisibility="Hidden"/>
+        <!-- << radbulletgraph-features-radbulletgraph-qualitative-scale-example_2_hiding_the_scale-xaml -->
+
+        <!-- >> radbulletgraph-features-radbulletgraph-qualitative-scale-example_3_using_currency_format-xaml -->
+        <telerik:RadHorizontalBulletGraph FeaturedMeasure="50" 
+        									  ComparativeMeasure="72" 
+        									  ProjectedValue="81"
+        									  
+        									  TextFormatString="{}{0:C0}" />
+        <!-- << radbulletgraph-features-radbulletgraph-qualitative-scale-example_3_using_currency_format-xaml -->
+
+        <!-- >> radbulletgraph-features-radbulletgraph-qualitative-scale-example_4_setting_flowdirection-xaml -->
+        <telerik:RadHorizontalBulletGraph FeaturedMeasure="40" 
+        									ComparativeMeasure="65"                                           
+        									ProjectedValue="60"
+                                            
+        									FlowDirection="RightToLeft">
+            <telerik:RadHorizontalBulletGraph.QualitativeRanges>
+                <telerik:QualitativeRange Brush="#A8A8A8" Value="30" />
+                <telerik:QualitativeRange Brush="#C6C8C8" Value="70" />
+                <telerik:QualitativeRange Brush="#E8E8E8" Value="100"/>
+            </telerik:RadHorizontalBulletGraph.QualitativeRanges>
+        </telerik:RadHorizontalBulletGraph>
+        <!-- << radbulletgraph-features-radbulletgraph-qualitative-scale-example_4_setting_flowdirection-xaml -->
+
+    </Grid>
+</Window>

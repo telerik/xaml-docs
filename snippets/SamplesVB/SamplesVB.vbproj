@@ -1,0 +1,93 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFrameworks>net11.0-windows</TargetFrameworks>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <RootNamespace></RootNamespace>
+    <StartupObject>SamplesCS.App</StartupObject>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="EntityFrameworkDataSource\**" />
+    <EmbeddedResource Remove="EntityFrameworkDataSource\**" />
+    <None Remove="EntityFrameworkDataSource\**" />
+    <Page Remove="EntityFrameworkDataSource\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Chat\HowToConnectToAzureBotService.xaml.vb" />
+    <Compile Remove="DataServiceDataSource\GettingStartedCreatingTheClientApplication.xaml.vb" />
+    <Compile Remove="DataServiceDataSource\GettingStartedGettingStarted.xaml.vb" />
+    <Compile Remove="DataServiceDataSource\HowToConnectToWebApi.xaml.vb" />
+    <Compile Remove="GridView\BreakingChanges.xaml.vb" />
+    <Compile Remove="GridView\ColumnsColumnsWidth.xaml.vb" />
+    <Compile Remove="GridView\ColumnsColumntypesColumnTypesMulticolumncomboboxcolumn.xaml.vb" />
+    <Compile Remove="GridView\GettingStartedGettingStarted2.xaml.vb" />
+    <Compile Remove="GridView\LocalizationSettingDefaultStartupLanguage3.xaml.vb" />
+    <Compile Remove="GridView\ManagingDataUpdatingEntry.xaml.vb" />
+    <Compile Remove="GridView\PopulatingWithDataPopulatingDatavirtualization.xaml.vb" />
+    <Compile Remove="GridView\RowDetailsTemplateselector.xaml.vb" />
+    <Compile Remove="GridView\StylesAndTemplatesStylingCell.xaml.vb" />
+    <Compile Remove="GridView\StylesAndTemplatesStylingColumnEditor.xaml.vb" />
+    <Compile Remove="GridView\StylesAndTemplatesStylingColumnFooters.xaml.vb" />
+    <Compile Remove="GridView\StylesAndTemplatesStylingEditorpresenter.xaml.vb" />
+    <Compile Remove="OutlookBar\HowToHowToUseRadoutlookbarAsAContainerInPrismApplication.xaml.vb" />
+    <Compile Remove="PdfViewer\DocumentModelTextPosition.xaml.vb" />
+    <Compile Remove="PersistenceFramework\BreakingChanges.xaml.vb" />
+    <Compile Remove="RichTextBox\FeaturesMentions.xaml.vb" />
+    <Compile Remove="RichTextBox\HowToFeaturesCustomUiLayers.xaml.vb" />
+    <Compile Remove="RichTextBox\Localization.xaml.vb" />
+    <Compile Remove="RichTextBox\Mef.xaml.vb" />
+    <Compile Remove="RichTextBox\Performance.xaml.vb" />
+    <Compile Remove="RichTextBox\TroubleshootingCommonProblems.xaml.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Remove="Chat\HowToConnectToAzureBotService.xaml" />
+    <Page Remove="DataServiceDataSource\GettingStartedCreatingTheClientApplication.xaml" />
+    <Page Remove="DataServiceDataSource\GettingStartedGettingStarted.xaml" />
+    <Page Remove="DataServiceDataSource\HowToConnectToWebApi.xaml" />
+    <Page Remove="Docking\FeaturesDocumentHostThemes.xaml" />
+    <Page Remove="Docking\GettingStartedGettingStarted2Themes.xaml" />
+    <Page Remove="GridView\BreakingChanges.xaml" />
+    <Page Remove="GridView\ColumnsColumnsWidth.xaml" />
+    <Page Remove="GridView\ColumnsColumntypesColumnTypesMulticolumncomboboxcolumn.xaml" />
+    <Page Remove="GridView\GettingStartedGettingStarted2.xaml" />
+    <Page Remove="GridView\GettingStartedGettingStarted2Themes.xaml" />
+    <Page Remove="GridView\HierarchicalGridviewBasicHierarchiesThemes.xaml" />
+    <Page Remove="GridView\HowToSetBackgroundDisabledCellThemes.xaml" />
+    <Page Remove="GridView\LocalizationSettingDefaultStartupLanguage3.xaml" />
+    <Page Remove="GridView\ManagingDataHowToScrollToNewlyAddedItemThemes.xaml" />
+    <Page Remove="GridView\ManagingDataUpdatingEntry.xaml" />
+    <Page Remove="GridView\PopulatingWithDataPopulatingDatavirtualization.xaml" />
+    <Page Remove="GridView\RowDetailsTemplateselector.xaml" />
+    <Page Remove="GridView\StylesAndTemplatesStylingARowThemes.xaml" />
+    <Page Remove="GridView\StylesAndTemplatesStylingCell.xaml" />
+    <Page Remove="GridView\StylesAndTemplatesStylingCellThemes.xaml" />
+    <Page Remove="GridView\StylesAndTemplatesStylingColumnEditor.xaml" />
+    <Page Remove="GridView\StylesAndTemplatesStylingColumnFooters.xaml" />
+    <Page Remove="GridView\StylesAndTemplatesStylingColumnHeadersThemes.xaml" />
+    <Page Remove="GridView\StylesAndTemplatesStylingEditorpresenter.xaml" />
+    <Page Remove="GridView\StylesAndTemplatesStylingIndentCellsThemes.xaml" />
+    <Page Remove="OutlookBar\HowToHowToUseRadoutlookbarAsAContainerInPrismApplication.xaml" />
+    <Page Remove="PdfViewer\DocumentModelTextPosition.xaml" />
+    <Page Remove="PersistenceFramework\BreakingChanges.xaml" />
+    <Page Remove="RichTextBox\FeaturesMentions.xaml" />
+    <Page Remove="RichTextBox\HowToFeaturesCustomUiLayers.xaml" />
+    <Page Remove="RichTextBox\Localization.xaml" />
+    <Page Remove="RichTextBox\Mef.xaml" />
+    <Page Remove="RichTextBox\Performance.xaml" />
+    <Page Remove="RichTextBox\TroubleshootingCommonProblems.xaml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="System.Globalization" />
+    <PackageReference Include="EntityFramework" Version="6.5.1" />
+    <PackageReference Include="Microsoft.OData.Client" Version="7.8.3" />
+    <PackageReference Include="Prism.Wpf" Version="9.0.537" />
+    <PackageReference Include="Telerik.UI.for.Wpf.AllControls.NoXaml" Version="2026.3.812" />
+  </ItemGroup>
+</Project>

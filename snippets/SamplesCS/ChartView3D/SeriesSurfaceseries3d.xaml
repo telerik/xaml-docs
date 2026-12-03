@@ -1,0 +1,127 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.SeriesSurfaceseries3d"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="SeriesSurfaceseries3d" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview3d-series-surfaceseries3d-example_1_defining_series_in_xaml-xaml -->
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.XAxis>
+                <telerik:CategoricalAxis3D/>
+            </telerik:RadCartesianChart3D.XAxis>
+            <telerik:RadCartesianChart3D.YAxis>
+                <telerik:CategoricalAxis3D />
+            </telerik:RadCartesianChart3D.YAxis>
+            <telerik:RadCartesianChart3D.ZAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.ZAxis>
+            <telerik:RadCartesianChart3D.Series>
+                <telerik:SurfaceSeries3D>
+                    <telerik:SurfaceSeries3D.DataPoints>
+                        <telerik:SurfaceDataPoint3D XValue="1" YValue="1" ZValue="9" />
+                        <telerik:SurfaceDataPoint3D XValue="2" YValue="1" ZValue="7" />
+                        <telerik:SurfaceDataPoint3D XValue="3" YValue="1" ZValue="6" />
+                        <telerik:SurfaceDataPoint3D XValue="4" YValue="1" ZValue="6" />
+                        <telerik:SurfaceDataPoint3D XValue="5" YValue="1" ZValue="6.5" />
+                        <telerik:SurfaceDataPoint3D XValue="6" YValue="1" ZValue="6" />
+                        <telerik:SurfaceDataPoint3D XValue="7" YValue="1" ZValue="5" />
+                        <telerik:SurfaceDataPoint3D XValue="8" YValue="1" ZValue="4" />
+                        <telerik:SurfaceDataPoint3D XValue="1" YValue="2" ZValue="9" />
+                        <telerik:SurfaceDataPoint3D XValue="2" YValue="2" ZValue="7" />
+                        <telerik:SurfaceDataPoint3D XValue="3" YValue="2" ZValue="6" />
+                        <telerik:SurfaceDataPoint3D XValue="4" YValue="2" ZValue="6" />
+                        <telerik:SurfaceDataPoint3D XValue="5" YValue="2" ZValue="6.5" />
+                        <telerik:SurfaceDataPoint3D XValue="6" YValue="2" ZValue="6" />
+                        <telerik:SurfaceDataPoint3D XValue="7" YValue="2" ZValue="5" />
+                        <telerik:SurfaceDataPoint3D XValue="8" YValue="2" ZValue="4" />
+                    </telerik:SurfaceSeries3D.DataPoints>
+                </telerik:SurfaceSeries3D>
+            </telerik:RadCartesianChart3D.Series>
+            <telerik:RadCartesianChart3D.Grid>
+                <telerik:CartesianChart3DGrid />
+            </telerik:RadCartesianChart3D.Grid>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-series-surfaceseries3d-example_1_defining_series_in_xaml-xaml -->
+
+        <!-- >> radchartview3d-series-surfaceseries3d-example_3_setting_up_the_series-xaml -->
+        <telerik:SurfaceSeries3D XValueBinding="XValue"  YValueBinding="YValue" ZValueBinding="ZValue" ItemsSource="{Binding}"/>
+        <!-- << radchartview3d-series-surfaceseries3d-example_3_setting_up_the_series-xaml -->
+
+        <telerik:SurfaceSeries3D>
+            <telerik:SurfaceSeries3D.Colorizer>
+                <!-- >> radchartview3d-series-surfaceseries3d-example_4_setting_the_isabsolute_property-xaml -->
+                <telerik:SurfaceSeries3DValueGradientColorizer IsAbsolute="True"/>
+                <!-- << radchartview3d-series-surfaceseries3d-example_4_setting_the_isabsolute_property-xaml -->
+            </telerik:SurfaceSeries3D.Colorizer>
+        </telerik:SurfaceSeries3D>
+
+
+        <!-- >> radchartview3d-series-surfaceseries3d-example_5_setting_the_gradient_stops-xaml -->
+        <telerik:SurfaceSeries3D>
+            <telerik:SurfaceSeries3D.Colorizer>
+                <telerik:SurfaceSeries3DValueGradientColorizer IsAbsolute="True">
+                    <telerik:SurfaceSeries3DValueGradientColorizer.GradientStops>
+                        <GradientStopCollection>
+                            <GradientStop Color="#0D3C55" Offset="3" />
+                            <GradientStop Color="#1395BA" Offset="4" />
+                            <GradientStop Color="#A2B86C" Offset="5" />
+                            <GradientStop Color="#EBC844" Offset="6" />
+                            <GradientStop Color="#EF8B2C" Offset="7" />
+                            <GradientStop Color="#F16C20" Offset="8" />
+                            <GradientStop Color="#D94E1F" Offset="9" />
+                            <GradientStop Color="#C02E1D" Offset="10" />
+                        </GradientStopCollection>
+                    </telerik:SurfaceSeries3DValueGradientColorizer.GradientStops>
+                </telerik:SurfaceSeries3DValueGradientColorizer>
+            </telerik:SurfaceSeries3D.Colorizer>
+        </telerik:SurfaceSeries3D>
+        <!-- << radchartview3d-series-surfaceseries3d-example_5_setting_the_gradient_stops-xaml -->
+
+        <!-- >> radchartview3d-series-surfaceseries3d-example_6_setting_up_the_view-xaml -->
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.XAxis>
+                <telerik:CategoricalAxis3D/>
+            </telerik:RadCartesianChart3D.XAxis>
+            <telerik:RadCartesianChart3D.YAxis>
+                <telerik:CategoricalAxis3D />
+            </telerik:RadCartesianChart3D.YAxis>
+            <telerik:RadCartesianChart3D.ZAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.ZAxis>
+            <telerik:RadCartesianChart3D.Series>
+                <telerik:SurfaceSeries3D x:Name="surfaceSeries" 
+        								 XValueBinding="XValue" 
+        								 YValueBinding="YValue" 									 
+        								 ZValueBinding="ZValue" 
+        								 ItemsSource="{Binding}">
+                    <telerik:SurfaceSeries3D.Colorizer>
+                        <telerik:SurfaceSeries3DDataPointColorizer ColorBinding="Color"/>
+                    </telerik:SurfaceSeries3D.Colorizer>
+                </telerik:SurfaceSeries3D>
+            </telerik:RadCartesianChart3D.Series>
+            <telerik:RadCartesianChart3D.Grid>
+                <telerik:CartesianChart3DGrid />
+            </telerik:RadCartesianChart3D.Grid>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-series-surfaceseries3d-example_6_setting_up_the_view-xaml -->
+
+
+        <telerik:SurfaceSeries3D>
+            <telerik:SurfaceSeries3D.Colorizer>
+                <!-- >> radchartview3d-series-surfaceseries3d-example_9_setting_colorization_mode-xaml -->
+                <telerik:SurfaceSeries3DDataPointColorizer ColorizationMode="Tiles"/>
+                <!-- << radchartview3d-series-surfaceseries3d-example_9_setting_colorization_mode-xaml -->
+            </telerik:SurfaceSeries3D.Colorizer>
+        </telerik:SurfaceSeries3D>
+
+        <!-- >> radchartview3d-series-surfaceseries3d-example_10_setting_display_direction-xaml -->
+        <telerik:SurfaceSeries3D DisplayDirection="Z" />
+        <!-- << radchartview3d-series-surfaceseries3d-example_10_setting_display_direction-xaml -->
+
+        <!-- >> radchartview3d-series-surfaceseries3d-example_12_setting_point_size_in_xaml-xaml -->
+        <telerik:SurfaceSeries3D PointSize="60 60 60"/>
+        <!-- << radchartview3d-series-surfaceseries3d-example_12_setting_point_size_in_xaml-xaml -->
+
+    </Grid>
+</Window>

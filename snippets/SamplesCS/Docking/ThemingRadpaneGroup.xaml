@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.ThemingRadpaneGroup"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Docking"
+        Title="ThemingRadpaneGroup" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-theming-radpane-group-block_3-xaml -->
+        <Style TargetType="telerik:RadPaneGroup">
+            <!--...-->
+        </Style>
+        <!-- << raddocking-theming-radpane-group-block_3-xaml -->
+
+        <!-- >> raddocking-theming-radpane-group-block_5-xaml -->
+        <Style x:Key="{telerik:ThemeResourceKey ThemeType={x:Type local:RadDockingTheme}, ElementType={x:Type telerik:RadPaneGroup}}"
+        TargetType="{x:Type telerik:RadPaneGroup}">
+            <!--...-->
+        </Style>
+        <!-- << raddocking-theming-radpane-group-block_5-xaml -->
+
+    </Grid>
+</Window>

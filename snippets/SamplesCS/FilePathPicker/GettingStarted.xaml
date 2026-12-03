@@ -1,0 +1,50 @@
+<Window x:Class="WpfApplication.SamplesCS.FilePathPicker.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radfilepathpicker-getting-started-example_1_defining_radfilepathpicker-xaml -->
+        <telerik:RadFilePathPicker x:Name="filePathPicker"  />
+        <!-- << radfilepathpicker-getting-started-example_1_defining_radfilepathpicker-xaml -->
+
+        <!-- >> radfilepathpicker-getting-started-example_2_setting_the_isreadonly_property-xaml -->
+        <telerik:RadFilePathPicker IsReadOnly="False"  />
+        <!-- << radfilepathpicker-getting-started-example_2_setting_the_isreadonly_property-xaml -->
+
+        <!-- >> radfilepathpicker-getting-started-example_3_setting_the_showdialogbuttoncontent-xaml -->
+        <telerik:RadFilePathPicker ShowDialogButtonContent="&#xe11f;" />
+        <!-- << radfilepathpicker-getting-started-example_3_setting_the_showdialogbuttoncontent-xaml -->
+
+        <!-- >> radfilepathpicker-getting-started-example_4_setting_the_showdialogbuttontemplate-xaml -->
+
+        <StackPanel>
+            <StackPanel.Resources>
+                <DataTemplate x:Key="ShowDialogButtonTemplate">
+                    <TextBlock Text="{Binding}" />
+                </DataTemplate>
+            </StackPanel.Resources>
+
+            <telerik:RadFilePathPicker ShowDialogButtonContent="Show" ShowDialogButtonTemplate="{StaticResource ShowDialogButtonTemplate}"  />
+        </StackPanel>
+        <!-- << radfilepathpicker-getting-started-example_4_setting_the_showdialogbuttontemplate-xaml -->
+
+        <!-- >> radfilepathpicker-getting-started-example_5_setting_the_clearbuttoncontent-xaml -->
+        <telerik:RadFilePathPicker IsReadOnly="False" ClearButtonContent="&#xe11d;" />
+        <!-- << radfilepathpicker-getting-started-example_5_setting_the_clearbuttoncontent-xaml -->
+
+        <!-- >> radfilepathpicker-getting-started-example_6_setting_the_clearbuttontemplate-xaml -->
+
+        <StackPanel>
+            <StackPanel.Resources>
+                <DataTemplate x:Key="ClearButtonTemplate">
+                    <TextBlock Text="{Binding}" />
+                </DataTemplate>
+            </StackPanel.Resources>
+
+            <telerik:RadFilePathPicker IsReadOnly="False" ClearButtonContent="Clear" ClearButtonTemplate="{StaticResource ClearButtonTemplate}"/>
+        </StackPanel>
+        <!-- << radfilepathpicker-getting-started-example_6_setting_the_clearbuttontemplate-xaml -->
+
+    </Grid>
+</Window>

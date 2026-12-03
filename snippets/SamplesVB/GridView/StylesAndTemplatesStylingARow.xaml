@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingARow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingARow" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-a-row-styling_all_rows_of_an_application-xaml -->
+            <Style TargetType="telerik:GridViewRow">
+                <Setter Property="Background" Value="Red"/>
+                <Setter Property="Foreground" Value="White"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-a-row-styling_all_rows_of_an_application-xaml -->
+        </Grid.Resources>
+
+        <!-- >> radgridview-styles-and-templates-styling-a-row-applying_styles_to_the_rowstyle_and_alternaterowstyle_properties-xaml -->
+        <telerik:RadGridView RowStyle="{StaticResource GridViewRowStyle}"
+        		     AlternationCount="2"
+        		     AlternateRowStyle="{StaticResource GridViewAlternateRowStyle}" />
+        <!-- << radgridview-styles-and-templates-styling-a-row-applying_styles_to_the_rowstyle_and_alternaterowstyle_properties-xaml -->
+
+    </Grid>
+</Window>

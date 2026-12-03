@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.CircularProgressBar.Segments"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.CircularProgressBar"
+        Title="Segments" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcircularprogressbar-segments-setting_the_segments_count-xaml -->
+        <telerik:RadCircularProgressBar Value="0.7" Segments="5"/>
+        <!-- << radcircularprogressbar-segments-setting_the_segments_count-xaml -->
+
+        <!-- >> radcircularprogressbar-segments-setting_the_segments_density-xaml -->
+        <telerik:RadCircularProgressBar Name="radCircularProgressBar" 
+                                    Maximum="60" 
+                                    Value="40"
+                                    SegmentsDensity="0.7" 
+                                    Segments="60">
+            <telerik:RadCircularProgressBar.Content>
+                <TextBlock Text="{Binding ElementName=radCircularProgressBar, Path=Value, StringFormat={}00:{0}}"
+                           Foreground="{Binding ElementName=radCircularProgressBar, Path=IndicatorFill}"
+                           FontSize="28" />
+            </telerik:RadCircularProgressBar.Content>
+        </telerik:RadCircularProgressBar>
+        <!-- << radcircularprogressbar-segments-setting_the_segments_density-xaml -->
+
+        <!-- >> radcircularprogressbar-segments-rounding_all_segments-xaml -->
+        <telerik:RadCircularProgressBar Value="0.75" Segments="4" SegmentsDensity="0.75" UseRoundedSegments="True"/>
+        <!-- << radcircularprogressbar-segments-rounding_all_segments-xaml -->
+
+    </Grid>
+</Window>

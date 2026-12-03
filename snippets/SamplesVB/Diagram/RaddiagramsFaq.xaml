@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.RaddiagramsFaq"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:primitives="clr-namespace:Telerik.Windows.Controls.Diagrams.Primitives;assembly=Telerik.Windows.Controls.Diagrams"
+        Title="RaddiagramsFaq" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-raddiagrams-faq-block_1-xaml -->
+        <telerik:RadDiagram x:Name="xDiagram">
+            <primitives:ItemInformationAdorner.AdditionalContent>
+                <telerik:SettingsPane Diagram="{Binding ElementName=xDiagram}"/>
+            </primitives:ItemInformationAdorner.AdditionalContent>
+        </telerik:RadDiagram>
+        <!-- << raddiagram-raddiagrams-faq-block_1-xaml -->
+
+    </Grid>
+</Window>

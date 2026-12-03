@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesInformationLayerKmlDataImport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesInformationLayerKmlDataImport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-information-layer-kml-data-import-block_1-xaml -->
+        <telerik:RadMap x:Name="radMap">
+            <telerik:InformationLayer x:Name="informationLayer">
+                <telerik:InformationLayer.Reader>
+                    <telerik:MapShapeReader Source="/MyApp;component/Data/bulgaria.kml" />
+                </telerik:InformationLayer.Reader>
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-information-layer-kml-data-import-block_1-xaml -->
+
+        <!-- >> radmap-features-information-layer-kml-data-import-block_3-xaml -->
+        <telerik:RadMap x:Name="radMap1">
+            <telerik:InformationLayer x:Name="informationLayer2" />
+        </telerik:RadMap>
+        <!-- << radmap-features-information-layer-kml-data-import-block_3-xaml -->
+
+    </Grid>
+</Window>

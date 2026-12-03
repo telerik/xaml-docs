@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.ToolBar.HowtoEnableToolbarItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoEnableToolbarItems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtoolbar-howto-enable-toolbar-items-block_1-xaml -->
+        <telerik:RadToolBar x:Name="toolbar">
+            <Button IsEnabled="False">
+                <Image Source="/Images/Open.png" />
+            </Button>
+        </telerik:RadToolBar>
+        <!-- << radtoolbar-howto-enable-toolbar-items-block_1-xaml -->
+
+    </Grid>
+</Window>

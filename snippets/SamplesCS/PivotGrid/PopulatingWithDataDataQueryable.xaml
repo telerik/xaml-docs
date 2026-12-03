@@ -1,0 +1,71 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.PopulatingWithDataDataQueryable"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot" xmlns:queryableFilters="clr-namespace:Telerik.Pivot.Queryable.Filtering;assembly=Telerik.Pivot.DataProviders.Queryable"
+        Title="PopulatingWithDataDataQueryable" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpivotgrid-populating-with-data-data-queryable-block_1-xaml -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="250"/>
+            </Grid.ColumnDefinitions>
+            <Grid.Resources>
+                <pivot:QueryableDataProvider x:Key="QueryableDataProvider"/>
+            </Grid.Resources>
+
+            <pivot:RadPivotGrid Name="radPivotGrid" DataProvider="{StaticResource QueryableDataProvider}"/>
+            <pivot:RadPivotFieldList Name="radPivotFieldList" Grid.Column="1"  DataProvider="{StaticResource QueryableDataProvider}"/>
+        </Grid>
+        <!-- << radpivotgrid-populating-with-data-data-queryable-block_1-xaml -->
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:QueryableDataProvider>
+                    <!-- >> radpivotgrid-populating-with-data-data-queryable-block_4-xaml -->
+                    <pivot:QueryableDataProvider.RowGroupDescriptions>
+                        <pivot:QueryablePropertyGroupDescription PropertyName="ShipCountry" />
+                        <pivot:QueryableDoubleGroupDescription PropertyName="Freight" />
+                        <pivot:QueryableDateTimeGroupDescription PropertyName="OrderDate" />
+                    </pivot:QueryableDataProvider.RowGroupDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-queryable-block_4-xaml -->
+
+                    <!-- >> radpivotgrid-populating-with-data-data-queryable-block_6-xaml -->
+                    <pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                        <pivot:QueryableDoubleGroupDescription PropertyName="Freight"/>
+                    </pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-queryable-block_6-xaml -->
+
+                    <!-- >> radpivotgrid-populating-with-data-data-queryable-block_8-xaml -->
+                    <pivot:QueryableDataProvider.AggregateDescriptions>
+                        <pivot:QueryablePropertyAggregateDescription AggregateFunction="Count" StringFormat="C" PropertyName="Freight"/>
+                        <pivot:QueryablePropertyAggregateDescription PropertyName="ShipVia"/>
+                    </pivot:QueryableDataProvider.AggregateDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-queryable-block_8-xaml -->
+
+                </pivot:QueryableDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:QueryableDataProvider>
+                    <!-- >> radpivotgrid-populating-with-data-data-queryable-block_10-xaml -->
+                    <pivot:QueryableDataProvider.AggregateDescriptions>
+                        <pivot:QueryablePropertyAggregateDescription AggregateFunction="Count" StringFormat="C" PropertyName="Freight" IgnoreNullValues="true"/>
+                        <pivot:QueryablePropertyAggregateDescription PropertyName="ShipVia"/>
+                    </pivot:QueryableDataProvider.AggregateDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-queryable-block_10-xaml -->
+
+                    <!-- >> radpivotgrid-populating-with-data-data-queryable-block_12-xaml -->
+                    <pivot:QueryableDataProvider.FilterDescriptions>
+                        <pivot:QueryablePropertyFilterDescription PropertyName="Freight">
+                            <pivot:QueryablePropertyFilterDescription.Condition>
+                                <queryableFilters:QueryableIntervalCondition From="10" To="200"/>
+                            </pivot:QueryablePropertyFilterDescription.Condition>
+                        </pivot:QueryablePropertyFilterDescription>
+                    </pivot:QueryableDataProvider.FilterDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-queryable-block_12-xaml -->
+                </pivot:QueryableDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+    </Grid>
+</Window>

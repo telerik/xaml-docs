@@ -1,0 +1,79 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingValidationTooltips"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingValidationTooltips" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-validation-tooltips-example_1_gridviewcell_validation_tooltip_in_the_office_black_theme-xaml -->
+            <ControlTemplate x:Key="GridViewCell_ValidationToolTipTemplate" TargetType="ToolTip">
+                <ItemsControl ItemsSource="{TemplateBinding Content}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border MinHeight="22"
+                               Background="{StaticResource GridView_ValidationTooltipBackground}"
+                               BorderBrush="{StaticResource GridView_ValidationTooltipOuterBorder}"
+                               BorderThickness="1"
+                               CornerRadius="{StaticResource GridView_ValidationTooltipCornerRadius}">
+                                <Border BorderBrush="{StaticResource GridView_ValidationTooltipInnerBorder}"
+                                               BorderThickness="1">
+                                    <TextBlock Margin="4 1" MaxWidth="250" 
+                                          Foreground="{StaticResource GridView_ValidationTooltipForeground}" 
+                                          Text="{Binding}" TextWrapping="Wrap"/>
+                                </Border>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                </ItemsControl>
+            </ControlTemplate>
+            <!-- << radgridview-styles-and-templates-styling-validation-tooltips-example_1_gridviewcell_validation_tooltip_in_the_office_black_theme-xaml -->
+
+            <!-- >> radgridview-styles-and-templates-styling-validation-tooltips-example_2_gridvieweditorpresenter_validation_tooltip_in_office_black_theme-xaml -->
+            <ControlTemplate x:Key="GridViewEditorPresenter_ValidationToolTipTemplate" TargetType="ToolTip">
+                <Border MinHeight="22"
+                   Background="{StaticResource GridView_ValidationTooltipBackground}"
+                   BorderBrush="{StaticResource GridView_ValidationTooltipOuterBorder}"
+                   BorderThickness="1"
+                   CornerRadius="{StaticResource GridView_ValidationTooltipCornerRadius}">
+                    <Border BorderBrush="{StaticResource GridView_ValidationTooltipInnerBorder}"   BorderThickness="1">
+                        <TextBlock Margin="4 1" MaxWidth="250" 
+                              Foreground="{StaticResource   GridView_ValidationTooltipForeground}" 
+                              Text="{TemplateBinding Content}" TextWrapping="Wrap"/>
+                    </Border>
+                </Border>
+            </ControlTemplate>
+            <!-- << radgridview-styles-and-templates-styling-validation-tooltips-example_2_gridvieweditorpresenter_validation_tooltip_in_office_black_theme-xaml -->
+
+            <!-- >> radgridview-styles-and-templates-styling-validation-tooltips-example_3_gridviewrow_validation_tooltip_in_office_black_theme-xaml -->
+            <ControlTemplate x:Key="GridViewRow_ValidationToolTipTemplate" TargetType="ToolTip">
+                <ItemsControl ItemsSource="{TemplateBinding Content}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border
+                            MinHeight="22"
+                            Background="{StaticResource GridView_ValidationTooltipBackground}"
+                            BorderBrush="{StaticResource GridView_ValidationTooltipOuterBorder}"
+                            BorderThickness="1"
+                            CornerRadius="{StaticResource GridView_ValidationTooltipCornerRadius}">
+                                <Border BorderBrush="{StaticResource GridView_ValidationTooltipInnerBorder}" BorderThickness="1">
+                                    <TextBlock Margin="4 1" MaxWidth="250" Foreground="{StaticResource GridView_ValidationTooltipForeground}" Text="{Binding}" TextWrapping="Wrap"/>
+                                </Border>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                </ItemsControl>
+            </ControlTemplate>
+            <!-- << radgridview-styles-and-templates-styling-validation-tooltips-example_3_gridviewrow_validation_tooltip_in_office_black_theme-xaml -->
+        </Grid.Resources>
+    </Grid>
+</Window>

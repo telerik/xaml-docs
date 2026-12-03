@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.DataForm.StylesAndTemplatesStylingDataformdatafield"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingDataformdatafield" Height="450" Width="800">
+    <!-- >> raddataform-styles-and-templates-styling-dataformdatafield-example_1_creating_a_style_targeting_dataformdatafield-xaml -->
+    <Window.Resources>
+        <!-- If you are using the NoXaml binaries, you should base the style on the default one like so:-->
+        <!--<Style x:Key="DataFormDataFieldStyle" TargetType="telerik:DataFormDataField" BasedOn="{StaticResource DataFormDataFieldStyle}">-->
+
+        <Style x:Key="DataFormDataFieldStyle" TargetType="telerik:DataFormDataField">
+            <Setter Property="Background" Value="Red" />
+        </Style>
+    </Window.Resources>
+    <Grid>
+        <telerik:RadDataForm AutoGenerateFields="True" DataFieldStyle="{StaticResource DataFormDataFieldStyle}" />
+    </Grid>
+    <!-- << raddataform-styles-and-templates-styling-dataformdatafield-example_1_creating_a_style_targeting_dataformdatafield-xaml -->
+</Window>

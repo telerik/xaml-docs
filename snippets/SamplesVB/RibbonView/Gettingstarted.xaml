@@ -1,0 +1,173 @@
+<Window x:Class="WpfApplication.SamplesCS.RibbonView.Gettingstarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Gettingstarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radribbonview-gettingstarted-block_1-xaml -->
+        <telerik:RadRibbonView />
+        <!-- << radribbonview-gettingstarted-block_1-xaml -->
+
+        <!-- >> radribbonview-gettingstarted-block_2-xaml -->
+        <telerik:RadRibbonView>
+            <telerik:RadRibbonView.Items>
+                <telerik:RadRibbonTab Header="Home" />
+                <telerik:RadRibbonTab Header="View" />
+                <telerik:RadRibbonTab Header="Insert" />
+                <telerik:RadRibbonTab Header="References" />
+            </telerik:RadRibbonView.Items>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-gettingstarted-block_2-xaml -->
+
+        <!-- >> radribbonview-gettingstarted-block_5-xaml -->
+        <telerik:RadRibbonView>
+            <telerik:RadRibbonView.Items>
+                <telerik:RadRibbonTab Header="Home">
+                    <telerik:RadRibbonGroup Header="Clipboard">
+                    </telerik:RadRibbonGroup>
+                    <telerik:RadRibbonGroup Header="Font">
+                    </telerik:RadRibbonGroup>
+                </telerik:RadRibbonTab>
+                <telerik:RadRibbonTab Header="View" />
+            </telerik:RadRibbonView.Items>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-gettingstarted-block_5-xaml -->
+
+        <!-- >> radribbonview-gettingstarted-block_6-xaml -->
+        <telerik:RadRibbonView>
+            <telerik:RadRibbonView.Items>
+                <telerik:RadRibbonTab Header="Home">
+                    <telerik:RadRibbonGroup Header="Clipboard">
+                        <telerik:RadRibbonButton Text="Copy" />
+                        <telerik:RadRibbonSplitButton Text="Paste">
+                            <telerik:RadRibbonSplitButton.DropDownContent>
+                                <telerik:RadMenu>
+                                    <telerik:RadMenuItem Header="Paste" />
+                                    <telerik:RadMenuItem Header="Paste from" />
+                                </telerik:RadMenu>
+                            </telerik:RadRibbonSplitButton.DropDownContent>
+                        </telerik:RadRibbonSplitButton>
+                    </telerik:RadRibbonGroup>
+                    <telerik:RadRibbonGroup Header="Font">
+                    </telerik:RadRibbonGroup>
+                </telerik:RadRibbonTab>
+                <telerik:RadRibbonTab Header="View" />
+            </telerik:RadRibbonView.Items>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-gettingstarted-block_6-xaml -->
+
+        <!-- >> radribbonview-gettingstarted-block_7-xaml -->
+        <telerik:RadRibbonView ApplicationButtonImageSource="images/appIcon.png" />
+        <!-- << radribbonview-gettingstarted-block_7-xaml -->
+
+        <!-- >> radribbonview-gettingstarted-block_10-xaml -->
+        <telerik:RadRibbonView ApplicationName="RadRibbonView" Title="Document 1" />
+        <!-- << radribbonview-gettingstarted-block_10-xaml -->
+
+        <!-- >> radribbonview-gettingstarted-block_11-xaml -->
+        <telerik:RadRibbonView TitleBarBackground="Red">
+            <telerik:RadRibbonView.Items>
+                <telerik:RadRibbonTab Header="Home">
+                    <telerik:RadRibbonGroup Header="Clipboard">
+                        <telerik:RadRibbonButton Text="Copy" />
+                        <telerik:RadRibbonSplitButton Text="Paste">
+                            <telerik:RadRibbonSplitButton.DropDownContent>
+                                <telerik:RadMenu>
+                                    <telerik:RadMenuItem Header="Paste" />
+                                    <telerik:RadMenuItem Header="Paste from" />
+                                </telerik:RadMenu>
+                            </telerik:RadRibbonSplitButton.DropDownContent>
+                        </telerik:RadRibbonSplitButton>
+                    </telerik:RadRibbonGroup>
+                    <telerik:RadRibbonGroup Header="Font">
+                    </telerik:RadRibbonGroup>
+                </telerik:RadRibbonTab>
+                <telerik:RadRibbonTab Header="View" />
+            </telerik:RadRibbonView.Items>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-gettingstarted-block_11-xaml -->
+
+        <!-- >> radribbonview-gettingstarted-block_12-xaml -->
+        <telerik:RadRibbonView>
+            <telerik:RadRibbonView.Backstage>
+                <telerik:RadRibbonBackstage>
+                    <telerik:RadRibbonBackstageItem Header="Save" IsSelectable="False" />
+                    <telerik:RadRibbonBackstageItem Header="Open" IsSelectable="False" />
+                    <telerik:RadRibbonBackstageItem Header="Recent">
+                        <StackPanel Margin="10">
+                            <TextBlock Text="Recent files: " Margin="0 0 0 5" />
+                            <telerik:RadListBox>
+                                <telerik:RadListBoxItem Content="Document 1" />
+                                <telerik:RadListBoxItem Content="Document 2" />
+                                <telerik:RadListBoxItem Content="Document 3" />
+                                <telerik:RadListBoxItem Content="Document 4" />
+                            </telerik:RadListBox>
+                        </StackPanel>
+                    </telerik:RadRibbonBackstageItem>
+                </telerik:RadRibbonBackstage>
+            </telerik:RadRibbonView.Backstage>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-gettingstarted-block_12-xaml -->
+
+        <!-- >> radribbonview-gettingstarted-block_13-xaml -->
+        <telerik:RadRibbonView>
+            <telerik:RadRibbonView.QuickAccessToolBar>
+                <telerik:QuickAccessToolBar>
+                    <telerik:RadRibbonButton SmallImage="images/save.png" telerik:RadToolTipService.ToolTipContent="Save"/>
+                    <telerik:RadRibbonButton SmallImage="images/undo.png" telerik:RadToolTipService.ToolTipContent="Undo"/>
+                    <telerik:RadRibbonButton SmallImage="images/print.png" telerik:RadToolTipService.ToolTipContent="Print"/>
+                </telerik:QuickAccessToolBar>
+            </telerik:RadRibbonView.QuickAccessToolBar>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-gettingstarted-block_13-xaml -->
+
+        <!-- >> radribbonview-gettingstarted-block_14-xaml -->
+        <telerik:RadRibbonView ApplicationButtonImageSource="images/appIcon.png"
+						   ApplicationName="RadRibbonView"
+						   Title="Document 1">
+            <telerik:RadRibbonView.QuickAccessToolBar>
+                <telerik:QuickAccessToolBar>
+                    <telerik:RadRibbonButton SmallImage="images/save.png" telerik:RadToolTipService.ToolTipContent="Save"/>
+                    <telerik:RadRibbonButton SmallImage="images/undo.png" telerik:RadToolTipService.ToolTipContent="Undo"/>
+                    <telerik:RadRibbonButton SmallImage="images/print.png" telerik:RadToolTipService.ToolTipContent="Print"/>
+                </telerik:QuickAccessToolBar>
+            </telerik:RadRibbonView.QuickAccessToolBar>
+            <telerik:RadRibbonView.Backstage>
+                <telerik:RadRibbonBackstage>
+                    <telerik:RadRibbonBackstageItem Header="Save" IsSelectable="False" />
+                    <telerik:RadRibbonBackstageItem Header="Open" IsSelectable="False" />
+                    <telerik:RadRibbonBackstageItem Header="Recent">
+                        <StackPanel Margin="10">
+                            <TextBlock Text="Recent files:" Margin="0 0 0 5" />
+                            <telerik:RadListBox>
+                                <telerik:RadListBoxItem Content="Document 1" />
+                                <telerik:RadListBoxItem Content="Document 2" />
+                                <telerik:RadListBoxItem Content="Document 3" />
+                                <telerik:RadListBoxItem Content="Document 4" />
+                            </telerik:RadListBox>
+                        </StackPanel>
+                    </telerik:RadRibbonBackstageItem>
+                </telerik:RadRibbonBackstage>
+            </telerik:RadRibbonView.Backstage>
+            <telerik:RadRibbonView.Items>
+                <telerik:RadRibbonTab Header="Home">
+                    <telerik:RadRibbonGroup Header="Clipboard">
+                        <telerik:RadRibbonButton Text="Copy" />
+                        <telerik:RadRibbonSplitButton Text="Paste">
+                            <telerik:RadRibbonSplitButton.DropDownContent>
+                                <telerik:RadMenu>
+                                    <telerik:RadMenuItem Header="Paste" />
+                                    <telerik:RadMenuItem Header="Paste from" />
+                                </telerik:RadMenu>
+                            </telerik:RadRibbonSplitButton.DropDownContent>
+                        </telerik:RadRibbonSplitButton>
+                    </telerik:RadRibbonGroup>
+                    <telerik:RadRibbonGroup Header="Font">
+                    </telerik:RadRibbonGroup>
+                </telerik:RadRibbonTab>
+                <telerik:RadRibbonTab Header="View" />
+            </telerik:RadRibbonView.Items>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-gettingstarted-block_14-xaml -->
+    </Grid>
+</Window>

@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.Buttons.FeaturesButton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesButton" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbuttons-features-button-block_1-xaml -->
+        <telerik:RadButton Content="Click Me!" />
+        <!-- << radbuttons-features-button-block_1-xaml -->
+
+        <!-- >> radbuttons-features-button-block_3-xaml -->
+        <telerik:RadButton Content="Click Me!" Click="RadButton_Click" />
+        <!-- << radbuttons-features-button-block_3-xaml -->
+
+    </Grid>
+</Window>

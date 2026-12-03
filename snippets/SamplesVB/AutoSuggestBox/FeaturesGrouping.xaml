@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.AutoSuggestBox.FeaturesGrouping.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesGrouping" Height="450" Width="800">
+    <Grid>
+        <!-- >> radautosuggestbox-features-grouping-example_1_define_radautosuggestbox_and_enable_grouping-xaml -->
+        <telerik:RadAutoSuggestBox x:Name="radAutoSuggestBox" 
+        							   DisplayMemberPath="Name" 
+        							   TextMemberPath="Name"
+        							   TextChanged="RadAutoSuggestBox_TextChanged">
+            <telerik:RadAutoSuggestBox.GroupStyle>
+                <GroupStyle>
+                    <GroupStyle.HeaderTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Name}" 
+        								   FontSize="18"
+        								   Foreground="#27C106" 
+        								   Margin="5" />
+                        </DataTemplate>
+                    </GroupStyle.HeaderTemplate>
+                </GroupStyle>
+            </telerik:RadAutoSuggestBox.GroupStyle>
+        </telerik:RadAutoSuggestBox>
+        <!-- << radautosuggestbox-features-grouping-example_1_define_radautosuggestbox_and_enable_grouping-xaml -->
+
+    </Grid>
+</Window>

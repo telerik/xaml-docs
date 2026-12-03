@@ -1,0 +1,53 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.PopulatingWithDataDataDeclaratively"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataDataDeclaratively" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-populating-with-data-data-declaratively-block_1-xaml -->
+        <Grid>
+            <telerik:RadDiagram />
+        </Grid>
+        <!-- << raddiagram-populating-with-data-data-declaratively-block_1-xaml -->
+
+        <!-- >> raddiagram-populating-with-data-data-declaratively-block_2-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape x:Name="Shape1"
+                                         Content="Shape 1"
+                                         Position="80,20" />
+                <telerik:RadDiagramShape x:Name="Shape2"
+                                         Content="Shape 2"
+                                         Position="320,20" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-populating-with-data-data-declaratively-block_2-xaml -->
+
+        <!-- >> raddiagram-populating-with-data-data-declaratively-block_3-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape x:Name="Shape1_2"
+                                         Content="Shape 1"
+                                         Position="80,20" />
+                <telerik:RadDiagramShape x:Name="Shape2_2"
+                                         Content="Shape 2"
+                                         Position="320,20" />
+
+                <telerik:RadDiagramConnection SourceCapType="Arrow6Filled"
+                                              Target="{Binding ElementName=Shape1_2}"
+                                              TargetCapType="Arrow1Filled"
+                                              StartPoint="5,40" />
+                <telerik:RadDiagramConnection Source="{Binding ElementName=Shape1_2}"
+                                              SourceCapType="Arrow5"
+                                              Target="{Binding ElementName=Shape2_2}"
+                                              TargetCapType="Arrow5Filled" />
+                <telerik:RadDiagramConnection Source="{Binding ElementName=Shape2_2}"
+                                              SourceCapType="Arrow6"
+                                              TargetCapType="Arrow6Filled"
+                                              EndPoint="480,40" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-populating-with-data-data-declaratively-block_3-xaml -->
+
+    </Grid>
+</Window>

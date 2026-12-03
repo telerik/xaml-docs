@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.FeaturesAutoscrolling"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesAutoscrolling" Height="450" Width="800">
+    <Grid>
+        <!-- >> radscheduleview-features-autoscrolling-block_1-xaml -->
+        <telerik:RadScheduleView telerik:ScrollingSettingsBehavior.IsEnabled="False"/>
+        <!-- << radscheduleview-features-autoscrolling-block_1-xaml -->
+
+        <!-- >> radscheduleview-features-autoscrolling-block_2-xaml -->
+        <telerik:RadScheduleView ScrollStep="10"/>
+        <!-- << radscheduleview-features-autoscrolling-block_2-xaml -->
+
+        <!-- >> radscheduleview-features-autoscrolling-block_3-xaml -->
+        <telerik:RadScheduleView telerik:ScrollingSettingsBehavior.ScrollStepTime="00:00:00.5"/>
+        <!-- << radscheduleview-features-autoscrolling-block_3-xaml -->
+
+        <!-- >> radscheduleview-features-autoscrolling-block_4-xaml -->
+        <telerik:RadScheduleView ScrollAreaPadding=" 100, 50, 100, 50"/>
+        <!-- << radscheduleview-features-autoscrolling-block_4-xaml -->
+
+    </Grid>
+</Window>

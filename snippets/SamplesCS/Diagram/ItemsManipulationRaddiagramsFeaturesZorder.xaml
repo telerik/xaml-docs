@@ -1,0 +1,108 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.ItemsManipulationRaddiagramsFeaturesZorder"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ItemsManipulationRaddiagramsFeaturesZorder" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-items-manipulation-raddiagrams-features-zorder-block_1-xaml -->
+        <telerik:RadDiagram x:Name="diagram" Grid.Row="1">
+            <telerik:RadDiagramShape x:Name="shape1" 
+        							 Width="150"
+        							 Height="150"
+        							 Background="DeepSkyBlue"
+        							 Content="Zindex = 3"
+        							 Geometry="{telerik:CommonShape ShapeType=EllipseShape}"
+        							 Position="80 120"
+        							 ZIndex="3" />
+            <telerik:RadDiagramShape x:Name="shape2" 
+        							 Width="150"
+        							 Height="150"
+        							 Background="CadetBlue"
+        							 Content="Zindex = 2"
+        							 Geometry="{telerik:CommonShape ShapeType=EllipseShape}"
+        							 Position="180 120"
+        							 ZIndex="2" />
+            <telerik:RadDiagramShape x:Name="shape3" 
+        							 Width="150"
+        							 Height="150"
+        							 Background="DodgerBlue"
+        							 Content="Zindex = 1"
+        							 Geometry="{telerik:CommonShape ShapeType=EllipseShape}"
+        							 Position="120 20"
+        							 ZIndex="1" />
+
+            <telerik:RadDiagramConnection Source="{Binding ElementName=shape3}" 
+        								  SourceConnectorPosition="Right"
+        								  Target="{Binding ElementName=shape2}"
+        								  TargetConnectorPosition="Right"
+        								  ZIndex="4" />
+
+            <telerik:RadDiagramConnection Source="{Binding ElementName=shape3}" 
+        								  SourceConnectorPosition="Left"
+        								  Target="{Binding ElementName=shape1}"
+        								  TargetConnectorPosition="Left"
+        								  ZIndex="0" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-items-manipulation-raddiagrams-features-zorder-block_1-xaml -->
+
+        <!-- >> raddiagram-items-manipulation-raddiagrams-features-zorder-block_2-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <StackPanel Orientation="Horizontal">
+                <telerik:RadButton Width="200" 
+        						   Height="30"
+        						   Command="telerik:DiagramCommands.BringToFront"
+        						   CommandTarget="{Binding ElementName=diagram2}"
+        						   Content="Bring Up" />
+                <telerik:RadButton Width="200" 
+        						   Height="30"
+        						   Command="telerik:DiagramCommands.SendToBack"
+        						   CommandTarget="{Binding ElementName=diagram2}"
+        						   Content="Bring Down" />
+            </StackPanel>
+            <telerik:RadDiagram x:Name="diagram2" Grid.Row="1">
+                <telerik:RadDiagramShape x:Name="shape1_2" 
+        								 Width="150"
+        								 Height="150"
+        								 Background="DeepSkyBlue"
+        								 Content="Zindex = 3"
+        								 Geometry="{telerik:CommonShape ShapeType=EllipseShape}"
+        								 Position="80 120"
+        								 ZIndex="3" />
+                <telerik:RadDiagramShape x:Name="shape2_2" 
+        								 Width="150"
+        								 Height="150"
+        								 Background="CadetBlue"
+        								 Content="Zindex = 2"
+        								 Geometry="{telerik:CommonShape ShapeType=EllipseShape}"
+        								 Position="180 120"
+        								 ZIndex="2" />
+                <telerik:RadDiagramShape x:Name="shape3_2" 
+        								 Width="150"
+        								 Height="150"
+        								 Background="DodgerBlue"
+        								 Content="Zindex = 1"
+        								 Geometry="{telerik:CommonShape ShapeType=EllipseShape}"
+        								 Position="120 20"
+        								 ZIndex="1" />
+
+                <telerik:RadDiagramConnection Source="{Binding ElementName=shape3_2}" 
+        									  SourceConnectorPosition="Right"
+        									  Target="{Binding ElementName=shape2_2}"
+        									  TargetConnectorPosition="Right"
+        									  ZIndex="4" />
+
+                <telerik:RadDiagramConnection Source="{Binding ElementName=shape3_2}" 
+        									  SourceConnectorPosition="Left"
+        									  Target="{Binding ElementName=shape1_2}"
+        									  TargetConnectorPosition="Left"
+        									  ZIndex="0" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-items-manipulation-raddiagrams-features-zorder-block_2-xaml -->
+
+    </Grid>
+</Window>

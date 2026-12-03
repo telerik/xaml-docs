@@ -1,0 +1,25 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- >> radgridview-styles-and-templates-styling-indent-cells-example_1_styling_indent_cells-xaml -->
+    
+    <Application.Resources>
+           <Style TargetType="telerik:GridViewIndentCell">
+               <Setter Property="Background" Value="Red" />
+           </Style>
+    
+           <Style TargetType="telerik:GridViewHeaderIndentCell">
+               <Setter Property="Background" Value="Blue" />
+           </Style>
+           
+           <Style TargetType="telerik:GridViewFooterIndentCell">
+               <Setter Property="Background" Value="Green" />
+           </Style>
+    
+           <Style TargetType="telerik:GridViewGroupFooterIndentCell">
+               <Setter Property="Background" Value="Yellow" />
+           </Style>
+       </Application.Resources>
+    <!-- << radgridview-styles-and-templates-styling-indent-cells-example_1_styling_indent_cells-xaml -->
+
+</ResourceDictionary>

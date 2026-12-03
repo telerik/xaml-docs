@@ -1,0 +1,49 @@
+<Window x:Class="WpfApplication.SamplesCS.GanttView.FeaturesColumnsTypes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesColumnsTypes" Height="450" Width="800">
+    <Grid>
+        <!-- >> radganttview-features-columns-types-example_1_declaring_radganttview-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}"
+               VerticalAlignment="Top"
+               VisibleRange="{Binding VisibleTime}">
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-columns-types-example_1_declaring_radganttview-xaml -->
+
+        <!-- >> radganttview-features-columns-types-example_2_adding_columns-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}"
+         VerticalAlignment="Top"
+            VisibleRange="{Binding VisibleTime}">
+            <telerik:RadGanttView.Columns>
+                <telerik:TreeColumnDefinition/>
+                <telerik:ColumnDefinition/>
+                <telerik:ColumnDefinition/>
+            </telerik:RadGanttView.Columns>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-columns-types-example_2_adding_columns-xaml -->
+
+        <!-- >> radganttview-features-columns-types-example_3_setting_column_properties-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}"
+                     VerticalAlignment="Top"
+                     VisibleRange="{Binding VisibleTime}">
+            <telerik:RadGanttView.Columns>
+                <telerik:TreeColumnDefinition Header="Title" MemberBinding="{Binding Title}" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding Start}" Header="Start" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding End}" Header="End" Width="AutoHeaderAndContent"/>
+            </telerik:RadGanttView.Columns>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-columns-types-example_3_setting_column_properties-xaml -->
+
+        <!-- >> radganttview-features-columns-types-example_4_setting_isfrozencolumn_property-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}">
+            <telerik:RadGanttView.Columns>
+                <telerik:TreeColumnDefinition Header="Title" IsFrozenColumn="True" MemberBinding="{Binding Title}" Width="AutoHeaderAndContent" />
+                <telerik:ColumnDefinition MemberBinding="{Binding Start}" Header="Start" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding End}" Header="End" Width="AutoHeaderAndContent"/>
+            </telerik:RadGanttView.Columns>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-columns-types-example_4_setting_isfrozencolumn_property-xaml -->
+
+    </Grid>
+</Window>

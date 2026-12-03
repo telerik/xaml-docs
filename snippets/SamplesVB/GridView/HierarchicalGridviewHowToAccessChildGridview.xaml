@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.HierarchicalGridviewHowToAccessChildGridview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HierarchicalGridviewHowToAccessChildGridview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-hierarchical-gridview-how-to-access-child-gridview-block_1-xaml -->
+        <telerik:RadGridView Name="employeeRadGridView" 
+                     ItemsSource="{Binding Employees}" 
+                     DataLoading="employeeRadGridView_DataLoading">
+            <!-- ... -->
+        </telerik:RadGridView>
+        <!-- << radgridview-hierarchical-gridview-how-to-access-child-gridview-block_1-xaml -->
+
+        <!-- >> radgridview-hierarchical-gridview-how-to-access-child-gridview-block_3-xaml -->
+        <telerik:RadGridView Name="gridView" ItemsSource="{Binding Person}">
+            <telerik:RadGridView.ChildTableDefinitions>
+                <telerik:GridViewTableDefinition />
+            </telerik:RadGridView.ChildTableDefinitions>
+            <telerik:RadGridView.HierarchyChildTemplate>
+                <DataTemplate>
+                    <telerik:RadGridView ItemsSource="{Binding Children}" Name="childGrid" ShowGroupPanel="False" />
+                </DataTemplate>
+            </telerik:RadGridView.HierarchyChildTemplate>
+        </telerik:RadGridView>
+        <!-- << radgridview-hierarchical-gridview-how-to-access-child-gridview-block_3-xaml -->
+
+    </Grid>
+</Window>

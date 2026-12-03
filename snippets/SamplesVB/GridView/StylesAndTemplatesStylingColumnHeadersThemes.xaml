@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- >> radgridview-styles-and-templates-styling-column-headers-example_1_styling_all_header_cells_of_an_application-xaml -->
+    <Application.Resources>
+    	<Style TargetType="telerik:GridViewHeaderCell">
+    		<Setter Property="Foreground" Value="Red"/>
+    		<Setter Property="HorizontalContentAlignment" Value="Center"/>
+    	</Style>
+    </Application.Resources>
+    <!-- << radgridview-styles-and-templates-styling-column-headers-example_1_styling_all_header_cells_of_an_application-xaml -->
+
+</ResourceDictionary>

@@ -1,0 +1,30 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesLocaldatasourceproviderHierarchicalGroupDescription"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="FeaturesLocaldatasourceproviderHierarchicalGroupDescription" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpivotgrid-features-localdatasourceprovider-hierarchical-group-description-block_2-xaml -->
+        <Grid.Resources>
+            <!-- we can assume that the data source provider in this example is populated with a collection of Order objects -->
+            <pivot:LocalDataSourceProvider x:Key="dataProvider" EnableHierarchy="True">
+                <pivot:LocalDataSourceProvider.RowGroupDescriptions>
+
+                    <!-- hierarchical property path -->
+                    <pivot:PropertyGroupDescription PropertyName="Customer.Company.Industry" />
+
+                    <!-- standard/direct property path -->
+                    <pivot:PropertyGroupDescription PropertyName="Promotion" />
+                </pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                <pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+                    <pivot:PropertyGroupDescription PropertyName="Product" />
+                </pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+                <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                    <pivot:PropertyAggregateDescription PropertyName="Quantity" />
+                </pivot:LocalDataSourceProvider.AggregateDescriptions>
+            </pivot:LocalDataSourceProvider>
+        </Grid.Resources>
+        <!-- << radpivotgrid-features-localdatasourceprovider-hierarchical-group-description-block_2-xaml -->
+
+    </Grid>
+</Window>

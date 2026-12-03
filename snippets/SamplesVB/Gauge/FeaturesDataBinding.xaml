@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.Gauge.FeaturesDataBinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDataBinding" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgauge-features-data-binding-block_1-xaml -->
+        <telerik:RadRadialGauge telerik:StyleManager.Theme="Windows8">
+            <telerik:RadialScale Min="0"
+                                 Max="100"
+                                 IsInteractive="True">
+                <telerik:RadialScale.Indicators>
+                    <telerik:BarIndicator x:Name="radialBar"
+                                          Value="6" />
+                </telerik:RadialScale.Indicators>
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-features-data-binding-block_1-xaml -->
+
+    </Grid>
+</Window>

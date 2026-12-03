@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.AIPrompt.AIPromptGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AIPromptGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radaiprompt-aipromptgettingstarted-defining-xaml -->
+        <telerik:RadAIPrompt x:Name="aiPrompt">
+        </telerik:RadAIPrompt>
+        <!-- << radaiprompt-aipromptgettingstarted-defining-xaml -->
+
+        <!-- >> radaiprompt-aipromptgettingstarted-addingviews-xaml -->
+        <telerik:RadAIPrompt x:Name="aiPrompt2">
+            <telerik:RadAIPromptInputItem />
+            <telerik:RadAIPromptOutputItem />
+        </telerik:RadAIPrompt>
+        <!-- << radaiprompt-aipromptgettingstarted-addingviews-xaml -->
+
+        <!-- >> radaiprompt-aipromptgettingstarted-subscribingtoevent-xaml -->
+        <telerik:RadAIPrompt x:Name="aiPrompt3" PromptRequest="OnPromptRequested">
+            <telerik:RadAIPromptInputItem />
+            <telerik:RadAIPromptOutputItem />
+        </telerik:RadAIPrompt>
+        <!-- << radaiprompt-aipromptgettingstarted-subscribingtoevent-xaml -->
+    </Grid>
+</Window>

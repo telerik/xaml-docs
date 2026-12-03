@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.Virtualgrid.CommandsImplementation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="CommandsImplementation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radvirtualgrid-commands-implementation-block_1-xaml -->
+        <telerik:RadButton Width="150" Content="Begin edit" 
+           Command="telerik:RadVirtualGridCommands.BeginEdit" 
+           CommandTarget="{Binding ElementName=VirtualGrid}" />
+        <!-- << radvirtualgrid-commands-implementation-block_1-xaml -->
+
+    </Grid>
+</Window>

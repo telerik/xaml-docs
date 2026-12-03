@@ -1,0 +1,64 @@
+<UserControl x:Class="WpfApplication.SamplesCS.Docking.HowToAddIconPaneHeader"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+    <!-- >> raddocking-how-to-add-icon-pane-header-block_2-xaml -->
+    <UserControl.Resources>
+
+        <DataTemplate x:Key="HeaderTemplate">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="{Binding}"/>
+                <Image Source="Icon.jpg" Width="16" Height="16"/>
+            </StackPanel>
+        </DataTemplate>
+
+    </UserControl.Resources>
+    <!-- << raddocking-how-to-add-icon-pane-header-block_2-xaml -->
+    <Grid>
+        <!-- >> raddocking-how-to-add-icon-pane-header-block_1-xaml -->
+        <telerik:RadDocking x:Name="radDocking">
+
+            <telerik:RadSplitContainer>
+                <telerik:RadPaneGroup >
+                    <telerik:RadPane Header="Pane 1">
+                        <TextBlock Text="Some simple text here"/>
+                    </telerik:RadPane>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+
+            <telerik:RadSplitContainer>
+                <telerik:RadPaneGroup >
+                    <telerik:RadPane Header="Pane 2">
+                        <TextBlock Text="Some simple text here"/>
+                    </telerik:RadPane>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+
+        </telerik:RadDocking>
+        <!-- << raddocking-how-to-add-icon-pane-header-block_1-xaml -->
+
+        <!-- >> raddocking-how-to-add-icon-pane-header-block_3-xaml -->
+        <telerik:RadDocking x:Name="radDocking1">
+            <telerik:RadSplitContainer>
+                <telerik:RadPaneGroup>
+
+                    <telerik:RadPane Header="Pane 1" HeaderTemplate="{StaticResource HeaderTemplate}">
+                        <TextBlock Text="Some simple text here"/>
+                    </telerik:RadPane>
+
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+            <telerik:RadSplitContainer>
+                <telerik:RadPaneGroup >
+
+                    <telerik:RadPane Header="Pane 2" HeaderTemplate="{StaticResource HeaderTemplate}">
+
+                        <TextBlock Text="Some simple text here"/>
+                    </telerik:RadPane>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+        </telerik:RadDocking>
+        <!-- << raddocking-how-to-add-icon-pane-header-block_3-xaml -->
+
+    </Grid>
+</UserControl>

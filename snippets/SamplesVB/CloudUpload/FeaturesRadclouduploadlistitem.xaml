@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.CloudUpload.FeaturesRadclouduploadlistitem"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRadclouduploadlistitem" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcloudupload-features-radclouduploadlistitem-example_1_setting_the_buttons_property_using_an_implicit_style-xaml -->
+        <Style TargetType="telerik:RadCloudUploadListItem">
+            <Setter Property="Buttons" Value="Upload,Cancel,Close" />
+        </Style>
+        <!-- << radcloudupload-features-radclouduploadlistitem-example_1_setting_the_buttons_property_using_an_implicit_style-xaml -->
+
+    </Grid>
+</Window>

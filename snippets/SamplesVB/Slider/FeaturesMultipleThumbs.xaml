@@ -1,0 +1,48 @@
+<Window x:Class="WpfApplication.SamplesCS.Slider.FeaturesMultipleThumbs"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesMultipleThumbs" Height="450" Width="800">
+    <Grid>
+        <!-- >> radslider-features-multiple-thumbs-block_1-xaml -->
+        <telerik:RadSlider Minimum="0" Maximum="300">
+            <telerik:RadSlider.Thumbs>
+                <telerik:RangeSliderThumb RangeStart="0" RangeEnd="100" />
+                <telerik:SliderThumb Value="150" />
+                <telerik:RangeSliderThumb RangeStart="200" RangeEnd="250" />
+            </telerik:RadSlider.Thumbs>
+        </telerik:RadSlider>
+        <!-- << radslider-features-multiple-thumbs-block_1-xaml -->
+
+        <!-- >> radslider-features-multiple-thumbs-block_2-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <!-- If you're not using the NoXaml binaries, you need to remove the BasedOn attributes of the styles -->
+                <Style x:Key="RedThumbStyle" TargetType="Thumb" BasedOn="{StaticResource ThumbStyle}">
+                    <Setter Property="Background" Value="Red" />
+                </Style>
+                <Style x:Key="GreenStyle" TargetType="Thumb" BasedOn="{StaticResource SelectionMiddleThumbStyle}">
+                    <Setter Property="Background" Value="Green" />
+                </Style>
+                <Style x:Key="BlueThumbStyle" TargetType="Thumb" BasedOn="{StaticResource ThumbStyle}">
+                    <Setter Property="Background" Value="Blue" />
+                </Style>
+            </Grid.Resources>
+            <telerik:RadSlider Minimum="0" Maximum="100">
+                <telerik:RadSlider.Thumbs>
+                    <telerik:SliderThumb Value="30" ThumbStyle="{StaticResource RedThumbStyle}" />
+                    <telerik:RangeSliderThumb ThumbStyle="{StaticResource RedThumbStyle}" AlternateThumbStyle="{StaticResource BlueThumbStyle}" MiddleThumbStyle="{StaticResource GreenStyle}" RangeStart="50" RangeEnd="80" />
+                </telerik:RadSlider.Thumbs>
+            </telerik:RadSlider>
+        </Grid>
+        <!-- << radslider-features-multiple-thumbs-block_2-xaml -->
+
+        <!-- >> radslider-features-multiple-thumbs-block_3-xaml -->
+        <!-- ... -->
+        <telerik:RadSlider ThumbStyle="{StaticResource RedThumbStyle}" SelectionMiddleThumbStyle="{StaticResource GreenStyle}" AlternateThumbStyle="{StaticResource BlueThumbStyle}" Minimum="0" Maximum="100"/>
+        <!-- ... -->
+        <!-- << radslider-features-multiple-thumbs-block_3-xaml -->
+
+
+    </Grid>
+</Window>

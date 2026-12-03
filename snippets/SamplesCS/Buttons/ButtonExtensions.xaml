@@ -1,0 +1,44 @@
+<Window x:Class="WpfApplication.SamplesCS.Buttons.ButtonExtensions"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ButtonExtensions" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbuttons-button-extensions-block_1-xaml -->
+        <ScrollViewer Height="120">
+            <StackPanel Height="800" Background="Bisque">
+                <telerik:RadDropDownButton Content="Drop Down Button"  VerticalAlignment="Top" HorizontalAlignment="Left"
+        									   telerik:DropDownExtensions.HandleMouseWheelWhenOpen="True">
+                    <telerik:RadDropDownButton.DropDownContent>
+                        <telerik:RadListBox Height="50">
+                            <telerik:RadListBoxItem Content="item 1"/>
+                            <telerik:RadListBoxItem Content="item 2"/>
+                            <telerik:RadListBoxItem Content="item 3"/>
+                            <telerik:RadListBoxItem Content="item 4"/>
+                            <telerik:RadListBoxItem Content="item 5"/>
+                            <telerik:RadListBoxItem Content="item 6"/>
+                            <telerik:RadListBoxItem Content="item 7"/>
+                            <telerik:RadListBoxItem Content="item 8"/>
+                        </telerik:RadListBox>
+                    </telerik:RadDropDownButton.DropDownContent>
+                </telerik:RadDropDownButton>
+            </StackPanel>
+        </ScrollViewer>
+        <!-- << radbuttons-button-extensions-block_1-xaml -->
+
+        <!-- >> radbuttons-button-extensions-set_focuscontentonopen_attached_property-xaml -->
+        <telerik:RadDropDownButton Content="Drop Down Button" VerticalAlignment="Top" HorizontalAlignment="Left" 
+        							   telerik:DropDownButtonExtensions.FocusContentOnOpen="True">
+            <telerik:RadDropDownButton.DropDownContent>
+                <telerik:RadListBox >
+                    <telerik:RadListBoxItem Content="item 1"/>
+                    <telerik:RadListBoxItem Content="item 2"/>
+                    <telerik:RadListBoxItem Content="item 3"/>
+                    <telerik:RadListBoxItem Content="item 4"/>
+                </telerik:RadListBox>
+            </telerik:RadDropDownButton.DropDownContent>
+        </telerik:RadDropDownButton>
+        <!-- << radbuttons-button-extensions-set_focuscontentonopen_attached_property-xaml -->
+
+    </Grid>
+</Window>

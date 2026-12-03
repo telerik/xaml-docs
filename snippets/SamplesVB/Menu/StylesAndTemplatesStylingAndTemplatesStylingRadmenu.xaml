@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.Menu.StylesAndTemplatesStylingAndTemplatesStylingRadmenu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingAndTemplatesStylingRadmenu" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmenu-styles-and-templates-styling-and-templates-styling-radmenu-block_1-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <!-- If you are using the NoXaml binaries, you will have to base the style on the default one for the theme like so: 
+            <Style TargetType="telerik:RadMenu" BasedOn="{StaticResource RadMenuStyle}">-->
+
+                <Style TargetType="telerik:RadMenu">
+                    <Setter Property="Background" Value="Red" />
+                </Style>
+            </Grid.Resources>
+            <telerik:RadMenu VerticalAlignment="Top" >
+                <telerik:RadMenuItem Header="File" />
+                <telerik:RadMenuItem Header="Edit" />
+            </telerik:RadMenu>
+        </Grid>
+        <!-- << radmenu-styles-and-templates-styling-and-templates-styling-radmenu-block_1-xaml -->
+
+    </Grid>
+</Window>

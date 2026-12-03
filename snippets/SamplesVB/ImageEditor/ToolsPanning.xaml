@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.ImageEditor.ToolsPanning"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:tools="clr-namespace:Telerik.Windows.Media.Imaging.Tools;assembly=Telerik.Windows.Controls.ImageEditor"
+        Title="ToolsPanning" Height="450" Width="800">
+    <Grid>
+        <!-- >> radimageeditor-tools-panning-example_1_define_pantool-xaml -->
+        <tools:PanTool />
+        <!-- << radimageeditor-tools-panning-example_1_define_pantool-xaml -->
+
+        <!-- >> radimageeditor-tools-panning-example_2_enable_pantool-xaml -->
+        <telerik:RadImageEditor IsPanningEnabled="True"/>
+        <!-- << radimageeditor-tools-panning-example_2_enable_pantool-xaml -->
+
+    </Grid>
+</Window>

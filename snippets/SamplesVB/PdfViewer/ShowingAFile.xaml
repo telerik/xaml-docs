@@ -1,0 +1,45 @@
+<Window x:Class="WpfApplication.SamplesCS.PdfViewer.ShowingAFile"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:fixed="clr-namespace:Telerik.Windows.Documents.Fixed;assembly=Telerik.Windows.Controls.FixedDocumentViewers"
+        Title="ShowingAFile" Height="450" Width="800">
+    <Grid>
+        <TextBlock>
+            <!-- >> radpdfviewer-showing-a-file-block_1-xaml -->
+	        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" 
+            <!-- << radpdfviewer-showing-a-file-block_1-xaml -->
+        </TextBlock>
+        <!-- >> radpdfviewer-showing-a-file-block_2-xaml -->
+        <Grid>
+            <telerik:RadPdfViewer x:Name="pdfViewer" DocumentSource="PdfViewerDemo;component/SampleData/Sample.pdf"/>
+        </Grid>
+        <!-- << radpdfviewer-showing-a-file-block_2-xaml -->
+        <TextBlock>	
+            <!-- >> radpdfviewer-showing-a-file-block_6-xaml -->
+	        xmlns:fixed="clr-namespace:Telerik.Windows.Documents.Fixed;assembly=Telerik.Windows.Controls.FixedDocumentViewers"
+            <!-- << radpdfviewer-showing-a-file-block_6-xaml -->
+        </TextBlock>    
+        <Grid>
+            <!-- >> radpdfviewer-showing-a-file-block_7-xaml -->
+            <Grid.Resources>
+                <fixed:PdfDocumentSourceValueConverter x:Key="PdfDocumentSourceValueConverter" />
+            </Grid.Resources>
+            <!-- << radpdfviewer-showing-a-file-block_7-xaml -->
+
+            <!-- >> radpdfviewer-showing-a-file-block_9-xaml -->
+            <telerik:RadPdfViewer x:Name="viewer" DocumentSource="{Binding Source, Converter={StaticResource PdfDocumentSourceValueConverter}}" />
+            <!-- << radpdfviewer-showing-a-file-block_9-xaml -->
+        </Grid>
+
+        <Grid>
+            <Grid.Resources>
+                <fixed:PdfDocumentSourceValueConverter x:Key="PdfDocumentSourceValueConverter" />
+            </Grid.Resources>
+            <!-- >> radpdfviewer-showing-a-file-block_12-xaml -->
+            <telerik:RadPdfViewer DocumentSource="{Binding Uri, Converter={StaticResource PdfDocumentSourceValueConverter}, ConverterParameter=ReadOnDemand}" />
+            <!-- << radpdfviewer-showing-a-file-block_12-xaml -->
+        </Grid>
+
+    </Grid>
+</Window>

@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.Timeline.FeaturesSpecialSlots"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:example="clr-namespace:WpfApplication.SamplesCS.Timeline"
+        Title="FeaturesSpecialSlots" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtimeline-features-special-slots-block_3-xaml -->
+        <telerik:RadTimeline PeriodStart="1-Jan-2010" PeriodEnd="1-Jan-2011">
+            <telerik:RadTimeline.SpecialSlotsGenerator>
+                <example:WeekendsGenerator />
+            </telerik:RadTimeline.SpecialSlotsGenerator>
+            <telerik:RadTimeline.Intervals>
+                <telerik:MonthInterval />
+                <telerik:DayInterval />
+            </telerik:RadTimeline.Intervals>
+        </telerik:RadTimeline>
+        <!-- << radtimeline-features-special-slots-block_3-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsColumntypesColumnTypesHyperlinkColumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsColumntypesColumnTypesHyperlinkColumn" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-columntypes-column-types-hyperlink-column-example_2_define_gridviewhyperlinkcolumn_in_xaml-xaml -->
+        <telerik:RadGridView x:Name="radGridView" ItemsSource="{Binding Clubs}" AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewHyperlinkColumn Header="Team Url" DataMemberBinding="{Binding TeamUrl}" ContentBinding="{Binding Name}" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-columntypes-column-types-hyperlink-column-example_2_define_gridviewhyperlinkcolumn_in_xaml-xaml -->
+
+    </Grid>
+</Window>

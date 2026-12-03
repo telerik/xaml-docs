@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.AxesAxisSmartLabels"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AxesAxisSmartLabels" Height="450" Width="800">
+    <Grid>
+        <telerik:RadCartesianChart>
+
+            <!-- >> radchartview-axes-axis-smart-labels-setting_the_smart_labels_mode_to_smartstep-xaml -->
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis SmartLabelsMode="SmartStep"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <!-- << radchartview-axes-axis-smart-labels-setting_the_smart_labels_mode_to_smartstep-xaml -->
+        </telerik:RadCartesianChart>
+
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-axes-axis-smart-labels-disabling_the_automatic_step_recalculation_on_zoom-xaml -->
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis IsStepRecalculationOnZoomEnabled="False"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <!-- << radchartview-axes-axis-smart-labels-disabling_the_automatic_step_recalculation_on_zoom-xaml -->
+        </telerik:RadCartesianChart>
+    </Grid>
+</Window>

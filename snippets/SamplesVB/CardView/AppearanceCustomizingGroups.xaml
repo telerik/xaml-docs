@@ -1,0 +1,44 @@
+<Window x:Class="WpfApplication.SamplesCS.CardView.AppearanceCustomizingGroups"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:cardView="clr-namespace:Telerik.Windows.Controls.Data.CardView;assembly=Telerik.Windows.Controls.Data"
+        Title="AppearanceCustomizingGroups" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcardview-appearance-customizing-groups-example_1_hiding_group_panel-xaml -->
+        <telerik:RadCardView ShowGroupPanel="False"/>
+        <!-- << radcardview-appearance-customizing-groups-example_1_hiding_group_panel-xaml -->
+
+        <!-- >> radcardview-appearance-customizing-groups-example_2_customizing_group_panel_colors-xaml -->
+        <telerik:RadCardView GroupPanelBackground="#CA5100"
+        						 GroupPanelForeground="White"
+                                 CanUserSortGroups="False"/>
+        <!-- << radcardview-appearance-customizing-groups-example_2_customizing_group_panel_colors-xaml -->
+
+        <telerik:RadCardView>
+
+            <!-- >> radcardview-appearance-customizing-groups-example_3_customizing_group_panel_style-xaml -->
+            <telerik:RadCardView.GroupPanelStyle>
+                <Style TargetType="cardView:CardViewGroupPanel">
+                    <Setter Property="Height" Value="50" />
+                    <Setter Property="Opacity" Value="0.5" />
+                </Style>
+            </telerik:RadCardView.GroupPanelStyle>
+            <!-- << radcardview-appearance-customizing-groups-example_3_customizing_group_panel_style-xaml -->
+
+            <!-- >> radcardview-appearance-customizing-groups-example_4_customizing_group_panel_items-xaml -->
+            <telerik:RadCardView.GroupPanelItemStyle>
+                <Style TargetType="cardView:CardViewGroupPanelItem">
+                    <Setter Property="Height" Value="50" />
+                </Style>
+            </telerik:RadCardView.GroupPanelItemStyle>
+            <!-- << radcardview-appearance-customizing-groups-example_4_customizing_group_panel_items-xaml -->
+
+        </telerik:RadCardView>
+
+        <!-- >> radcardview-appearance-customizing-groups-example_5_changing_group_items_indentation-xaml -->
+        <telerik:RadCardView GroupItemIndentation="25" />
+        <!-- << radcardview-appearance-customizing-groups-example_5_changing_group_items_indentation-xaml -->
+
+    </Grid>
+</Window>

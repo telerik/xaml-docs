@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.Badge.KeyProperties"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="KeyProperties" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbadge-key-properties-block_1-xaml -->
+        <telerik:RadButton Width="85" Height="30" Content="Notifications"  VerticalAlignment="Center" HorizontalAlignment="Center">
+            <telerik:RadBadge.Badge>
+                <telerik:RadBadge Content="99" BadgeType="ContentOnly" Background="#FFFFC000" Geometry="{telerik:Geometry Type=Oval}" />
+            </telerik:RadBadge.Badge>
+        </telerik:RadButton>
+        <!-- << radbadge-key-properties-block_1-xaml -->
+
+        <!--  >> radbadge-key-properties-example_2_modify_badge_animations-cs -->
+        <telerik:RadButton Width="100" Height="40" Content="Oval" FontSize="14" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <telerik:RadBadge.Badge>
+                <telerik:RadBadge Content="99"  BadgeType="ContentOnly" FontSize="16" Foreground="Black"  Background="#FFFFC000" Geometry="{telerik:Geometry Type=Oval}" >
+                    <telerik:AnimationManager.AnimationSelector>
+                        <telerik:AnimationSelector>
+                            <telerik:FadeAnimation AnimationName="LoadAnimation" Direction="In" SpeedRatio="0.25"  />
+                            <telerik:FadeAnimation AnimationName="ChangeAnimation" Direction="Out" SpeedRatio="0.25"/>
+                        </telerik:AnimationSelector>
+                    </telerik:AnimationManager.AnimationSelector>
+                </telerik:RadBadge>
+            </telerik:RadBadge.Badge>
+        </telerik:RadButton>
+
+        <!-- << radbadge-key-properties-example_2_modify_badge_animations-cs -->
+    </Grid>
+</Window>

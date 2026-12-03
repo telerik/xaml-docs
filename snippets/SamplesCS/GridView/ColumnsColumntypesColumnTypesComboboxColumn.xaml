@@ -1,0 +1,82 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsColumntypesColumnTypesComboboxColumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsColumntypesColumnTypesComboboxColumn" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-columntypes-column-types-combobox-column-define_gridviewcomboboxcolumn_in_xaml-xaml -->
+        <telerik:RadGridView x:Name="radGridView" AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewComboBoxColumn />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-columntypes-column-types-combobox-column-define_gridviewcomboboxcolumn_in_xaml-xaml -->
+
+        <!-- >> radgridview-columns-columntypes-column-types-combobox-column-set_the_datamemberbinding_property_in_xaml-xaml -->
+        <telerik:RadGridView AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewComboBoxColumn DataMemberBinding="{Binding CountryId}" UniqueName="Country" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-columntypes-column-types-combobox-column-set_the_datamemberbinding_property_in_xaml-xaml -->
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-columntypes-column-types-combobox-column-configure_displaymemberpath_and_selectedvaluepath_properties_in_xaml-xaml -->
+                <telerik:GridViewComboBoxColumn DataMemberBinding="{Binding CountryId}"
+                                    UniqueName="Country"
+                                    SelectedValueMemberPath="Id"
+                                    DisplayMemberPath="Name" />
+                <!-- << radgridview-columns-columntypes-column-types-combobox-column-configure_displaymemberpath_and_selectedvaluepath_properties_in_xaml-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-columntypes-column-types-combobox-column-configure_gridviewcomboboxcolumn_with_itemssourcebinding-xaml -->
+                <telerik:GridViewComboBoxColumn Header="Driver"
+                                    DataMemberBinding="{Binding DriverID}"
+                                    UniqueName="Driver"
+                                    ItemsSourceBinding="{Binding CurrentDrivers}"
+                                    SelectedValueMemberPath="ID"
+                                    DisplayMemberPath="Name" />
+                <!-- << radgridview-columns-columntypes-column-types-combobox-column-configure_gridviewcomboboxcolumn_with_itemssourcebinding-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-columntypes-column-types-combobox-column-configure_gridviewcomboboxcolumn_with_itemtemplate-xaml -->
+                <telerik:GridViewComboBoxColumn Header="City"
+                                                DisplayMemberPath="Name"
+                                                SelectedValueMemberPath="ID"
+                                                ItemsSource="{Binding Path=Cities, Source={StaticResource MyViewModel}}"
+                                                Width="\*"
+                                                DataMemberBinding="{Binding CityID}" >
+                    <telerik:GridViewComboBoxColumn.ItemTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition />
+                                    <ColumnDefinition Width="\*"/>
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Text="{Binding ID}"/>
+                                <TextBlock Text="{Binding Name}" Grid.Column="1"/>
+                            </Grid>
+                        </DataTemplate>
+                    </telerik:GridViewComboBoxColumn.ItemTemplate>
+                </telerik:GridViewComboBoxColumn>
+                <!-- << radgridview-columns-columntypes-column-types-combobox-column-configure_gridviewcomboboxcolumn_with_itemtemplate-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-columntypes-column-types-combobox-column-enabling_the_lightweight_mode-xaml -->
+                <telerik:GridViewComboBoxColumn IsLightweightModeEnabled="True"/>
+                <!-- << radgridview-columns-columntypes-column-types-combobox-column-enabling_the_lightweight_mode-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+    </Grid>
+</Window>

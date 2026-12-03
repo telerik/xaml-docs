@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.MaskedInput.FeaturesGlobalization"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesGlobalization" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmaskedinput-features-globalization-block_1-xaml -->
+        <Grid x:Name="LayoutRoot" Background="White">
+            <StackPanel>
+                <TextBlock Margin="5 0" Text="Bulgarian Currency" />
+                <telerik:RadMaskedCurrencyInput Margin="0,5,0,10" 
+	                                        Culture="bg-BG"
+	                                        Mask="c4" />
+                <TextBlock Margin="5 0" Text="German DateTime Format" />
+                <telerik:RadMaskedDateTimeInput Margin="0,5,0,10" 
+	                                        Culture="de-DE"
+	                                        Mask="D" />
+            </StackPanel>
+        </Grid>
+        <!-- << radmaskedinput-features-globalization-block_1-xaml -->
+
+    </Grid>
+</Window>

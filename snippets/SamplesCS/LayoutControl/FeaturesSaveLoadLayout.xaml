@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.LayoutControl.FeaturesSaveLoadLayout"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSaveLoadLayout" Height="450" Width="800">
+    <Grid>
+        <!-- >> radlayoutcontrol-features-save-load-layout-example_1_setting_serializationid_in_xaml-xaml -->
+        <telerik:RadLayoutControl telerik:RadLayoutControl.SerializationId="myLayoutControlID" />
+        <!-- << radlayoutcontrol-features-save-load-layout-example_1_setting_serializationid_in_xaml-xaml -->
+
+        <!-- >> radlayoutcontrol-features-save-load-layout-example_10_layoutcontrol_defined_in_xaml-xaml -->
+        <telerik:RadLayoutControl x:Name="layoutControl" telerik:RadLayoutControl.SerializationId="myLayoutControlID">
+            <Button Content="Button" telerik:RadLayoutControl.SerializationId="buttonID_1"/>
+            <Border Background="Bisque" telerik:RadLayoutControl.SerializationId="buttonID_2"/>
+            <telerik:LayoutControlGroup Orientation="Vertical" telerik:RadLayoutControl.SerializationId="layoutGroup_1">
+                <TextBlock Text="TextBlock" Background="LightGray" TextAlignment="Center" VerticalAlignment="Center" telerik:RadLayoutControl.SerializationId="txtBlock_1" />
+                <telerik:LayoutControlGroup Orientation="Vertical" VerticalAlignment="Center" Margin="2" telerik:RadLayoutControl.SerializationId="layoutGroup_2">
+                    <TextBlock Text="Text field:" Margin="5 0 5 0" telerik:RadLayoutControl.SerializationId="txtBlock_2" />
+                    <telerik:LayoutControlGroup Orientation="Vertical" VerticalAlignment="Center" Margin="2" >
+                        <TextBlock Text="Text field:" Margin="5 0 5 0"  />
+                    </telerik:LayoutControlGroup>
+                </telerik:LayoutControlGroup>
+            </telerik:LayoutControlGroup>
+        </telerik:RadLayoutControl>
+        <!-- << radlayoutcontrol-features-save-load-layout-example_10_layoutcontrol_defined_in_xaml-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeMap.GettingStartedGettingStartedPivotmap"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivotMap="clr-namespace:Telerik.Windows.Controls.TreeMap;assembly=Telerik.Windows.Controls.DataVisualization"
+        Title="GettingStartedGettingStartedPivotmap" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreemap-getting-started-getting-started-pivotmap-block_3-xaml -->
+        <telerik:RadPivotMap  
+						 ValuePath="GrossSales"
+						 LabelPath="GrossSales" 
+						 LabelFormat="{}{0:C0}">
+            <telerik:RadPivotMap.GroupDefinitions>
+                <pivotMap:GroupDefinition Member="Genre" />
+                <pivotMap:GroupDefinition Member="Title" />
+            </telerik:RadPivotMap.GroupDefinitions>
+        </telerik:RadPivotMap>
+        <!-- << radtreemap-getting-started-getting-started-pivotmap-block_3-xaml -->
+
+        <!-- >> radtreemap-getting-started-getting-started-pivotmap-block_4-xaml -->
+        <telerik:RadPivotMap ItemsSource="{Binding MyDataSourceProperty}" />
+        <!-- << radtreemap-getting-started-getting-started-pivotmap-block_4-xaml -->
+
+
+
+    </Grid>
+</Window>

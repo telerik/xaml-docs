@@ -1,0 +1,13 @@
+<Window x:Class="WpfApplication.SamplesCS.RadWindowCode.FeaturesWindowIcon"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesWindowIcon" Height="450" Width="800">
+    <Grid>
+
+        <!-- >> radwindow-features-window-icon-block_6-xaml -->
+        <telerik:RadWindow x:Name="radWindow" IconMargin="5 0 0 0"/>
+        <!-- << radwindow-features-window-icon-block_6-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,82 @@
+<Window x:Class="WpfApplication.SamplesCS.NavigationView.FeaturesHierarchy"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesHierarchy" Height="450" Width="800">
+    <Grid>
+        <!-- >> radnavigationview-features-hierarchy-block_5-xaml -->
+        <Grid.Resources>
+            <DataTemplate x:Key="ExpandedCollapsedIconTemplate">
+                <Image Source="{Binding}" Width="16" Height="16" />
+            </DataTemplate>
+        </Grid.Resources>
+
+        <telerik:RadNavigationViewItem ExpandedIcon="Images/expanded-icon.png" 
+                                   CollapsedIcon="Images/collapsed-icon.png" 
+                                   ExpandedIconTemplate="{StaticResource ExpandedCollapsedIconTemplate}"
+                                   CollapsedIconTemplate="{StaticResource ExpandedCollapsedIconTemplate}" />
+        <!-- << radnavigationview-features-hierarchy-block_5-xaml -->
+        <!-- >> radnavigationview-features-hierarchy-block_1-xaml -->
+        <telerik:RadNavigationView PaneHeader="Mail">
+            <telerik:RadNavigationView.Items>
+                <telerik:RadNavigationViewItem Content="Accounts">
+                    <telerik:RadNavigationViewItem.Items>
+                        <telerik:RadNavigationViewItem Content="Martin Ivanov (mi@prgs.com)" />
+                        <telerik:RadNavigationViewItem Content="Jon Doe (jd@prgs.com)" />
+                    </telerik:RadNavigationViewItem.Items>
+                </telerik:RadNavigationViewItem>
+                <telerik:RadNavigationViewItem Content="Folders">
+                    <telerik:RadNavigationViewItem.Items>
+                        <telerik:RadNavigationViewItem Content="Inbox"/>
+                        <telerik:RadNavigationViewItem Content="Drafts"/>
+                        <telerik:RadNavigationViewItem Content="Sent Items"/>
+                        <telerik:RadNavigationViewItem Content="Deleted Items"/>
+                    </telerik:RadNavigationViewItem.Items>
+                </telerik:RadNavigationViewItem>
+            </telerik:RadNavigationView.Items>
+        </telerik:RadNavigationView>
+        <!-- << radnavigationview-features-hierarchy-block_1-xaml -->
+
+        <!-- >> radnavigationview-features-hierarchy-block_2-xaml -->
+        <telerik:RadNavigationView AllowMultipleExpandedItems="False" />
+        <!-- << radnavigationview-features-hierarchy-block_2-xaml -->
+
+        <!-- >> radnavigationview-features-hierarchy-block_3-xaml -->
+        <telerik:RadNavigationView SubItemsIndentation="10" />
+        <!-- << radnavigationview-features-hierarchy-block_3-xaml -->
+
+        <!-- >> radnavigationview-features-hierarchy-block_4-xaml -->
+        <telerik:RadNavigationViewItem ExpandedIcon="&#xe901;" CollapsedIcon="&#xe900;"/>
+        <!-- << radnavigationview-features-hierarchy-block_4-xaml -->
+
+
+
+        <!-- >> radnavigationview-features-hierarchy-block_6-xaml -->
+        <telerik:RadNavigationView PaneHeader="Mail"
+	                           DisplayMode="Compact" 
+	                           AllowSingleClickExpandInCompactMode="False">
+            <telerik:RadNavigationView.Items>
+                <telerik:RadNavigationViewItem Content="Accounts">
+                    <telerik:RadNavigationViewItem.Items>
+                        <telerik:RadNavigationViewItem Content="Martin Ivanov (mi@prgs.com)"/>
+                        <telerik:RadNavigationViewItem Content="Stenly Grigorov (sg@prgs.com)"/>
+                    </telerik:RadNavigationViewItem.Items>
+                </telerik:RadNavigationViewItem>
+                <telerik:RadNavigationViewItem Content="Folders">
+                    <telerik:RadNavigationViewItem.Items>
+                        <telerik:RadNavigationViewItem Content="Inbox"/>
+                        <telerik:RadNavigationViewItem Content="Drafts"/>
+                        <telerik:RadNavigationViewItem Content="Sent Items"/>
+                        <telerik:RadNavigationViewItem Content="Deleted Items"/>
+                    </telerik:RadNavigationViewItem.Items>
+                </telerik:RadNavigationViewItem>
+            </telerik:RadNavigationView.Items>
+        </telerik:RadNavigationView>
+        <!-- << radnavigationview-features-hierarchy-block_6-xaml -->
+
+        <!-- >> radnavigationview-features-hierarchy-block_7-xaml -->
+        <telerik:RadNavigationView ItemExpanded="RadNavigationView_ItemExpanded" />
+        <!-- << radnavigationview-features-hierarchy-block_7-xaml -->
+
+    </Grid>
+</Window>

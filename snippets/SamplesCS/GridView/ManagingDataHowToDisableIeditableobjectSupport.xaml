@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ManagingDataHowToDisableIeditableobjectSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ManagingDataHowToDisableIeditableobjectSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-managing-data-how-to-disable-ieditableobject-support-example_1_setting_shouldrespectieditableobject-xaml -->
+        <telerik:RadGridView Name="gridView" ShouldRespectIEditableObject="False" />
+        <!-- << radgridview-managing-data-how-to-disable-ieditableobject-support-example_1_setting_shouldrespectieditableobject-xaml -->
+
+    </Grid>
+</Window>

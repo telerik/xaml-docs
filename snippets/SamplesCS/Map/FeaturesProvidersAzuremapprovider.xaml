@@ -1,0 +1,55 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesProvidersAzuremapprovider"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesProvidersAzuremapprovider" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-providers-azuremapprovider-block_1-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Providers>
+                <telerik:AzureMapProvider SubscriptionKey="Azure_Maps_Subscription_Key"/>
+            </telerik:RadMap.Providers>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-azuremapprovider-block_1-xaml -->
+
+        <!-- >> radmap-features-providers-azuremapprovider-block_2-xaml -->
+        <telerik:RadMap x:Name="map">
+            <telerik:RadMap.Providers>
+                <telerik:AzureMapProvider SubscriptionKey="Azure_Maps_Subscription_Key"
+                                      TileSet="DarkGrey"/>
+            </telerik:RadMap.Providers>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-azuremapprovider-block_2-xaml -->
+
+        <!-- >> radmap-features-providers-azuremapprovider-block_3-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Providers>
+                <telerik:AzureMapProvider SubscriptionKey="Azure_Maps_Subscription_Key"
+                                      TileSet="DarkGrey">
+                    <telerik:AzureMapProvider.UserAccessibleModes>
+                        <telerik:AzureTileSet>DarkGrey</telerik:AzureTileSet>
+                        <telerik:AzureTileSet>HybridDarkGrey</telerik:AzureTileSet>
+                    </telerik:AzureMapProvider.UserAccessibleModes>
+                </telerik:AzureMapProvider>
+            </telerik:RadMap.Providers>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-azuremapprovider-block_3-xaml -->
+
+        <!-- >> radmap-features-providers-azuremapprovider-block_5-xaml -->
+        <telerik:RadMap x:Name="radMap">
+            <telerik:RadMap.Provider>
+                <telerik:AzureMapProvider SubscriptionKey="Azure_Maps_Subscription_Key" Language="bg-BG"/>
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-azuremapprovider-block_5-xaml -->
+
+        <!-- >> radmap-features-providers-azuremapprovider-block_6-xaml -->
+        <telerik:RadMap x:Name="radMap1">
+            <telerik:RadMap.Provider>
+                <telerik:AzureMapProvider SubscriptionKey="Azure_Maps_Subscription_Key" APIVersion="2022-08-01"/>
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-azuremapprovider-block_6-xaml -->
+
+    </Grid>
+</Window>

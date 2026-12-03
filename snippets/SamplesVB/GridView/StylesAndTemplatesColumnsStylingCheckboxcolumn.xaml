@@ -1,0 +1,45 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesColumnsStylingCheckboxcolumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesColumnsStylingCheckboxcolumn" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-columns-styling-checkboxcolumn-example_2_applying_the_style_to_the_gridviewcheckbox-xaml -->
+            <ControlTemplate x:Key="GridViewCheckBoxTemplate" TargetType="telerik:GridViewCheckBox">
+                <!-- the default template for the theme -->
+            </ControlTemplate>
+
+            <!-- If you're using the NoXaml binaries you need to set the BasedOn property of the two styles to the GridViewCellStyle and GridViewCheckBoxStyle static resources -->
+            <Style TargetType="telerik:GridViewCell">
+                <Style.Resources>
+                    <Style TargetType="telerik:GridViewCheckBox">
+                        <Setter Property="Background" Value="Red" />
+                        <Setter Property="Template" Value="{StaticResource GridViewCheckBoxTemplate}"/>
+                    </Style>
+                </Style.Resources>
+            </Style>
+            <!-- << radgridview-styles-and-templates-columns-styling-checkboxcolumn-example_2_applying_the_style_to_the_gridviewcheckbox-xaml -->
+
+            <!-- >> radgridview-styles-and-templates-columns-styling-checkboxcolumn-example_3_applying_the_style_to_the_checkbox-xaml -->
+            <ControlTemplate TargetType="CheckBox" x:Key="CheckBoxTemplate">
+                <!-- the default template for the theme -->
+            </ControlTemplate>
+
+            <!-- If you're using the NoXaml binaries you need to set the BasedOn property of the style to the CheckBoxStyle static resources -->
+            <Style x:Key="MyCheckBoxStyle" TargetType="CheckBox">
+                <Setter Property="Background" Value="Red" />
+                <Setter Property="Template" Value="{StaticResource CheckBoxTemplate}"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-columns-styling-checkboxcolumn-example_3_applying_the_style_to_the_checkbox-xaml -->
+        </Grid.Resources>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-styles-and-templates-columns-styling-checkboxcolumn-example_4_applying_the_style_to_the_checkbox-xaml -->
+                <telerik:GridViewCheckBoxColumn EditorStyle="{StaticResource MyCheckBoxStyle}" />
+                <!-- << radgridview-styles-and-templates-columns-styling-checkboxcolumn-example_4_applying_the_style_to_the_checkbox-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+    </Grid>
+</Window>

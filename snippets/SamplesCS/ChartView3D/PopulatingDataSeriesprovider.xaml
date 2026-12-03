@@ -1,0 +1,171 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.PopulatingDataSeriesprovider"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="PopulatingDataSeriesprovider" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview3d-populating-data-seriesprovider-block_1-xaml -->
+        <telerik:RadCartesianChart3D Palette="Windows8">
+            <telerik:RadCartesianChart3D.XAxis>
+                <telerik:CategoricalAxis3D />
+            </telerik:RadCartesianChart3D.XAxis>
+            <telerik:RadCartesianChart3D.YAxis>
+                <telerik:CategoricalAxis3D />
+            </telerik:RadCartesianChart3D.YAxis>
+            <telerik:RadCartesianChart3D.ZAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.ZAxis>
+            <telerik:RadCartesianChart3D.SeriesProvider>
+                <telerik:ChartSeriesProvider3D Source="{Binding MySeriesViewModelsCollection}">
+                    <telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                        <telerik:XyzSeries3DDescriptor ItemsSourcePath="Items"
+        											   XValuePath="X"
+                                                          YValuePath="Y"
+                                                          ZValuePath="Z"/>
+                    </telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                </telerik:ChartSeriesProvider3D>
+            </telerik:RadCartesianChart3D.SeriesProvider>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-populating-data-seriesprovider-block_1-xaml -->
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.SeriesProvider>
+                <telerik:ChartSeriesProvider3D>
+                    <telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                        <!-- >> radchartview3d-populating-data-seriesprovider-block_2-xaml -->
+                        <telerik:XyzSeries3DDescriptor XValuePath="X" YValuePath="Y" ZValuePath="Z" ItemsSourcePath="Items">
+                            <telerik:XyzSeries3DDescriptor.Style>
+                                <Style TargetType="telerik:BarSeries3D" />
+                            </telerik:XyzSeries3DDescriptor.Style>
+                        </telerik:XyzSeries3DDescriptor>
+                        <!-- << radchartview3d-populating-data-seriesprovider-block_2-xaml -->
+                    </telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                </telerik:ChartSeriesProvider3D>
+            </telerik:RadCartesianChart3D.SeriesProvider>
+        </telerik:RadCartesianChart3D>
+
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.SeriesProvider>
+                <telerik:ChartSeriesProvider3D>
+                    <telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                        <!-- >> radchartview3d-populating-data-seriesprovider-block_4-xaml -->
+                        <telerik:XyzSeries3DDescriptor XValuePath="X" YValuePath="Y" ZValuePath="Z" ItemsSourcePath="Items" TypePath="SeriesType"/>
+                        <!-- << radchartview3d-populating-data-seriesprovider-block_4-xaml -->
+                    </telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                </telerik:ChartSeriesProvider3D>
+            </telerik:RadCartesianChart3D.SeriesProvider>
+        </telerik:RadCartesianChart3D>
+
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.SeriesProvider>
+                <telerik:ChartSeriesProvider3D>
+                    <telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                        <!-- >> radchartview3d-populating-data-seriesprovider-block_6-xaml -->
+                        <telerik:XyzSeries3DDescriptor XValuePath="X" YValuePath="Y" ZValuePath="Z" ItemsSourcePath="Items" TypePath="SeriesType">
+                            <telerik:XyzSeries3DDescriptor.TypeConverter>
+                                <local:SeriesTypeConverter />
+                            </telerik:XyzSeries3DDescriptor.TypeConverter>
+                        </telerik:XyzSeries3DDescriptor>
+                        <!-- << radchartview3d-populating-data-seriesprovider-block_6-xaml -->
+                    </telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                </telerik:ChartSeriesProvider3D>
+            </telerik:RadCartesianChart3D.SeriesProvider>
+        </telerik:RadCartesianChart3D>
+
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.SeriesProvider>
+                <telerik:ChartSeriesProvider3D>
+                    <telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                        <!-- >> radchartview3d-populating-data-seriesprovider-block_8-xaml -->
+                        <telerik:XyzSeries3DDescriptor XValuePath="X" YValuePath="Y" ZValuePath="Z" ItemsSourcePath="Items" >
+                            <telerik:XyzSeries3DDescriptor.ChartDataSourceStyle>
+                                <Style TargetType="telerik:ChartDataSource">
+                                    <Setter Property="SamplingThreshold" Value="5" />
+                                </Style>
+                            </telerik:XyzSeries3DDescriptor.ChartDataSourceStyle>
+                        </telerik:XyzSeries3DDescriptor>
+                        <!-- << radchartview3d-populating-data-seriesprovider-block_8-xaml -->
+                    </telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                </telerik:ChartSeriesProvider3D>
+            </telerik:RadCartesianChart3D.SeriesProvider>
+        </telerik:RadCartesianChart3D>
+
+        <!-- >> radchartview3d-populating-data-seriesprovider-block_9-xaml -->
+        <telerik:RadCartesianChart3D Palette="Windows8">
+            <telerik:RadCartesianChart3D.XAxis>
+                <telerik:CategoricalAxis3D />
+            </telerik:RadCartesianChart3D.XAxis>
+            <telerik:RadCartesianChart3D.YAxis>
+                <telerik:CategoricalAxis3D />
+            </telerik:RadCartesianChart3D.YAxis>
+            <telerik:RadCartesianChart3D.ZAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.ZAxis>
+            <telerik:RadCartesianChart3D.SeriesProvider>
+                <telerik:ChartSeriesProvider3D Source="{Binding MySeriesViewModelsCollection}">
+                    <telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                        <telerik:XyzSeries3DDescriptor XValuePath="X" YValuePath="Y" ZValuePath="Z" ItemsSourcePath="Items" CollectionIndex="0">
+                            <telerik:XyzSeries3DDescriptor.Style>
+                                <Style TargetType="telerik:BarSeries3D" />
+                            </telerik:XyzSeries3DDescriptor.Style>
+                        </telerik:XyzSeries3DDescriptor>
+                        <telerik:XyzSeries3DDescriptor XValuePath="X" YValuePath="Y" ZValuePath="Z" ItemsSourcePath="Items">
+                            <telerik:XyzSeries3DDescriptor.Style>
+                                <Style TargetType="telerik:PointSeries3D">
+                                    <Setter Property="PointSize" Value="100 100 100" />
+                                </Style>
+                            </telerik:XyzSeries3DDescriptor.Style>
+                        </telerik:XyzSeries3DDescriptor>
+                    </telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                </telerik:ChartSeriesProvider3D>
+            </telerik:RadCartesianChart3D.SeriesProvider>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-populating-data-seriesprovider-block_9-xaml -->
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.SeriesProvider>
+                <!-- >> radchartview3d-populating-data-seriesprovider-block_10-xaml -->
+                <telerik:ChartSeriesProvider3D SeriesCreated="ChartSeriesProvider3D_SeriesCreated"/>
+                <!-- << radchartview3d-populating-data-seriesprovider-block_10-xaml -->
+            </telerik:RadCartesianChart3D.SeriesProvider>
+        </telerik:RadCartesianChart3D>
+        <!-- >> radchartview3d-populating-data-seriesprovider-block_12-xaml -->
+        <telerik:RadCartesianChart3D Palette="Fluent">
+            <telerik:RadCartesianChart3D.XAxis>
+                <telerik:CategoricalAxis3D />
+            </telerik:RadCartesianChart3D.XAxis>
+            <telerik:RadCartesianChart3D.YAxis>
+                <telerik:CategoricalAxis3D />
+            </telerik:RadCartesianChart3D.YAxis>
+            <telerik:RadCartesianChart3D.ZAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.ZAxis>
+            <telerik:RadCartesianChart3D.Behaviors>
+                <telerik:Chart3DCameraBehavior />
+            </telerik:RadCartesianChart3D.Behaviors>
+            <telerik:RadCartesianChart3D.Grid>
+                <telerik:CartesianChart3DGrid YZStripLinesVisibility="Z"
+                                                     XZStripLinesVisibility="Z"
+                                                     XYStripLinesVisibility="X"/>
+            </telerik:RadCartesianChart3D.Grid>
+            <telerik:RadCartesianChart3D.SeriesProvider>
+                <telerik:ChartSeriesProvider3D Source="{Binding Data}">
+                    <telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                        <telerik:XyzSeries3DDescriptor XValuePath="X" YValuePath="Y" ZValuePath="Z" ItemsSourcePath="Items"/>
+
+                        <telerik:XyzSeries3DDescriptor XValuePath="X" 
+        											   YValuePath="Y" 
+        											   ZValuePath="Z" 
+        											   ItemsSourcePath="Items"
+        											   CollectionIndex="2">
+                            <telerik:XyzSeries3DDescriptor.Style>
+                                <Style TargetType="telerik:BarSeries3D" />
+                            </telerik:XyzSeries3DDescriptor.Style>
+                        </telerik:XyzSeries3DDescriptor>
+                    </telerik:ChartSeriesProvider3D.SeriesDescriptors>
+                </telerik:ChartSeriesProvider3D>
+            </telerik:RadCartesianChart3D.SeriesProvider>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-populating-data-seriesprovider-block_12-xaml -->
+
+    </Grid>
+</Window>

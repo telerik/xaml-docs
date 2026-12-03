@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.PanelBar.FeaturesResizeableItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesResizeableItems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpanelbar-features-resizeable-items-block_1-xaml -->
+        <telerik:RadPanelBar IsResizingEnabled="True"/>
+        <!-- << radpanelbar-features-resizeable-items-block_1-xaml -->
+
+        <!-- >> radpanelbar-features-resizeable-items-block_3-xaml -->
+        <telerik:RadPanelBar Name="radPanelBar">
+            <telerik:RadPanelBarItem Header="Item 1" ExpandedLength="200" ExpandedMinLength="150" ExpandedMaxLength="250"/>
+        </telerik:RadPanelBar>
+        <!-- << radpanelbar-features-resizeable-items-block_3-xaml -->
+
+        <!-- >> radpanelbar-features-resizeable-items-block_4-xaml -->
+        <telerik:RadPanelBar IsScrollViewerInsideItemsEnabled="True"/>
+        <!-- << radpanelbar-features-resizeable-items-block_4-xaml -->
+
+    </Grid>
+</Window>

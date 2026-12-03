@@ -1,0 +1,44 @@
+<Window x:Class="WpfApplication.SamplesCS.Callout.HowToMapIntegration"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Callout"
+        Title="HowToMapIntegration" Height="450" Width="800">
+    <!-- >> radcallout-how-to-map-integration-example_6-xaml -->
+    <Window.Resources>
+        <DataTemplate x:Key="CalloutContentTemplate">
+            <StackPanel>
+                <TextBlock Text="{Binding Caption}" />
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Location: "/>
+                    <TextBlock Text="{Binding Location}"/>
+                </StackPanel>
+            </StackPanel>
+        </DataTemplate>
+    </Window.Resources>
+    <!-- << radcallout-how-to-map-integration-example_6-xaml -->
+
+    <Grid>
+        <!-- >> radcallout-how-to-map-integration-example_2_declare_radmap_in_xaml-xaml -->
+        <telerik:RadMap x:Name="radMap" MouseClickMode="SelectItem" 
+        		MouseSelectionMode="RaiseEvent" 
+        		ZoomLevel="7" 
+        		Center="42.7957539183824, 25.3427663758679">
+            <telerik:RadMap.Provider>
+                <telerik:BingRestMapProvider ApplicationId="Your Application Key" Mode="Aerial" />
+            </telerik:RadMap.Provider>
+            <telerik:VisualizationLayer x:Name="visualizationLayer"                                        
+        								ItemSelectionMode="MouseClick"
+        								ClusteringEnabled="True"
+        								ItemsSource="{Binding Data}">
+                <telerik:VisualizationLayer.ItemTemplate>
+                    <DataTemplate>
+                        <telerik:Pushpin telerik:MapLayer.Location="{Binding Location}" Background="Red" Cursor="Hand" />
+                    </DataTemplate>
+                </telerik:VisualizationLayer.ItemTemplate>
+            </telerik:VisualizationLayer>
+        </telerik:RadMap>
+        <!-- << radcallout-how-to-map-integration-example_2_declare_radmap_in_xaml-xaml -->
+
+    </Grid>
+</Window>

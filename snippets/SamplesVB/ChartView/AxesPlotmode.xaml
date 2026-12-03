@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.AxesPlotmode"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AxesPlotmode" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-axes-plotmode-block_1-xaml -->
+        <telerik:RadCartesianChart x:Name="telerik">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis PlotMode="BetweenTicks"/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries>
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Value="10" Category="1"/>
+                        <telerik:CategoricalDataPoint Value="4" Category="2"/>
+                        <telerik:CategoricalDataPoint Value="7" Category="3"/>
+                        <telerik:CategoricalDataPoint Value="11" Category="4"/>
+                        <telerik:CategoricalDataPoint Value="15" Category="5"/>
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-axes-plotmode-block_1-xaml -->
+
+    </Grid>
+</Window>

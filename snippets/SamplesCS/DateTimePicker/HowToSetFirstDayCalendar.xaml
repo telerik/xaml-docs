@@ -1,0 +1,30 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.HowToSetFirstDayCalendar"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToSetFirstDayCalendar" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> raddatetimepicker-how-to-set-first-day-calendar-example_3_defining_a_custom_radcalendar_style-xaml -->
+            <Style x:Key="CalendarStyle" TargetType="telerik:RadCalendar">
+                <Setter Property="FirstDayOfWeek" Value="Friday" />
+            </Style>
+            <!-- << raddatetimepicker-how-to-set-first-day-calendar-example_3_defining_a_custom_radcalendar_style-xaml -->
+
+            <!-- >> raddatetimepicker-how-to-set-first-day-calendar-example_4_defining_an_implicit_style-xaml -->
+            <Style TargetType="telerik:RadDateTimePicker">
+                <Setter Property="CalendarStyle" Value="{StaticResource CalendarStyle}" />
+            </Style>
+            <!-- << raddatetimepicker-how-to-set-first-day-calendar-example_4_defining_an_implicit_style-xaml -->
+        </Grid.Resources>
+
+        <!-- >> raddatetimepicker-how-to-set-first-day-calendar-example_1_raddatetimepicker_definition-xaml -->
+        <telerik:RadDateTimePicker x:Name="radDateTimePicker"/>
+        <!-- << raddatetimepicker-how-to-set-first-day-calendar-example_1_raddatetimepicker_definition-xaml -->
+
+        <!-- >> raddatetimepicker-how-to-set-first-day-calendar-example_5_setting_an_individual_calendar_s_calendarstyle_property-xaml -->
+        <telerik:RadDateTimePicker CalendarStyle="{StaticResource CalendarStyle}" />
+        <!-- << raddatetimepicker-how-to-set-first-day-calendar-example_5_setting_an_individual_calendar_s_calendarstyle_property-xaml -->
+
+    </Grid>
+</Window>

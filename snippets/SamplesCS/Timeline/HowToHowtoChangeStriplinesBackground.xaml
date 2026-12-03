@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.Timeline.HowToHowtoChangeStriplinesBackground"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoChangeStriplinesBackground" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtimeline-how-to-howto-change-striplines-background-block_1-xaml -->
+        <telerik:RadTimeline PeriodStart="2015-2-24" 
+						 PeriodEnd="2016-2-24" 
+						 Height="200">
+            <telerik:RadTimeline.Intervals>
+                <telerik:YearInterval />
+                <telerik:QuarterInterval />
+                <telerik:MonthInterval />
+                <telerik:WeekInterval />
+                <telerik:DayInterval />
+            </telerik:RadTimeline.Intervals>
+        </telerik:RadTimeline>
+        <!-- << radtimeline-how-to-howto-change-striplines-background-block_1-xaml -->
+
+        <Window>
+            <!-- >> radtimeline-how-to-howto-change-striplines-background-block_2-xaml -->
+            <Window.Resources>
+                <Style TargetType="Border" x:Key="normalStyle">
+                    <Setter Property="Background" Value="#F67E4B" />
+                </Style>
+
+                <Style TargetType="Border" x:Key="alternateStyle">
+                    <Setter Property="Background" Value="#FCE4C2" />
+                </Style>
+
+                <Style TargetType="telerik:TimelineStripLineControl">
+                    <Setter Property="NormalStyle" Value="{StaticResource normalStyle}" />
+                    <Setter Property="AlternateStyle" Value="{StaticResource alternateStyle}" />
+                </Style>
+            </Window.Resources>
+            <!-- << radtimeline-how-to-howto-change-striplines-background-block_2-xaml -->
+        </Window>
+
+    </Grid>
+</Window>

@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.Virtualgrid.FeaturesAlternation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesAlternation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radvirtualgrid-features-alternation-block_1-xaml -->
+        <telerik:RadVirtualGrid x:Name="VirtualGrid" 
+                                InitialColumnCount="4" 
+                                InitialRowCount="4"
+                                RowAlternationCount="2"/>
+        <!-- << radvirtualgrid-features-alternation-block_1-xaml -->
+
+        <!-- >> radvirtualgrid-features-alternation-block_2-xaml -->
+        <telerik:RadVirtualGrid x:Name="VirtualGrid2" 
+                                InitialColumnCount="4" 
+                                InitialRowCount="4"
+                                ColumnAlternationCount="2"/>
+        <!-- << radvirtualgrid-features-alternation-block_2-xaml -->
+
+        <!-- >> radvirtualgrid-features-alternation-block_3-xaml -->
+        <telerik:RadVirtualGrid x:Name="VirtualGrid3" 
+                                InitialColumnCount="4" 
+                                InitialRowCount="4"
+								RowAlternationCount="2"
+                                ColumnAlternationCount="2"
+								AlternationBrush="Beige"/>
+        <!-- << radvirtualgrid-features-alternation-block_3-xaml -->
+
+    </Grid>
+</Window>

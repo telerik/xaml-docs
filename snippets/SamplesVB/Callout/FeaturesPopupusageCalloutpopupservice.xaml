@@ -1,0 +1,7 @@
+<Window x:Class="WpfApplication.SamplesCS.Callout.FeaturesPopupusageCalloutpopupservice"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesPopupusageCalloutpopupservice" Height="450" Width="800">
+    <Grid/>
+</Window>

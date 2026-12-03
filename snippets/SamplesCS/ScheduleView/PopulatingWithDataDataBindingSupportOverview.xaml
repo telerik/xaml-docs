@@ -1,0 +1,67 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.PopulatingWithDataDataBindingSupportOverview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataDataBindingSupportOverview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radscheduleview-populating-with-data-data-binding-support-overview-block_2-xaml -->
+        <telerik:RadScheduleView x:Name="scheduleView"
+                DataContext="{StaticResource MyViewModel}"
+                AppointmentsSource="{Binding Appointments}">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:WeekViewDefinition/>
+                <telerik:DayViewDefinition />
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-populating-with-data-data-binding-support-overview-block_2-xaml -->
+
+        <!-- >> radscheduleview-populating-with-data-data-binding-support-overview-block_4-xaml -->
+        <telerik:RadScheduleView x:Name="scheduleView1"
+                DataContext="{StaticResource MyViewModel}"
+                ResourceTypesSource="{Binding ResourceTypesSource}"
+                AppointmentsSource="{Binding Appointments}">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:WeekViewDefinition/>
+                <telerik:DayViewDefinition />
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-populating-with-data-data-binding-support-overview-block_4-xaml -->
+
+        <!-- >> radscheduleview-populating-with-data-data-binding-support-overview-block_6-xaml -->
+        <telerik:RadScheduleView x:Name="scheduleView2"
+                DataContext="{StaticResource MyViewModel}"
+                CategoriesSource="{Binding Categories}"
+                AppointmentsSource="{Binding Appointments}">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:WeekViewDefinition/>
+                <telerik:DayViewDefinition />
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-populating-with-data-data-binding-support-overview-block_6-xaml -->
+
+        <!-- >> radscheduleview-populating-with-data-data-binding-support-overview-block_8-xaml -->
+        <telerik:RadScheduleView x:Name="scheduleView3"
+                DataContext="{StaticResource MyViewModel}"
+                TimeMarkersSource="{Binding TimeMarkers}"
+                AppointmentsSource="{Binding Appointments}">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:WeekViewDefinition/>
+                <telerik:DayViewDefinition />
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-populating-with-data-data-binding-support-overview-block_8-xaml -->
+
+        <!-- >> radscheduleview-populating-with-data-data-binding-support-overview-block_10-xaml -->
+        <telerik:RadScheduleView x:Name="scheduleView4"
+                DataContext="{StaticResource MyViewModel}"
+                GroupDescriptionsSource="{Binding GroupDescriptions}"
+                AppointmentsSource="{Binding Appointments}">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:WeekViewDefinition/>
+                <telerik:DayViewDefinition />
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-populating-with-data-data-binding-support-overview-block_10-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ManagingDataHowToHowtoCreateCustomEditor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+         xmlns:local="clr-namespace:WpfApplication.SamplesCS.GridView"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ManagingDataHowToHowtoCreateCustomEditor" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-managing-data-how-to-howto-create-custom-editor-example_8_defining_a_radcolorpickercolumn_in_xaml-xaml -->
+        <Grid x:Name="LayoutRoot" Background="White">
+        
+            <Grid.Resources>
+                <local:ColorToBrushConverter x:Key="colorToBrushConverter" />
+            </Grid.Resources>
+        
+            <telerik:RadGridView x:Name="radGridView" AutoGenerateColumns="False">
+                <telerik:RadGridView.Columns>
+                    <telerik:GridViewDataColumn UniqueName="FirstName" DataMemberBinding="{Binding FirstName}" Header="FirstName" />
+                    <telerik:GridViewDataColumn UniqueName="LastName" DataMemberBinding="{Binding LastName}" Header="LastName" />
+                    <telerik:GridViewDataColumn UniqueName="Age" DataMemberBinding="{Binding Age}" Header="Age" />
+        
+                    <local:RadColorPickerColumn UniqueName="FavouriteColor" DataMemberBinding="{Binding FavouriteColor}" 
+                                        Header="FavouriteColor" MainPalette="ReallyWebSafe"/>
+        
+                </telerik:RadGridView.Columns>
+            </telerik:RadGridView>
+        
+        </Grid>
+        <!-- << radgridview-managing-data-how-to-howto-create-custom-editor-example_8_defining_a_radcolorpickercolumn_in_xaml-xaml -->
+
+    </Grid>
+</Window>

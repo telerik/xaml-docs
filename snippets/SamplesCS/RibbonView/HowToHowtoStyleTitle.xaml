@@ -1,0 +1,59 @@
+<Window x:Class="WpfApplication.SamplesCS.RibbonView.HowToHowtoStyleTitle"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:ribbonPrimitives="clr-namespace:Telerik.Windows.Controls.RibbonView.Primitives;assembly=Telerik.Windows.Controls.RibbonView"
+        Title="HowToHowtoStyleTitle" Height="450" Width="800">
+    <Grid>
+        <!-- >> radribbonview-how-to-howto-style-title-block_1-xaml -->
+        <telerik:RadRibbonView Margin="10" Title="Title" ApplicationName="My App" >
+            <telerik:RadRibbonView.Items>
+                <telerik:RadRibbonTab Header="Home">
+                    <telerik:RadRibbonGroup Header="Clipboard"/>
+                    <telerik:RadRibbonGroup Header="Font"/>
+                </telerik:RadRibbonTab>
+                <telerik:RadRibbonTab Header="View" />
+            </telerik:RadRibbonView.Items>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-how-to-howto-style-title-block_1-xaml -->
+
+        <!-- >> radribbonview-how-to-howto-style-title-block_2-xaml -->
+        <telerik:RadRibbonView Margin="10" Title="Title" ApplicationName="My App" >
+            <telerik:RadRibbonView.WindowTitleStyle>
+                <Style TargetType="ribbonPrimitives:WindowTitle">
+                    <Setter Property="Foreground" Value="Red" />
+                    <Setter Property="FontFamily" Value="Tahoma" />
+                </Style>
+            </telerik:RadRibbonView.WindowTitleStyle>
+            <telerik:RadRibbonView.Items>
+                <telerik:RadRibbonTab Header="Home">
+                    <telerik:RadRibbonGroup Header="Clipboard">
+                    </telerik:RadRibbonGroup>
+                    <telerik:RadRibbonGroup Header="Font">
+                    </telerik:RadRibbonGroup>
+                </telerik:RadRibbonTab>
+                <telerik:RadRibbonTab Header="View" />
+            </telerik:RadRibbonView.Items>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-how-to-howto-style-title-block_2-xaml -->
+
+        <!-- >> radribbonview-how-to-howto-style-title-block_3-xaml -->
+        <telerik:RadRibbonView Margin="10" Title="Title" ApplicationName="My App" TitleBarBackground="Bisque">
+            <telerik:RadRibbonView.WindowTitleStyle>
+                <Style TargetType="ribbonPrimitives:WindowTitle">
+                    <Setter Property="Foreground" Value="Red" />
+                    <Setter Property="FontFamily" Value="Tahoma" />
+                </Style>
+            </telerik:RadRibbonView.WindowTitleStyle>
+            <telerik:RadRibbonView.Items>
+                <telerik:RadRibbonTab Header="Home">
+                    <telerik:RadRibbonGroup Header="Clipboard"/>
+                    <telerik:RadRibbonGroup Header="Font"/>
+                </telerik:RadRibbonTab>
+                <telerik:RadRibbonTab Header="View" />
+            </telerik:RadRibbonView.Items>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-how-to-howto-style-title-block_3-xaml -->
+
+    </Grid>
+</Window>

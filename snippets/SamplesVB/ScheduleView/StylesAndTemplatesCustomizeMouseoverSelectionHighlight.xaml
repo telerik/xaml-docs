@@ -1,0 +1,55 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.StylesAndTemplatesCustomizeMouseoverSelectionHighlight"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesCustomizeMouseoverSelectionHighlight" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radscheduleview-styles-and-templates-customize-mouseover-selection-highlight-block_1-xaml -->
+            <ResourceDictionary>
+                <ResourceDictionary.MergedDictionaries>
+                    <ResourceDictionary Source="/Telerik.Windows.Themes.Office2016;component/Themes/System.Windows.xaml"/>
+                    <ResourceDictionary Source="/Telerik.Windows.Themes.Office2016;component/Themes/Telerik.Windows.Controls.xaml"/>
+                    <ResourceDictionary Source="/Telerik.Windows.Themes.Office2016;component/Themes/Telerik.Windows.Controls.Input.xaml"/>
+                    <ResourceDictionary Source="/Telerik.Windows.Themes.Office2016;component/Themes/Telerik.Windows.Controls.Navigation.xaml"/>
+                    <ResourceDictionary Source="/Telerik.Windows.Themes.Office2016;component/Themes/Telerik.Windows.Controls.ScheduleView.xaml"/>
+                </ResourceDictionary.MergedDictionaries>
+            </ResourceDictionary>
+            <!-- << radscheduleview-styles-and-templates-customize-mouseover-selection-highlight-block_1-xaml -->
+        </Grid.Resources>
+        <Grid>
+            <Grid.Resources>
+                <!-- >> radscheduleview-styles-and-templates-customize-mouseover-selection-highlight-block_2-xaml -->
+                <Style x:Key="MyMouseOverHighlightStyle" TargetType="telerik:HighlightItem" BasedOn="{StaticResource MouseOverHighlightStyle}">
+                    <Setter Property="Background" Value="Purple"/>
+                </Style>
+                <!-- << radscheduleview-styles-and-templates-customize-mouseover-selection-highlight-block_2-xaml -->
+
+                <!-- >> radscheduleview-styles-and-templates-customize-mouseover-selection-highlight-block_4-xaml -->
+                <Style x:Key="MySelectionHighlightStyle" TargetType="telerik:HighlightItem" BasedOn="{StaticResource SelectionHighlightStyle}">
+                    <Setter Property="Background" Value="Red"/>
+                </Style>
+                <!-- << radscheduleview-styles-and-templates-customize-mouseover-selection-highlight-block_4-xaml -->
+            </Grid.Resources>
+
+            <!-- >> radscheduleview-styles-and-templates-customize-mouseover-selection-highlight-block_3-xaml -->
+            <telerik:RadScheduleView AppointmentsSource="{Binding Appointments}"
+                            MouseOverHighlightStyle="{StaticResource MyMouseOverHighlightStyle}">
+                <telerik:RadScheduleView.ViewDefinitions>
+                    <telerik:DayViewDefinition/>
+                </telerik:RadScheduleView.ViewDefinitions>
+            </telerik:RadScheduleView>
+            <!-- << radscheduleview-styles-and-templates-customize-mouseover-selection-highlight-block_3-xaml -->
+
+            <!-- >> radscheduleview-styles-and-templates-customize-mouseover-selection-highlight-block_5-xaml -->
+            <telerik:RadScheduleView AppointmentsSource="{Binding Appointments}"
+							SelectionHighlightStyle="{StaticResource MySelectionHighlightStyle}">
+                <telerik:RadScheduleView.ViewDefinitions>
+                    <telerik:DayViewDefinition/>
+                </telerik:RadScheduleView.ViewDefinitions>
+            </telerik:RadScheduleView>
+            <!-- << radscheduleview-styles-and-templates-customize-mouseover-selection-highlight-block_5-xaml -->
+
+        </Grid>
+    </Grid>
+</Window>

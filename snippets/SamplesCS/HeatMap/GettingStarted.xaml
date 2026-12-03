@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.HeatMap.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radheatmap-getting-started-example_2_defining_the_heatmap-xaml -->
+        <telerik:RadHeatMap>
+            <telerik:RadHeatMap.Definition>
+                <telerik:CategoricalDefinition x:Name="categoricalDefinition"
+        									   RowGroupMemberPath="Year"
+        									   ColumnGroupMemberPath="Month"
+        									   ValuePath="Temperature" />
+            </telerik:RadHeatMap.Definition>
+        </telerik:RadHeatMap>
+        <!-- << radheatmap-getting-started-example_2_defining_the_heatmap-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.MultiColumnComboBox.FeaturesSearchAsYouType"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSearchAsYouType" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmulticolumncombobox-features-search-as-you-type-block_1-xaml -->
+        <telerik:RadMultiColumnComboBox>
+            <telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+                <telerik:GridViewItemsSourceProvider ItemsSource="{Binding Clubs}" 
+                                                 AutoGenerateColumns="False" 
+                                                 CanUserSearchInHiddenColumns="True">
+                    <telerik:GridViewItemsSourceProvider.Columns>
+                        <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" IsVisible="False"/>
+                        <telerik:GridViewDataColumn DataMemberBinding="{Binding Established}"/>
+                        <telerik:GridViewDataColumn DataMemberBinding="{Binding StadiumCapacity}"/>
+                    </telerik:GridViewItemsSourceProvider.Columns>
+                </telerik:GridViewItemsSourceProvider>
+            </telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+        </telerik:RadMultiColumnComboBox>
+        <!-- << radmulticolumncombobox-features-search-as-you-type-block_1-xaml -->
+
+    </Grid>
+</Window>

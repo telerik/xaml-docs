@@ -1,0 +1,58 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.HowtoGetResourceFromClickedSlot"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ScheduleView"
+        Title="HowtoGetResourceFromClickedSlot" Height="450" Width="800">
+    <Grid>
+        <!-- >> radscheduleview-howto-get-resource-from-clicked-slot-block_1-xaml -->
+        <telerik:RadScheduleView AppointmentsSource="{Binding Appointments}" xmlns:scheduleView="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls.ScheduleView">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:DayViewDefinition />
+                <telerik:WeekViewDefinition />
+                <telerik:MonthViewDefinition />
+            </telerik:RadScheduleView.ViewDefinitions>
+            <telerik:RadScheduleView.ResourceTypesSource>
+                <telerik:ResourceTypeCollection>
+                    <scheduleView:ResourceType x:Name="Location">
+                        <scheduleView:Resource ResourceName="Room 1" />
+                        <scheduleView:Resource ResourceName="Room 2" />
+                    </scheduleView:ResourceType>
+                </telerik:ResourceTypeCollection>
+            </telerik:RadScheduleView.ResourceTypesSource>
+            <telerik:RadScheduleView.GroupDescriptionsSource>
+                <scheduleView:GroupDescriptionCollection>
+                    <scheduleView:DateGroupDescription />
+                    <scheduleView:ResourceGroupDescription ResourceType="Location" />
+                </scheduleView:GroupDescriptionCollection>
+            </telerik:RadScheduleView.GroupDescriptionsSource>
+            <telerik:RadContextMenu.ContextMenu>
+                <telerik:RadContextMenu>
+                    <telerik:RadMenuItem Header="New Appointment" />
+                    <telerik:RadMenuItem Header="Edit Appointment" />
+                    <telerik:RadMenuItem Header="Delete Appointment" />
+                </telerik:RadContextMenu>
+            </telerik:RadContextMenu.ContextMenu>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-howto-get-resource-from-clicked-slot-block_1-xaml -->
+        <Grid>
+
+
+            <!-- >> radscheduleview-howto-get-resource-from-clicked-slot-block_2-xaml -->
+            <Grid.Resources>
+                <telerik:NullToVisibilityConverter x:Key="NullToVisibilityConverter"/>
+                <local:ClickedElementToResourceNameConverter x:Key="ClickedElementToResourceNameConverter" />
+            </Grid.Resources>
+            <!-- << radscheduleview-howto-get-resource-from-clicked-slot-block_2-xaml -->
+
+            <!-- >> radscheduleview-howto-get-resource-from-clicked-slot-block_4-xaml -->
+            <telerik:RadMenuItem
+	        Header="{Binding Path=Menu.UIElement.SelectedAppointment, RelativeSource={RelativeSource Self}, Converter={StaticResource ClickedElementToResourceNameConverter}}" 
+	        Visibility="{Binding Header, RelativeSource={RelativeSource Self}, Converter={StaticResource NullToVisibilityConverter}}" />
+            <telerik:RadMenuItem 
+	        Header="{Binding Path=Menu.UIElement.SelectedSlot, RelativeSource={RelativeSource Self}, Converter={StaticResource ClickedElementToResourceNameConverter}}" 
+	        Visibility="{Binding Header, RelativeSource={RelativeSource Self}, Converter={StaticResource NullToVisibilityConverter}}" />
+            <!-- << radscheduleview-howto-get-resource-from-clicked-slot-block_4-xaml -->
+        </Grid>
+    </Grid>
+</Window>

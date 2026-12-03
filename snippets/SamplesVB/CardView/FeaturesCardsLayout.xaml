@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.CardView.FeaturesCardsLayout"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCardsLayout" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcardview-features-cards-layout-example_1_setting_cards_layout-xaml -->
+        <telerik:RadCardView CardLayout="Columns" />
+        <!-- << radcardview-features-cards-layout-example_1_setting_cards_layout-xaml -->
+
+    </Grid>
+</Window>

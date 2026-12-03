@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.HowtoCustomizeResizing"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoCustomizeResizing" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-howto-customize-resizing-block_1-xaml -->
+        <telerik:RadDiagram x:Name="diagram">
+            <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=BeginLoopShape}" Position="400 300" />
+            <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=ExternalDataShape}" Position="500 400" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-howto-customize-resizing-block_1-xaml -->
+
+        <!-- >> raddiagram-howto-customize-resizing-block_2-xaml -->
+        <StackPanel Width="200" HorizontalAlignment="Left">
+            <TextBlock FontSize="16"
+        			   FontWeight="Bold"
+        			   Text="Resizing: " />
+            <telerik:RadToggleButton x:Name="resizeWidth"
+        							 Width="130"
+        							 Height="30"
+        							 Content="CanResizeWidth"
+        							 IsChecked="True" />
+            <telerik:RadToggleButton x:Name="resizeHeight"
+        							 Width="130"
+        							 Height="30"
+        							 Content="CanResizeHeight"
+        							 IsChecked="True" />
+        </StackPanel>
+        <!-- << raddiagram-howto-customize-resizing-block_2-xaml -->
+
+    </Grid>
+</Window>

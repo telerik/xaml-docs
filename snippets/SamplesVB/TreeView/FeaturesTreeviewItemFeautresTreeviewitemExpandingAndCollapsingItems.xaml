@@ -1,0 +1,102 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesTreeviewItemFeautresTreeviewitemExpandingAndCollapsingItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesTreeviewItemFeautresTreeviewitemExpandingAndCollapsingItems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_1-xaml -->
+        <telerik:RadTreeViewItem x:Name="radTreeViewItem" Header="Sport Categories" IsExpanded="True">
+        </telerik:RadTreeViewItem>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_1-xaml -->
+
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_6-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView" IsSingleExpandPath="True">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_6-xaml -->
+
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_9-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView2">
+            <telerik:RadTreeViewItem Header="Sport Categories">
+                <telerik:RadTreeViewItem Header="Football">
+                    <telerik:RadTreeViewItem Header="Futsal"/>
+                    <telerik:RadTreeViewItem Header="Soccer"/>
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Tennis">
+                    <telerik:RadTreeViewItem Header="Table Tennis"/>
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Cycling">
+                    <telerik:RadTreeViewItem Header="Road Cycling"/>
+                    <telerik:RadTreeViewItem Header="Indoor Cycling"/>
+                    <telerik:RadTreeViewItem Header="Mountain Bike"/>
+                </telerik:RadTreeViewItem>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_9-xaml -->
+
+        <UserControl>
+            <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_14-xaml -->
+            <FrameworkElement.Resources>
+                <Style x:Key="ItemContainerStyle" TargetType="{x:Type telerik:RadTreeViewItem}">
+                    <Setter Property="IsExpanded" Value="True"/>
+                </Style>
+            </FrameworkElement.Resources>
+
+            <telerik:RadTreeView ItemContainerStyle="{StaticResource ItemContainerStyle}"/>
+            <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_14-xaml -->
+        </UserControl>
+
+        <UserControl>
+            <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_15-xaml -->
+            <FrameworkElement.Resources>
+                <Style x:Key="ItemContainerStyle" TargetType="{x:Type telerik:RadTreeViewItem}">
+                    <Setter Property="IsExpanded" Value="{Binding IsExpanded, Mode=TwoWay}"/>
+                </Style>
+            </FrameworkElement.Resources>
+
+            <telerik:RadTreeView ItemContainerStyle="{StaticResource ItemContainerStyle}"/>
+            <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_15-xaml -->
+        </UserControl>
+
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_16-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView3" IsExpandOnSingleClickEnabled="True">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_16-xaml -->
+
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_17-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView4" IsExpandOnDblClickEnabled="True">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_17-xaml -->
+
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_20-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView5"
+						PreviewExpanded="radTreeView_PreviewExpanded"
+						Expanded="radTreeView_Expanded"
+						PreviewCollapsed="radTreeView_PreviewCollapsed"
+						Collapsed="radTreeView_Collapsed">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_20-xaml -->
+
+        <UserControl>
+            <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_21-xaml -->
+            <FrameworkElement.Resources>
+                <Style x:Key="ItemContainerStyle" TargetType="telerik:RadTreeViewItem">
+                    <Setter Property="IsExpanded" Value="True"/>
+                </Style>
+            </FrameworkElement.Resources>
+
+            <telerik:RadTreeView x:Name="radTreeView6" ItemContainerStyle="{StaticResource ItemContainerStyle}"/>
+            <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_21-xaml -->
+        </UserControl>
+
+        <UserControl>
+            <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_22-xaml -->
+            <FrameworkElement.Resources>
+                <Style TargetType="telerik:RadTreeViewItem">
+                    <Setter Property="IsExpanded" Value="True"/>
+                </Style>
+            </FrameworkElement.Resources>
+            <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-expanding-and-collapsing-items-block_22-xaml -->
+        </UserControl>
+
+    </Grid>
+</Window>

@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.Slider.FeaturesTickMarksSnapToTick"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesTickMarksSnapToTick" Height="450" Width="800">
+    <Grid>
+        <!-- >> radslider-features-tick-marks-snap-to-tick-block_1-xaml -->
+        <telerik:RadSlider IsSnapToTickEnabled="True" 
+	                   Maximum="10"
+	                   TickFrequency="2"
+	                   TickPlacement="BottomRight" />
+        <!-- << radslider-features-tick-marks-snap-to-tick-block_1-xaml -->
+
+        <!-- >> radslider-features-tick-marks-snap-to-tick-block_2-xaml -->
+        <telerik:RadSlider HandlesVisibility="Visible" 
+	                   IsSnapToTickEnabled="True"
+	                   Maximum="10"
+	                   TickPlacement="BottomRight"
+	                   Ticks="2,4,6" />
+        <!-- << radslider-features-tick-marks-snap-to-tick-block_2-xaml -->
+
+    </Grid>
+</Window>

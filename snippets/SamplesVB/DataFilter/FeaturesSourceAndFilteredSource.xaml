@@ -1,0 +1,15 @@
+<Window x:Class="WpfApplication.SamplesCS.DataFilter.FeaturesSourceAndFilteredSource"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSourceAndFilteredSource" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatafilter-features-source-and-filtered-source-block_1-xaml -->
+        <telerik:RadDataFilter x:Name="radDataFilter" />
+        <telerik:RadListBox x:Name="listBox"
+                            ItemsSource="{Binding FilteredSource, ElementName=radDataFilter}"
+                            DisplayMemberPath="Name" />
+        <!-- << raddatafilter-features-source-and-filtered-source-block_1-xaml -->
+
+    </Grid>
+</Window>

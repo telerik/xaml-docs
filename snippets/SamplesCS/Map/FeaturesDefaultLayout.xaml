@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesDefaultLayout"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDefaultLayout" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-default-layout-block_1-xaml -->
+        <telerik:RadMap x:Name="radMap"
+	                UseDefaultLayout="False">
+        </telerik:RadMap>
+        <!-- << radmap-features-default-layout-block_1-xaml -->
+
+    </Grid>
+</Window>

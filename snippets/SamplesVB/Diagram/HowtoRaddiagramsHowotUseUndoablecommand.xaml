@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.HowtoRaddiagramsHowotUseUndoablecommand"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoRaddiagramsHowotUseUndoablecommand" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-howto-raddiagrams-howot-use-undoablecommand-example_2_defining_the_view-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <telerik:RadDiagram x:Name="diagram">
+                <telerik:RadDiagramShape Position="100 100" x:Name="shape"/>
+            </telerik:RadDiagram>
+            <Button Content="Rotate the shape" Grid.Row="1" Click="Button_Click" />
+        </Grid>
+        <!-- << raddiagram-howto-raddiagrams-howot-use-undoablecommand-example_2_defining_the_view-xaml -->
+
+    </Grid>
+</Window>

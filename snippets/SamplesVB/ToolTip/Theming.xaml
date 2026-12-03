@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.ToolTipCode.Theming"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Theming" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtooltip-theming-block_1-xaml -->
+        <Ellipse Width="80" Height="80" Fill="#FF1B9DDE" Stroke="#FF1B9DDE" StrokeThickness="2"
+              telerik:RadToolTipService.Placement="Top"
+              telerik:RadToolTipService.VerticalOffset="-10"
+              telerik:RadToolTipService.ToolTipContent="RadToolTip">
+            <telerik:RadToolTipService.ToolTipContentTemplate>
+                <DataTemplate>
+                    <telerik:RadToolTipContentView>
+                        <TextBlock Text="{Binding}" />
+                    </telerik:RadToolTipContentView>
+                </DataTemplate>
+            </telerik:RadToolTipService.ToolTipContentTemplate>
+        </Ellipse>
+        <!-- << radtooltip-theming-block_1-xaml -->
+
+        <!-- >> radtooltip-theming-block_2-xaml -->
+        <Ellipse Width="80" Height="80" Fill="#FF1B9DDE" Stroke="#FF1B9DDE" StrokeThickness="2"
+           telerik:RadToolTipService.Placement="Top"
+           telerik:RadToolTipService.VerticalOffset="-10"
+           telerik:RadToolTipService.ToolTipContentTemplate="{x:Null}">
+            <telerik:RadToolTipService.ToolTipContent>
+                <telerik:RadToolTipContentView>
+                    <TextBlock Text="RadToolTip" />
+                </telerik:RadToolTipContentView>
+            </telerik:RadToolTipService.ToolTipContent>
+        </Ellipse>
+        <!-- << radtooltip-theming-block_2-xaml -->
+
+    </Grid>
+</Window>

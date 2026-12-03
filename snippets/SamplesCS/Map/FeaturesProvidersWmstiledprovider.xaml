@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesProvidersWmstiledprovider"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesProvidersWmstiledprovider" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-providers-wmstiledprovider-block_1-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Provider>
+                <telerik:WmsTiledProvider BaseUri="http://localhost:8080/geoserver/wms"
+    								  Layers="topp:states"
+    								  Version="1.1.0"
+    								  ImageFormat="image/jpeg"/>
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-wmstiledprovider-block_1-xaml -->
+
+    </Grid>
+</Window>

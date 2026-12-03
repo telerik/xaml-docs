@@ -1,0 +1,15 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.FeaturesCommands"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCommands" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatetimepicker-features-commands-example_1_settoday_command-xaml -->
+        <telerik:RadDateTimePicker x:Name="dateTimePicker1" />
+        <telerik:RadButton Command="{x:Static telerik:RadDateTimePickerCommands.SetToday}" 
+        				   CommandTarget="{Binding ElementName=dateTimePicker1}" 
+        				   Content="Set Today"/>
+        <!-- << raddatetimepicker-features-commands-example_1_settoday_command-xaml -->
+
+    </Grid>
+</Window>

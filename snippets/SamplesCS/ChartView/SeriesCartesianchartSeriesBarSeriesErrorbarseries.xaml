@@ -1,0 +1,85 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesCartesianchartSeriesBarSeriesErrorbarseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SeriesCartesianchartSeriesBarSeriesErrorbarseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-cartesianchart-series-bar-series-errorbarseries-defining_errorbarseries_in_xaml-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:ErrorBarSeries>
+                    <telerik:ErrorBarSeries.DataPoints>
+                        <telerik:ErrorBarDataPoint Category="A" Low="15" High="80" />
+                        <telerik:ErrorBarDataPoint Category="B" Low="10" High="60" />
+                        <telerik:ErrorBarDataPoint Category="C" Low="25" High="75" />
+                        <telerik:ErrorBarDataPoint Category="D" Low="15" High="80" />
+                        <telerik:ErrorBarDataPoint Category="E" Low="10" High="60" />
+                    </telerik:ErrorBarSeries.DataPoints>
+                </telerik:ErrorBarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-series-cartesianchart-series-bar-series-errorbarseries-defining_errorbarseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-bar-series-errorbarseries-showing_errorbarseries_markers-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:ErrorBarSeries>
+                    <telerik:ErrorBarSeries.DataPoints>
+                        <telerik:ErrorBarDataPoint Category="A" Low="15" High="80" Value="55"/>
+                        <telerik:ErrorBarDataPoint Category="B" Low="10" High="60" Value="40"/>
+                        <telerik:ErrorBarDataPoint Category="C" Low="25" High="75" Value="43"/>
+                        <telerik:ErrorBarDataPoint Category="D" Low="15" High="80" Value="55"/>
+                        <telerik:ErrorBarDataPoint Category="E" Low="10" High="60" Value="40"/>
+                    </telerik:ErrorBarSeries.DataPoints>
+                    <telerik:ErrorBarSeries.DefaultVisualStyle>
+                        <Style TargetType="telerik:ErrorBarShape">
+                            <Setter Property="Stroke" Value="#2B7BED" />
+                            <Setter Property="Fill" Value="#2B7BED" />
+                            <Setter Property="StrokeThickness" Value="2" />
+                            <Setter Property="ShowMarker" Value="True"/>
+                        </Style>
+                    </telerik:ErrorBarSeries.DefaultVisualStyle>
+                </telerik:ErrorBarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-series-cartesianchart-series-bar-series-errorbarseries-showing_errorbarseries_markers-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-bar-series-errorbarseries-defining_errorbarseries_in_data_binding_scenario-xaml -->
+        <telerik:RadCartesianChart Palette="Fluent">
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:ErrorBarSeries x:Name="errorBarSeries" 
+        								CategoryBinding="Category"
+        								LowBinding="Low"
+        								HighBinding="High"
+        								ValueBinding="Value">
+                    <telerik:ErrorBarSeries.DefaultVisualStyle>
+                        <Style TargetType="telerik:ErrorBarShape">
+                            <Setter Property="StrokeThickness" Value="2" />
+                            <Setter Property="ShowMarker" Value="True"/>
+                        </Style>
+                    </telerik:ErrorBarSeries.DefaultVisualStyle>
+                </telerik:ErrorBarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-series-cartesianchart-series-bar-series-errorbarseries-defining_errorbarseries_in_data_binding_scenario-xaml -->
+
+    </Grid>
+</Window>

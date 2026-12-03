@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsHowToAddButtonColumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.GridView"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsHowToAddButtonColumn" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <!-- >> radgridview-columns-how-to-add-button-column-define_the_custom_column_in_xaml-xaml -->
+            <telerik:RadGridView.Columns>
+                <my:MyButtonColumn Header="Delete" />
+            </telerik:RadGridView.Columns>
+            <!-- << radgridview-columns-how-to-add-button-column-define_the_custom_column_in_xaml-xaml -->
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <!-- >> radgridview-columns-how-to-add-button-column-specify_the_gridviewcolumn_s_celltemplate-xaml -->
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewColumn Header="Delete" >
+                    <telerik:GridViewColumn.CellTemplate>
+                        <DataTemplate>
+                            <telerik:RadButton Content="Delete" 
+                                Command="telerik:RadGridViewCommands.Delete"
+                                CommandParameter="{Binding}" />
+                        </DataTemplate>
+                    </telerik:GridViewColumn.CellTemplate>
+                </telerik:GridViewColumn>
+            </telerik:RadGridView.Columns>
+            <!-- << radgridview-columns-how-to-add-button-column-specify_the_gridviewcolumn_s_celltemplate-xaml -->
+        </telerik:RadGridView>
+    </Grid>
+</Window>

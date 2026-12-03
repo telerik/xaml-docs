@@ -1,0 +1,63 @@
+<Window x:Class="WpfApplication.SamplesCS.ComboBox.PopulatingWithDataBindingToWcf"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:example="clr-namespace:WpfApplication.SamplesCS.ComboBox"
+        Title="PopulatingWithDataBindingToWcf" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcombobox-populating-with-data-binding-to-wcf-block_1-xaml -->
+        <telerik:RadComboBox />
+        <!-- << radcombobox-populating-with-data-binding-to-wcf-block_1-xaml -->
+
+        <UserControl>
+            <!-- >> radcombobox-populating-with-data-binding-to-wcf-block_5-xaml -->
+            <UserControl.Resources>
+                <DataTemplate x:Key="CustomItemTemplate">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="{Binding ProductName}"/>
+                        <TextBlock Text=" - "/>
+                        <TextBlock Text="{Binding UnitPrice}"/>
+                        <TextBlock Text=" $"/>
+                    </StackPanel>
+                </DataTemplate>
+            </UserControl.Resources>
+            <!-- << radcombobox-populating-with-data-binding-to-wcf-block_5-xaml -->
+        </UserControl>
+
+        <!-- >> radcombobox-populating-with-data-binding-to-wcf-block_6-xaml -->
+        <telerik:RadComboBox ItemTemplate="{StaticResource CustomItemTemplate}"/>
+        <!-- << radcombobox-populating-with-data-binding-to-wcf-block_6-xaml -->
+
+        <UserControl>
+            <!-- >> radcombobox-populating-with-data-binding-to-wcf-the_end_result_with_the_data_fetched_from_the_service-xaml -->
+            <UserControl.Resources>
+                <example:NorthwindDataSource x:Key="DataSource"/>
+            </UserControl.Resources>
+            <!-- << radcombobox-populating-with-data-binding-to-wcf-the_end_result_with_the_data_fetched_from_the_service-xaml -->
+        </UserControl>
+
+        <UserControl>
+            <!-- >> radcombobox-populating-with-data-binding-to-wcf-the_end_result_with_the_data_fetched_from_the_service-xaml -->
+            <UserControl.Resources>
+                <DataTemplate x:Key="CustomItemTemplate">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="{Binding ProductName}"/>
+                        <TextBlock Text=" - "/>
+                        <TextBlock Text="{Binding UnitPrice}"/>
+                        <TextBlock Text=" $"/>
+                    </StackPanel>
+                </DataTemplate>
+
+                <example:NorthwindDataSource x:Key="DataSource"/>
+            </UserControl.Resources>
+            <!-- << radcombobox-populating-with-data-binding-to-wcf-the_end_result_with_the_data_fetched_from_the_service-xaml -->
+        </UserControl>
+
+        <!-- >> radcombobox-populating-with-data-binding-to-wcf-the_end_result_with_the_data_fetched_from_the_service-xaml -->
+        <telerik:RadComboBox x:Name="radComboBox"
+        	ItemsSource="{Binding Source={StaticResource DataSource}, Path=Products}"
+        	ItemTemplate="{StaticResource CustomItemTemplate}"/>
+        <!-- << radcombobox-populating-with-data-binding-to-wcf-the_end_result_with_the_data_fetched_from_the_service-xaml -->
+
+    </Grid>
+</Window>

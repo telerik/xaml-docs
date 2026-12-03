@@ -1,0 +1,357 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.StylesAndTemplatesCustomizingCartesianchartSeries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesCustomizingCartesianchartSeries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_defaultvisualstyle_of_barseries-xaml -->
+        <telerik:BarSeries>
+            <telerik:BarSeries.DefaultVisualStyle>
+                <Style TargetType="Border">
+                    <Setter Property="Background" Value="#F47748" />
+                </Style>
+            </telerik:BarSeries.DefaultVisualStyle>
+        </telerik:BarSeries>
+        <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_defaultvisualstyle_of_barseries-xaml -->
+
+        <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_defaultvisualstyle_of_lineseries-xaml -->
+        <telerik:LineSeries>
+            <telerik:LineSeries.DefaultVisualStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Width" Value="10" />
+                    <Setter Property="Height" Value="10" />
+                    <Setter Property="Fill" Value="#FF5AC3" />
+                </Style>
+            </telerik:LineSeries.DefaultVisualStyle>
+        </telerik:LineSeries>
+        <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_defaultvisualstyle_of_lineseries-xaml -->
+
+        <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_pointtemplate-xaml -->
+        <telerik:PointSeries>
+            <telerik:PointSeries.PointTemplate>
+                <DataTemplate>
+                    <Ellipse Height="5" Width="11" Fill="Blue"/>
+                </DataTemplate>
+            </telerik:PointSeries.PointTemplate>
+        </telerik:PointSeries>
+        <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_pointtemplate-xaml -->
+
+        <telerik:PointSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_pointseries_defaultvisualstyle-xaml -->
+            <telerik:PointSeries.DefaultVisualStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="YellowGreen"/>
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeThickness" Value="1"/>
+                </Style>
+            </telerik:PointSeries.DefaultVisualStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_pointseries_defaultvisualstyle-xaml -->
+        </telerik:PointSeries>
+
+        <telerik:ScatterPointSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scatterpointseries_defaultvisualstyle-xaml -->
+            <telerik:ScatterPointSeries.DefaultVisualStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Green"/>
+                    <Setter Property="Fill" Value="Orange"/>
+                    <Setter Property="StrokeThickness" Value="2"/>
+                </Style>
+            </telerik:ScatterPointSeries.DefaultVisualStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scatterpointseries_defaultvisualstyle-xaml -->
+        </telerik:ScatterPointSeries>
+        <telerik:LineSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_lineseries_strokeshapestyle-xaml -->
+            <telerik:LineSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:LineSeries.StrokeShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_lineseries_strokeshapestyle-xaml -->
+        </telerik:LineSeries>
+
+        <telerik:SplineSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_splineseries_strokeshapestyle-xaml -->
+            <telerik:SplineSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:SplineSeries.StrokeShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_splineseries_strokeshapestyle-xaml -->
+        </telerik:SplineSeries>
+
+        <telerik:StepLineSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_steplineseries_strokeshapestyle-xaml -->
+            <telerik:StepLineSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:StepLineSeries.StrokeShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_steplineseries_strokeshapestyle-xaml -->
+        </telerik:StepLineSeries>
+
+        <telerik:ScatterLineSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scatterlineseries_strokeshapestyle-xaml -->
+            <telerik:ScatterLineSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:ScatterLineSeries.StrokeShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scatterlineseries_strokeshapestyle-xaml -->
+        </telerik:ScatterLineSeries>
+
+        <telerik:ScatterSplineSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scattersplineseries_strokeshapestyle-xaml -->
+            <telerik:ScatterSplineSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:ScatterSplineSeries.StrokeShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scattersplineseries_strokeshapestyle-xaml -->
+        </telerik:ScatterSplineSeries>
+
+        <telerik:AreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_areaseries_strokeshapestyle-xaml -->
+            <telerik:AreaSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:AreaSeries.StrokeShapeStyle>
+
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_areaseries_strokeshapestyle-xaml -->
+        </telerik:AreaSeries>
+
+        <telerik:AreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_areaseries_areashapestyle-xaml -->
+            <telerik:AreaSeries.AreaShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Bisque"/>
+                </Style>
+            </telerik:AreaSeries.AreaShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_areaseries_areashapestyle-xaml -->
+        </telerik:AreaSeries>
+
+        <telerik:RangeSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_rangeseries_strokeshapestyle-xaml -->
+            <telerik:RangeSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:RangeSeries.StrokeShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_rangeseries_strokeshapestyle-xaml -->
+        </telerik:RangeSeries>
+
+        <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_rangeseries_strokeshapestyle-xaml -->
+        <telerik:RangeSeries  StrokeMode="HighPoints" >
+            <telerik:RangeSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:RangeSeries.StrokeShapeStyle>
+        </telerik:RangeSeries>
+        <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_rangeseries_strokeshapestyle-xaml -->
+
+        <telerik:RangeSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_rangeseries_areashapestyle-xaml -->
+            <telerik:RangeSeries.AreaShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Bisque"/>
+                </Style>
+            </telerik:RangeSeries.AreaShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_rangeseries_areashapestyle-xaml -->
+        </telerik:RangeSeries>
+
+        <telerik:StepAreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_stepareaseries_strokeshapestyle-xaml -->
+            <telerik:StepAreaSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:StepAreaSeries.StrokeShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_stepareaseries_strokeshapestyle-xaml -->
+        </telerik:StepAreaSeries>
+
+        <telerik:StepAreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_stepareaseries_areashapestyle-xaml -->
+            <telerik:StepAreaSeries.AreaShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Bisque"/>
+                </Style>
+            </telerik:StepAreaSeries.AreaShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_stepareaseries_areashapestyle-xaml -->
+        </telerik:StepAreaSeries>
+
+        <telerik:SplineAreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_splineareaseries_strokeshapestyle-xaml -->
+            <telerik:SplineAreaSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:SplineAreaSeries.StrokeShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_splineareaseries_strokeshapestyle-xaml -->
+        </telerik:SplineAreaSeries>
+
+        <telerik:SplineAreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_splineareaseries_areashapestyle-xaml -->
+            <telerik:SplineAreaSeries.AreaShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Bisque"/>
+                </Style>
+            </telerik:SplineAreaSeries.AreaShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_splineareaseries_areashapestyle-xaml -->
+        </telerik:SplineAreaSeries>
+
+        <telerik:ScatterAreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scatterareaseries_strokeshapestyle-xaml -->
+            <telerik:ScatterAreaSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:ScatterAreaSeries.StrokeShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scatterareaseries_strokeshapestyle-xaml -->
+        </telerik:ScatterAreaSeries>
+
+        <telerik:ScatterAreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scatterareaseries_areashapestyle-xaml -->
+            <telerik:ScatterAreaSeries.AreaShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Bisque"/>
+                </Style>
+            </telerik:ScatterAreaSeries.AreaShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scatterareaseries_areashapestyle-xaml -->
+        </telerik:ScatterAreaSeries>
+
+        <telerik:ScatterSplineAreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scattersplineareaseries_strokeshapestyle-xaml -->
+            <telerik:ScatterSplineAreaSeries.StrokeShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:ScatterSplineAreaSeries.StrokeShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scattersplineareaseries_strokeshapestyle-xaml -->
+        </telerik:ScatterSplineAreaSeries>
+
+        <telerik:ScatterSplineAreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scattersplineareaseries_areashapestyle-xaml -->
+            <telerik:ScatterSplineAreaSeries.AreaShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Bisque"/>
+                </Style>
+            </telerik:ScatterSplineAreaSeries.AreaShapeStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scattersplineareaseries_areashapestyle-xaml -->
+        </telerik:ScatterSplineAreaSeries>
+
+        <telerik:BarSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_barseries_defaultvisualstyle-xaml -->
+            <telerik:BarSeries.DefaultVisualStyle>
+                <Style TargetType="Border">
+                    <Setter Property="Background" Value="YellowGreen"/>
+                    <Setter Property="BorderBrush" Value="Red"/>
+                    <Setter Property="BorderThickness" Value="2"/>
+                </Style>
+            </telerik:BarSeries.DefaultVisualStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_barseries_defaultvisualstyle-xaml -->
+        </telerik:BarSeries>
+
+        <telerik:RangeBarSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_rangebarseries_defaultvisualstyle-xaml -->
+            <telerik:RangeBarSeries.DefaultVisualStyle>
+                <Style TargetType="Border">
+                    <Setter Property="Background" Value="YellowGreen"/>
+                    <Setter Property="BorderBrush" Value="Red"/>
+                    <Setter Property="BorderThickness" Value="2"/>
+                </Style>
+            </telerik:RangeBarSeries.DefaultVisualStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_rangebarseries_defaultvisualstyle-xaml -->
+        </telerik:RangeBarSeries>
+
+        <telerik:ScatterRangeBarSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scatterrangebarseries_defaultvisualstyle-xaml -->
+            <telerik:ScatterRangeBarSeries.DefaultVisualStyle>
+                <Style TargetType="Border">
+                    <Setter Property="Background" Value="#B4FF8080"/>
+                    <Setter Property="BorderBrush" Value="Black"/>
+                    <Setter Property="BorderThickness" Value="1"/>
+                </Style>
+            </telerik:ScatterRangeBarSeries.DefaultVisualStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_scatterrangebarseries_defaultvisualstyle-xaml -->
+        </telerik:ScatterRangeBarSeries>
+
+        <telerik:OhlcSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_ohlcseries_defaultvisualstyle-xaml -->
+            <telerik:OhlcSeries.DefaultVisualStyle>
+                <Style TargetType="telerik:OhlcStick">
+                    <Setter Property="MinHeight" Value="1"/>
+                    <Setter Property="StrokeThickness" Value="1"/>
+                    <Setter Property="UpStroke" Value="GreenYellow"/>
+                    <Setter Property="DownStroke" Value="Red"/>
+                </Style>
+            </telerik:OhlcSeries.DefaultVisualStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_ohlcseries_defaultvisualstyle-xaml -->
+        </telerik:OhlcSeries>
+
+        <telerik:CandlestickSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_candlestickseries_defaultvisualstyle-xaml -->
+            <telerik:CandlestickSeries.DefaultVisualStyle>
+                <Style TargetType="telerik:Candlestick">
+                    <Setter Property="MinHeight" Value="1"/>
+                    <Setter Property="StrokeThickness" Value="1"/>
+                    <Setter Property="UpStroke" Value="GreenYellow"/>
+                    <Setter Property="DownStroke" Value="Red"/>
+                </Style>
+            </telerik:CandlestickSeries.DefaultVisualStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_candlestickseries_defaultvisualstyle-xaml -->
+        </telerik:CandlestickSeries>
+
+        <telerik:BoxPlotSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_boxplotseries_defaultvisualstyle-xaml -->
+            <telerik:BoxPlotSeries.DefaultVisualStyle>
+                <Style TargetType="telerik:BoxPlotShape">
+                    <Setter Property="Fill" Value="#222DA68D" />
+                    <Setter Property="Stroke" Value="#2DA68D" />
+                    <Setter Property="StrokeThickness" Value="1" />
+                </Style>
+            </telerik:BoxPlotSeries.DefaultVisualStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_boxplotseries_defaultvisualstyle-xaml -->
+        </telerik:BoxPlotSeries>
+
+        <telerik:ErrorBarSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-cartesianchart-series-setting_errorbarseries_defaultvisualstyle-xaml -->
+            <telerik:ErrorBarSeries.DefaultVisualStyle>
+                <Style TargetType="telerik:ErrorBarShape">
+                    <Setter Property="Fill" Value="#2DA68D" />
+                    <Setter Property="Stroke" Value="#2DA68D" />
+                    <Setter Property="StrokeThickness" Value="2" />
+                    <Setter Property="ShowMarker" Value="True"/>
+                    <Setter Property="CapLength" Value="0.5" />
+                    <Setter Property="MarkerSize" Value="25, 25"/>
+                </Style>
+            </telerik:ErrorBarSeries.DefaultVisualStyle>
+            <!-- << radchartview-styles-and-templates-customizing-cartesianchart-series-setting_errorbarseries_defaultvisualstyle-xaml -->
+        </telerik:ErrorBarSeries>
+
+    </Grid>
+</Window>

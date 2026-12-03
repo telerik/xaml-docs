@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.Virtualgrid.FeaturesCustomCellContent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCustomCellContent" Height="450" Width="800">
+    <!-- >> radvirtualgrid-features-custom-cell-content-block_1-cs -->
+    <Window.Resources>
+        <DataTemplate x:Key="ImageTemplate">
+            <!-- This example assumes the bound objects expose a public Image property
+            which holds the path to the actual image -->
+            <Image Source="{Binding Image}" />
+        </DataTemplate>
+    </Window.Resources>
+    <!-- << radvirtualgrid-features-custom-cell-content-block_1-cs -->
+    <Grid>
+    </Grid>
+</Window>

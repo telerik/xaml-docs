@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesEdittriggers"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesEdittriggers" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-edittriggers-setting_radgridview_edittriggers_property-xaml -->
+        <telerik:RadGridView EditTriggers="F2"/>
+        <!-- << radgridview-features-edittriggers-setting_radgridview_edittriggers_property-xaml -->
+
+        <telerik:RadGridView>
+            <!-- >> radgridview-features-edittriggers-setting_gridviewcolumn_edittriggers_property-xaml -->
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn EditTriggers="F2" />
+            </telerik:RadGridView.Columns>
+            <!-- << radgridview-features-edittriggers-setting_gridviewcolumn_edittriggers_property-xaml -->
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <!-- >> radgridview-features-edittriggers-setting_the_edittriggers_property_to_multiple_values_in_xaml-xaml -->
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn EditTriggers="CurrentCellClick,F2,TextInput" />
+            </telerik:RadGridView.Columns>
+            <!-- << radgridview-features-edittriggers-setting_the_edittriggers_property_to_multiple_values_in_xaml-xaml -->
+        </telerik:RadGridView>
+        
+        <!-- >> radgridview-features-edittriggers-disabling_editing_by_using_the_ui-xaml -->
+        <telerik:RadGridView EditTriggers="None"/>	
+        <!-- << radgridview-features-edittriggers-disabling_editing_by_using_the_ui-xaml -->
+
+    </Grid>
+</Window>

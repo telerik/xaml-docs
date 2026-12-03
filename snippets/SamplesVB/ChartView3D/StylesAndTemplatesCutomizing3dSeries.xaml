@@ -1,0 +1,87 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.StylesAndTemplatesCutomizing3dSeries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="StylesAndTemplatesCutomizing3dSeries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview3d-styles-and-templates-cutomizing-3d-series-example_5_defining_material_selector-xaml -->
+        <Grid.Resources>
+            <local:MyDefaultVisualMaterialSelector x:Key="materialSelector">
+                <local:MyDefaultVisualMaterialSelector.MaterialA>
+                    <DiffuseMaterial Brush="Green" />
+                </local:MyDefaultVisualMaterialSelector.MaterialA>
+                <local:MyDefaultVisualMaterialSelector.MaterialB>
+                    <DiffuseMaterial Brush="Orange" />
+                </local:MyDefaultVisualMaterialSelector.MaterialB>
+            </local:MyDefaultVisualMaterialSelector>
+        </Grid.Resources>
+        <!-- << radchartview3d-styles-and-templates-cutomizing-3d-series-example_5_defining_material_selector-xaml -->
+        <!-- >> radchartview3d-styles-and-templates-cutomizing-3d-series-example_1_setting_default_visual_material-xaml -->
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.Series>
+                <telerik:BarSeries3D>
+                    <telerik:BarSeries3D.DefaultVisualMaterial>
+                        <MaterialGroup>
+                            <DiffuseMaterial Brush="#DD5044"/>
+                            <SpecularMaterial Brush="#BF444444" SpecularPower="30" />
+                        </MaterialGroup>
+                    </telerik:BarSeries3D.DefaultVisualMaterial>
+                </telerik:BarSeries3D>
+            </telerik:RadCartesianChart3D.Series>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-styles-and-templates-cutomizing-3d-series-example_1_setting_default_visual_material-xaml -->
+
+
+        <!-- >> radchartview3d-styles-and-templates-cutomizing-3d-series-example_2_defining_a_geometry_presenting_a_cube_and_applying_it_to_a_pointseries3d-xaml -->
+        <telerik:PointSeries3D>
+            <telerik:PointSeries3D.DefaultVisualGeometry>
+                <MeshGeometry3D Positions="0 0 0  0 0 1  0 1 1  0 1 0 
+        								   1 1 0  1 1 1  1 0 1  1 0 0"						
+        						TriangleIndices="0 1 2  0 2 3  
+        										 2 5 3  3 5 4  
+        										 4 5 7  7 5 6  
+        										 0 7 6  0 6 1  
+        										 0 3 7  3 4 7
+        										 2 1 6  5 2 6"/>
+            </telerik:PointSeries3D.DefaultVisualGeometry>
+        </telerik:PointSeries3D>
+        <!-- << radchartview3d-styles-and-templates-cutomizing-3d-series-example_2_defining_a_geometry_presenting_a_cube_and_applying_it_to_a_pointseries3d-xaml -->
+
+
+
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.Series>
+                <telerik:BarSeries3D>
+                    <!-- >> radchartview3d-styles-and-templates-cutomizing-3d-series-example_3_defining_a_geometry_presenting_a_pyramid_and_applying_it_to_a_barseries3d-xaml -->
+                    <telerik:BarSeries3D.DefaultVisualGeometry>
+                        <MeshGeometry3D Positions="0 0 0  0 1 0  1 1 0  1 0 0  0.5 0.5 1"
+        					TriangleIndices="2 0 1  0 2 3
+        									 2 1 4  0 4 1  
+        									 0 3 4  2 4 3"/>
+                    </telerik:BarSeries3D.DefaultVisualGeometry>
+                    <!-- << radchartview3d-styles-and-templates-cutomizing-3d-series-example_3_defining_a_geometry_presenting_a_pyramid_and_applying_it_to_a_barseries3d-xaml -->
+                </telerik:BarSeries3D>
+            </telerik:RadCartesianChart3D.Series>
+        </telerik:RadCartesianChart3D>
+
+        <Grid>
+            <!-- >> radchartview3d-styles-and-templates-cutomizing-3d-series-example_7_defining_geometry_selector-xaml -->
+            <Grid.Resources>
+                <local:DefaultVisualGeometrySelector  x:Key="geometrySelector">
+                    <local:DefaultVisualGeometrySelector.GeometryA >
+                        <!--Set up the geometry-->
+                        <MeshGeometry3D />
+                    </local:DefaultVisualGeometrySelector.GeometryA>
+                    <local:DefaultVisualGeometrySelector.GeometryB >
+                        <!--Set up the geometry-->
+                        <MeshGeometry3D />
+                    </local:DefaultVisualGeometrySelector.GeometryB>
+                </local:DefaultVisualGeometrySelector>
+            </Grid.Resources>
+            <!-- << radchartview3d-styles-and-templates-cutomizing-3d-series-example_7_defining_geometry_selector-xaml -->
+        </Grid>
+
+
+    </Grid>
+</Window>

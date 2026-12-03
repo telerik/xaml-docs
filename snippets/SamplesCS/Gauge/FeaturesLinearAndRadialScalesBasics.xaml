@@ -1,0 +1,106 @@
+<Window x:Class="WpfApplication.SamplesCS.Gauge.FeaturesLinearAndRadialScalesBasics"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesLinearAndRadialScalesBasics" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgauge-features-linear-and-radial-scales-basics-example_1_set_starttickoffset_and_endtickoffset-xaml -->
+        <telerik:RadVerticalLinearGauge Width="102" Height="210" telerik:StyleManager.Theme="Windows8">
+            <telerik:VerticalLinearScale Min="0.95" Max="20.8"
+                                 EndTickOffset="-0.8"
+                                 StartTickOffset="0.05"
+                                 RelativeY="0"
+                                 RelativeHeight="1"
+                                 Fill="#FFD6D4D4"
+                                 StartWidth="0.06"
+                                 EndWidth="0.06"
+                                 MajorTickOffset="0.03*" MinorTickOffset="0.03*"
+                                 LabelOffset="0.13*"
+                                 MajorTickRelativeHeight="0.003*" MinorTickRelativeHeight="0.003*"
+                                 MiddleTicks="1" MinorTicks="3"/>
+        </telerik:RadVerticalLinearGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-basics-example_1_set_starttickoffset_and_endtickoffset-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-basics-example_2_set_startwidth_and_endwidth_properties-xaml -->
+        <telerik:RadVerticalLinearGauge Width="102" Height="210" telerik:StyleManager.Theme="Windows8">
+            <telerik:VerticalLinearScale Min="0" Max="20"
+                                 RelativeY="0"
+                                 RelativeHeight="1"
+                                 StartWidth="0.02" EndWidth="0.08"
+                                 Fill="#FFD6D4D4"
+                                 Stroke="#FFD6D4D4"
+                                 MajorTickOffset="0.03*" MinorTickOffset="0.03*"
+                                 LabelOffset="0.13*"
+                                 MajorTickRelativeHeight="0.003*" MinorTickRelativeHeight="0.003*"
+                                 MiddleTicks="1" MinorTicks="3"/>
+        </telerik:RadVerticalLinearGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-basics-example_2_set_startwidth_and_endwidth_properties-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-basics-example_3_enabl_the_interactivity_of_a_scale-xaml -->
+        <telerik:RadVerticalLinearGauge x:Name="linearGauge1" telerik:StyleManager.Theme="Windows8"
+                                Width="102" Height="210">
+            <telerik:VerticalLinearScale x:Name="linearScale"
+                                    Min="1"
+                                    Max="12"
+                                    IsInteractive="True">
+                <telerik:Marker Value="1" />
+            </telerik:VerticalLinearScale>
+        </telerik:RadVerticalLinearGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-basics-example_3_enabl_the_interactivity_of_a_scale-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-basics-example_3_radialscale_with_regulardistribution-xaml -->
+        <telerik:RadRadialGauge>
+            <telerik:RadialScale Min="1" Max="100">
+                <telerik:RadialScale.Distribution>
+                    <telerik:RegularDistribution />
+                </telerik:RadialScale.Distribution>
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-basics-example_3_radialscale_with_regulardistribution-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-basics-example_4_radialscale_with_rangelogarithmicdistribution-xaml -->
+        <telerik:RadRadialGauge>
+            <telerik:RadialScale Min="-10" Max="100">
+                <telerik:RadialScale.Distribution>
+                    <telerik:RangeLogarithmicDistribution />
+                </telerik:RadialScale.Distribution>
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-basics-example_4_radialscale_with_rangelogarithmicdistribution-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-basics-example_5_radialscale_with_classiclogarithmicdistribution-xaml -->
+        <telerik:RadRadialGauge>
+            <telerik:RadialScale Min="1" Max="100">
+                <telerik:RadialScale.Distribution>
+                    <telerik:ClassicLogarithmicDistribution />
+                </telerik:RadialScale.Distribution>
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-basics-example_5_radialscale_with_classiclogarithmicdistribution-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-basics-example_6_create_reversed_scale-xaml -->
+        <telerik:RadVerticalLinearGauge x:Name="linearGauge2" telerik:StyleManager.Theme="Windows8"
+                                Width="102" Height="210">
+            <telerik:VerticalLinearScale x:Name="linearScale2"
+                                    Min="1"
+                                    Max="12"
+                                    IsReversed="True">
+            </telerik:VerticalLinearScale>
+        </telerik:RadVerticalLinearGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-basics-example_6_create_reversed_scale-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-basics-example_7_set_showfirstlabel_and_showlastlabel-xaml -->
+        <telerik:RadVerticalLinearGauge x:Name="linearGauge3" telerik:StyleManager.Theme="Windows8"
+                                Width="102" Height="210">
+            <telerik:VerticalLinearScale x:Name="linearScale3"
+                                    Min="1"
+                                    Max="12"
+                                    ShowFirstLabel="True"
+                                    ShowLastLabel="False"
+                                    MajorTickStep="2">
+            </telerik:VerticalLinearScale>
+        </telerik:RadVerticalLinearGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-basics-example_7_set_showfirstlabel_and_showlastlabel-xaml -->
+
+    </Grid>
+</Window>

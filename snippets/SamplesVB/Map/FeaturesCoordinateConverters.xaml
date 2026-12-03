@@ -1,0 +1,43 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesCoordinateConverters"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Map"
+        Title="FeaturesCoordinateConverters" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-coordinate_converters-block_1-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Providers>
+                <telerik:OpenStreetMapProvider />
+            </telerik:RadMap.Providers>
+            <telerik:VisualizationLayer >
+                <telerik:VisualizationLayer.Reader>
+                    <telerik:AsyncShapeFileReader >
+                        <telerik:AsyncShapeFileReader.CoordinateConverter>
+                            <telerik:EPSG900913Converter />
+                        </telerik:AsyncShapeFileReader.CoordinateConverter>
+                    </telerik:AsyncShapeFileReader>
+                </telerik:VisualizationLayer.Reader>
+            </telerik:VisualizationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-coordinate_converters-block_1-xaml -->
+
+        <!-- >> radmap-features-coordinate_converters-block_3-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Providers>
+                <telerik:OpenStreetMapProvider />
+            </telerik:RadMap.Providers>
+            <telerik:VisualizationLayer >
+                <telerik:VisualizationLayer.Reader>
+                    <telerik:AsyncShapeFileReader >
+                        <telerik:AsyncShapeFileReader.CoordinateConverter>
+                            <local:CustomCoordinateConverter />
+                        </telerik:AsyncShapeFileReader.CoordinateConverter>
+                    </telerik:AsyncShapeFileReader>
+                </telerik:VisualizationLayer.Reader>
+            </telerik:VisualizationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-coordinate_converters-block_3-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,15 @@
+<Window x:Class="WpfApplication.SamplesCS.Calendar.FeaturesEvents"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesEvents" Height="450" Width="800">
+    <Grid x:Name="LayoutRoot">
+        <!-- >> radcalendar-features-events-block_2-xaml -->
+        <StackPanel>
+            <telerik:RadCalendar x:Name="calendar" SelectionMode="Extended"/>
+            <TextBlock x:Name="message" />
+        </StackPanel>
+        <!-- << radcalendar-features-events-block_2-xaml -->
+
+    </Grid>
+</Window>

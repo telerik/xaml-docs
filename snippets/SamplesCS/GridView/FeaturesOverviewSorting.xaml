@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesOverviewSorting"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesOverviewSorting" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-overview-sorting-block_1-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                         AutoGenerateColumns="False">
+            <telerik:RadGridView.SortDescriptors>
+                <telerik:SortDescriptor Member="EmployeeID"
+                                    SortDirection="Ascending" />
+            </telerik:RadGridView.SortDescriptors>
+            <!--...-->
+        </telerik:RadGridView>
+        <!-- << radgridview-features-overview-sorting-block_1-xaml -->
+
+    </Grid>
+</Window>

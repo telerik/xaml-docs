@@ -1,0 +1,51 @@
+<Window x:Class="WpfApplication.SamplesCS.LayoutControl.FeaturesLayoutgroupsLayoutcontroltabgroup"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesLayoutgroupsLayoutcontroltabgroup" Height="450" Width="800">
+    <Grid>
+        <!-- >> radlayoutcontrol-features-layoutgroups-layoutcontroltabgroup-example_1_setting_up_layoutcontroltabgroup-xaml -->
+        <telerik:RadLayoutControl>
+            <telerik:LayoutControlTabGroup>
+                <telerik:LayoutControlTabGroupItem Header="Tab 1">
+                    <Button Content="Item 1" />
+                </telerik:LayoutControlTabGroupItem>
+                <telerik:LayoutControlTabGroupItem Header="Tab 2">
+                    <Button Content="Item 2" />
+                </telerik:LayoutControlTabGroupItem>
+            </telerik:LayoutControlTabGroup>
+        </telerik:RadLayoutControl>
+        <!-- << radlayoutcontrol-features-layoutgroups-layoutcontroltabgroup-example_1_setting_up_layoutcontroltabgroup-xaml -->
+
+        <!-- >> radlayoutcontrol-features-layoutgroups-layoutcontroltabgroup-example_2_setting_up_the_header_of_layoutcontroltabgroupitem-xaml -->
+        <telerik:RadLayoutControl>
+            <telerik:LayoutControlTabGroup>
+                <telerik:LayoutControlTabGroupItem>
+                    <telerik:LayoutControlTabGroupItem.Header>
+                        <StackPanel Orientation="Horizontal">
+                            <Rectangle Width="10" Height="10" Fill="Orange" Margin="0 0 5 0" />
+                            <TextBlock Text="Tab 1" FontWeight="Bold" />
+                        </StackPanel>
+                    </telerik:LayoutControlTabGroupItem.Header>
+                    <Button Content="Item 1" />
+                </telerik:LayoutControlTabGroupItem>
+                <telerik:LayoutControlTabGroupItem Header="Tab 2" />
+            </telerik:LayoutControlTabGroup>
+        </telerik:RadLayoutControl>
+        <!-- << radlayoutcontrol-features-layoutgroups-layoutcontroltabgroup-example_2_setting_up_the_header_of_layoutcontroltabgroupitem-xaml -->
+
+        <!-- >> radlayoutcontrol-features-layoutgroups-layoutcontroltabgroup-example_3_setting_up_the_selection_in_layoutcontroltabgroup-xaml -->
+        <telerik:RadLayoutControl>
+            <telerik:LayoutControlTabGroup>
+                <telerik:LayoutControlTabGroupItem Header="Tab 1">
+                    <Button Content="Item 1" />
+                </telerik:LayoutControlTabGroupItem>
+                <telerik:LayoutControlTabGroupItem Header="Tab 2" IsSelected="True">
+                    <Button Content="Item 2" />
+                </telerik:LayoutControlTabGroupItem>
+            </telerik:LayoutControlTabGroup>
+        </telerik:RadLayoutControl>
+        <!-- << radlayoutcontrol-features-layoutgroups-layoutcontroltabgroup-example_3_setting_up_the_selection_in_layoutcontroltabgroup-xaml -->
+
+    </Grid>
+</Window>

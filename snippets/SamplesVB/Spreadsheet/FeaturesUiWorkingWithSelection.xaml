@@ -1,0 +1,13 @@
+<Window x:Class="WpfApplication.SamplesCS.Spreadsheet.FeaturesUiWorkingWithSelection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:spreadsheetUtils="clr-namespace:Telerik.Windows.Controls.Spreadsheet.Utilities;assembly=Telerik.Windows.Controls.Spreadsheet"
+        Title="FeaturesUiWorkingWithSelection" Height="450" Width="800">
+    <Grid>
+        <!-- >> radspreadsheet-features-ui-working-with-selection-block_26-xaml -->
+        <telerik:RadSpreadsheet spreadsheetUtils:SpreadsheetSelectionExtensions.ExpandHeaderSelectionToMergedRange="True" />
+        <!-- << radspreadsheet-features-ui-working-with-selection-block_26-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.HowtoHowtoExcludeShapesFromSerialization"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoHowtoExcludeShapesFromSerialization" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-howto-howto-exclude-shapes-from-serialization-example_2_defining_raddiagram_in_xaml-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <StackPanel HorizontalAlignment="Right">
+                <Button Content="Save" Command="telerik:DiagramCommands.Save" />
+                <Button Content="Load" Command="telerik:DiagramCommands.Open" />
+            </StackPanel>
+            <Grid Grid.Row="1">
+                <telerik:RadDiagram x:Name="diagram"   >
+                    <telerik:RadDiagram.ShapeTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Content}"/>
+                        </DataTemplate>
+                    </telerik:RadDiagram.ShapeTemplate>
+                    <telerik:RadDiagram.ShapeStyle>
+                        <Style TargetType="telerik:RadDiagramShape">
+                            <Setter Property="Position" Value="{Binding Position, Mode=TwoWay}" />
+                            <Setter Property="Content" Value="{Binding Content}"/>
+                        </Style>
+                    </telerik:RadDiagram.ShapeStyle>
+                </telerik:RadDiagram>
+            </Grid>
+        </Grid>
+        <!-- << raddiagram-howto-howto-exclude-shapes-from-serialization-example_2_defining_raddiagram_in_xaml-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,62 @@
+<Window x:Class="WpfApplication.SamplesCS.MaskedInput.FeaturesMaskedinputControlsCurrency"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesMaskedinputControlsCurrency" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmaskedinput-features-maskedinput-controls-currency-block_1-xaml -->
+        <telerik:RadMaskedCurrencyInput Width="200"
+	                                Margin="20 20 20 10"
+	                                Culture="en-US"
+	                                EmptyContent="Enter digits"
+	                                InputBehavior="Replace"
+	                                Mask="#9.2"
+	                                SelectionOnFocus="SelectAll"
+	                                TextMode="PlainText"
+	                                UpdateValueEvent="LostFocus"
+	                                Value="12345.67" />
+        <!-- << radmaskedinput-features-maskedinput-controls-currency-block_1-xaml -->
+
+
+
+        <!-- >> radmaskedinput-features-maskedinput-controls-currency-block_3-cs -->
+        <telerik:RadMaskedCurrencyInput Culture="en-US"
+								   InputBehavior="Replace"
+								   Mask="#9.2"
+								   TextMode="PlainText"
+								   UpdateValueEvent="LostFocus"
+								   Value="{Binding Amount,Mode=TwoWay}" />
+        <!-- << radmaskedinput-features-maskedinput-controls-currency-block_3-cs -->
+
+        <!-- >> radmaskedinput-features-maskedinput-controls-currency-block_4-xaml -->
+        <telerik:RadMaskedCurrencyInput Culture="en-US" x:Name="currencyInput" Width="200"
+								   EmptyContent="Enter digits"
+								   FormatString="n3"
+								   Mask="#9.2"
+								   TextMode="PlainText"
+								   UpdateValueEvent="PropertyChanged"
+								   Value="12345.56" />
+        <StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Text is: "/>
+                <TextBlock Text="{Binding Text,ElementName=currencyInput}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Value is: "/>
+                <TextBlock Text="{Binding Value,ElementName=currencyInput}"/>
+            </StackPanel>
+        </StackPanel>
+        <!-- << radmaskedinput-features-maskedinput-controls-currency-block_4-xaml -->
+
+        <!-- >> radmaskedinput-features-maskedinput-controls-currency-block_5-xaml -->
+        <telerik:RadMaskedCurrencyInput HorizontalAlignment="Center"
+	                                EmptyContent="Enter currency"
+	                                Culture="en-US"
+	                                FormatString="n3"
+	                                UpdateValueEvent="LostFocus"
+	                                SpinMode="PositionAndValue" 
+	                                Value="123456"/>
+        <!-- << radmaskedinput-features-maskedinput-controls-currency-block_5-xaml -->
+
+    </Grid>
+</Window>

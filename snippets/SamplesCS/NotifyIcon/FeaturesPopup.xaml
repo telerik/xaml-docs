@@ -1,0 +1,58 @@
+<Window x:Class="WpfApplication.SamplesCS.NotifyIcon.FeaturesPopup"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesPopup" Height="450" Width="800">
+    <Grid>
+        <!-- >> radnotifyicon-features-popup-block_1-xaml -->
+        <telerik:RadNotifyIcon
+        x:Name="icon"
+        PopupContent="Hello, world!"
+        PopupActivationMouseEvent = "LeftClick">
+            <telerik:RadNotifyIcon.PopupContentTemplate>
+                <DataTemplate>
+                    <Border Background="Bisque">
+                        <TextBlock Text="{Binding}" Padding="10"/>
+                    </Border>
+                </DataTemplate>
+            </telerik:RadNotifyIcon.PopupContentTemplate>
+        </telerik:RadNotifyIcon>
+        <!-- << radnotifyicon-features-popup-block_1-xaml -->
+
+        <!-- >> radnotifyicon-features-popup-block_2-xaml -->
+        <telerik:RadNotifyIcon PopupActivationMouseEvent="LeftDoubleClick" />
+        <!-- << radnotifyicon-features-popup-block_2-xaml -->
+
+        <!-- >> radnotifyicon-features-popup-block_3-xaml -->
+        <telerik:RadNotifyIcon PopupShowDuration="10000" />
+        <!-- << radnotifyicon-features-popup-block_3-xaml -->
+
+        <!-- >> radnotifyicon-features-popup-block_4-xaml -->
+        <telerik:RadNotifyIcon PopupCloseMode="Deactivate, TimeOut"  />
+        <!-- << radnotifyicon-features-popup-block_4-xaml -->
+
+        <!-- >> radnotifyicon-features-popup-block_7-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <telerik:ScaleAnimation x:Key="showAnimation" MinScale="0.1" MaxScale="0.9" Duration="00:00:02" />
+                <telerik:ScaleAnimation x:Key="hideAnimation" MinScale="0.9" MaxScale="0.1" Duration="00:00:02" />
+            </Grid.Resources>
+            <telerik:RadNotifyIcon
+            x:Name="icon2"
+            PopupContent="Hello, world!"
+            PopupActivationMouseEvent = "LeftDoubleClick"
+            PopupShowAnimation="{StaticResource showAnimation}"
+            PopupHideAnimation="{StaticResource hideAnimation}">
+                <telerik:RadNotifyIcon.PopupContentTemplate>
+                    <DataTemplate>
+                        <Border Background="Bisque">
+                            <TextBlock Text="{Binding}" Padding="10"/>
+                        </Border>
+                    </DataTemplate>
+                </telerik:RadNotifyIcon.PopupContentTemplate>
+            </telerik:RadNotifyIcon>
+        </Grid>
+        <!-- << radnotifyicon-features-popup-block_7-xaml -->
+
+    </Grid>
+</Window>

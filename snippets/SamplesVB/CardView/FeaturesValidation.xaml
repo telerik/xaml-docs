@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.CardView.FeaturesValidation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesValidation" Height="450" Width="800">
+    <Grid>
+        <telerik:RadCardView>
+
+            <!-- >> radcardview-features-validation-example_3_enabling_visual_feedback_using_the_data_binding_properties-xaml -->
+            <telerik:RadCardView.DataFieldDescriptors>
+                <telerik:CardDataFieldDescriptor DataMemberBinding="{Binding Number, Mode=TwoWay, ValidatesOnExceptions=True, NotifyOnValidationError=True}" />
+            </telerik:RadCardView.DataFieldDescriptors>
+            <!-- << radcardview-features-validation-example_3_enabling_visual_feedback_using_the_data_binding_properties-xaml -->
+
+        </telerik:RadCardView>
+        <telerik:RadCardView>
+
+            <!-- >> radcardview-features-validation-example_5_data_binding_the_view_model_property-xaml -->
+            <telerik:RadCardView.DataFieldDescriptors>
+                <telerik:CardDataFieldDescriptor DataMemberBinding="{Binding Number, Mode=TwoWay}" />
+            </telerik:RadCardView.DataFieldDescriptors>
+            <!-- << radcardview-features-validation-example_5_data_binding_the_view_model_property-xaml -->
+
+        </telerik:RadCardView>
+    </Grid>
+</Window>

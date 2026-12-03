@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.SelectionBasics"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SelectionBasics" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-selection-basics-example_1_set_the_canuserselect_property_in_xaml-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                         CanUserSelect="False">
+        </telerik:RadGridView>
+        <!-- << radgridview-selection-basics-example_1_set_the_canuserselect_property_in_xaml-xaml -->
+
+    </Grid>
+</Window>

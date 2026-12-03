@@ -1,0 +1,77 @@
+<Window x:Class="WpfApplication.SamplesCS.ProgressBar.FeaturesCustomContent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCustomContent" Height="450" Width="800">
+    <Grid>
+        <!-- >> radprogressbar-features-custom-content-block_1-xaml -->
+        <telerik:RadProgressBar x:Name="progressBar"
+                            Minimum="0"
+                            Maximum="100"
+                            Value="75"
+                            Content="{Binding ElementName=progressBar, Path=Value}">
+            <telerik:RadProgressBar.ContentTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Vertical">
+                        <TextBlock Text="{Binding Path=., StringFormat={}{0}%}" 
+                               TextAlignment="Center" 
+                               FontSize="16" 
+                               FontWeight="SemiBold"/>
+                        <TextBlock Text="Completed"  
+                               FontSize="16" 
+                               FontWeight="SemiBold"/>
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadProgressBar.ContentTemplate>
+        </telerik:RadProgressBar>
+        <!-- << radprogressbar-features-custom-content-block_1-xaml -->
+
+        <!-- >> radprogressbar-features-custom-content-block_2-xaml -->
+        <telerik:RadProgressBar x:Name="progressBar2"
+                            Minimum="0"
+                            Maximum="100"
+                            Value="75"
+                            ContentForeground="#FF0099BC"
+                            Content="{Binding ElementName=progressBar2, Path=Value}">
+            <telerik:RadProgressBar.ContentTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Vertical">
+                        <TextBlock Text="{Binding Path=., StringFormat={}{0}%}" 
+                               TextAlignment="Center" 
+                               FontSize="16" 
+                               FontWeight="SemiBold"/>
+                        <TextBlock Text="Completed"  
+                               FontSize="16" 
+                               FontWeight="SemiBold"/>
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadProgressBar.ContentTemplate>
+        </telerik:RadProgressBar>
+        <!-- << radprogressbar-features-custom-content-block_2-xaml -->
+
+        <!-- >> radprogressbar-features-custom-content-block_3-xaml -->
+        <telerik:RadProgressBar x:Name="progressBar3"
+                            Minimum="0"
+                            Maximum="100"
+                            Value="75"
+                            ContentForeground="#FF0099BC"
+                            VerticalContentAlignment="Top"
+                            Content="{Binding ElementName=progressBar3, Path=Value}">
+            <telerik:RadProgressBar.ContentTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Vertical">
+                        <TextBlock Text="{Binding Path=., StringFormat={}{0}%}" 
+                               TextAlignment="Center" 
+                               FontSize="16" 
+                               FontWeight="SemiBold"/>
+                        <TextBlock Text="Completed"  
+                               FontSize="16" 
+                               FontWeight="SemiBold"/>
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadProgressBar.ContentTemplate>
+        </telerik:RadProgressBar>
+        <!-- << radprogressbar-features-custom-content-block_3-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,382 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.DiagramItemsRaddiagramsFeaturesConnections"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DiagramCodeSnippets"
+        Title="DiagramItemsRaddiagramsFeaturesConnections" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_1_polyline_connection-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape x:Name="xShape1" Content="Shape1"  Geometry="{telerik:FlowChartShape ShapeType=Database1Shape}" Position="250,100" />
+                <telerik:RadDiagramShape x:Name="xShape4" Content="Shape4" Geometry="{telerik:FlowChartShape ShapeType=Database2Shape}" Position="600,400" />
+
+                <telerik:RadDiagramConnection Source="{Binding ElementName=xShape1}" Target="{Binding ElementName=xShape4}" ConnectionType="Polyline" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_1_polyline_connection-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_2_add_connectionpoints-xaml -->
+        <telerik:RadDiagram>
+            <telerik:RadDiagramShape x:Name="xShape1_e2"
+        								Content="Shape1"
+        								Geometry="{telerik:FlowChartShape ShapeType=Database1Shape}"
+        								Position="250,100" />
+            <telerik:RadDiagramShape x:Name="xShape4_e2"
+        								Content="Shape4"
+        								Geometry="{telerik:FlowChartShape ShapeType=Database2Shape}"
+        								Position="400,300" />
+
+            <telerik:RadDiagramConnection x:Name="xConnection"
+        									ConnectionType="Polyline"
+        									Source="{Binding ElementName=xShape1_e2}"
+        									Target="{Binding ElementName=xShape4_e2}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_2_add_connectionpoints-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_4_add_rounded_corners-xaml -->
+        <telerik:RadDiagram x:Name="xDiagram" ConnectionRoundedCorners="True">
+            <telerik:RadDiagramShape x:Name="xShape1_e4"
+        							 Content="Shape1"
+        							 Geometry="{telerik:FlowChartShape ShapeType=Database1Shape}"
+        							 Position="240,260" />
+            <telerik:RadDiagramShape x:Name="xShape2_e4"
+        							 Content="Shape2"
+        							 Geometry="{telerik:FlowChartShape ShapeType=DataStoreShape}"
+        							 GlidingStyle="Rectangle"
+        							 Position="600,80"
+        							 UseGlidingConnector="True" />
+            <telerik:RadDiagramShape x:Name="xShape3"
+        							 Content="Shape3"
+        							 Geometry="{telerik:FlowChartShape ShapeType=DataStoreShape}"
+        							 Position="600,380" />
+            <telerik:RadDiagramConnection ConnectionType="Polyline"
+        								  Source="{Binding ElementName=xShape1_e4}"
+        								  SourceConnectorPosition="Top"
+        								  Target="{Binding ElementName=xShape2_e4}"/>
+            <telerik:RadDiagramConnection ConnectionType="Polyline"
+        								  Source="{Binding ElementName=xShape1_e4}"
+        								  SourceConnectorPosition="Bottom"
+        								  Target="{Binding ElementName=xShape3}" />
+
+        </telerik:RadDiagram>
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_4_add_rounded_corners-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_5_bezier_connection_type-xaml -->
+        <telerik:RadDiagram Margin="50">
+            <telerik:RadDiagramShape x:Name="xShape1_e5"
+        						Content="Shape1"
+        						Geometry="{telerik:FlowChartShape ShapeType=Database1Shape}"
+        						Position="50,50" />
+            <telerik:RadDiagramShape x:Name="xShape2_e5"
+        						Content="Shape2"
+        						Geometry="{telerik:FlowChartShape ShapeType=DataStoreShape}"
+        						Position="450,100" />
+            <telerik:RadDiagramConnection ConnectionType="Bezier" BezierTension="3"
+        						Source="{Binding ElementName=xShape1_e5}"
+        						Target="{Binding ElementName=xShape2_e5}" Stroke="Red"/>
+            <telerik:RadDiagramConnection ConnectionType="Bezier" BezierTension="9"
+        						Source="{Binding ElementName=xShape1_e5}"
+        						Target="{Binding ElementName=xShape2_e5}" Stroke="Blue"/>
+            <telerik:RadDiagramConnection ConnectionType="Bezier" BezierTension="16"
+        						Source="{Binding ElementName=xShape1_e5}"
+        						Target="{Binding ElementName=xShape2_e5}" Stroke="Green"/>
+        </telerik:RadDiagram>
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_5_bezier_connection_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_9_spline_connection_type-xaml -->
+        <telerik:RadDiagram >
+            <telerik:RadDiagramShape x:Name="xShape1_e9"
+        						Content="Shape1"
+        						Geometry="{telerik:FlowChartShape ShapeType=Database1Shape}"
+        						Position="0,0" />
+            <telerik:RadDiagramShape x:Name="xShape2_e9"
+        						Content="Shape2"
+        						Geometry="{telerik:FlowChartShape ShapeType=DataStoreShape}"
+        						Position="450,100" />
+            <telerik:RadDiagramConnection ConnectionType="Spline"
+        								  Source="{Binding ElementName=xShape1_e9}"
+        								  Target="{Binding ElementName=xShape2_e9}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_9_spline_connection_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_11_none_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="None"
+        	TargetCapType="None"
+        	StartPoint="10,360"
+        	EndPoint="80,360" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_11_none_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_12_arrow1_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="Arrow1"
+        	TargetCapType="Arrow1"
+        	StartPoint="10,30"
+        	EndPoint="80,30" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_12_arrow1_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_13_arrow1filled_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="Arrow1Filled"
+        	TargetCapType="Arrow1Filled"
+        	StartPoint="10,60"
+        	EndPoint="80,60" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_13_arrow1filled_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_14_arrow2_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="Arrow2"
+        	TargetCapType="Arrow2"
+        	StartPoint="10,90"
+        	EndPoint="80,90" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_14_arrow2_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_15_arrow2filled_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="Arrow2Filled"
+        	TargetCapType="Arrow2Filled"
+        	StartPoint="10,120"
+        	EndPoint="80,120" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_15_arrow2filled_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_16_arrow3_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="Arrow3"
+        	TargetCapType="Arrow3"
+        	StartPoint="10,150"
+        	EndPoint="80,150" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_16_arrow3_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_17_arrow4_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="Arrow4"
+        	TargetCapType="Arrow4"
+        	StartPoint="10,180"
+        	EndPoint="80,180" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_17_arrow4_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_18_arrow4filled_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="Arrow4Filled"
+        	TargetCapType="Arrow4Filled"
+        	StartPoint="10,210"
+        	EndPoint="80,210" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_18_arrow4filled_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_19_arrow5_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="Arrow5"
+        	TargetCapType="Arrow5"
+        	StartPoint="10,240"
+        	EndPoint="80,240" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_19_arrow5_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_20_arrow5filled_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="Arrow5Filled"
+        	TargetCapType="Arrow5Filled"
+        	StartPoint="10,270"
+        	EndPoint="80,270" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_20_arrow5filled_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_21_arrow6_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="Arrow6"
+        	TargetCapType="Arrow6"
+        	StartPoint="10,300"
+        	EndPoint="80,300" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_21_arrow6_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_22_arrow6filled_cap_type-xaml -->
+        <telerik:RadDiagramConnection
+        	SourceCapType="Arrow6Filled"
+        	TargetCapType="Arrow6Filled"
+        	StartPoint="10,330"
+        	EndPoint="80,330" />
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_22_arrow6filled_cap_type-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_23_set_connection_content-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape
+        			x:Name="ConditionShape"
+        			Width="80"
+        			Height="80"
+        			Content="condition"
+        			FontWeight="Bold"
+        			Geometry="{telerik:FlowChartShape ShapeType=DecisionShape}"
+        			Position="160,80" />
+                <telerik:RadDiagramShape
+        			x:Name="StatementShape1"
+        			Width="100"
+        			Content="statement(s)"
+        			FontWeight="Bold"
+        			Position="60,280" />
+                <telerik:RadDiagramConnection
+        			Content="if condition is false"
+        			FontWeight="Bold"
+        			Source="{Binding ElementName=ConditionShape}"
+        			SourceConnectorPosition="Bottom"
+        			StrokeThickness="2"
+        			Target="{Binding ElementName=StatementShape1}"
+        			TargetCapType="Arrow1Filled" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_23_set_connection_content-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_24_custom_elements_inside_connection_content-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape x:Name="ConditionShape_e24"
+        								 Width="80"
+        								 Height="80"
+        								 Content="condition"
+        								 FontWeight="Bold"
+        								 Geometry="{telerik:FlowChartShape ShapeType=DecisionShape}"
+        								 Position="160,80" />
+                <telerik:RadDiagramShape x:Name="StatementShape1_e24"
+        								 Width="100"
+        								 Content="statement(s)"
+        								 FontWeight="Bold"
+        								 Position="60,280" />
+                <telerik:RadDiagramConnection FontWeight="Bold"
+        									  Source="{Binding ElementName=ConditionShape_e24}"
+        									  SourceConnectorPosition="Bottom"
+        									  StrokeThickness="2"
+        									  Target="{Binding ElementName=StatementShape1_e24}"
+        									  TargetCapType="Arrow1Filled">
+                    <telerik:RadDiagramConnection.Content>
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition />
+                                <RowDefinition />
+                                <RowDefinition />
+                            </Grid.RowDefinitions>
+                            <StackPanel Margin="3" Orientation="Horizontal">
+                                <TextBlock Text="StrokeThickness: " />
+                                <TextBlock Text="{Binding RelativeSource={RelativeSource AncestorType=telerik:RadDiagramConnection}, Path=StrokeThickness}" />
+                            </StackPanel>
+                            <StackPanel Grid.Row="1"
+        								Margin="3"
+        								Orientation="Horizontal">
+                                <TextBlock Text="StartPoint: " />
+                                <TextBlock Margin="0,0,4,0" Text="{Binding RelativeSource={RelativeSource AncestorType=telerik:RadDiagramConnection}, Path=StartPoint}" />
+                            </StackPanel>
+                            <StackPanel Grid.Row="2"
+        								Margin="3"
+        								Orientation="Horizontal">
+                                <TextBlock Text="EndPoint: " />
+                                <TextBlock Text="{Binding RelativeSource={RelativeSource AncestorType=telerik:RadDiagramConnection}, Path=EndPoint}" />
+                            </StackPanel>
+                        </Grid>
+                    </telerik:RadDiagramConnection.Content>
+                </telerik:RadDiagramConnection>
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_24_custom_elements_inside_connection_content-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_25_bind_connection_content_property-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape x:Name="ConditionShape_e25"
+        								 Height="30"
+        								 Content="Router"
+        								 FontWeight="Bold"
+        								 Geometry="{telerik:FlowChartShape ShapeType=Database1Shape}"
+        								 Position="80,80" />
+                <telerik:RadDiagramShape x:Name="StatementShape1_e25"
+        								 Content="PC 1"
+        								 FontWeight="Bold"
+        								 Position="120,220" />
+                <telerik:RadDiagramConnection VerticalContentAlignment="Top"
+        									  Content="{Binding IpAddress}"
+        									  FontWeight="Bold"
+        									  Source="{Binding ElementName=ConditionShape_e25}"
+        									  Target="{Binding ElementName=StatementShape1_e25}"
+        									  TargetCapType="Arrow1Filled" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_25_bind_connection_content_property-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_26_set_contenttemplate-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape x:Name="ConditionShape_e26"
+        								 Height="30"
+        								 Content="Router"
+        								 FontWeight="Bold"
+        								 Geometry="{telerik:FlowChartShape ShapeType=Database1Shape}"
+        								 Position="80,80" />
+                <telerik:RadDiagramShape x:Name="StatementShape1_e26"
+        								 Content="PC 1"
+        								 FontWeight="Bold"
+        								 Position="120,220" />
+                <telerik:RadDiagramConnection VerticalContentAlignment="Top"
+        									  Content="{Binding IpAddress}"
+        									  FontWeight="Bold"
+        									  Source="{Binding ElementName=ConditionShape_e26}"
+        									  Target="{Binding ElementName=StatementShape1_e26}"
+        									  TargetCapType="Arrow1Filled">
+                    <telerik:RadDiagramConnection.ContentTemplate>
+                        <DataTemplate>
+                            <StackPanel Margin="-60,5,0,0" Orientation="Horizontal">
+                                <TextBlock Text="Interface: " />
+                                <TextBlock Text="{Binding}" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </telerik:RadDiagramConnection.ContentTemplate>
+                </telerik:RadDiagramConnection>
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_26_set_contenttemplate-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_27_set_edittemplate-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape x:Name="ConditionShape_e27"
+                                         Height="30"
+                                         Content="Router"
+                                         FontWeight="Bold"
+                                         Geometry="{telerik:FlowChartShape ShapeType=Database1Shape}"
+                                         Position="80,80" />
+                <telerik:RadDiagramShape x:Name="StatementShape1_e27"
+                                         Width="100"
+                                         Content="PC 1"
+                                         FontWeight="Bold"
+                                         Position="120,220" />
+                <telerik:RadDiagramConnection VerticalContentAlignment="Top"
+                                              Content="{Binding}"
+                                              FontWeight="Bold"
+                                              Source="{Binding ElementName=ConditionShape_e27}"
+                                              Target="{Binding ElementName=StatementShape1_e27}"
+                                              TargetCapType="Arrow1Filled">
+                    <telerik:RadDiagramConnection.ContentTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding IpAddress}" />
+                        </DataTemplate>
+                    </telerik:RadDiagramConnection.ContentTemplate>
+                    <telerik:RadDiagramConnection.EditTemplate>
+                        <DataTemplate>
+                            <TextBox Text="{Binding IpAddress}" />
+                        </DataTemplate>
+                    </telerik:RadDiagramConnection.EditTemplate>
+                </telerik:RadDiagramConnection>
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_27_set_edittemplate-xaml -->
+
+        <!-- >> raddiagram-diagram-items-raddiagrams-features-connections-example_29_declare_custom_connection-xaml -->
+        <telerik:RadDiagram x:Name="diagram">
+            <telerik:RadDiagramShape x:Name="shape1" Position="200 160" />
+            <telerik:RadDiagramShape x:Name="shape2"
+        								Geometry="{telerik:CommonShape ShapeType=OctagonShape}"
+        								Position="540 150" />
+            <local:CustomConnection Source="{Binding ElementName=shape1}" Target="{Binding ElementName=shape2}"
+        							StrokeThickness="2"
+        							Background="Blue"/>
+        </telerik:RadDiagram>
+        <!-- << raddiagram-diagram-items-raddiagrams-features-connections-example_29_declare_custom_connection-xaml -->
+
+    </Grid>
+</Window>

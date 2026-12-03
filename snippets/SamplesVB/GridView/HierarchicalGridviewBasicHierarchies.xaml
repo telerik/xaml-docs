@@ -1,0 +1,42 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.HierarchicalGridviewBasicHierarchies"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.GridView"
+        Title="HierarchicalGridviewBasicHierarchies" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.ChildTableDefinitions>
+                <!-- >> radgridview-hierarchical-gridview-basic-hierarchies-example_1_defining_the_gridviewtabledefinition-xaml -->
+                <telerik:GridViewTableDefinition>
+                    <telerik:GridViewTableDefinition.Relation>
+                        <telerik:PropertyRelation ParentPropertyName="Orders" />
+                    </telerik:GridViewTableDefinition.Relation>
+                </telerik:GridViewTableDefinition>
+                <!-- << radgridview-hierarchical-gridview-basic-hierarchies-example_1_defining_the_gridviewtabledefinition-xaml -->
+            </telerik:RadGridView.ChildTableDefinitions>
+        </telerik:RadGridView>
+        
+        <!-- >> radgridview-hierarchical-gridview-basic-hierarchies-example_3_adding_the_gridviewtabledefinition_to_the_childtabledefinitions-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                         AutoGenerateColumns="False">
+            <telerik:RadGridView.ChildTableDefinitions>
+                <telerik:GridViewTableDefinition>
+                    <telerik:GridViewTableDefinition.Relation>
+                        <telerik:PropertyRelation ParentPropertyName="Orders" />
+                    </telerik:GridViewTableDefinition.Relation>
+                </telerik:GridViewTableDefinition>
+            </telerik:RadGridView.ChildTableDefinitions>
+        </telerik:RadGridView>
+        <!-- << radgridview-hierarchical-gridview-basic-hierarchies-example_3_adding_the_gridviewtabledefinition_to_the_childtabledefinitions-xaml -->
+
+        <!-- >> radgridview-hierarchical-gridview-basic-hierarchies-example_8_setting_the_hierarchyexpandbuttonstyleselector_property-xaml -->
+        <telerik:RadGridView>
+            <telerik:RadGridView.HierarchyExpandButtonStyleSelector>
+                <local:MyHierarchyExpandButtonStyleSelector/>
+            </telerik:RadGridView.HierarchyExpandButtonStyleSelector>
+        </telerik:RadGridView>
+        <!-- << radgridview-hierarchical-gridview-basic-hierarchies-example_8_setting_the_hierarchyexpandbuttonstyleselector_property-xaml -->
+
+    </Grid>
+</Window>

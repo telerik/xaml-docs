@@ -1,0 +1,62 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.FeaturesChartGrid"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="FeaturesChartGrid" Height="450" Width="800">
+    <Grid>
+        <telerik:RadCartesianChart3D>
+            <!-- >> radchartview3d-features-chart-grid-example_1_setting_up_the_grid-xaml -->
+            <telerik:RadCartesianChart3D.Grid>
+                <telerik:CartesianChart3DGrid/>
+            </telerik:RadCartesianChart3D.Grid>
+            <!-- << radchartview3d-features-chart-grid-example_1_setting_up_the_grid-xaml -->
+        </telerik:RadCartesianChart3D>
+
+
+
+        <!-- >> radchartview3d-features-chart-grid-example_2_setting_lines_visibility-xaml -->
+        <telerik:CartesianChart3DGrid XZGridLinesVisibility="All" 
+        							  YZGridLinesVisibility="All"
+        							  XYGridLinesVisibility="All"
+        							  XYStripLinesVisibility="All"
+        							  XZStripLinesVisibility="All"
+        							  YZStripLinesVisibility="All"/>
+        <!-- << radchartview3d-features-chart-grid-example_2_setting_lines_visibility-xaml -->
+
+        <!-- >> radchartview3d-features-chart-grid-example_3_setting_line_stroke_thickness-xaml -->
+        <telerik:CartesianChart3DGrid GridLineThickness="5" />
+        <!-- << radchartview3d-features-chart-grid-example_3_setting_line_stroke_thickness-xaml -->
+
+        <!-- >> radchartview3d-features-chart-grid-example_4_setting_x_grid_lines_material-xaml -->
+        <telerik:CartesianChart3DGrid>
+            <telerik:CartesianChart3DGrid.XGridLinesMaterials>
+                <MaterialCollection>
+                    <DiffuseMaterial Brush="#00A2E8" />
+                </MaterialCollection>
+            </telerik:CartesianChart3DGrid.XGridLinesMaterials>
+        </telerik:CartesianChart3DGrid>
+        <!-- << radchartview3d-features-chart-grid-example_4_setting_x_grid_lines_material-xaml -->
+
+        <!-- >> radchartview3d-features-chart-grid-example_5_setting_y_grid_lines_material-xaml -->
+        <telerik:CartesianChart3DGrid>
+            <telerik:CartesianChart3DGrid.YGridLinesMaterials>
+                <MaterialCollection>
+                    <DiffuseMaterial Brush="#22B14C" />
+                </MaterialCollection>
+            </telerik:CartesianChart3DGrid.YGridLinesMaterials>
+        </telerik:CartesianChart3DGrid>
+        <!-- << radchartview3d-features-chart-grid-example_5_setting_y_grid_lines_material-xaml -->
+
+        <!-- >> radchartview3d-features-chart-grid-example_6_setting_z_grid_lines_material-xaml -->
+        <telerik:CartesianChart3DGrid>
+            <telerik:CartesianChart3DGrid.ZGridLinesMaterials>
+                <MaterialCollection>
+                    <DiffuseMaterial Brush="#FF7F27" />
+                </MaterialCollection>
+            </telerik:CartesianChart3DGrid.ZGridLinesMaterials>
+        </telerik:CartesianChart3DGrid>
+        <!-- << radchartview3d-features-chart-grid-example_6_setting_z_grid_lines_material-xaml -->
+
+    </Grid>
+</Window>

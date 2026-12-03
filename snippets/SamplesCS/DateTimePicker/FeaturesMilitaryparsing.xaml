@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.FeaturesMilitaryparsing"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesMilitaryparsing" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatetimepicker-features-militaryparsing-block_1-xaml -->
+        <telerik:RadDateTimePicker x:Name="radDateTimePicker" Width="200" />
+        <!-- << raddatetimepicker-features-militaryparsing-block_1-xaml -->
+
+    </Grid>
+</Window>

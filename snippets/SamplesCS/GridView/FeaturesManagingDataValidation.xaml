@@ -1,0 +1,44 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesManagingDataValidation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesManagingDataValidation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-managing-data-validation-example_1_declare_radgridview-xaml -->
+        <telerik:RadGridView x:Name="radGridView"/>
+        <!-- << radgridview-features-managing-data-validation-example_1_declare_radgridview-xaml -->
+
+        <!-- >> radgridview-features-managing-data-validation-example_2_set_the_validationtype_property_of_radgridview-xaml -->
+        <telerik:RadGridView ValidationType="Default"/>
+        <!-- << radgridview-features-managing-data-validation-example_2_set_the_validationtype_property_of_radgridview-xaml -->
+
+        <!-- >> radgridview-features-managing-data-validation-example_3_attach_to_the_cellvalidating_event-xaml -->
+        <telerik:RadGridView CellValidating="radGridView_CellValidating"/>
+        <!-- << radgridview-features-managing-data-validation-example_3_attach_to_the_cellvalidating_event-xaml -->
+
+        <!-- >> radgridview-features-managing-data-validation-example_5_attach_to_the_rowvalidating_event-xaml -->
+        <telerik:RadGridView RowValidating="radGridView_RowValidating"/>
+        <!-- << radgridview-features-managing-data-validation-example_5_attach_to_the_rowvalidating_event-xaml -->
+
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn>
+                    <!-- >> radgridview-features-managing-data-validation-example_8_set_required_validation_properties_to_the_editing_element-cs -->
+                    <telerik:GridViewDataColumn.CellEditTemplate>
+                        <DataTemplate>
+                            <TextBox Text="{Binding Path=MyPropertyName,
+                                ValidatesOnNotifyDataErrors=True,
+       							ValidatesOnDataErrors=True,
+       							NotifyOnValidationError=True,
+       							ValidatesOnExceptions=True,
+       							UpdateSourceTrigger=PropertyChanged,
+       							Mode=TwoWay}" />
+                        </DataTemplate>
+                    </telerik:GridViewDataColumn.CellEditTemplate>
+                    <!-- radgridview-features-managing-data-validation-example_8_set_required_validation_properties_to_the_editing_element-cs -->
+                </telerik:GridViewDataColumn>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+    </Grid>
+</Window>

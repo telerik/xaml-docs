@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.PopulatingWithDataLoadingDataFromAdonetServices"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.GridView"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataLoadingDataFromAdonetServices" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-populating-with-data-loading-data-from-adonet-services-block_12-xaml -->
+        <FrameworkElement.Resources>
+            <my:NorthwindDataSource x:Key="DataSource"/>
+        </FrameworkElement.Resources>
+        <!-- << radgridview-populating-with-data-loading-data-from-adonet-services-block_12-xaml -->
+        
+        <!-- >> radgridview-populating-with-data-loading-data-from-adonet-services-block_1-xaml -->
+        <telerik:RadGridView x:Name="radGridView"/>
+        <!-- << radgridview-populating-with-data-loading-data-from-adonet-services-block_1-xaml -->
+
+        <!-- >> radgridview-populating-with-data-loading-data-from-adonet-services-block_13-xaml -->
+        <telerik:RadGridView ItemsSource="{Binding Source={StaticResource DataSource}, Path=Customers}"/>
+        <!-- << radgridview-populating-with-data-loading-data-from-adonet-services-block_13-xaml -->
+
+    </Grid>
+</Window>

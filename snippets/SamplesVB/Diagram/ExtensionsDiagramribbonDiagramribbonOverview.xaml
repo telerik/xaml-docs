@@ -1,0 +1,52 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.ExtensionsDiagramribbonDiagramribbonOverview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ExtensionsDiagramribbonDiagramribbonOverview" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-extensions-diagramribbon-diagramribbon-overview-example_1_specify_raddiagramribbon_in_xaml-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <telerik:RadDiagramRibbon Diagram="{Binding ElementName=diagram}"/>
+            <telerik:RadDiagram x:Name="diagram" Grid.Row="1">
+                <telerik:RadDiagramShape Content="Shape 1"/>
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-extensions-diagramribbon-diagramribbon-overview-example_1_specify_raddiagramribbon_in_xaml-xaml -->
+
+        <!-- >> raddiagram-extensions-diagramribbon-diagramribbon-overview-example_2_add_radribbontab_in_xaml-xaml -->
+        <telerik:RadDiagramRibbon Diagram="{Binding ElementName=diagram}" >
+            <telerik:RadRibbonTab Header="New Tab">
+                <telerik:RadRibbonGroup Header="New Group"/>
+            </telerik:RadRibbonTab>
+        </telerik:RadDiagramRibbon>
+        <!-- << raddiagram-extensions-diagramribbon-diagramribbon-overview-example_2_add_radribbontab_in_xaml-xaml -->
+
+        <!-- >> raddiagram-extensions-diagramribbon-diagramribbon-overview-example_4_add_radribbongroup_in_xaml-xaml -->
+        <telerik:RadDiagramRibbon x:Name="diagramRibbon"
+        						  Diagram="{Binding ElementName=diagram}" >
+            <telerik:RadDiagramRibbon.AdditionalGroups>
+                <telerik:RadRibbonGroup Header="New Group"  telerik:DiagramRibbonExtensions.RibbonTabHeader="Home">
+                    <telerik:RadRibbonButton Content="My Button" VerticalContentAlignment="Center" Foreground="White" Background="#2A579A"/>
+                </telerik:RadRibbonGroup>
+            </telerik:RadDiagramRibbon.AdditionalGroups>
+        </telerik:RadDiagramRibbon>
+        <!-- << raddiagram-extensions-diagramribbon-diagramribbon-overview-example_4_add_radribbongroup_in_xaml-xaml -->
+
+        <!-- >> raddiagram-extensions-diagramribbon-diagramribbon-overview-example_6_disable_diagramribbon_keytips-xaml -->
+        <telerik:RadDiagramRibbon telerik:KeyTipService.IsKeyTipsEnabled="False" />
+        <!-- << raddiagram-extensions-diagramribbon-diagramribbon-overview-example_6_disable_diagramribbon_keytips-xaml -->
+
+        <!-- >> raddiagram-extensions-diagramribbon-diagramribbon-overview-example_7_setting_the_showlayoutmodebutton_property-xaml -->
+        <telerik:RadDiagramRibbon Diagram="{Binding ElementName=diagram}" ShowLayoutModeButton="True" />
+        <!-- << raddiagram-extensions-diagramribbon-diagramribbon-overview-example_7_setting_the_showlayoutmodebutton_property-xaml -->
+
+        <!-- >> raddiagram-extensions-diagramribbon-diagramribbon-overview-example_8_setting_activetooltype_to_text_tool-xaml -->
+        <telerik:RadDiagramRibbon Diagram="{Binding ElementName=diagram}" ActiveToolType="Text" />
+        <!-- << raddiagram-extensions-diagramribbon-diagramribbon-overview-example_8_setting_activetooltype_to_text_tool-xaml -->
+
+    </Grid>
+</Window>

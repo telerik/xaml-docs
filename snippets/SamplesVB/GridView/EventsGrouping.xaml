@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.EventsGrouping"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="EventsGrouping" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-events-grouping-block_1-xaml -->
+        <telerik:RadGridView Name="clubsGrid" 
+                    ItemsSource="{Binding Clubs}"
+                    Grouping="clubsGrid_Grouping"
+                    Grouped="clubsGrid_Grouped"
+                    GroupRowIsExpandedChanged="clubsGrid_GroupRowIsExpandedChanged"
+                    GroupRowIsExpandedChanging="clubsGrid_GroupRowIsExpandedChanging" />
+        <!-- << radgridview-events-grouping-block_1-xaml -->
+
+    </Grid>
+</Window>

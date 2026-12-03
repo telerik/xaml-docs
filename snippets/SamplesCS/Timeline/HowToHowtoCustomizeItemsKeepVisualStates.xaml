@@ -1,0 +1,70 @@
+<Window x:Class="WpfApplication.SamplesCS.Timeline.HowToHowtoCustomizeItemsKeepVisualStates"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoCustomizeItemsKeepVisualStates" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtimeline-how-to-howto-customize-items-keep-visual-states-block_3-cs -->
+        <telerik:RadTimeline x:Name="timeline"                             
+						 IsSelectionEnabled="True"
+						 StartPath="Start"
+						 DurationPath="Duration"
+						 PeriodStart="2019-6-5"
+						 PeriodEnd="2019-7-1">
+            <telerik:RadTimeline.Intervals>
+                <telerik:MonthInterval/>
+                <telerik:WeekInterval/>
+                <telerik:DayInterval />
+                <telerik:HourInterval />
+            </telerik:RadTimeline.Intervals>
+            <telerik:RadTimeline.TimelineItemTemplate>
+                <DataTemplate>
+                    <Border x:Name="border" Background="#2A74E2" Height="24">
+                        <TextBlock Text="{Binding DataItem.Title}" TextAlignment="Center"
+                                   VerticalAlignment="Center" Foreground="White" />
+                    </Border>
+                    <DataTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="#854CC7" TargetName="border"/>
+                        </Trigger>
+                        <DataTrigger Binding="{Binding IsSelected}" Value="True">
+                            <Setter Property="Background" Value="OrangeRed" TargetName="border"/>
+                        </DataTrigger>
+                    </DataTemplate.Triggers>
+                </DataTemplate>
+            </telerik:RadTimeline.TimelineItemTemplate>
+        </telerik:RadTimeline>
+
+        <!-- << radtimeline-how-to-howto-customize-items-keep-visual-states-block_3-cs -->
+
+        <!-- >> radtimeline-how-to-howto-customize-items-keep-visual-states-block_4-cs -->
+        <telerik:RadTimeline                              
+						 IsSelectionEnabled="True"
+						 StartPath="Start"
+						 DurationPath="Duration"
+						 PeriodStart="2019-6-5"
+						 PeriodEnd="2019-7-1">
+            <telerik:RadTimeline.Intervals>
+                <telerik:MonthInterval/>
+                <telerik:WeekInterval/>
+                <telerik:DayInterval />
+                <telerik:HourInterval />
+            </telerik:RadTimeline.Intervals>
+            <telerik:RadTimeline.TimelineInstantItemTemplate>
+                <DataTemplate>
+                    <Ellipse x:Name="ellipse" Fill="#2A74E2" Width="16" Height="16" 
+                             telerik:RadToolTipService.ToolTipContent="{Binding DataItem.Title}" />
+                    <DataTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Fill" Value="#854CC7" TargetName="ellipse"/>
+                        </Trigger>
+                        <DataTrigger Binding="{Binding IsSelected}" Value="True">
+                            <Setter Property="Fill" Value="OrangeRed" TargetName="ellipse"/>
+                        </DataTrigger>
+                    </DataTemplate.Triggers>
+                </DataTemplate>
+            </telerik:RadTimeline.TimelineInstantItemTemplate>
+        </telerik:RadTimeline>
+        <!-- << radtimeline-how-to-howto-customize-items-keep-visual-states-block_4-cs -->
+    </Grid>
+</Window>

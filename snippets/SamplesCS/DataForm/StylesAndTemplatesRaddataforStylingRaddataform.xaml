@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.DataForm.StylesAndTemplatesRaddataforStylingRaddataform"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesRaddataforStylingRaddataform" Height="450" Width="800">
+    <!-- >> raddataform-styles-and-templates-raddatafor-styling-raddataform-example_1_creating_an_implicit_style_targeting_raddataform-xaml -->
+    <Window.Resources>
+        <!-- If you are using the NoXaml binaries, you should base the style on the default one like so:-->
+        <!--<Style TargetType="telerik:RadDataForm" BasedOn="{StaticResource RadDataFormStyle}">-->
+        <Style TargetType="telerik:RadDataForm">
+            <Setter Property="Background" Value="Pink" />
+            <Setter Property="BorderBrush" Value="Yellow" />
+            <Setter Property="BorderThickness" Value="3" />
+        </Style>
+    </Window.Resources>
+    <Grid>
+        <telerik:RadDataForm AutoGenerateFields="True" />
+    </Grid>
+    <!-- << raddataform-styles-and-templates-raddatafor-styling-raddataform-example_1_creating_an_implicit_style_targeting_raddataform-xaml -->
+</Window>

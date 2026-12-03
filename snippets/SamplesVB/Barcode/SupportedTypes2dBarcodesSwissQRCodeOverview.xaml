@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.Barcode.SupportedTypes2dBarcodesSwissQRCodeOverview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SupportedTypes2dBarcodesSwissQRCodeOverview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbarcode-supported-types-2d-barcodes-swissqrcode-overview-block_1-xaml -->
+
+        <telerik:RadBarcode x:Name="Barcode" Width="200" Height="200">
+            <telerik:RadBarcode.Symbology>
+                <telerik:SwissQRCode Module="4" SizingMode="Manual" />
+            </telerik:RadBarcode.Symbology>
+        </telerik:RadBarcode>
+        <!-- << radbarcode-supported-types-2d-barcodes-swissqrcode-overview-block_1-xaml -->
+
+    </Grid>
+</Window>

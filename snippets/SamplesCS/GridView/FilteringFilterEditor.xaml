@@ -1,0 +1,187 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FilteringFilterEditor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:filterView="clr-namespace:Telerik.Windows.Controls.Data.DataFilterView;assembly=Telerik.Windows.Controls.Data"
+        Title="FilteringFilterEditor" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-filtering-filter-editor-enabling_the_filter_editor-xaml -->
+        <telerik:RadGridView FilteringMode="FilterEditor"/>
+        <!-- << radgridview-filtering-filter-editor-enabling_the_filter_editor-xaml -->
+
+        <!-- >> radgridview-filtering-filter-editor-setting_the_filter_editor_position-xaml -->
+        <telerik:RadGridView FilteringMode="FilterEditor" FilterEditorPosition="Top"/>
+        <!-- << radgridview-filtering-filter-editor-setting_the_filter_editor_position-xaml -->
+
+        <!-- >> radgridview-filtering-filter-editor-enabling_the_column_header_context_menu-xaml -->
+        <telerik:RadGridView EnableHeaderContextMenu="True" FilteringMode="FilterEditor" />
+        <!-- << radgridview-filtering-filter-editor-enabling_the_column_header_context_menu-xaml -->
+
+        <!-- >> radgridview-filtering-filter-editor-setting_the_shouldremovefiltersonclose_property-xaml -->
+        <telerik:RadGridView FilteringMode="FilterEditor">
+        	<telerik:RadGridView.Resources>
+        		<!-- Add the following setting to the Style tag if using the Telerik NoXaml dlls: -->
+        		<!--BasedOn="{StaticResource RadDataFilterViewStyle}"-->
+        		<Style TargetType="telerik:RadDataFilterView">
+        			<Setter Property="ShouldRemoveFiltersOnClose" Value="True" />
+        		</Style>
+        	</telerik:RadGridView.Resources>
+        </telerik:RadGridView>
+        <!-- << radgridview-filtering-filter-editor-setting_the_shouldremovefiltersonclose_property-xaml -->
+
+        <!-- >> radgridview-filtering-filter-editor-setting_the_emptyfilterscontent_property-xaml -->
+        <telerik:RadGridView FilteringMode="FilterEditor">
+        	<telerik:RadGridView.Resources>
+        		<!-- Add the following setting to the Style tag if using the Telerik NoXaml dlls -->
+        		<!--BasedOn="{StaticResource RadDataFilterViewStyle}"-->
+        		<Style TargetType="telerik:RadDataFilterView">
+        			<Setter Property="EmptyFiltersContent" Value="No filtering criterias applied." />
+        		</Style>    
+        	</telerik:RadGridView.Resources>
+        </telerik:RadGridView>
+        <!-- << radgridview-filtering-filter-editor-setting_the_emptyfilterscontent_property-xaml -->
+
+        <!-- >> radgridview-filtering-filter-editor-setting_the_emptyfilterscontenttemplate_property-xaml -->
+        <telerik:RadGridView FilteringMode="FilterEditor">
+        	<telerik:RadGridView.Resources>
+        		<!-- Add the following setting to the Style tag if using the Telerik NoXaml dlls -->
+        		<!--BasedOn="{StaticResource RadDataFilterViewStyle}"-->
+        		<Style TargetType="telerik:RadDataFilterView">
+        			<Setter Property="EmptyFiltersContent" Value="No filtering criterias applied." />
+        			 <Setter Property="EmptyFiltersContentTemplate">
+        			 <Setter.Value>
+        				 <DataTemplate>
+        					 <TextBlock Text="{Binding}" Foreground="Purple" FontWeight="Bold"/>
+        				 </DataTemplate>
+        			 </Setter.Value>
+        		 </Setter>
+        		</Style>    
+        	</telerik:RadGridView.Resources>
+        </telerik:RadGridView>
+        <!-- << radgridview-filtering-filter-editor-setting_the_emptyfilterscontenttemplate_property-xaml -->
+
+       
+
+        <!-- >> radgridview-filtering-filter-editor-assigning_the_handler_object_with_data_binding-xaml -->
+        <telerik:RadGridView FilteringMode="FilterEditor">
+        	<telerik:RadGridView.Resources>
+        		<!-- Add the following setting to the Style tag if using the Telerik NoXaml dlls -->
+        		<!--BasedOn="{StaticResource RadDataFilterViewStyle}"-->
+        		<Style TargetType="telerik:RadDataFilterView">
+        			<Setter Property="EditorCreatedHandler" Value="{Binding MyEditorCreatedHandler}" />
+        		</Style>    
+        	</telerik:RadGridView.Resources>
+        </telerik:RadGridView>
+        <!-- << radgridview-filtering-filter-editor-assigning_the_handler_object_with_data_binding-xaml -->
+
+        <!-- >> radgridview-filtering-filter-editor-setting_the_filterpartsspacing-xaml -->
+        <telerik:RadGridView FilteringMode="FilterEditor">
+        	<telerik:RadGridView.Resources>
+        		<!-- Add the following setting to the Style tag if using the Telerik NoXaml dlls -->
+        		<!--BasedOn="{StaticResource RadDataFilterViewStyle}"-->
+        		<Style TargetType="telerik:RadDataFilterView">
+        			<Setter Property="FilterPartsSpacing" Value="20" />
+        		</Style>    
+        	</telerik:RadGridView.Resources>
+        </telerik:RadGridView>
+        <!-- << radgridview-filtering-filter-editor-setting_the_filterpartsspacing-xaml -->
+
+        <!-- >> radgridview-filtering-filter-editor-setting_the_closebuttonvisibility-xaml -->
+        <telerik:RadGridView FilteringMode="FilterEditor">
+        	<telerik:RadGridView.Resources>
+        		<!-- Add the following setting to the Style tag if using the Telerik NoXaml dlls -->
+        		<!--BasedOn="{StaticResource RadDataFilterViewStyle}"-->
+        		<Style TargetType="telerik:RadDataFilterView">
+        			<Setter Property="CloseButtonVisibility" Value="Collapsed" />
+        		</Style>    
+        	</telerik:RadGridView.Resources>
+        </telerik:RadGridView>
+        <!-- << radgridview-filtering-filter-editor-setting_the_closebuttonvisibility-xaml -->
+
+        <!-- >> radgridview-filtering-filter-editor-enabling_wrapping-xaml -->
+        <telerik:RadGridView FilteringMode="FilterEditor">
+        	<telerik:RadGridView.Resources>
+        		<!-- Add the following setting to the Style tag if using the Telerik NoXaml dlls -->
+        		<!--BasedOn="{StaticResource RadDataFilterViewStyle}"-->
+        		<Style TargetType="telerik:RadDataFilterView">
+        			<Setter Property="IsWrappingEnabled" Value="True" />
+        		</Style>    
+        	</telerik:RadGridView.Resources>
+        </telerik:RadGridView>
+        <!-- << radgridview-filtering-filter-editor-enabling_wrapping-xaml -->
+
+        <!-- >> radgridview-filtering-filter-editor-setting_the_filter_editor_dialog_size-xaml -->
+        <telerik:RadGridView FilteringMode="FilterEditor">
+        	<telerik:RadGridView.Resources>
+        		<!-- Add the following setting to the Style tag if using the Telerik NoXaml dlls -->
+        		<!--BasedOn="{StaticResource RadDataFilterViewStyle}"-->
+        		<Style TargetType="telerik:RadDataFilterView">
+        			<Setter Property="FilterEditorWindowWidth" Value="800" />
+        			<Setter Property="FilterEditorWindowHeight" Value="300" />
+        		</Style>    
+        	</telerik:RadGridView.Resources>
+        </telerik:RadGridView>
+        <!-- << radgridview-filtering-filter-editor-setting_the_filter_editor_dialog_size-xaml -->
+
+        <!-- >> radgridview-filtering-filter-editor-setting_the_backgrounds_of_the_member_and_value_filter_parts-xaml -->
+        <telerik:RadGridView FilteringMode="FilterEditor">
+        	<telerik:RadGridView.Resources>
+        		<!-- Add the following setting to the Style tag if using the Telerik NoXaml dlls -->
+        		<!--BasedOn="{StaticResource FilterPartStyle}"-->
+        		<Style TargetType="filterView:FilterPart">
+        			<Setter Property="MemberBackground" Value="Salmon" />
+        			<Setter Property="ValueBackground" Value="LightSeaGreen" />
+        		</Style>    
+        	</telerik:RadGridView.Resources>
+        </telerik:RadGridView>
+        <!-- << radgridview-filtering-filter-editor-setting_the_backgrounds_of_the_member_and_value_filter_parts-xaml -->
+
+        <telerik:RadGridView>
+            <!-- >> radgridview-filtering-filter-editor-customizing_the_filepart_elements_using_the_contenttemplate-xaml -->
+            <telerik:RadGridView.Resources>
+                <!-- Add the following setting to the Style tag if using the Telerik NoXaml dlls -->
+                <!--BasedOn="{StaticResource FilterPartStyle}"-->
+                <Style TargetType="filterView:FilterPart">
+                    <Setter Property="ContentTemplate">
+                        <Setter.Value>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding Content}" x:Name="textBlock"/>
+                                <DataTemplate.Triggers>
+                                    <MultiDataTrigger>
+                                        <MultiDataTrigger.Conditions>
+                                            <Condition Binding="{Binding ElementName=textBlock, Path=DataContext.Type}" Value="Operator"/>
+                                            <Condition Binding="{Binding ElementName=textBlock, Path=DataContext.Content}" Value="IsEqualTo"/>
+                                        </MultiDataTrigger.Conditions>
+                                        <Setter TargetName="textBlock" Property="Text" Value="=" />
+                                    </MultiDataTrigger>
+                                    <MultiDataTrigger>
+                                        <MultiDataTrigger.Conditions>
+                                            <Condition Binding="{Binding ElementName=textBlock, Path=DataContext.Type}" Value="Operator"/>
+                                            <Condition Binding="{Binding ElementName=textBlock, Path=DataContext.Content}" Value="IsNotEqualTo"/>
+                                        </MultiDataTrigger.Conditions>
+                                        <Setter TargetName="textBlock" Property="Text" Value="≠" />
+                                    </MultiDataTrigger>
+                                    <MultiDataTrigger>
+                                        <MultiDataTrigger.Conditions>
+                                            <Condition Binding="{Binding ElementName=textBlock, Path=DataContext.Type}" Value="LogicalOperator"/>
+                                            <Condition Binding="{Binding ElementName=textBlock, Path=DataContext.Content}" Value="And"/>
+                                        </MultiDataTrigger.Conditions>
+                                        <Setter TargetName="textBlock" Property="Text" Value="&amp;&amp;" />
+                                    </MultiDataTrigger>
+                                    <MultiDataTrigger>
+                                        <MultiDataTrigger.Conditions>
+                                            <Condition Binding="{Binding ElementName=textBlock, Path=DataContext.Type}" Value="LogicalOperator"/>
+                                            <Condition Binding="{Binding ElementName=textBlock, Path=DataContext.Content}" Value="Or"/>
+                                        </MultiDataTrigger.Conditions>
+                                        <Setter TargetName="textBlock" Property="Text" Value="||" />
+                                    </MultiDataTrigger>
+                                </DataTemplate.Triggers>
+                            </DataTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </telerik:RadGridView.Resources>
+        </telerik:RadGridView>
+        <!-- << radgridview-filtering-filter-editor-customizing_the_filepart_elements_using_the_contenttemplate-xaml -->
+    </Grid>
+</Window>

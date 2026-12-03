@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.FeaturesValidation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesValidation" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatetimepicker-features-validation-example_2_raddatetimepicker_definition_and_validatesondataerrors_setting-xaml -->
+        <telerik:RadDateTimePicker SelectedValue="{Binding Date, Mode=TwoWay, ValidatesOnDataErrors=True}" />
+        <!-- << raddatetimepicker-features-validation-example_2_raddatetimepicker_definition_and_validatesondataerrors_setting-xaml -->
+
+    </Grid>
+</Window>

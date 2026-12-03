@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.NotifyIcon.FeaturesContextmenu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesContextmenu" Height="450" Width="800">
+    <Grid>
+        <!-- >> radnotifyicon-features-contextmenu-block_1-xaml -->
+
+        <telerik:RadNotifyIcon
+        x:Name="icon">
+            <telerik:RadNotifyIcon.TrayContextMenu>
+                <telerik:RadContextMenu IconColumnWidth="0">
+                    <telerik:RadMenuItem Header="Item 1" />
+                    <telerik:RadMenuItem Header="Item 2" />
+
+                    <telerik:RadMenuItem Header="Item 3" />
+                </telerik:RadContextMenu>
+            </telerik:RadNotifyIcon.TrayContextMenu>
+        </telerik:RadNotifyIcon>
+        <!-- << radnotifyicon-features-contextmenu-block_1-xaml -->
+
+        <!-- >> radnotifyicon-features-contextmenu-block_2-xaml -->
+
+        <telerik:RadNotifyIcon ContextMenuActivationMouseEvent="RightDoubleClick" />
+        <!-- << radnotifyicon-features-contextmenu-block_2-xaml -->
+
+    </Grid>
+</Window>

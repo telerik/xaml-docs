@@ -1,0 +1,61 @@
+<Window x:Class="WpfApplication.SamplesCS.DataForm.FeaturesDatatemplateSelectors"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.DataForm"
+        Title="FeaturesDatatemplateSelectors" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddataform-features-datatemplate-selectors-example_1_defining_custom_datatemplateselector_templates_in_the_edittemplateselector-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <DataTemplate x:Key="MyTemplate">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                        <telerik:DataFormDataField Label="First Name" DataMemberBinding="{Binding FirstName, Mode=TwoWay}" />
+                        <telerik:DataFormDataField Grid.Column="1" Label="Salary" DataMemberBinding="{Binding Salary, Mode=TwoWay}" />
+                    </Grid>
+                </DataTemplate>
+            </Grid.Resources>
+            <telerik:RadDataForm x:Name="DataForm1" AutoGenerateFields="True" ReadOnlyTemplate="{StaticResource MyTemplate}">
+
+                <telerik:RadDataForm.EditTemplateSelector>
+                    <my:EmployeesEditTemplateSelector>
+                        <my:EmployeesEditTemplateSelector.SmallSalaryTemplate>
+                            <DataTemplate>
+                                <StackPanel>
+                                    <telerik:DataFormDataField Label="First Name"  
+        														   DataMemberBinding="{Binding FirstName}"/>
+                                    <telerik:DataFormDataField Foreground="Black" 
+        														   Label="Salary" 
+        														   Background="Blue" 
+        														   DataMemberBinding="{Binding Salary}" />
+                                </StackPanel>
+                            </DataTemplate>
+                        </my:EmployeesEditTemplateSelector.SmallSalaryTemplate>
+                        <my:EmployeesEditTemplateSelector.BigSalaryTemplate>
+                            <DataTemplate>
+                                <StackPanel>
+                                    <telerik:DataFormDataField Label="First Name" 
+        														   DataMemberBinding="{Binding FirstName}"/>
+                                    <telerik:DataFormDataField Foreground="White" 
+        														   Label="Salary" 
+        														   Background="Red" 
+        														   DataMemberBinding="{Binding Salary}" />
+                                </StackPanel>
+                            </DataTemplate>
+                        </my:EmployeesEditTemplateSelector.BigSalaryTemplate>
+                    </my:EmployeesEditTemplateSelector>
+                </telerik:RadDataForm.EditTemplateSelector>
+            </telerik:RadDataForm>
+        </Grid>
+        <!-- << raddataform-features-datatemplate-selectors-example_1_defining_custom_datatemplateselector_templates_in_the_edittemplateselector-xaml -->
+
+    </Grid>
+</Window>

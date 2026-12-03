@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingColumnEditor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingColumnEditor" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-column-editor-example_1_styling_all_text_boxes_of_an_application-xaml -->
+            <Style x:Key="TextBoxStyle" TargetType="TextBox">
+                <Setter Property="Background" Value="Red"/>
+                <Setter Property="Foreground" Value="Yellow"/>
+                <Setter Property="Padding" Value="2"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-column-editor-example_1_styling_all_text_boxes_of_an_application-xaml -->
+        </Grid.Resources>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-styles-and-templates-styling-column-editor-example_2_setting_a_column_s_editorstyle-xaml -->
+                <telerik:GridViewDataColumn EditorStyle="{StaticResource TextBoxStyle}" />
+                <!-- << radgridview-styles-and-templates-styling-column-editor-example_2_setting_a_column_s_editorstyle-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+    </Grid>
+</Window>

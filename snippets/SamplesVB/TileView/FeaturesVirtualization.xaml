@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.TileView.FeaturesVirtualization"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:sampleData="clr-namespace:WpfApplication.SamplesCS.TileView"
+        Title="FeaturesVirtualization" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtileview-features-virtualization-block_1-xaml -->
+        <Grid.DataContext>
+            <sampleData:RadTileViewSampleData x:Name="DataSource" />
+        </Grid.DataContext>
+        <Grid>
+            <telerik:RadTileView ColumnWidth="300" 
+							 ContentTemplate="{StaticResource contentTemplate}"
+							 ItemsSource="{Binding}"
+							 ItemTemplate="{StaticResource headerTemplate}"
+							 MinimizedColumnWidth="250"
+							 MinimizedRowHeight="200"
+							 RowHeight="300" />
+        </Grid>
+        <!-- << radtileview-features-virtualization-block_1-xaml -->
+
+        <!-- >> radtileview-features-virtualization-block_2-xaml -->
+        <telerik:RadTileView x:Name="radTileView" IsVirtualizing="True" />
+        <!-- << radtileview-features-virtualization-block_2-xaml -->
+
+    </Grid>
+</Window>

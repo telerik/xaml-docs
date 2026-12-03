@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.HowtoHowtoSerializeViewport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoHowtoSerializeViewport" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-howto-howto-serialize-viewport-example_1_raddiagram_with_a_single_shape_and_two_buttons_for_save_and_load-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <StackPanel HorizontalAlignment="Right">
+                <Button Content="Save" Command="telerik:DiagramCommands.Save" />
+                <Button Content="Load" Command="telerik:DiagramCommands.Open" />
+            </StackPanel>
+            <Grid Grid.Row="1">
+                <telerik:RadDiagram x:Name="radDiagram" >
+                    <telerik:RadDiagramShape x:Name="ConditionShape" Width="80" Height="80"
+                           Content="condition" FontWeight="Bold"
+                           Geometry="{telerik:FlowChartShape ShapeType=DecisionShape}"
+                           Position="160,80" />
+                </telerik:RadDiagram>
+            </Grid>
+        </Grid>
+        <!-- << raddiagram-howto-howto-serialize-viewport-example_1_raddiagram_with_a_single_shape_and_two_buttons_for_save_and_load-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.TabControl.HowtoHowToChangeThePositionOfTheTabStripOfRadtabcontrol"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoHowToChangeThePositionOfTheTabStripOfRadtabcontrol" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtabcontrol-howto-how-to-change-the-position-of-the-tab-strip-of-radtabcontrol-block_1-xaml -->
+        <telerik:RadTabControl x:Name="radTabControl" TabStripPlacement="Bottom">
+            <telerik:RadTabItem Header="Calendar"/>
+            <telerik:RadTabItem Header="Colors"/>
+            <telerik:RadTabItem Header="Quote"/>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-howto-how-to-change-the-position-of-the-tab-strip-of-radtabcontrol-block_1-xaml -->
+
+    </Grid>
+</Window>

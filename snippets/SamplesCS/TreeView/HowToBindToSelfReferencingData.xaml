@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToBindToSelfReferencingData"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:example="clr-namespace:WpfApplication.SamplesCS.TreeView"
+        Title="HowToBindToSelfReferencingData" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-how-to-bind-to-self-referencing-data-block_5-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <example:HierarchyConverter x:Key="HierarchyConverter" />
+
+                <HierarchicalDataTemplate x:Key="ItemTemplate"
+	  ItemsSource="{Binding Converter={StaticResource HierarchyConverter}}">
+                    <TextBlock Text="{Binding Text}" />
+                </HierarchicalDataTemplate>
+                <!-- << radtreeview-how-to-bind-to-self-referencing-data-block_5-xaml -->
+            </Grid.Resources>
+        </Grid>
+
+        <!-- >> radtreeview-how-to-bind-to-self-referencing-data-block_6-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <example:HierarchyConverter x:Key="HierarchyConverter" />
+
+                <HierarchicalDataTemplate x:Key="ItemTemplate"
+	  ItemsSource="{Binding Converter={StaticResource HierarchyConverter}}">
+                    <TextBlock Text="{Binding Text}" />
+                </HierarchicalDataTemplate>
+                <!-- << radtreeview-how-to-bind-to-self-referencing-data-block_6-xaml -->
+            </Grid.Resources>
+
+            <!-- >> radtreeview-how-to-bind-to-self-referencing-data-block_7-xaml -->
+            <telerik:RadTreeView x:Name="radTreeView"
+	 ItemTemplate="{StaticResource ItemTemplate}"
+	 ItemsSource="{Binding Converter={StaticResource HierarchyConverter}}"/>
+            <!-- << radtreeview-how-to-bind-to-self-referencing-data-block_7-xaml -->
+        </Grid>
+
+    </Grid>
+</Window>

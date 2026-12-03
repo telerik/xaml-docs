@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.LayoutControl.FeaturesOrientation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesOrientation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radlayoutcontrol-features-orientation-example_1_setting_the_orientation_property_of_radlayoutcontrol-xaml -->
+        <telerik:RadLayoutControl Orientation="Vertical"/>
+        <!-- << radlayoutcontrol-features-orientation-example_1_setting_the_orientation_property_of_radlayoutcontrol-xaml -->
+
+        <!-- >> radlayoutcontrol-features-orientation-example_2_setting_the_orientation_property_of_layoutcontrolgroup-xaml -->
+        <telerik:LayoutControlGroup Orientation="Vertical"/>
+        <!-- << radlayoutcontrol-features-orientation-example_2_setting_the_orientation_property_of_layoutcontrolgroup-xaml -->
+
+    </Grid>
+</Window>

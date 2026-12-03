@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.SyntaxEditor.FeaturesFonts"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesFonts" Height="450" Width="800">
+    <Grid>
+        <!-- >> radsyntaxeditor-features-fonts-block_1-xaml -->
+
+        <telerik:RadSyntaxEditor FontSize="20" FontFamily="Arial" />
+        <!-- << radsyntaxeditor-features-fonts-block_1-xaml -->
+
+        <!-- >> radsyntaxeditor-features-fonts-block_2-xaml -->
+
+        <telerik:RadSyntaxEditor EditorFontSize="20" EditorFontFamily="Arial" />
+        <!-- << radsyntaxeditor-features-fonts-block_2-xaml -->
+
+        <!-- >> radsyntaxeditor-features-fonts-block_3-xaml -->
+
+        <telerik:RadSyntaxEditor FontFamily="Courier New" UseMonospacedFontOptimization="True" />
+        <!-- << radsyntaxeditor-features-fonts-block_3-xaml -->
+
+    </Grid>
+</Window>

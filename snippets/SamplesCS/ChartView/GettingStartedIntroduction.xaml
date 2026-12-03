@@ -1,0 +1,45 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.GettingStartedIntroduction"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedIntroduction" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-getting-started-introduction-example_1_chart_definition-xaml -->
+        <telerik:RadCartesianChart></telerik:RadCartesianChart>
+        <!-- << radchartview-getting-started-introduction-example_1_chart_definition-xaml -->
+
+        <!-- >> radchartview-getting-started-introduction-example_2_chart_axes_definition-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-getting-started-introduction-example_2_chart_axes_definition-xaml -->
+
+        <!-- >> radchartview-getting-started-introduction-example_3_sample_barseries_definition-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries>
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="Apples" Value="20"/>
+                        <telerik:CategoricalDataPoint Category="Bananas" Value="28"/>
+                        <telerik:CategoricalDataPoint Category="Oranges" Value="17"/>
+                        <telerik:CategoricalDataPoint Category="Strawberries" Value="30"/>
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-getting-started-introduction-example_3_sample_barseries_definition-xaml -->
+
+    </Grid>
+</Window>

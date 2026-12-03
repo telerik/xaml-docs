@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.DataServiceDataSource.Crud"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DataServiceDataSource"
+        Title="Crud" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddataservicedatasource-crud-example_1_bind_the_dataview_collection_to_radgridview_s_itemssource-xaml -->
+        <Grid>
+            <telerik:RadDataServiceDataSource Name="customersDataSource" QueryName="Customers" AutoLoad="True">
+                <telerik:RadDataServiceDataSource.DataServiceContext>
+                    <local:MyNorthwindContext/>
+                </telerik:RadDataServiceDataSource.DataServiceContext>
+            </telerik:RadDataServiceDataSource>
+            <telerik:RadGridView ItemsSource="{Binding DataView, ElementName=customersDataSource}" IsBusy="{Binding IsBusy, ElementName=customersDataSource}" />
+        </Grid>
+        <!-- << raddataservicedatasource-crud-example_1_bind_the_dataview_collection_to_radgridview_s_itemssource-xaml -->
+
+    </Grid>
+</Window>

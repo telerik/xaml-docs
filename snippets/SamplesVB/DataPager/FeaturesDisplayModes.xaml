@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.DataPager.FeaturesDisplayModes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDisplayModes" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatapager-features-display-modes-block_1-xaml -->
+
+        <telerik:RadDataPager x:Name="radDataPager"
+                                PageSize="5"
+                                DisplayMode="PreviousNextNumeric" />
+        <!-- << raddatapager-features-display-modes-block_1-xaml -->
+
+        <!-- >> raddatapager-features-display-modes-block_2-xaml -->
+
+        <telerik:RadDataPager x:Name="radDataPager2"
+                                PageSize="5"
+                                DisplayMode="PreviousNext,Text" />
+        <!-- << raddatapager-features-display-modes-block_2-xaml -->
+
+    </Grid>
+</Window>

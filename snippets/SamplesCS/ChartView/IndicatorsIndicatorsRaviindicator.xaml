@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.IndicatorsIndicatorsRaviindicator"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="IndicatorsIndicatorsRaviindicator" Height="450" Width="800">
+    <Grid>
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-indicators-indicators-raviindicator-example_1_raviindicator-xaml -->
+            <telerik:RadCartesianChart.Indicators>
+                <telerik:RaviIndicator LongPeriod="8" 													
+        						   ShortPeriod="4"
+        						   CategoryBinding="Date"                                             
+        						   ValueBinding="Close"
+        						   ItemsSource="{Binding Data}"/>
+            </telerik:RadCartesianChart.Indicators>
+            <!-- << radchartview-indicators-indicators-raviindicator-example_1_raviindicator-xaml -->
+        </telerik:RadCartesianChart>
+
+    </Grid>
+</Window>

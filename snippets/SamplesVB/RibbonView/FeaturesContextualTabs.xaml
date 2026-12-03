@@ -1,0 +1,111 @@
+<Window x:Class="WpfApplication.SamplesCS.RibbonView.FeaturesContextualTabs"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesContextualTabs" Height="450" Width="800">
+    <Window.Resources>
+        <!-- >> radribbonview-features-contextual-tabs-block_7-xaml -->
+        <Style TargetType="telerik:RadRibbonContextualGroup">
+            <Setter Property="telerik:RadRibbonContextualGroup.GroupName" Value="{Binding Name}" />
+            <Setter Property="Color" Value="{Binding Color}" />
+            <Setter Property="Header" Value="{Binding Header}" />
+            <Setter Property="IsActive" Value="{Binding IsActive}" />
+        </Style>
+        <!-- << radribbonview-features-contextual-tabs-block_7-xaml -->
+        <!-- >> radribbonview-features-contextual-tabs-block_4-xaml -->
+        <Style TargetType="telerik:RadRibbonTab">
+            <Setter Property="Header" Value="{Binding Header}" />
+            <Setter Property="ContextualGroupName" Value="{Binding ContextualGroupName}" />
+        </Style>
+        <!-- << radribbonview-features-contextual-tabs-block_4-xaml -->
+
+        <!-- >> radribbonview-features-contextual-tabs-block_5-xaml -->
+        <Style TargetType="telerik:RadRibbonContextualGroup">
+            <Setter Property="telerik:RadRibbonContextualGroup.GroupName" Value="{Binding GroupName}" />
+        </Style>
+        <!-- << radribbonview-features-contextual-tabs-block_5-xaml -->
+    </Window.Resources>
+    <Grid>
+        <!-- >> radribbonview-features-contextual-tabs-block_1-xaml -->
+        <telerik:RadRibbonView x:Name="ribbonView" Title="Document1"
+							   ApplicationName="Telerik Word">
+            <telerik:RadRibbonView.ContextualGroups>
+                <telerik:RadRibbonContextualGroup Header="Group 1"/>
+                <telerik:RadRibbonContextualGroup Header="Group 2"/>
+            </telerik:RadRibbonView.ContextualGroups>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-features-contextual-tabs-block_1-xaml -->
+
+        <!-- >> radribbonview-features-contextual-tabs-block_2-xaml -->
+        <telerik:RadRibbonView  ItemsSource="{Binding Tabs}" 
+								ContextualGroupsItemsSource="{Binding ContextualGroups}" />
+        <!-- << radribbonview-features-contextual-tabs-block_2-xaml -->
+
+        <!-- >> radribbonview-features-contextual-tabs-block_3-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <telerik:RadRibbonView ApplicationButtonImageSource="Images/IconMSOffice/AppIcon.png"
+						   telerik:KeyTipService.IsKeyTipsEnabled="True">
+                <telerik:RadRibbonTab Header="Home" telerik:KeyTipService.AccessText="H" />
+                <telerik:RadRibbonTab Header="Insert" telerik:KeyTipService.AccessText="N" />
+                <telerik:RadRibbonTab Header="Page Layout" telerik:KeyTipService.AccessText="P" />
+                <telerik:RadRibbonTab Header="References" telerik:KeyTipService.AccessText="S" />
+                <telerik:RadRibbonTab Header="Mailings" telerik:KeyTipService.AccessText="M" />
+                <telerik:RadRibbonTab Header="Review" telerik:KeyTipService.AccessText="R" />
+                <telerik:RadRibbonTab Header="View" telerik:KeyTipService.AccessText="W" />
+                <telerik:RadRibbonTab ContextualGroupName="ContextualGroup1" Header="ContextualTab 1.1" />
+                <telerik:RadRibbonTab ContextualGroupName="ContextualGroup1" Header="ContextualTab 1.2" />
+                <telerik:RadRibbonTab ContextualGroupName="ContextualGroup2" Header="ContextualTab 2.1" />
+                <telerik:RadRibbonTab ContextualGroupName="ContextualGroup2" Header="ContextualTab 2.2" />
+                <telerik:RadRibbonView.ContextualGroups>
+                    <telerik:RadRibbonContextualGroup x:Name="ContextualGroup1" Header="Group 1"/>
+                    <telerik:RadRibbonContextualGroup x:Name="ContextualGroup2" Header="Group 2"/>
+                </telerik:RadRibbonView.ContextualGroups>
+            </telerik:RadRibbonView>
+        </Grid>
+        <!-- << radribbonview-features-contextual-tabs-block_3-xaml -->
+
+
+
+        <!-- >> radribbonview-features-contextual-tabs-block_6-xaml -->
+        <telerik:RadRibbonView ApplicationButtonImageSource="Images/IconMSOffice/AppIcon.png">
+            <telerik:RadRibbonView.ContextualGroups>
+                <telerik:RadRibbonContextualGroup x:Name="ContextualGroup3" 
+											  Header="Group 1"
+											  IsActive="False"
+											  Color="Coral" />
+                <telerik:RadRibbonContextualGroup x:Name="ContextualGroup4" 
+											  Header="Group 2"
+											  IsActive="True"
+											  Color="Orchid" />
+            </telerik:RadRibbonView.ContextualGroups>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-features-contextual-tabs-block_6-xaml -->
+
+
+
+        <!-- >> radribbonview-features-contextual-tabs-block_8-xaml -->
+        <StackPanel Orientation="Horizontal" Grid.Row="1" VerticalAlignment="Top">
+            <Button x:Name="Group1Button"
+	            Content="Activate Group 1"
+	            Click="Group1Button_Click"
+	            Margin="0,0,10,0" />
+            <Button x:Name="Group2Button"
+	            Content="Activate Group 2"
+	            Click="Group2Button_Click" />
+        </StackPanel>
+        <!-- << radribbonview-features-contextual-tabs-block_8-xaml -->
+
+        <!-- >> radribbonview-features-contextual-tabs-block_11-xaml -->
+        <telerik:RadRibbonView IsMouseWheelTabScrollingEnabled="False" />
+        <!-- << radribbonview-features-contextual-tabs-block_11-xaml -->
+
+        <!-- >> radribbonview-features-contextual-tabs-block_14-xaml -->
+        <telerik:RadRibbonContextualGroup x:Name="ContextualGroup5" Header="Group 1" SelectFirstTabOnActivation="False"/>
+        <!-- << radribbonview-features-contextual-tabs-block_14-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesProvidersVectortileproviders"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesProvidersVectortileproviders" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-providers-vectortileproviders-block_1-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Provider>
+                <telerik:UriVectorTileMapProvider UriTemplate="C:\MyMapResources\PbfFiles\{x}-{y}-{level}.pbf"/>
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-vectortileproviders-block_1-xaml -->
+
+        <!-- >> radmap-features-providers-vectortileproviders-block_2-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Provider>
+                <telerik:MbTilesMapProvider Source="C:\MyMapResources\world.mbtiles"/>
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-vectortileproviders-block_2-xaml -->
+
+        <!-- >> radmap-features-providers-vectortileproviders-block_3-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Provider>
+                <telerik:UriVectorTileMapProvider UriTemplate="C:\MyMapVectorResources\PbfFiles\{x}-{y}-{level}.pbf"
+											  StyleFileSource="C:\MyMapVectorResources\Styles\custom-styles.json"/>
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-vectortileproviders-block_3-xaml -->
+
+    </Grid>
+</Window>

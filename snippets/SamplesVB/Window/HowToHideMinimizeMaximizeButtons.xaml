@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.RadWindowCode.HowToHideMinimizeMaximizeButtons"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHideMinimizeMaximizeButtons" Height="450" Width="800">
+    <Grid>
+        <!-- >> radwindow-how-to-hide-minimize-maximize-buttons-block_1-xaml -->
+        <telerik:RadWindow 
+		xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        	HideMaximizeButton="True" 
+        	HideMinimizeButton="True"
+		Header="MainWindow">
+            <TextBlock Text="My content" HorizontalAlignment="Center" />
+        </telerik:RadWindow>
+        <!-- << radwindow-how-to-hide-minimize-maximize-buttons-block_1-xaml -->
+
+        <!-- >> radwindow-how-to-hide-minimize-maximize-buttons-block_2-xaml -->
+        <telerik:RadWindow 
+		xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+    	        ResizeMode="CanMinimize"
+		Header="MainWindow">
+            <TextBlock Text="My content" HorizontalAlignment="Center" />
+        </telerik:RadWindow>
+        <!-- << radwindow-how-to-hide-minimize-maximize-buttons-block_2-xaml -->
+
+        <!-- >> radwindow-how-to-hide-minimize-maximize-buttons-block_3-xaml -->
+        <telerik:RadWindow 
+		xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+                ResizeMode="NoResize"
+		Header="MainWindow">
+            <TextBlock Text="My content" HorizontalAlignment="Center" />
+        </telerik:RadWindow>
+        <!-- << radwindow-how-to-hide-minimize-maximize-buttons-block_3-xaml -->
+
+    </Grid>
+</Window>

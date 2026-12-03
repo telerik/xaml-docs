@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.PopulatingWithDataDatabindingToWcfService"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataDatabindingToWcfService" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-populating-with-data-databinding-to-wcf-service-block_1-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView" Margin="8"
+		   IsLoadOnDemandEnabled="True" IsExpandOnSingleClickEnabled="True"
+		   LoadOnDemand="radTreeView_LoadOnDemand"/>
+        <!-- << radtreeview-populating-with-data-databinding-to-wcf-service-block_1-xaml -->
+
+        <!-- >> radtreeview-populating-with-data-databinding-to-wcf-service-block_6-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView2" Margin="8"
+			IsLoadOnDemandEnabled="True" IsExpandOnSingleClickEnabled="True"
+			LoadOnDemand="radTreeView_LoadOnDemand"
+			ItemTemplate="{StaticResource CategoryTemplate}"
+			ItemsSource="{Binding Source={StaticResource DataSource}, Path=Categories}"/>
+        <!-- << radtreeview-populating-with-data-databinding-to-wcf-service-block_6-xaml -->
+
+    </Grid>
+</Window>

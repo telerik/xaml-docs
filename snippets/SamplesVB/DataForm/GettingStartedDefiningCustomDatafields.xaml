@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.DataForm.GettingStartedDefiningCustomDatafields"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.DataForm"
+        Title="GettingStartedDefiningCustomDatafields" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddataform-getting-started-defining-custom-datafields-example_2_initializing_a_raddataform-xaml -->
+        <telerik:RadDataForm x:Name="DataForm1" AutoGeneratingField="RadDataForm_AutoGeneratingField" />
+        <!-- << raddataform-getting-started-defining-custom-datafields-example_2_initializing_a_raddataform-xaml -->
+
+        <!-- >> raddataform-getting-started-defining-custom-datafields-example_4_using_the_dataformnumericupdownfield_in_a_custom_datatemplate-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <DataTemplate x:Key="MyTemplate">
+                    <StackPanel>
+                        <telerik:DataFormDataField  Label="First Name" DataMemberBinding="{Binding FirstName, Mode=TwoWay}" />
+                        <telerik:DataFormDataField  Label="Last Name" DataMemberBinding="{Binding LastName, Mode=TwoWay}" />
+                        <my:DataFormNumericUpDownField Label="Age" DataMemberBinding="{Binding Age, Mode=TwoWay}" />
+                    </StackPanel>
+                </DataTemplate>
+            </Grid.Resources>
+            <telerik:RadDataForm AutoGenerateFields="False"
+                             ReadOnlyTemplate="{StaticResource MyTemplate}"
+                             EditTemplate="{StaticResource MyTemplate}"
+                             NewItemTemplate="{StaticResource MyTemplate}">
+            </telerik:RadDataForm>
+        </Grid>
+        <!-- << raddataform-getting-started-defining-custom-datafields-example_4_using_the_dataformnumericupdownfield_in_a_custom_datatemplate-xaml -->
+
+    </Grid>
+</Window>

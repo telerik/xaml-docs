@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.RowsSelectedRowBackground"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="RowsSelectedRowBackground" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-rows-selected-row-background-example_1_setting_the_selectedbackground_property_of_gridviewrow-xaml -->
+            <Style TargetType="telerik:GridViewRow">
+                <Setter Property="SelectedBackground" Value="Bisque"/>
+            </Style>
+            <!-- << radgridview-rows-selected-row-background-example_1_setting_the_selectedbackground_property_of_gridviewrow-xaml -->
+
+            <!-- >> radgridview-rows-selected-row-background-example_2_setting_the_mouseoverbackground_property_of_gridviewrow-xaml -->
+            <Style TargetType="telerik:GridViewRow" >
+                <Setter Property="MouseOverBackground" Value="Pink" />
+            </Style>
+            <!-- << radgridview-rows-selected-row-background-example_2_setting_the_mouseoverbackground_property_of_gridviewrow-xaml -->
+        </Grid.Resources>
+    </Grid>
+</Window>

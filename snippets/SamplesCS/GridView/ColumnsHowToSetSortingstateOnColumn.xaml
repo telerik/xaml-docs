@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsHowToSetSortingstateOnColumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsHowToSetSortingstateOnColumn" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-how-to-set-sortingstate-on-column-example_1_setting_sortingstate_for_a_column-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" SortingState="Ascending" IsCustomSortingEnabled="True"/>
+                <!-- << radgridview-columns-how-to-set-sortingstate-on-column-example_1_setting_sortingstate_for_a_column-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+    </Grid>
+</Window>

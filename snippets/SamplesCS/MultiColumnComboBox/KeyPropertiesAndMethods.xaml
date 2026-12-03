@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.MultiColumnComboBox.KeyPropertiesAndMethods"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="KeyPropertiesAndMethods" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmulticolumncombobox-key-properties-and-methods-block_1-xaml -->
+        <telerik:RadMultiColumnComboBox VerticalAlignment="Top" DisplayMemberPath="Name" 
+                                         NullText="Please enter input">
+            <telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+                <telerik:GridViewItemsSourceProvider ItemsSource="{Binding Clubs, Source={StaticResource MyViewModel}}"/>
+            </telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+        </telerik:RadMultiColumnComboBox>
+        <!-- << radmulticolumncombobox-key-properties-and-methods-block_1-xaml -->
+
+        <!-- >> radmulticolumncombobox-key-properties-and-methods-block_2-xaml -->
+        <telerik:RadMultiColumnComboBox ClearSelectionOnDeleteOrBackKey="False"/>
+        <!-- << radmulticolumncombobox-key-properties-and-methods-block_2-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,69 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.HierarchicalGridviewSelfReferencingGrid"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.GridView"
+        Title="HierarchicalGridviewSelfReferencingGrid" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-hierarchical-gridview-self-referencing-grid-example_1_radgridview_declaration-xaml -->
+        <FrameworkElement.Resources>
+            <my:MyViewModel x:Key="MyViewModel"/>
+        </FrameworkElement.Resources>
+        <telerik:RadGridView DataContext="{StaticResource MyViewModel}"
+        					 ItemsSource="{Binding Employees}"
+        					 AutoGenerateColumns="False">
+        	<telerik:RadGridView.Columns>
+        		<telerik:GridViewDataColumn DataMemberBinding="{Binding Id}"
+        							Header="Id" />
+        		<telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"
+        							Header="Name" />
+        		<telerik:GridViewDataColumn DataMemberBinding="{Binding Title}"
+        							Header="Title" />
+        	</telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-hierarchical-gridview-self-referencing-grid-example_1_radgridview_declaration-xaml -->
+
+        <!-- >> radgridview-hierarchical-gridview-self-referencing-grid-example_3_setting_the_childtabledefinitions-xaml -->
+        <telerik:RadGridView DataContext="{StaticResource MyViewModel}"
+        					 ItemsSource="{Binding Employees}"
+        					 AutoGenerateColumns="False">
+            <telerik:RadGridView.ChildTableDefinitions>
+                <telerik:GridViewTableDefinition>
+                    <telerik:GridViewTableDefinition.Relation>
+                        <telerik:TableRelation IsSelfReference="True">
+                            <telerik:TableRelation.FieldNames>
+                                <telerik:FieldDescriptorNamePair
+        					ParentFieldDescriptorName="Id"
+        					ChildFieldDescriptorName="ManagerId" />
+                            </telerik:TableRelation.FieldNames>
+                        </telerik:TableRelation>
+                    </telerik:GridViewTableDefinition.Relation>
+                </telerik:GridViewTableDefinition>
+            </telerik:RadGridView.ChildTableDefinitions>
+            <!--...-->
+        </telerik:RadGridView>
+        <!-- << radgridview-hierarchical-gridview-self-referencing-grid-example_3_setting_the_childtabledefinitions-xaml -->
+
+        <!-- >> radgridview-hierarchical-gridview-self-referencing-grid-example_4_specifying_two_fileddescriptornamepair-xaml -->
+        <telerik:RadGridView DataContext="{StaticResource MyViewModel}"
+        					 ItemsSource="{Binding Employees}"
+        					 AutoGenerateColumns="False">
+            <telerik:RadGridView.ChildTableDefinitions>
+                <telerik:GridViewTableDefinition>
+                    <telerik:GridViewTableDefinition.Relation>
+        				<telerik:TableRelation IsSelfReference="True">
+        					<telerik:TableRelation.FieldNames>
+        						<telerik:FieldDescriptorNamePair
+        							ParentFieldDescriptorName="Id"
+        							ChildFieldDescriptorName="ManagerId" />
+        					</telerik:TableRelation.FieldNames>
+        				</telerik:TableRelation>
+        			</telerik:GridViewTableDefinition.Relation>
+                </telerik:GridViewTableDefinition>
+            </telerik:RadGridView.ChildTableDefinitions>
+            <!--...-->
+        </telerik:RadGridView>
+        <!-- << radgridview-hierarchical-gridview-self-referencing-grid-example_4_specifying_two_fileddescriptornamepair-xaml -->
+
+    </Grid>
+</Window>

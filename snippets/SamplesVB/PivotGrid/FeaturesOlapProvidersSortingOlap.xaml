@@ -1,0 +1,102 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesOlapProvidersSortingOlap"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="FeaturesOlapProvidersSortingOlap" Height="450" Width="800">
+    <Grid>
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:AdomdDataProvider>
+                    <pivot:AdomdDataProvider.ColumnGroupDescriptions>
+
+
+                        <!-- >> radpivotgrid-features-olap-providers-sorting-olap-block_3-xaml -->
+                        <pivot:AdomdGroupDescription MemberName="[Product].[Category]" SortOrder="Ascending"/>
+                        <pivot:AdomdGroupDescription MemberName="[Product].[Category]" SortOrder="Descending"/>
+                        <!-- << radpivotgrid-features-olap-providers-sorting-olap-block_3-xaml -->
+
+
+
+                        <!-- >> radpivotgrid-features-olap-providers-sorting-olap-block_7-xaml -->
+                        <pivot:AdomdGroupDescription MemberName="[Product].[Category]" SortOrder="None"/>
+                        <!-- << radpivotgrid-features-olap-providers-sorting-olap-block_7-xaml -->
+
+
+
+                        <!-- >> radpivotgrid-features-olap-providers-sorting-olap-block_11-xaml -->
+                        <pivot:AdomdGroupDescription MemberName="[Product].[Category]" SortOrder="Descending">
+                            <pivot:AdomdGroupDescription.GroupComparer>
+                                <pivot:GrandTotalComparer AggregateIndex="1"/>
+                            </pivot:AdomdGroupDescription.GroupComparer>
+                        </pivot:AdomdGroupDescription>
+                        <!-- << radpivotgrid-features-olap-providers-sorting-olap-block_11-xaml -->
+
+
+
+                        <!-- >> radpivotgrid-features-olap-providers-sorting-olap-block_15-xaml -->
+                        <pivot:AdomdGroupDescription MemberName="[Product].[Category]" SortOrder="Descending">
+                            <pivot:AdomdGroupDescription.GroupComparer>
+                                <pivot:OlapGroupComparer />
+                            </pivot:AdomdGroupDescription.GroupComparer>
+                        </pivot:AdomdGroupDescription>
+                        <!-- << radpivotgrid-features-olap-providers-sorting-olap-block_15-xaml -->
+
+
+
+                        <!-- >> radpivotgrid-features-olap-providers-sorting-olap-block_19-xaml -->
+                        <pivot:AdomdGroupDescription MemberName="[Date].[Calendar]">
+                            <pivot:AdomdGroupDescription.Levels>
+                                <pivot:AdomdLevelGroupDescription MemberName="[Date].[Calendar].[Calendar Year]" SortOrder="Descending"/>
+                            </pivot:AdomdGroupDescription.Levels>
+                        </pivot:AdomdGroupDescription>
+                        <!-- << radpivotgrid-features-olap-providers-sorting-olap-block_19-xaml -->
+                    </pivot:AdomdDataProvider.ColumnGroupDescriptions>
+                </pivot:AdomdDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:XmlaDataProvider>
+                    <pivot:XmlaDataProvider.ColumnGroupDescriptions>
+
+                        <!-- >> radpivotgrid-features-olap-providers-sorting-olap-block_1-xaml -->
+                        <pivot:XmlaGroupDescription MemberName="[Product].[Category]" SortOrder="Ascending"/>
+                        <pivot:XmlaGroupDescription MemberName="[Product].[Category]" SortOrder="Descending"/>
+                        <!-- << radpivotgrid-features-olap-providers-sorting-olap-block_1-xaml -->
+
+                        <!-- >> radpivotgrid-features-olap-providers-sorting-olap-block_5-xaml -->
+                        <pivot:XmlaGroupDescription MemberName="[Product].[Category]" SortOrder="None"/>
+                        <!-- << radpivotgrid-features-olap-providers-sorting-olap-block_5-xaml -->
+
+                        <!-- >> radpivotgrid-features-olap-providers-sorting-olap-block_9-xaml -->
+                        <pivot:XmlaGroupDescription MemberName="[Product].[Category]" SortOrder="Descending">
+                            <pivot:XmlaGroupDescription.GroupComparer>
+                                <pivot:GrandTotalComparer AggregateIndex="1"/>
+                            </pivot:XmlaGroupDescription.GroupComparer>
+                        </pivot:XmlaGroupDescription>
+                        <!-- << radpivotgrid-features-olap-providers-sorting-olap-block_9-xaml -->
+
+                        <!-- >> radpivotgrid-features-olap-providers-sorting-olap-block_17-xaml -->
+                        <pivot:XmlaGroupDescription MemberName="[Date].[Calendar]">
+                            <pivot:XmlaGroupDescription.Levels>
+                                <pivot:XmlaLevelGroupDescription MemberName="[Date].[Calendar].[Calendar Year]" SortOrder="Descending"/>
+                            </pivot:XmlaGroupDescription.Levels>
+                        </pivot:XmlaGroupDescription>
+                        <!-- << radpivotgrid-features-olap-providers-sorting-olap-block_17-xaml -->
+
+                        <!-- >> radpivotgrid-features-olap-providers-sorting-olap-block_13-xaml -->
+                        <pivot:XmlaGroupDescription MemberName="[Product].[Category]" SortOrder="Descending">
+                            <pivot:XmlaGroupDescription.GroupComparer>
+                                <pivot:OlapGroupComparer />
+                            </pivot:XmlaGroupDescription.GroupComparer>
+                        </pivot:XmlaGroupDescription>
+                        <!-- << radpivotgrid-features-olap-providers-sorting-olap-block_13-xaml -->
+                    </pivot:XmlaDataProvider.ColumnGroupDescriptions>
+                </pivot:XmlaDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+
+    </Grid>
+</Window>

@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingSearchPanel"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingSearchPanel" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-search-panel-applying_a_style_to_the_search_panel_of_radgridview-xaml -->
+            <!-- If you use NoXaml dlls set the BasedOn property of the Style: BasedOn="{StaticResource GridViewSearchPanelStyle}" -->
+            <Style TargetType="telerik:GridViewSearchPanel">
+                <Setter Property="FontSize" Value="20"></Setter>
+                <Setter Property="FontWeight" Value="Bold"></Setter>
+                <Setter Property="Height" Value="50"></Setter>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-search-panel-applying_a_style_to_the_search_panel_of_radgridview-xaml -->
+
+            <!-- >> radgridview-styles-and-templates-styling-search-panel-change_the_highlightbrush_of_the_highlighttextblock-xaml -->
+            <!-- If you use NoXaml dlls set the BasedOn property of the Style: BasedOn="{StaticResource HighlightTextBlockStyle}" -->
+            <Style TargetType="telerik:HighlightTextBlock">
+                <Setter Property="HighlightBrush" Value="Green"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-search-panel-change_the_highlightbrush_of_the_highlighttextblock-xaml -->
+
+            <!-- >> radgridview-styles-and-templates-styling-search-panel-set_the_highlightedbackground_property_of_the_gridviewcell-xaml -->
+            <!-- If you use NoXaml dlls set the BasedOn property of the Style: BasedOn="{StaticResource GridViewCellStyle}" -->
+            <Style TargetType="telerik:GridViewCell">
+                <Setter Property="HighlightedBackground" Value="Cyan"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-search-panel-set_the_highlightedbackground_property_of_the_gridviewcell-xaml -->
+        </Grid.Resources>
+    </Grid>
+</Window>

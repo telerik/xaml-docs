@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.DragDropManagerCode.BehaviorsCustomizingdragvisual"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DragDropManagerCode"
+        Title="BehaviorsCustomizingdragvisual" Height="450" Width="800">
+    <Grid>
+        <!-- >> dragdropmanager-behaviors-customizingdragvisual-example_2_using_the_custom_drag_visual_provider-xaml -->
+        <ListBox ItemsSource="{Binding MyItems}" DisplayMemberPath="Name">
+            <ListBox.ItemContainerStyle>
+                <Style TargetType="ListBoxItem">
+                    <Setter Property="telerik:DragDropManager.AllowCapturedDrag" Value="True" />
+                </Style>
+            </ListBox.ItemContainerStyle>
+            <telerik:ListBoxDragDrop.Behavior>
+                <telerik:ListBoxDragDropBehavior />
+            </telerik:ListBoxDragDrop.Behavior>
+            <telerik:ListBoxDragDrop.DragVisualProvider>
+                <local:CustomDragVisualProvider>
+                    <local:CustomDragVisualProvider.DraggedItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Name}" Background="#823DBF" Padding="15" Foreground="White"/>
+                        </DataTemplate>
+                    </local:CustomDragVisualProvider.DraggedItemTemplate>
+                </local:CustomDragVisualProvider>
+            </telerik:ListBoxDragDrop.DragVisualProvider>
+        </ListBox>
+        <!-- << dragdropmanager-behaviors-customizingdragvisual-example_2_using_the_custom_drag_visual_provider-xaml -->
+
+    </Grid>
+</Window>

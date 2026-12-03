@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.CloudUpload.FeaturesRadclouduploadlist"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRadclouduploadlist" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcloudupload-features-radclouduploadlist-block_1-xaml -->
+        <telerik:RadCloudUploadList ItemsSource="{Binding InvalidItems, ElementName=MyRadCloudUploadName}" />
+        <telerik:RadCloudUploadList ItemsSource="{Binding ValidItems, ElementName=MyRadCloudUploadName}" />
+        <telerik:RadCloudUploadList ItemsSource="{Binding Items, ElementName=MyRadCloudUploadName}" />
+        <!-- << radcloudupload-features-radclouduploadlist-block_1-xaml -->
+
+    </Grid>
+</Window>

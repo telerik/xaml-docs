@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.FileDialogs.FeaturesCommands"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:fileDialogs="clr-namespace:Telerik.Windows.Controls.FileDialogs;assembly=Telerik.Windows.Controls.FileDialogs"
+        Title="FeaturesCommands" Height="450" Width="800">
+    <Grid>
+        <!-- >> radfiledialogs-features-commands-example_2_assigning_a_command_to_a_button_in_xaml-xaml -->
+        <Grid>
+            <fileDialogs:ExplorerControl x:Name="explorerControl"/>
+            <Button Command="fileDialogs:FileDialogsCommands.Delete"
+                       CommandParameter="{Binding ElementName=explorerControl}"
+                       CommandTarget="{Binding ElementName=explorerControl}"
+                       Content="Delete"/>
+        </Grid>
+        <!-- << radfiledialogs-features-commands-example_2_assigning_a_command_to_a_button_in_xaml-xaml -->
+
+        <!-- >> radfiledialogs-features-commands-example_4_canceling_delete_command_in_a_dialog_control-xaml -->
+        RadOpenFileDialog openFileDialog = new RadOpenFileDialog();
+        openFileDialog.Owner = this;
+        openFileDialog.PreviewKeyDown += (s, args) =>
+        {
+        	if (args.Key == Key.Delete)
+        	{
+        		args.Handled = true;
+        	}
+        };
+        openFileDialog.ShowDialog();
+        <!-- << radfiledialogs-features-commands-example_4_canceling_delete_command_in_a_dialog_control-xaml -->
+
+    </Grid>
+</Window>

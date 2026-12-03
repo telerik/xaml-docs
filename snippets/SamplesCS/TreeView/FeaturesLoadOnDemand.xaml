@@ -1,0 +1,48 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesLoadOnDemand"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesLoadOnDemand" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-load-on-demand-block_1-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView">
+            <telerik:RadTreeViewItem Header="Sport Categories">
+                <telerik:RadTreeViewItem Header="Football"/>
+                <telerik:RadTreeViewItem Header="Tennis"/>
+                <telerik:RadTreeViewItem Header="Cycling"/>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-load-on-demand-block_1-xaml -->
+
+        <!-- >> radtreeview-features-load-on-demand-block_2-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView2">
+            <telerik:RadTreeViewItem Header="Sport Categories">
+                <telerik:RadTreeViewItem Header="Football" IsLoadOnDemandEnabled="True"/>
+                <telerik:RadTreeViewItem Header="Tennis" IsLoadOnDemandEnabled="True"/>
+                <telerik:RadTreeViewItem Header="Cycling" IsLoadOnDemandEnabled="True"/>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-load-on-demand-block_2-xaml -->
+
+        <!-- >> radtreeview-features-load-on-demand-block_5-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView3">
+            <telerik:RadTreeViewItem Header="Sport Categories">
+                <telerik:RadTreeViewItem Header="Football" IsLoadOnDemandEnabled="True" LoadOnDemand="RadTreeViewItem_LoadOnDemand"/>
+                <telerik:RadTreeViewItem Header="Tennis" IsLoadOnDemandEnabled="True"/>
+                <telerik:RadTreeViewItem Header="Cycling" IsLoadOnDemandEnabled="True"/>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-load-on-demand-block_5-xaml -->
+
+        <!-- >> radtreeview-features-load-on-demand-block_8-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView4" IsLoadOnDemandEnabled="True" LoadOnDemand="radTreeView_LoadOnDemand">
+            <telerik:RadTreeViewItem Header="Sport Categories">
+                <telerik:RadTreeViewItem Header="Football"/>
+                <telerik:RadTreeViewItem Header="Tennis"/>
+                <telerik:RadTreeViewItem Header="Cycling"/>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-load-on-demand-block_8-xaml -->
+
+    </Grid>
+</Window>

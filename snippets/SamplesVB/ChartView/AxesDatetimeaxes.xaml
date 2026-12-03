@@ -1,0 +1,45 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.MainPage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AxesDatetimeaxes" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-axes-datetimeaxes-example_1_setting_datetimecontinuousaxis-xaml -->
+        <telerik:RadCartesianChart x:Name="chart">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:DateTimeContinuousAxis LabelFitMode="MultiLine" LabelFormat="MMM yyyy"/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+
+            <telerik:RadCartesianChart.Series>
+                <telerik:LineSeries Stroke="Orange"
+                                StrokeThickness="2"/>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-axes-datetimeaxes-example_1_setting_datetimecontinuousaxis-xaml -->
+
+        <!-- >> radchartview-axes-datetimeaxes-example_4_setting_the_datetimecategoricalaxis_axes-xaml -->
+        <telerik:RadCartesianChart x:Name="chart1">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:DateTimeCategoricalAxis LabelFitMode="MultiLine"
+                                             LabelFormat="MMM yyyy"
+                                             DateTimeComponent="Month"/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+
+            <telerik:RadCartesianChart.Series>
+                <telerik:LineSeries Stroke="Orange"
+                                StrokeThickness="2"/>
+
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-axes-datetimeaxes-example_4_setting_the_datetimecategoricalaxis_axes-xaml -->
+
+    </Grid>
+</Window>

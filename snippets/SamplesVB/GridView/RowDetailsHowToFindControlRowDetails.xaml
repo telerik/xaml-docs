@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.RowDetailsHowToFindControlRowDetails"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="RowDetailsHowToFindControlRowDetails" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <!-- >> radgridview-row-details-how-to-find-control-row-details-block_1-xaml -->
+            <telerik:RadGridView.RowDetailsTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <telerik:RadComboBox Name="rcbCountries" />
+                        <!-- some other controls here -->
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadGridView.RowDetailsTemplate>
+            <!-- << radgridview-row-details-how-to-find-control-row-details-block_1-xaml -->
+        </telerik:RadGridView>
+
+        <!-- >> radgridview-row-details-how-to-find-control-row-details-block_2-xaml -->
+        <telerik:RadGridView Name="gridView" 
+        ItemsSource="{Binding Source={StaticResource itemsList}}"
+        LoadingRowDetails="gridView_LoadingRowDetails"
+        RowDetailsVisibilityMode="VisibleWhenSelected"/>
+        <!-- << radgridview-row-details-how-to-find-control-row-details-block_2-xaml -->
+
+    </Grid>
+</Window>

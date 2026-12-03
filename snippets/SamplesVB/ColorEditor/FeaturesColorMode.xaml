@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.ColorEditor.FeaturesColorMode"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesColorMode" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcoloreditor-features-color-mode-example_1_set_the_color_model_to_rgb-xaml -->
+        <telerik:RadColorEditor x:Name="colorEditor" SelectedColor="Red" ColorMode="RGB"/>
+        <!-- << radcoloreditor-features-color-mode-example_1_set_the_color_model_to_rgb-xaml -->
+
+        <!-- >> radcoloreditor-features-color-mode-example_2_set_the_color_model_to_hls-xaml -->
+        <telerik:RadColorEditor x:Name="colorEditor2" SelectedColor="Green" ColorMode="HLS"/>
+        <!-- << radcoloreditor-features-color-mode-example_2_set_the_color_model_to_hls-xaml -->
+
+        <!-- >> radcoloreditor-features-color-mode-example_3_set_the_color_model_to_hsv-xaml -->
+        <telerik:RadColorEditor x:Name="colorEditor3" SelectedColor="Green" ColorMode="HSV"/>
+        <!-- << radcoloreditor-features-color-mode-example_3_set_the_color_model_to_hsv-xaml -->
+
+        <!-- >> radcoloreditor-features-color-mode-example_4_set_the_color_model_to_cmyk-xaml -->
+        <telerik:RadColorEditor x:Name="colorEditor4" SelectedColor="Green" ColorMode="CMYK"/>
+        <!-- << radcoloreditor-features-color-mode-example_4_set_the_color_model_to_cmyk-xaml -->
+
+    </Grid>
+</Window>

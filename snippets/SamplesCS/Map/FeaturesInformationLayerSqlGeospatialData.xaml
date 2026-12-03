@@ -1,0 +1,47 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesInformationLayerSqlGeospatialData"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Map"
+        Title="FeaturesInformationLayerSqlGeospatialData" Height="450" Width="800">
+    <Grid>
+        <telerik:RadMap>
+
+            <!-- >> radmap-features-information-layer-sql-geospatial-data-block_1-xaml -->
+            <telerik:InformationLayer x:Name="informationLayer">
+                <telerik:InformationLayer.Reader>
+                    <telerik:SqlGeospatialDataReader x:Name="sqlGeospatialDataReader" 
+	                   ExtendedPropertySet="Area,string Latitude,double Longitude,double"
+	                   Source="{Binding Source={StaticResource domainServiceContext}, Path=LocationsWKTs}"
+	                   GeospatialPropertyName="Point" ToolTipFormat="Area" PreviewReadCompleted="reader_PreviewReadCompleted" />
+                </telerik:InformationLayer.Reader>
+            </telerik:InformationLayer>
+            <!-- << radmap-features-information-layer-sql-geospatial-data-block_1-xaml -->
+        </telerik:RadMap>
+        <!-- >> radmap-features-information-layer-sql-geospatial-data-block_2-xaml -->
+        <Grid x:Name="LayoutRoot">
+            <Grid.Resources>
+                <local:Database1Entities x:Key="dataBase" />
+            </Grid.Resources>
+            <telerik:RadMap x:Name="radMap"
+				Center="40,-100"
+				ZoomLevel="3">
+                <telerik:RadMap.Provider>
+                    <telerik:OpenStreetMapProvider />
+                </telerik:RadMap.Provider>
+                <telerik:InformationLayer x:Name="informationLayer2">
+                    <telerik:InformationLayer.Reader>
+                        <telerik:SqlGeospatialDataReader x:Name="sqlGeospatialDataReader1" 
+											 GeospatialPropertyName="Point"
+											 Source="{Binding Source={StaticResource dataBase}, Path=LocationsWKB}"
+											 ToolTipFormat="{}{Area} ({Latitude} : {Longitude})"
+											 PreviewReadCompleted="reader_PreviewReadCompleted" />
+                    </telerik:InformationLayer.Reader>
+                </telerik:InformationLayer>
+            </telerik:RadMap>
+        </Grid>
+
+        <!-- << radmap-features-information-layer-sql-geospatial-data-block_2-xaml -->
+
+    </Grid>
+</Window>

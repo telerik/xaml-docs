@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesInformationLayerShapefilesSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesInformationLayerShapefilesSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-information-layer-shapefiles-support-block_1-xaml -->
+        <telerik:RadMap x:Name="radMap">
+            <telerik:InformationLayer x:Name="informationLayer">
+                <telerik:InformationLayer.Reader>
+                    <telerik:MapShapeReader DataSource="/Silverlight.Help.RadMapSamples;component/Data/world.dbf"
+	                                    Source="/Silverlight.Help.RadMapSamples;component/Data/world.shp" />
+                </telerik:InformationLayer.Reader>
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-information-layer-shapefiles-support-block_1-xaml -->
+
+    </Grid>
+</Window>

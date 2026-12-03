@@ -1,0 +1,18 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.HowToClosePanes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToClosePanes" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-how-to-close-panes-example_1_set_ishidden-xaml -->
+        <telerik:RadPane x:Name="radPane" IsHidden="True"/>
+        <!-- << raddocking-how-to-close-panes-example_1_set_ishidden-xaml -->
+
+        <!-- >> raddocking-how-to-close-panes-example_2_set_closetabsonmousemiddlebuttondown-xaml -->
+        <telerik:RadPaneGroup CloseTabsOnMouseMiddleButtonDown="True">
+            <!-- ... -->
+        </telerik:RadPaneGroup>
+        <!-- << raddocking-how-to-close-panes-example_2_set_closetabsonmousemiddlebuttondown-xaml -->
+
+    </Grid>
+</Window>

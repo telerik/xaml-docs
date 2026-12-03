@@ -1,0 +1,48 @@
+<Window x:Class="WpfApplication.SamplesCS.RichTextBox.FeaturesMentions"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mentions="clr-namespace:Telerik.Windows.Documents.UI.Mentions;assembly=Telerik.Windows.Documents"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesMentions" Height="450" Width="800">
+    <Grid>
+<!-- >> radrichtextbox-features-mentions-block_1-xaml -->
+        <telerik:RadRichTextBox x:Name="radRichTextBox" >
+            <telerik:RadRichTextBox.MentionContext>
+                <mentions:MentionContext>
+                    <mentions:MentionContext.Providers>
+                        <mentions:PersonMentionProvider>
+                            <mentions:PersonMentionProvider.ItemsSource>
+                                <x:Array Type="mentions:PersonMentionItem">
+                                    <mentions:PersonMentionItem Name = "Maria Anders" Mail = "manders@somecompany.com" ImageSource="/Images/manders.png"/>
+                                    <mentions:PersonMentionItem Name = "Antonio Taquería" Mail = "ataqueria@somecompany.com" ImageSource="/Images/ataqueria.png"/>
+                                    <mentions:PersonMentionItem Name = "Thomas Hardy" Mail = "thardy@somecompany.com" ImageSource="/Images/thardy.png"/>
+                                    <mentions:PersonMentionItem Name = "Anabela Domingues" Mail = "adomingues@somecompany.com" ImageSource="/Images/adomingues.png"/>
+                                </x:Array>
+                            </mentions:PersonMentionProvider.ItemsSource>
+                        </mentions:PersonMentionProvider>
+                    </mentions:MentionContext.Providers>
+                </mentions:MentionContext>
+            </telerik:RadRichTextBox.MentionContext>
+        </telerik:RadRichTextBox>
+        <!-- << radrichtextbox-features-mentions-block_1-xaml -->
+
+        <telerik:RadRichTextBox x:Name="radRichTextBox" >
+            <telerik:RadRichTextBox.MentionContext>
+                <mentions:MentionContext>
+                    <mentions:MentionContext.Providers>
+                        <!-- >> radrichtextbox-features-mentions-block_12-xaml -->
+
+                        <mentions:PersonMentionProvider MentionCharacter="#">
+                            <mentions:PersonMentionProvider.ItemsSource>
+                                <x:Array Type="mentions:PersonMentionItem">
+                                    <!--...-->
+                                </x:Array>
+                            </mentions:PersonMentionProvider.ItemsSource>
+                        </mentions:PersonMentionProvider>
+                        <!-- << radrichtextbox-features-mentions-block_12-xaml -->
+                    </mentions:MentionContext.Providers>
+                </mentions:MentionContext>
+            </telerik:RadRichTextBox.MentionContext>
+        </telerik:RadRichTextBox>
+    </Grid>
+</Window>

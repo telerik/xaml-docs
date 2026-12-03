@@ -1,0 +1,42 @@
+<Window x:Class="WpfApplication.SamplesCS.RichTextBox.FeaturesDocumentRuler"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDocumentRuler" Height="450" Width="800">
+    <Grid>
+<!-- >> radrichtextbox-features-document-ruler-block_1-xaml -->
+    <telerik:DocumentRuler>
+        <telerik:RadRichTextBox />
+    </telerik:DocumentRuler>
+<!-- << radrichtextbox-features-document-ruler-block_1-xaml -->
+
+<!-- >> radrichtextbox-features-document-ruler-block_2-xaml -->
+    <telerik:DocumentRuler MarkersBrush="Orange">
+        <telerik:DocumentRuler.VerticalThumbStyle>
+            <Style TargetType="Thumb">
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="Thumb">
+                            <Rectangle Fill="Red" Width="12" Height="6"/>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+        </telerik:DocumentRuler.VerticalThumbStyle>
+        <telerik:DocumentRuler.HorizontalThumbStyle>
+            <Style TargetType="Thumb">
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="Thumb">
+                            <Rectangle Fill="LawnGreen" Width="6" Height="12"/>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+        </telerik:DocumentRuler.HorizontalThumbStyle>
+        <telerik:RadRichTextBox Name="radRichTextBox" IsSpellCheckingEnabled="False"/>
+    </telerik:DocumentRuler>
+<!-- << radrichtextbox-features-document-ruler-block_2-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,48 @@
+<Window x:Class="WpfApplication.SamplesCS.OfficeNavigationBar.PeekPopup"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PeekPopup" Height="450" Width="800">
+    <Grid>
+        <!-- >> radofficenavigationbar-peek-popup-block_1-xaml -->
+        <telerik:RadOfficeNavigationBar x:Name="radOfficeNavigationBar" IsPeekPopupEnabled="True"/>
+        <!-- << radofficenavigationbar-peek-popup-block_1-xaml -->
+
+        <!-- >> radofficenavigationbar-peek-popup-block_3-xaml -->
+        <telerik:RadOfficeNavigationBarItem Content="Mail" PeekPopupContent="Mail">
+            <telerik:RadOfficeNavigationBarItem.PeekPopupContentTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <telerik:RadGlyph Glyph="{StaticResource GlyphEmail}" Margin="0 0 7 0" FontSize="28" Foreground="LightBlue"/>
+                        <TextBlock Text="{Binding}" FontWeight="SemiBold" FontSize="28"/>
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadOfficeNavigationBarItem.PeekPopupContentTemplate>
+        </telerik:RadOfficeNavigationBarItem>
+        <!-- << radofficenavigationbar-peek-popup-block_3-xaml -->
+
+        <telerik:RadOfficeNavigationBarItem>
+            <!-- >> radofficenavigationbar-peek-popup-block_4-xaml -->
+            <telerik:RadOfficeNavigationBarItem.PeekPopupStyle>
+                <!--Set BasedOn property if NoXaml assemblies are used: BasedOn="{StaticResource RadCalloutStyle}"-->
+                <Style TargetType="telerik:RadCallout">
+                    <Setter Property="Height" Value="100"/>
+                    <Setter Property="Width" Value="150"/>
+                    <Setter Property="Background" Value="Bisque"/>
+                    <Setter Property="BorderBrush" Value="Red"/>
+                    <Setter Property="BorderThickness" Value="3"/>
+                </Style>
+            </telerik:RadOfficeNavigationBarItem.PeekPopupStyle>
+            <!-- << radofficenavigationbar-peek-popup-block_4-xaml -->
+        </telerik:RadOfficeNavigationBarItem>
+
+        <!-- >> radofficenavigationbar-peek-popup-block_5-xaml -->
+        <telerik:RadOfficeNavigationBarItem Content="Mail" PeekPopupContent="5" PeekPopupContentStringFormat="There are {0} new e-mails."/>
+        <!-- << radofficenavigationbar-peek-popup-block_5-xaml -->
+
+        <!-- >> radofficenavigationbar-peek-popup-block_6-xaml -->
+        <telerik:RadOfficeNavigationBar x:Name="radOfficeNavigationBar2" PeekPopupShowDelay="0" PeekPopupCloseDelay="1000"/>
+        <!-- << radofficenavigationbar-peek-popup-block_6-xaml -->
+
+    </Grid>
+</Window>

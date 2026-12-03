@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.RichTextBox.FeaturesContentControlsWorkingWithContentControlsUi"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesContentControlsWorkingWithContentControlsUi" Height="450" Width="800">
+    <Grid>
+<!-- >> radrichtextbox-features-content-controls-working-with-content-controls-ui-block_1-xaml -->
+
+        <telerik:RadRibbonButton 
+                        telerik:ScreenTip.Description="Insert a picture content control."
+                        SmallImage="{telerik:IconResource IconRelativePath=16/contentControl-picture.png,IconSources={StaticResource IconSources}}" 
+                        telerik:RadRichTextBoxRibbonUI.RichTextCommand="{Binding InsertStructuredDocumentTagCommand}"
+                        CommandParameter="Picture"
+                        Size="Small" telerik:ScreenTip.Title="Picture Content Control">
+        </telerik:RadRibbonButton>
+<!-- << radrichtextbox-features-content-controls-working-with-content-controls-ui-block_1-xaml -->
+
+<!-- >> radrichtextbox-features-content-controls-working-with-content-controls-ui-block_2-xaml -->
+
+        <telerik:RadRibbonButton x:Name="propertiesDialogButton"
+                        telerik:ScreenTip.Description="View or modify properties for the selected control."
+                        SmallImage="{telerik:IconResource IconRelativePath=16/contentControl-properties.png,IconSources={StaticResource IconSources}}"
+                        telerik:RadRichTextBoxRibbonUI.RichTextCommand="{Binding ShowContentControlPropertiesDialogCommand}"
+                        CommandParameter="Sdt"
+                        Size="Medium" telerik:ScreenTip.Title="Control Properties"
+                        Text="Properties">
+        </telerik:RadRibbonButton>
+<!-- << radrichtextbox-features-content-controls-working-with-content-controls-ui-block_2-xaml -->
+
+    </Grid>
+</Window>

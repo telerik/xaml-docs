@@ -1,0 +1,10 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- >> radwindow-features-window-icon-block_3-xaml -->
+    <DataTemplate x:Key="WindowIconTemplate">
+        <Image Source="/Images/WindowIcon.png" Stretch="None" />
+    </DataTemplate>
+    <!-- << radwindow-features-window-icon-block_3-xaml -->
+
+</ResourceDictionary>

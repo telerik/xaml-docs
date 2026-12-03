@@ -1,0 +1,88 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.PopulatingWithDataStaticData"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataStaticData" Height="450" Width="800">
+    <Grid x:Name="LayoutRoot">
+        <!-- >> radchartview-populating-with-data-static-data-example_1_declare_a_chart_in_xaml-xaml -->
+        <telerik:RadCartesianChart x:Name="chart"/>
+        <!-- << radchartview-populating-with-data-static-data-example_1_declare_a_chart_in_xaml-xaml -->
+
+        <!-- >> radchartview-populating-with-data-static-data-example_2_define_chart_s_axes-xaml -->
+        <telerik:RadCartesianChart x:Name="chart1">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis Maximum="100"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-populating-with-data-static-data-example_2_define_chart_s_axes-xaml -->
+
+        <!-- >> radchartview-populating-with-data-static-data-example_3_define_lineseries-xaml -->
+        <telerik:RadCartesianChart x:Name="chart2">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis Maximum="100"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+
+            <telerik:RadCartesianChart.Series>
+                <telerik:LineSeries Stroke="Orange"
+        							StrokeThickness="2"/>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-populating-with-data-static-data-example_3_define_lineseries-xaml -->
+
+        <!-- >> radchartview-populating-with-data-static-data-example_4_populate_the_lineseries_with_datapoints-xaml -->
+        <telerik:RadCartesianChart x:Name="chart3">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis Maximum="100"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+
+            <telerik:RadCartesianChart.Series>
+                <telerik:LineSeries Stroke="Orange"
+                                 StrokeThickness="2">
+                    <telerik:LineSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Value="20"/>
+                        <telerik:CategoricalDataPoint Value="40"/>
+                        <telerik:CategoricalDataPoint Value="35"/>
+                        <telerik:CategoricalDataPoint Value="40"/>
+                        <telerik:CategoricalDataPoint Value="30"/>
+                        <telerik:CategoricalDataPoint Value="50"/>
+                    </telerik:LineSeries.DataPoints>
+                </telerik:LineSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-populating-with-data-static-data-example_4_populate_the_lineseries_with_datapoints-xaml -->
+
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-populating-with-data-static-data-example_6_declare_grid_lines_in_chart-xaml -->
+            <telerik:RadCartesianChart.Grid>
+                <telerik:CartesianChartGrid MajorLinesVisibility="XY" />
+            </telerik:RadCartesianChart.Grid>
+            <!-- << radchartview-populating-with-data-static-data-example_6_declare_grid_lines_in_chart-xaml -->
+        </telerik:RadCartesianChart>
+
+        <!-- >> radchartview-populating-with-data-static-data-example_7_stylize_the_grid_lines-xaml -->
+        <telerik:CartesianChartGrid MajorLinesVisibility="XY" StripLinesVisibility="XY" IsTabStop="False">
+            <telerik:CartesianChartGrid.YStripeBrushes>
+                <SolidColorBrush Color="#FFD7D7D7" Opacity="0.3" />
+                <SolidColorBrush Color="Transparent" />
+            </telerik:CartesianChartGrid.YStripeBrushes>
+            <telerik:CartesianChartGrid.XStripeBrushes>
+                <SolidColorBrush Color="#FFD7D7D7" Opacity="0.3" />
+                <SolidColorBrush Color="Transparent" />
+            </telerik:CartesianChartGrid.XStripeBrushes>
+        </telerik:CartesianChartGrid>
+        <!-- << radchartview-populating-with-data-static-data-example_7_stylize_the_grid_lines-xaml -->
+
+    </Grid>
+</Window>

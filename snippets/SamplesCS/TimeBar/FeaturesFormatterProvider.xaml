@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.TimeBar.FeaturesFormatterProvider"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.TimeBar"
+        Title="FeaturesFormatterProvider" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtimebar-features-formatter-provider-block_1-xaml -->
+        <telerik:RadTimeBar PeriodStart="2011-01-01"
+	                    PeriodEnd="2011-01-05"
+	                    VisiblePeriodStart="2011-01-01"
+	                    VisiblePeriodEnd="2011-01-02.07:00:00">
+            <telerik:RadTimeBar.Resources>
+                <local:WeekFormatterProvider x:Key="WeekFormatterProvider"/>
+                <local:DayFormatterProvider x:Key="DayFormatterProvider"/>
+                <local:HourFormatterProvider x:Key="HourFormatterProvider"/>
+            </telerik:RadTimeBar.Resources>
+
+            <telerik:RadTimeBar.Intervals>
+                <telerik:WeekInterval FormatterProvider="{StaticResource WeekFormatterProvider}"/>
+                <telerik:DayInterval FormatterProvider="{StaticResource DayFormatterProvider}"/>
+                <telerik:HourInterval FormatterProvider="{StaticResource HourFormatterProvider}"/>
+            </telerik:RadTimeBar.Intervals>
+        </telerik:RadTimeBar>
+        <!-- << radtimebar-features-formatter-provider-block_1-xaml -->
+
+    </Grid>
+</Window>

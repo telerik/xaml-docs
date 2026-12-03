@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToGetPreviousNextParentSiblingNode"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToGetPreviousNextParentSiblingNode" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-how-to-get-previous-next-parent-sibling-node-block_1-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView">
+            <telerik:RadTreeViewItem Header="Sport Categories">
+                <telerik:RadTreeViewItem Header="Football">
+                    <telerik:RadTreeViewItem Header="Futsal"/>
+                    <telerik:RadTreeViewItem Header="Soccer"/>
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Tennis">
+                    <telerik:RadTreeViewItem Header="Table Tennis"/>
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Cycling">
+                    <telerik:RadTreeViewItem Header="Road Cycling"/>
+                    <telerik:RadTreeViewItem Header="Indoor Cycling"/>
+                    <telerik:RadTreeViewItem Header="Mountain Bike"/>
+                </telerik:RadTreeViewItem>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-how-to-get-previous-next-parent-sibling-node-block_1-xaml -->
+
+        <!-- >> radtreeview-how-to-get-previous-next-parent-sibling-node-block_2-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView2" SelectionChanged="radTreeView_SelectionChanged">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-how-to-get-previous-next-parent-sibling-node-block_2-xaml -->
+
+        <!-- flagged as unfixable: raw VB code pasted into .xaml-suffixed marker (block_8) -->
+
+    </Grid>
+</Window>

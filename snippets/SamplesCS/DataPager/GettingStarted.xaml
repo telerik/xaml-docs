@@ -1,0 +1,60 @@
+<Window x:Class="WpfApplication.SamplesCS.DataPager.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatapager-getting-started-example_1_declare_a_raddatapager-xaml -->
+        <telerik:RadDataPager x:Name="radDataPager" />
+        <!-- << raddatapager-getting-started-example_1_declare_a_raddatapager-xaml -->
+
+        <!-- >> raddatapager-getting-started-example_2_raddatapager_bound_to_a_collection-xaml -->
+        <telerik:RadDataPager x:Name="radDataPager2"
+                              PageSize="5" 
+                              Source="{Binding Clubs}"/>
+        <!-- << raddatapager-getting-started-example_2_raddatapager_bound_to_a_collection-xaml -->
+
+        <!-- >> raddatapager-getting-started-example_3_listbox_exposing_the_paged_collection-xaml -->
+
+        <Grid x:Name="LayoutRoot"
+                Background="White">
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <ListBox Name="itemsControl"
+                       ItemsSource="{Binding PagedSource, ElementName=radDataPager}"/>
+            <telerik:RadDataPager x:Name="radDataPager3"
+                                    Grid.Row="1"
+                                    DisplayMode="All"
+                                    PageSize="5"                          
+                                    Margin="0,10,0,0" 
+                                    Source="{Binding Clubs}"/>
+        </Grid>
+        <!-- << raddatapager-getting-started-example_3_listbox_exposing_the_paged_collection-xaml -->
+
+        <!-- >> raddatapager-getting-started-example_4_paging_radgridview-xaml -->
+
+        <Grid x:Name="LayoutRoot2"
+                Background="White">
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <telerik:RadGridView x:Name="radGridView"
+                                 ItemsSource="{Binding PagedSource, ElementName=radDataPager}"
+                                 AutoGenerateColumns="False">
+                <telerik:RadGridView.Columns>
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" />
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding CompanyName}" />
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding Title}" />
+                </telerik:RadGridView.Columns>
+            </telerik:RadGridView>
+            <telerik:RadDataPager x:Name="radDataPager4"
+                                  Source="{Binding Employees}"
+                                  PageSize="5" />
+        </Grid>
+        <!-- << raddatapager-getting-started-example_4_paging_radgridview-xaml -->
+
+    </Grid>
+</Window>

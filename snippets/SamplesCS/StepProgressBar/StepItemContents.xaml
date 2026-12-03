@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.StepProgressBar.StepItemContents"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StepItemContents" Height="450" Width="800">
+    <Grid>
+        <!-- >> radstepprogressbar-step-item-contents-block_1-xaml -->
+        <telerik:RadStepProgressBar>
+            <telerik:RadStepProgressBarItem AdditionalContent="Step 1" Content="Your Order" />
+            <telerik:RadStepProgressBarItem AdditionalContent="Step 2" Content="Cart" />
+            <telerik:RadStepProgressBarItem AdditionalContent="Step 3" Content="Payment" />
+        </telerik:RadStepProgressBar>
+        <!-- << radstepprogressbar-step-item-contents-block_1-xaml -->
+
+        <!-- >> radstepprogressbar-step-item-contents-block_2-xaml -->
+        <telerik:RadStepProgressBar Width="500" SelectedItemStatus="Indeterminate">
+            <telerik:RadStepProgressBar.Resources>
+                <DataTemplate x:Key="IndicatorContentTemplate">
+                    <TextBlock Text="{Binding}" />
+                </DataTemplate>
+            </telerik:RadStepProgressBar.Resources>
+            <telerik:RadStepProgressBarItem NotStartedIndicatorContent="N/A"
+										CompletedIndicatorContent="Yes"
+										IndeterminateIndicatorContent="..."
+										CompletedIndicatorContentTemplate="{StaticResource IndicatorContentTemplate}"
+										IndeterminateIndicatorContentTemplate="{StaticResource IndicatorContentTemplate}" />
+            <telerik:RadStepProgressBarItem NotStartedIndicatorContent="N/A"
+										CompletedIndicatorContent="Yes"
+										IndeterminateIndicatorContent="..."
+										CompletedIndicatorContentTemplate="{StaticResource IndicatorContentTemplate}"
+										IndeterminateIndicatorContentTemplate="{StaticResource IndicatorContentTemplate}"/>
+            <telerik:RadStepProgressBarItem NotStartedIndicatorContent="N/A"
+										CompletedIndicatorContent="Yes"
+										IndeterminateIndicatorContent="..."
+										CompletedIndicatorContentTemplate="{StaticResource IndicatorContentTemplate}"
+										IndeterminateIndicatorContentTemplate="{StaticResource IndicatorContentTemplate}"/>
+        </telerik:RadStepProgressBar>
+        <!-- << radstepprogressbar-step-item-contents-block_2-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.ColorPicker.FeaturesRadcolorselectorColorselectorAppearance"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRadcolorselectorColorselectorAppearance" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-appearance-block_1-xaml -->
+        <telerik:RadColorSelector NoColorVisibility="Visible" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-appearance-block_1-xaml -->
+
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-appearance-block_3-xaml -->
+        <telerik:RadColorSelector StandardPaletteVisibility="Visible" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-appearance-block_3-xaml -->
+
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-appearance-block_5-xaml -->
+        <telerik:RadColorSelector HeaderPaletteVisibility="Visible" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-appearance-block_5-xaml -->
+
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-appearance-block_7-xaml -->
+        <telerik:RadColorSelector StandardPaletteHeaderText="Header" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-appearance-block_7-xaml -->
+
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-appearance-block_9-xaml -->
+        <telerik:RadColorSelector MainPaletteHeaderText="Header" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-appearance-block_9-xaml -->
+
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-appearance-block_11-xaml -->
+        <telerik:RadColorSelector NoColorText="No Color Text" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-appearance-block_11-xaml -->
+
+    </Grid>
+</Window>

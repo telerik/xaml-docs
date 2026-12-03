@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.HowToTouchEventCelltemplate"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToTouchEventCelltemplate" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-how-to-touch-event-celltemplate-block_1-xaml -->
+                <telerik:GridViewColumn>
+                    <telerik:GridViewColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Name="Button1"
+                                          Content="Do Some Action" 
+                                          Command="{Binding CustomCommand}"
+                                          Margin="5"
+                                          telerik:TouchManager.TouchMode="None"
+                                          HorizontalAlignment="Left"/>
+                        </DataTemplate>
+                    </telerik:GridViewColumn.CellTemplate>
+                </telerik:GridViewColumn>
+                <!-- << radgridview-how-to-touch-event-celltemplate-block_1-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+    </Grid>
+</Window>

@@ -1,0 +1,85 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesMapLegend"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesMapLegend" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-map-legend-block_1-xaml -->
+        <telerik:RadMap x:Name="radMap"
+	                Width="600"
+	                Height="480"
+	                UseDefaultLayout="False">
+        </telerik:RadMap>
+        <telerik:MapLegend x:Name="mapLegend">
+        </telerik:MapLegend>
+        <!-- << radmap-features-map-legend-block_1-xaml -->
+
+        <!-- >> radmap-features-map-legend-block_2-xaml -->
+        <telerik:RadMap x:Name="radMap1"
+	                Width="600"
+	                Height="480"
+	                UseDefaultLayout="False">
+            <telerik:InformationLayer x:Name="informationLayer1">
+                <telerik:InformationLayer.Reader>
+                    <telerik:MapShapeReader DataSource="/Silverlight.Help.RadMapSamples;component/Data/world.dbf"
+	                                    Source="/Silverlight.Help.RadMapSamples;component/Data/world.shp" />
+                </telerik:InformationLayer.Reader>
+                <telerik:InformationLayer.Colorizer>
+                    <telerik:ColorMeasureScale ExtendedPropertyName="SQKM"
+	                                        Mode="Count"
+	                                        TickMarkCount="7">
+                        <telerik:ColorMeasureScale.ShapeFillCollection>
+                            <telerik:MapShapeFill Fill="#FFF0D9"
+	                                            Stroke="#B1946D"
+	                                            StrokeThickness="1" />
+                            <telerik:MapShapeFill Fill="#FFE4BA"
+	                                            Stroke="#B1946D"
+	                                            StrokeThickness="1" />
+                            <telerik:MapShapeFill Fill="#FFDBA3"
+	                                            Stroke="#B1946D"
+	                                            StrokeThickness="1" />
+                            <telerik:MapShapeFill Fill="#FFD28D"
+	                                            Stroke="#B1946D"
+	                                            StrokeThickness="1" />
+                            <telerik:MapShapeFill Fill="#FFBF5C"
+	                                            Stroke="#B1946D"
+	                                            StrokeThickness="1" />
+                            <telerik:MapShapeFill Fill="#FFAF33"
+	                                            Stroke="#B1946D"
+	                                            StrokeThickness="1" />
+                            <telerik:MapShapeFill Fill="#E2942D"
+	                                            Stroke="#B1946D"
+	                                            StrokeThickness="1" />
+                        </telerik:ColorMeasureScale.ShapeFillCollection>
+                        <telerik:ColorMeasureScale.HighlightFillCollection>
+                            <telerik:MapShapeFill Fill="Orange"
+	                                            Stroke="#B1946D"
+	                                            StrokeThickness="1" />
+                        </telerik:ColorMeasureScale.HighlightFillCollection>
+                    </telerik:ColorMeasureScale>
+                </telerik:InformationLayer.Colorizer>
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+        <telerik:MapLegend Layer="{Binding ElementName=informationLayer}"
+	                    VerticalAlignment="Bottom"
+	                    HorizontalAlignment="Right">
+        </telerik:MapLegend>
+        <!-- << radmap-features-map-legend-block_2-xaml -->
+
+        <!-- >> radmap-features-map-legend-block_4-xaml -->
+        <telerik:MapLegend x:Name="mapLegend1"
+	                    Layer="{Binding ElementName=informationLayer}"
+	                    Header="Area (in million sq.km.):"
+	                    VerticalAlignment="Bottom"
+	                    HorizontalAlignment="Right"
+	                    Format="{}{0:0,,.0}"
+	                    MarkerSize="40,20"
+	                    MarkerSpacing="0"
+	                    LabelLayout="Between"
+	                    LabelLocation="BottomRight"
+	                    Margin="0,0,10,10">
+        </telerik:MapLegend>
+        <!-- << radmap-features-map-legend-block_4-xaml -->
+
+    </Grid>
+</Window>

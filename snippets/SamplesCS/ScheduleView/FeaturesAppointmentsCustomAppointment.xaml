@@ -1,0 +1,27 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.FeaturesAppointmentsCustomAppointment"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesAppointmentsCustomAppointment" Height="450" Width="800">
+    <Grid>
+        <!-- >> radscheduleview-features-appointments-custom-appointment-block_5-xaml -->
+        <CheckBox Grid.Row="4" Grid.Column="1" Margin="3" Content="Is done?" IsChecked="{Binding Occurrence.Appointment.IsDone, Mode=TwoWay}"/>
+        <!-- << radscheduleview-features-appointments-custom-appointment-block_5-xaml -->
+
+        <!-- >> radscheduleview-features-appointments-custom-appointment-block_6-xaml -->
+        <Ellipse Fill="Green" Width="12" Height="12" VerticalAlignment="Top" Margin="10 5 5 5" HorizontalAlignment="Left" Visibility="{Binding Appointment.IsDone, Converter={StaticResource BooleanToVisibilityConverter}}" />
+        <!-- << radscheduleview-features-appointments-custom-appointment-block_6-xaml -->
+
+        <Grid.Resources>
+            <!-- >> radscheduleview-features-appointments-custom-appointment-block_7-xaml -->
+            <DataTemplate x:Key="ToolTipTemplate">
+                <StackPanel Orientation="Horizontal" MinWidth="140" Margin="0 5">
+                    <TextBlock MaxWidth="200" TextWrapping="Wrap" Text="{Binding Subject}"/>
+                    <TextBlock Text="(Done)" Grid.Row="1" Margin="5 0 5 0" Foreground="#FF191D1A" Visibility="{Binding Appointment.IsDone, Converter={StaticResource BooleanToVisibilityConverter}}" FontStyle="Italic" />
+                </StackPanel>
+            </DataTemplate>
+            <!-- << radscheduleview-features-appointments-custom-appointment-block_7-xaml -->
+        </Grid.Resources>
+
+    </Grid>
+</Window>

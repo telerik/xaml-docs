@@ -1,0 +1,62 @@
+<Window x:Class="WpfApplication.SamplesCS.PdfViewer.UiViewerModes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:converters="clr-namespace:Telerik.Windows.Documents.Converters;assembly=Telerik.Windows.Controls.FixedDocumentViewers"
+        Title="UiViewerModes" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpdfviewer-ui-viewer-modes-block_1-xaml -->
+        <telerik:RadToolBar DataContext="{Binding ElementName=pdfViewer, Path=CommandDescriptors}">
+            <telerik:RadToolBar.Resources>
+                <converters:FixedDocumentViewerModeConverter x:Key="ModeConverter" />
+            </telerik:RadToolBar.Resources>
+            <telerik:RadToggleButton IsChecked="{Binding FixedDocumentViewer.Mode, Mode=TwoWay, Converter={StaticResource ModeConverter}, ConverterParameter=Pan}" Margin="2" Padding="0" IsBackgroundVisible="False" HorizontalAlignment="Left" VerticalAlignment="Stretch">
+                <ToolTipService.ToolTip>
+                    <TextBlock Text="Pan" />
+                </ToolTipService.ToolTip>
+                <Image Source="/Telerik.Windows.Controls.FixedDocumentViewers;component/Images/hand-free.png" Stretch="None" />
+            </telerik:RadToggleButton>
+
+            <telerik:RadToggleButton IsChecked="{Binding FixedDocumentViewer.Mode, Mode=TwoWay, Converter={StaticResource ModeConverter}, ConverterParameter=TextSelection}" Margin="2" Padding="0" IsBackgroundVisible="False" HorizontalAlignment="Left" VerticalAlignment="Stretch">
+                <ToolTipService.ToolTip>
+                    <TextBlock Text="Text Selection" />
+                </ToolTipService.ToolTip>
+                <Image Source="/Telerik.Windows.Controls.FixedDocumentViewers;component/Images/text-selection.png" Stretch="None" />
+            </telerik:RadToggleButton>
+        </telerik:RadToolBar>
+
+        <telerik:RadPdfViewer Grid.Row="1" x:Name="pdfViewer" DefaultImportSettings="ReadAllAtOnce" DocumentSource="/PdfViewerDemo;component/SampleData/test.pdf" />
+        <!-- << radpdfviewer-ui-viewer-modes-block_1-xaml -->
+
+        <!-- >> radpdfviewer-ui-viewer-modes-block_2-xaml -->
+        <telerik:RadToolBar DataContext="{Binding ElementName=pdfViewer, Path=CommandDescriptors}">
+            <telerik:RadToolBar.Resources>
+                <converters:FixedDocumentViewerModeConverter x:Key="ModeConverter" />
+            </telerik:RadToolBar.Resources>
+            <telerik:RadToggleButton IsChecked="{Binding FixedDocumentViewer.Mode, Mode=TwoWay, Converter={StaticResource ModeConverter}, ConverterParameter=Pan}" Margin="2" Padding="0" IsBackgroundVisible="False" HorizontalAlignment="Left" VerticalAlignment="Stretch">
+                <ToolTipService.ToolTip>
+                    <TextBlock Text="Pan" />
+                </ToolTipService.ToolTip>
+                <Image Source="pack://application:,,,/Telerik.Windows.Controls.FixedDocumentViewers;component/Images/hand-free.png" Stretch="None" />
+            </telerik:RadToggleButton>
+
+            <telerik:RadToggleButton IsChecked="{Binding FixedDocumentViewer.Mode, Mode=TwoWay, Converter={StaticResource ModeConverter}, ConverterParameter=TextSelection}" Margin="2" Padding="0" IsBackgroundVisible="False" HorizontalAlignment="Left" VerticalAlignment="Stretch">
+                <ToolTipService.ToolTip>
+                    <TextBlock Text="Text Selection" />
+                </ToolTipService.ToolTip>
+                <Image Source="pack://application:,,,/Telerik.Windows.Controls.FixedDocumentViewers;component/Images/text-selection.png" Stretch="None" />
+            </telerik:RadToggleButton>
+        </telerik:RadToolBar>
+
+        <telerik:RadPdfViewer Grid.Row="1" DefaultImportSettings="ReadAllAtOnce" DocumentSource="/PdfViewerDemo;component/SampleData/test.pdf" />
+        <!-- << radpdfviewer-ui-viewer-modes-block_2-xaml -->
+        <TextBlock>
+            
+  
+<!-- >> radpdfviewer-ui-viewer-modes-block_3-xaml -->
+	xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+	xmlns:converters="clr-namespace:Telerik.Windows.Documents.Converters;assembly=Telerik.Windows.Controls.FixedDocumentViewers"
+<!-- << radpdfviewer-ui-viewer-modes-block_3-xaml -->
+        </TextBlock>
+    </Grid>
+</Window>

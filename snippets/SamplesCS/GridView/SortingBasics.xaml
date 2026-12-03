@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.SortingBasics"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SortingBasics" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-sorting-basics-example_1_specify_sortmemberpath-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding CompanyName}" SortMemberPath="Name" />
+                <!-- << radgridview-sorting-basics-example_1_specify_sortmemberpath-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+        <!-- >> radgridview-sorting-basics-example_2_disable_sorting-xaml -->
+        <telerik:RadGridView CanUserSortColumns="False" />
+        <!-- << radgridview-sorting-basics-example_2_disable_sorting-xaml -->
+
+        <!-- >> radgridview-sorting-basics-example_3_disable_sorting_for_a_particular_column-xaml -->
+        <telerik:GridViewColumn IsSortable="False" />
+        <!-- << radgridview-sorting-basics-example_3_disable_sorting_for_a_particular_column-xaml -->
+
+        <!-- >> radgridview-sorting-basics-example_4_handle_the_sorting_and_sorted_events-xaml -->
+        <telerik:RadGridView Sorting="radGridView_Sorting" 
+                     Sorted="radGridView_Sorted" />
+        <!-- << radgridview-sorting-basics-example_4_handle_the_sorting_and_sorted_events-xaml -->
+
+    </Grid>
+</Window>

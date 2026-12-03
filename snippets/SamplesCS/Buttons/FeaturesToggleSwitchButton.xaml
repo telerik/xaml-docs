@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.Buttons.FeaturesToggleSwitchButton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesToggleSwitchButton" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbuttons-features-toggle-switch-button-defining_a_toggle_switch_button_in_xaml-xaml -->
+        <telerik:RadToggleSwitchButton ContentPosition="Both" CheckedContent="ON" UncheckedContent="OFF" />
+        <!-- << radbuttons-features-toggle-switch-button-defining_a_toggle_switch_button_in_xaml-xaml -->
+
+        <!-- >> radbuttons-features-toggle-switch-button-enabling_the_three_state_mode-xaml -->
+        <telerik:RadToggleSwitchButton IsThreeState="True" ContentPosition="Both" CheckedContent="ON" UncheckedContent="OFF" />
+        <!-- << radbuttons-features-toggle-switch-button-enabling_the_three_state_mode-xaml -->
+
+        <!-- >> radbuttons-features-toggle-switch-button-setting_check_uncheckcontent_property-xaml -->
+        <telerik:RadToggleSwitchButton CheckedContent="Red" UncheckedContent="Green" />
+        <!-- << radbuttons-features-toggle-switch-button-setting_check_uncheckcontent_property-xaml -->
+
+        <!-- >> radbuttons-features-toggle-switch-button-setting_track_size_properties-xaml -->
+        <telerik:RadToggleSwitchButton UncheckedContent="Red" CheckedContent="Green" ContentPosition="Both" TrackHeight="30" TrackWidth="90" />
+        <!-- << radbuttons-features-toggle-switch-button-setting_track_size_properties-xaml -->
+
+        <!-- >> radbuttons-features-toggle-switch-button-setting_thumb_size_properties-xaml -->
+        <telerik:RadToggleSwitchButton UncheckedContent="Red" CheckedContent="Green" ContentPosition="Both" TrackHeight="30" TrackWidth="90" ThumbHeight="15" ThumbWidth="50"/>
+        <!-- << radbuttons-features-toggle-switch-button-setting_thumb_size_properties-xaml -->
+
+        <!-- >> radbuttons-features-toggle-switch-button-setting_track_corner_radius_properties-xaml -->
+        <telerik:RadToggleSwitchButton ContentPosition="Both" 
+        				       CheckedContent="On" 
+        				       UncheckedContent="Off"
+        				       CheckedTrackRadius="10"
+        				       UncheckedTrackRadius="10"/>
+        <!-- << radbuttons-features-toggle-switch-button-setting_track_corner_radius_properties-xaml -->
+
+    </Grid>
+</Window>

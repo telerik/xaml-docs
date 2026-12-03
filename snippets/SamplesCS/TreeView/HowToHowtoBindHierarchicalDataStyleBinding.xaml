@@ -1,0 +1,58 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToHowtoBindHierarchicalDataStyleBinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:example="clr-namespace:WpfApplication.SamplesCS.TreeView"
+        xmlns:sampleData="clr-namespace:WpfApplication.SamplesCS.TreeView"
+        Title="HowToHowtoBindHierarchicalDataStyleBinding" Height="450" Width="800">
+    <Grid>
+        <UserControl>
+            <!-- >> radtreeview-how-to-howto-bind-hierarchical-data-style-binding-block_9-xaml -->
+            <UserControl.Resources>
+                <example:DataSource x:Key="TreeViewDataSource"/>
+            </UserControl.Resources>
+            <!-- << radtreeview-how-to-howto-bind-hierarchical-data-style-binding-block_9-xaml -->
+            <Grid>
+                <Grid.Resources>
+                    <!-- >> radtreeview-how-to-howto-bind-hierarchical-data-style-binding-block_11-xaml -->
+                    <!--Data template for the Person object-->
+                    <DataTemplate  DataType="{x:Type sampleData:Person}">
+                        <TextBlock Text="{Binding Name}" Foreground="Red" FontSize="16" FontFamily="Verdana" />
+                    </DataTemplate>
+
+                    <!--Data template for the Department object-->
+                    <HierarchicalDataTemplate DataType="{x:Type sampleData:Department}" ItemsSource="{Binding Employees}">
+                        <TextBlock Text="{Binding Name}" Foreground="Blue" FontSize="22" FontFamily="Verdana" />
+                    </HierarchicalDataTemplate>
+
+                    <!--Data template for the Organization object-->
+                    <HierarchicalDataTemplate  DataType="{x:Type sampleData:Organization}" ItemsSource="{Binding Departments}">
+                        <TextBlock Text="{Binding Name}" Foreground="Green" FontSize="28" FontFamily="Verdana" />
+                    </HierarchicalDataTemplate>
+                    <!-- << radtreeview-how-to-howto-bind-hierarchical-data-style-binding-block_11-xaml -->
+
+                    <!-- >> radtreeview-how-to-howto-bind-hierarchical-data-style-binding-block_12-xaml -->
+                    <Style x:Key="ItemContainerStyle" TargetType="{x:Type telerik:RadTreeViewItem}">
+                        <Setter Property="IsSelected" Value="{Binding Path=Selected}"/>
+                        <Setter Property="IsExpanded" Value="{Binding Path=Expanded}"/>
+                    </Style>
+                    <!-- << radtreeview-how-to-howto-bind-hierarchical-data-style-binding-block_12-xaml -->
+                </Grid.Resources>
+
+                <!-- >> radtreeview-how-to-howto-bind-hierarchical-data-style-binding-block_10-xaml -->
+                <telerik:RadTreeView  Margin="8"
+	    SelectionMode="Multiple"      
+	    ItemsSource="{Binding Source={StaticResource TreeViewDataSource}}"/>
+                <!-- << radtreeview-how-to-howto-bind-hierarchical-data-style-binding-block_10-xaml -->
+
+                <!-- >> radtreeview-how-to-howto-bind-hierarchical-data-style-binding-block_13-xaml -->
+                <telerik:RadTreeView x:Name="radTreeView2" Margin="8"
+	    SelectionMode="Multiple"      
+	    ItemsSource="{Binding Source={StaticResource TreeViewDataSource}}"
+	    ItemContainerStyle="{StaticResource ItemContainerStyle}"/>
+                <!-- << radtreeview-how-to-howto-bind-hierarchical-data-style-binding-block_13-xaml -->
+
+            </Grid>
+        </UserControl>
+    </Grid>
+</Window>

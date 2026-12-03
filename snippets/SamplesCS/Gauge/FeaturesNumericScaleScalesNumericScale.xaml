@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.Gauge.FeaturesNumericScaleScalesNumericScale"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesNumericScaleScalesNumericScale" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgauge-features-numeric-scale-scales-numeric-scale-block_1-xaml -->
+        <telerik:NumericScale Min="0" Max="1000">
+        </telerik:NumericScale>
+        <!-- << radgauge-features-numeric-scale-scales-numeric-scale-block_1-xaml -->
+
+        <!-- >> radgauge-features-numeric-scale-scales-numeric-scale-block_2-xaml -->
+        <telerik:NumericScale Min="0"
+                              Max="1000"
+                              Multiplier="10">
+        </telerik:NumericScale>
+        <!-- << radgauge-features-numeric-scale-scales-numeric-scale-block_2-xaml -->
+
+        <!-- >> radgauge-features-numeric-scale-scales-numeric-scale-block_3-xaml -->
+        <telerik:RadRadialGauge Width="200" Height="200" telerik:StyleManager.Theme="Windows8">
+            <telerik:RadialScale Min="0" Max="100"/>
+            <telerik:NumericScale Min="0" Max="1000"
+                                  Multiplier="10" >
+                <telerik:NumericIndicator Value="1" 
+                                          telerik:ScaleObject.RelativeX="0.23"
+                                          telerik:ScaleObject.RelativeY="0.38">
+                    <telerik:NumericIndicator.Positions>
+                        <telerik:FontNumberPosition FontSize="30"/>
+                        <telerik:FontNumberPosition FontSize="30" />
+                        <telerik:FontNumberPosition FontSize="30" />
+                        <telerik:FontNumberPosition FontSize="30" />
+                        <telerik:FontNumberPosition FontSize="30" />
+                        <telerik:FontNumberPosition FontSize="30" />
+                    </telerik:NumericIndicator.Positions>
+                </telerik:NumericIndicator>
+            </telerik:NumericScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-features-numeric-scale-scales-numeric-scale-block_3-xaml -->
+
+    </Grid>
+</Window>

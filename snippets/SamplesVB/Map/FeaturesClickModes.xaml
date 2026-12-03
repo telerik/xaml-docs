@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesClickModes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesClickModes" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-click-modes-block_1-xaml -->
+        <telerik:RadMap x:Name="radMap"
+	                MouseClickMode="Center"
+	                MouseDoubleClickMode="ZoomToPoint" />
+        <!-- << radmap-features-click-modes-block_1-xaml -->
+
+        <!-- >> radmap-features-click-modes-block_2-xaml -->
+        <telerik:RadMap x:Name="radMap1"
+	                MouseClickMode="None"
+	                MouseDoubleClickMode="None"
+	                MapMouseClick="radMap_MapMouseClick"
+	                MapMouseDoubleClick="radMap_MapMouseDoubleClick" />
+        <!-- << radmap-features-click-modes-block_2-xaml -->
+
+    </Grid>
+</Window>

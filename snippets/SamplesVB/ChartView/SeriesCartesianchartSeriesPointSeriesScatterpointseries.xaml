@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesCartesianchartSeriesPointSeriesScatterpointseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="clr-namespace:WpfApplication.SamplesCS.ChartViewAliases"
+        Title="SeriesCartesianchartSeriesPointSeriesScatterpointseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-cartesianchart-series-point-series-scatterpointseries-example_1_declaring_an_scatterpointseries_in_xaml-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:ScatterPointSeries>
+                    <telerik:ScatterPointSeries.DataPoints>
+                        <telerik:ScatterDataPoint XValue="0" YValue="2" />
+                        <telerik:ScatterDataPoint XValue="1" YValue="5" />
+                        <telerik:ScatterDataPoint XValue="2" YValue="3" />
+                        <telerik:ScatterDataPoint XValue="3" YValue="10" />
+                        <telerik:ScatterDataPoint XValue="4" YValue="9" />
+                        <telerik:ScatterDataPoint XValue="5" YValue="7" />
+                        <telerik:ScatterDataPoint XValue="6" YValue="1" />
+                    </telerik:ScatterPointSeries.DataPoints>
+                </telerik:ScatterPointSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-series-cartesianchart-series-point-series-scatterpointseries-example_1_declaring_an_scatterpointseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-point-series-scatterpointseries-example_3_specify_a_scatterpointseries_in_xaml-xaml -->
+        <telerik:ScatterPointSeries ItemsSource="{Binding}" YValueBinding="YValue" XValueBinding="XValue"/>
+        <!-- << radchartview-series-cartesianchart-series-point-series-scatterpointseries-example_3_specify_a_scatterpointseries_in_xaml-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesOverviewMouseSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesOverviewMouseSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-overview-mouse-support-block_1-xaml -->
+        <telerik:RadGridView x:Name="radGridView" MouseWheel="radGridView_MouseWheel" />
+        <!-- << radgridview-features-overview-mouse-support-block_1-xaml -->
+
+    </Grid>
+</Window>

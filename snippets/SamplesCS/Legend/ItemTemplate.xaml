@@ -1,0 +1,38 @@
+<Window x:Class="WpfApplication.SamplesCS.Legend.ItemTemplate"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ItemTemplate" Height="450" Width="800">
+    <Grid>
+        <!-- >> radlegend-itemtemplate-simple_demonstration_wpf-xaml -->
+        <telerik:RadLegend HorizontalAlignment="Center" UseLayoutRounding="True">
+            <telerik:RadLegend.ItemTemplate>
+                <DataTemplate>
+                    <Border Background="{Binding MarkerFill}" BorderThickness="1" BorderBrush="{Binding MarkerStroke}">
+                        <Grid>
+                            <TextBlock Text="{Binding Title}" Foreground="White" Margin="15 0 0 0" />
+                            <Path Width="12" 
+                                  Height="12" 
+                                  Fill="White" 
+                                  HorizontalAlignment="Left">
+                                <Path.Data>
+                                    <Binding Path="ActualMarkerGeometry"
+                                         RelativeSource="{RelativeSource AncestorType=telerik:LegendItemControl}">
+                                    </Binding>
+                                </Path.Data>
+                            </Path>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </telerik:RadLegend.ItemTemplate>
+            <telerik:RadLegend.Items>
+                <telerik:LegendItemCollection>
+                    <telerik:LegendItem MarkerFill="#FF55AA33" MarkerStroke="Black" Title="Legend item 1" />
+                    <telerik:LegendItem MarkerFill="#FFCC3399" MarkerStroke="Black" Title="Legend item 2" />
+                    <telerik:LegendItem MarkerFill="#FF5511BB" MarkerStroke="Black" Title="Legend item 3" />
+                </telerik:LegendItemCollection>
+            </telerik:RadLegend.Items>
+        </telerik:RadLegend>
+        <!-- << radlegend-itemtemplate-simple_demonstration_wpf-xaml -->
+    </Grid>
+</Window>

@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.ComboBox.HowtoCreateAWatermark"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoCreateAWatermark" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcombobox-howto-create-a-watermark-example_1_setting_the_emptytext_property-xaml -->
+        <telerik:RadComboBox Width="200"
+        					 ItemsSource="12345"
+        					 EmptyText="Select an item">
+        </telerik:RadComboBox>
+        <!-- << radcombobox-howto-create-a-watermark-example_1_setting_the_emptytext_property-xaml -->
+
+        <!-- >> radcombobox-howto-create-a-watermark-example_2_set_the_emptyselectionboxtemplate_property-xaml -->
+        <StackPanel>
+            <StackPanel.Resources>
+                <DataTemplate x:Key="EmptyTemplate">
+                    <TextBlock FontWeight="Bold" FontFamily="Comic Sans" FontStyle="Italic" Text="Please select an agency" />
+                </DataTemplate>
+            </StackPanel.Resources>
+            <telerik:RadComboBox Width="200"
+                                    ItemsSource="12345"
+                                    EmptySelectionBoxTemplate="{StaticResource EmptyTemplate}">
+            </telerik:RadComboBox>
+        </StackPanel>
+        <!-- << radcombobox-howto-create-a-watermark-example_2_set_the_emptyselectionboxtemplate_property-xaml -->
+
+    </Grid>
+</Window>

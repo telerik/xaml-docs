@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.FeaturesGrouping"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesGrouping" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-features-grouping-ungrouping-xaml -->
+        <telerik:RadDiagram IsSnapToItemsEnabled="False" x:Name="diagram" HorizontalAlignment="Stretch" Height="200" Width="800"
+        IsBackgroundSurfaceVisible="True"  />
+        <telerik:RadButton  Command="telerik:DiagramCommands.Group"
+        CommandTarget="{Binding ElementName=diagram}" Content="Group" />
+        <telerik:RadButton  Command="telerik:DiagramCommands.Ungroup"
+        CommandTarget="{Binding ElementName=diagram}" Content="Ungroup" />
+        <!-- << raddiagram-features-grouping-ungrouping-xaml -->
+
+    </Grid>
+</Window>

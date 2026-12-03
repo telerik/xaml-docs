@@ -1,0 +1,46 @@
+<Window x:Class="WpfApplication.SamplesCS.Watermarktextbox.EmbeddedLabel"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="EmbeddedLabel" Height="450" Width="800">
+    <Grid>
+        <!-- >> radwatermarktextbox-embedded-label-block_1-xaml -->
+        <telerik:RadWatermarkTextBox Label="First Name" />
+        <!-- << radwatermarktextbox-embedded-label-block_1-xaml -->
+
+        <!-- >> radwatermarktextbox-embedded-label-block_2-xaml -->
+        <telerik:RadWatermarkTextBox KeepLabelFloated="True" />
+        <!-- << radwatermarktextbox-embedded-label-block_2-xaml -->
+
+        <!-- >> radwatermarktextbox-embedded-label-block_4-xaml -->
+        <telerik:RadWatermarkTextBox Label="First Name">
+            <telerik:RadWatermarkTextBox.LabelStyle>
+                <!-- if you use the NoXaml dlls, set the BasedOn property as well: -->
+                <!--  <Style TargetType="telerik:Label" BasedOn="{StaticResource WatermarkTextBoxLabelStyle}"> -->
+                <Style TargetType="telerik:Label">
+                    <Setter Property="Foreground" Value="#5CB9DE" />
+                    <Setter Property="FontStyle" Value="Italic" />
+                </Style>
+            </telerik:RadWatermarkTextBox.LabelStyle>
+        </telerik:RadWatermarkTextBox>
+        <!-- << radwatermarktextbox-embedded-label-block_4-xaml -->
+
+        <!-- >> radwatermarktextbox-embedded-label-block_5-xaml -->
+        <telerik:RadWatermarkTextBox Label="First Name">
+            <telerik:AnimationManager.AnimationSelector>
+                <telerik:AnimationSelector>
+                    <telerik:AnimationGroup AnimationName="LabelFloatAnimation">
+                        <telerik:LabelPositionAnimation TargetElementName="PART_LabelVisualElement" Duration="00:00:00.500" Direction="Out"  />
+                        <telerik:FontSizeAnimation TargetElementName="PART_LabelVisualElement" Duration="00:00:00.500" Direction="Out" />
+                    </telerik:AnimationGroup>
+                    <telerik:AnimationGroup AnimationName="LabelCenterAnimation">
+                        <telerik:LabelPositionAnimation TargetElementName="PART_LabelVisualElement" Duration="00:00:00.500" Direction="In"  />
+                        <telerik:FontSizeAnimation TargetElementName="PART_LabelVisualElement" Duration="00:00:00.500" Direction="In" />
+                    </telerik:AnimationGroup>
+                </telerik:AnimationSelector>
+            </telerik:AnimationManager.AnimationSelector>
+        </telerik:RadWatermarkTextBox>
+        <!-- << radwatermarktextbox-embedded-label-block_5-xaml -->
+
+    </Grid>
+</Window>

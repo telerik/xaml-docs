@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.DateRangePicker.CustomizingAppearance"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="CustomizingAppearance" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddaterangepicker-customizing-appearance-setting_the_areweeknumbersvisible_and_areweeknamesvisible_properties-xaml -->
+        <telerik:RadDateRangePicker AreWeekNamesVisible="True" AreWeekNumbersVisible="True" />
+        <!-- << raddaterangepicker-customizing-appearance-setting_the_areweeknumbersvisible_and_areweeknamesvisible_properties-xaml -->
+
+        <!-- >> raddaterangepicker-customizing-appearance-setting_the_isclearbuttonvisible_property-xaml -->
+        <telerik:RadDateRangePicker IsClearButtonVisible="False"/>
+        <!-- << raddaterangepicker-customizing-appearance-setting_the_isclearbuttonvisible_property-xaml -->
+
+        <!-- >> raddaterangepicker-customizing-appearance-setting_the_istopbarvisible_property-xaml -->
+        <telerik:RadDateRangePicker IsTopBarVisible="False"/>
+        <!-- << raddaterangepicker-customizing-appearance-setting_the_istopbarvisible_property-xaml -->
+
+        <!-- >> raddaterangepicker-customizing-appearance-setting_the_headervisibility_property-xaml -->
+        <telerik:RadDateRangePicker HeaderVisibility="Collapsed"/>
+        <!-- << raddaterangepicker-customizing-appearance-setting_the_headervisibility_property-xaml -->
+
+        <!-- >> raddaterangepicker-customizing-appearance-setting_the_isdefaultrangespanelvisible_property-xaml -->
+        <telerik:RadDateRangePicker IsDefaultRangesPanelVisible="False"/>
+        <!-- << raddaterangepicker-customizing-appearance-setting_the_isdefaultrangespanelvisible_property-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,46 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesFunnelchartSeriesFunnelseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SeriesFunnelchartSeriesFunnelseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-funnelchart-series-funnelseries-example_1_declaring_an_funnelseries_in_xaml-xaml -->
+        <telerik:RadFunnelChart Palette="Windows8">
+            <telerik:FunnelSeries>
+                <telerik:FunnelSeries.DataPoints>
+                    <telerik:FunnelDataPoint Value="100" Label="100 %"/>
+                    <telerik:FunnelDataPoint Value="80" Label="80 %"/>
+                    <telerik:FunnelDataPoint Value="58" Label="58 %"/>
+                    <telerik:FunnelDataPoint Value="40" Label="40 %"/>
+                    <telerik:FunnelDataPoint Value="25" Label="25 %"/>
+                </telerik:FunnelSeries.DataPoints>
+            </telerik:FunnelSeries>
+        </telerik:RadFunnelChart>
+        <!-- << radchartview-series-funnelchart-series-funnelseries-example_1_declaring_an_funnelseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-funnelchart-series-funnelseries-example_3_specify_a_funnelseries_in_xaml-xaml -->
+        <telerik:FunnelSeries ItemsSource="{Binding}" ValueBinding="Value" />
+        <!-- << radchartview-series-funnelchart-series-funnelseries-example_3_specify_a_funnelseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-funnelchart-series-funnelseries-example_4_set_label_connectors-xaml -->
+        <telerik:RadFunnelChart  Margin="50 50 100 50"  Palette="Windows8" ClipToBounds="False">
+            <telerik:FunnelSeries ShowLabels="True" Width="50" ClipToPlotArea="False">
+                <telerik:FunnelSeries.DataPoints>
+                    <telerik:FunnelDataPoint Value="43.46" Label="France: 43.46%"/>
+                    <telerik:FunnelDataPoint Value="27.53" Label="Germany: 27.53%" />
+                    <telerik:FunnelDataPoint Value="15.11" Label="Belgium: 15.11%" />
+                    <telerik:FunnelDataPoint Value="10.35" Label="Holland: 10.35%" />
+                    <telerik:FunnelDataPoint Value="3.55" Label="Luxembourg: 3.55%" />
+                </telerik:FunnelSeries.DataPoints>
+                <telerik:FunnelSeries.LabelDefinitions>
+                    <telerik:ChartSeriesLabelDefinition HorizontalAlignment="Right" VerticalAlignment="Center" Margin="100 0 10 0"/>
+                </telerik:FunnelSeries.LabelDefinitions>
+                <telerik:FunnelSeries.LabelConnectorsSettings>
+                    <telerik:ChartSeriesLabelConnectorsSettings/>
+                </telerik:FunnelSeries.LabelConnectorsSettings>
+            </telerik:FunnelSeries>
+        </telerik:RadFunnelChart>
+        <!-- << radchartview-series-funnelchart-series-funnelseries-example_4_set_label_connectors-xaml -->
+
+    </Grid>
+</Window>

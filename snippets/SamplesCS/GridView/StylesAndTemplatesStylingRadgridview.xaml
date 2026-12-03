@@ -1,0 +1,54 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingRadgridview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingRadgridview" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-radgridview-example_1_styling_all_instances_of_radgridview_in_an_application-xaml -->
+            <Style TargetType="telerik:RadGridView">
+                <Setter Property="Foreground" Value="Red"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-radgridview-example_1_styling_all_instances_of_radgridview_in_an_application-xaml -->
+        </Grid.Resources>
+
+        <!-- >> radgridview-styles-and-templates-styling-radgridview-example_1_setting_radgridview_style-xaml -->
+        <telerik:RadGridView Style="{StaticResource RadGridViewStyle}" />
+        <!-- << radgridview-styles-and-templates-styling-radgridview-example_1_setting_radgridview_style-xaml -->
+
+        <!-- >> radgridview-styles-and-templates-styling-radgridview-example_2_usage_of_general_properties-xaml -->
+        <telerik:RadGridView GridLinesVisibility="Vertical"
+                         ShowColumnFooters="True"
+                         ShowColumnHeaders="False"
+                         ColumnBackground="Bisque"/>
+        <!-- << radgridview-styles-and-templates-styling-radgridview-example_2_usage_of_general_properties-xaml -->
+
+        <!-- >> radgridview-styles-and-templates-styling-radgridview-example_3_usage_of_columns_properties-xaml -->
+        <telerik:RadGridView MinColumnWidth="20" MaxColumnWidth="100" ColumnWidth="80"/>
+        <!-- << radgridview-styles-and-templates-styling-radgridview-example_3_usage_of_columns_properties-xaml -->
+
+        <!-- >> radgridview-styles-and-templates-styling-radgridview-example_4_usage_of_rows_properties-xaml -->
+        <telerik:RadGridView RowIndicatorVisibility="Collapsed"
+                         RowDetailsVisibilityMode="VisibleWhenSelected"
+                         AlternationCount="2">
+            <telerik:RadGridView.RowDetailsTemplate>
+                <DataTemplate>
+                    <Border BorderThickness="2" Height="35">
+                        <TextBlock Text="{Binding Name}" VerticalAlignment="Center" HorizontalAlignment="Center"></TextBlock>
+                    </Border>
+                </DataTemplate>
+            </telerik:RadGridView.RowDetailsTemplate>
+        </telerik:RadGridView>
+        <!-- << radgridview-styles-and-templates-styling-radgridview-example_4_usage_of_rows_properties-xaml -->
+
+        <!-- >> radgridview-styles-and-templates-styling-radgridview-example_5_usage_of_groups_properties-xaml -->
+        <telerik:RadGridView ShowGroupFooters="True"
+                         ShowGroupPanel="False">
+            <telerik:RadGridView.GroupDescriptors>
+                <telerik:GroupDescriptor Member="Country">
+                </telerik:GroupDescriptor>
+            </telerik:RadGridView.GroupDescriptors>
+        </telerik:RadGridView>
+        <!-- << radgridview-styles-and-templates-styling-radgridview-example_5_usage_of_groups_properties-xaml -->
+    </Grid>
+</Window>

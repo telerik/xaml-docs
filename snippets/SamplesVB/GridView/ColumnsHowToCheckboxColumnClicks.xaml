@@ -1,0 +1,35 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsHowToCheckboxColumnClicks"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsHowToCheckboxColumnClicks" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-how-to-checkbox-column-clicks-1_clicks_solution-xaml -->
+                <telerik:GridViewCheckBoxColumn Name="CheckBoxColumn"
+                EditTriggers="CellClick"
+                AutoSelectOnEdit="True"
+                DataMemberBinding="{Binding IsChampion}" />
+                <!-- << radgridview-columns-how-to-checkbox-column-clicks-1_clicks_solution-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-how-to-checkbox-column-clicks-1_clicks_solution-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding IsActive}" 
+                            IsReadOnly="True">
+                    <telerik:GridViewDataColumn.CellTemplate>
+                        <DataTemplate>
+                            <CheckBox IsChecked="{Binding IsActive, Mode=TwoWay}"
+                      telerik:StyleManager.Theme="Office_Black"/>
+                        </DataTemplate>
+                    </telerik:GridViewDataColumn.CellTemplate>
+                </telerik:GridViewDataColumn>
+                <!-- << radgridview-columns-how-to-checkbox-column-clicks-1_clicks_solution-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+    </Grid>
+</Window>

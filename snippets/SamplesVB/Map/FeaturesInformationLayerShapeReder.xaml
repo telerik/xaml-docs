@@ -1,0 +1,104 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesInformationLayerShapeReder"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesInformationLayerShapeReder" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-information-layer-shape-reder-block_1-xaml -->
+        <telerik:RadMap x:Name="radMap">
+            <telerik:InformationLayer x:Name="informationLayer">
+                <telerik:InformationLayer.Reader>
+                    <telerik:MapShapeReader />
+                </telerik:InformationLayer.Reader>
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-information-layer-shape-reder-block_1-xaml -->
+
+        <!-- >> radmap-features-information-layer-shape-reder-block_3-xaml -->
+        <telerik:RadMap x:Name="radMap1">
+            <telerik:InformationLayer x:Name="informationLayer1">
+                <telerik:InformationLayer.Reader>
+                    <telerik:MapShapeReader DataSource="/Silverlight.Help.RadMapSamples;component/Data/world.dbf"
+	                                    Source="/Silverlight.Help.RadMapSamples;component/Data/world.shp"
+	                                    ToolTipFormat="CNTRY_NAME" />
+                </telerik:InformationLayer.Reader>
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-information-layer-shape-reder-block_3-xaml -->
+
+        <!-- >> radmap-features-information-layer-shape-reder-block_5-xaml -->
+        <telerik:RadMap x:Name="radMap2">
+            <telerik:InformationLayer x:Name="informationLayer2">
+                <telerik:InformationLayer.Reader>
+                    <telerik:MapShapeReader DataSource="/Silverlight.Help.RadMapSamples;component/Data/world.dbf"
+	                                    Source="/Silverlight.Help.RadMapSamples;component/Data/world.shp"
+	                                    ToolTipFormat="{}{SQKM|F2} sq.km." />
+                </telerik:InformationLayer.Reader>
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-information-layer-shape-reder-block_5-xaml -->
+
+        <!-- >> radmap-features-information-layer-shape-reder-block_7-xaml -->
+        <telerik:RadMap x:Name="radMap3">
+            <telerik:InformationLayer x:Name="informationLayer3">
+                <telerik:InformationLayer.Reader>
+                    <telerik:MapShapeReader DataSource="/Silverlight.Help.RadMapSamples;component/Data/world.dbf"
+	                                    Source="/Silverlight.Help.RadMapSamples;component/Data/world.shp"
+	                                    ToolTipFormat="{}{CNTRY_NAME} - {SQKM|F2} sq.km." />
+                </telerik:InformationLayer.Reader>
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-information-layer-shape-reder-block_7-xaml -->
+
+        <!-- >> radmap-features-information-layer-shape-reder-block_9-xaml -->
+        <telerik:RadMap x:Name="radMap4">
+            <telerik:InformationLayer x:Name="informationLayer4">
+                <telerik:InformationLayer.Reader>
+                    <telerik:MapShapeReader DataSource="/Silverlight.Help.RadMapSamples;component/Data/world.dbf"
+	                                    Source="/Silverlight.Help.RadMapSamples;component/Data/world.shp"
+	                                    ToolTipFormat="{}{CNTRY_NAME} - {SQKM|F2} sq.km.">
+                        <telerik:MapShapeReader.ToolTipStyle>
+                            <Style TargetType="ToolTip">
+                                <Setter Property="BorderBrush"
+	                                Value="Orange" />
+                                <Setter Property="Background"
+	                                Value="Black" />
+                                <Setter Property="Foreground"
+	                                Value="White" />
+                            </Style>
+                        </telerik:MapShapeReader.ToolTipStyle>
+                    </telerik:MapShapeReader>
+                </telerik:InformationLayer.Reader>
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-information-layer-shape-reder-block_9-xaml -->
+
+        <!-- >> radmap-features-information-layer-shape-reder-block_10-xaml -->
+
+        <Grid>
+            <Grid.Resources>
+                <telerik:ExtendedDataConverter x:Key="ExtendedDataConverter" />
+            </Grid.Resources>
+            <telerik:RadMap x:Name="radMap5">
+                <telerik:InformationLayer x:Name="informationLayer5">
+                    <telerik:InformationLayer.Reader>
+                        <telerik:MapShapeReader DataSource="/Silverlight.Help.RadMapSamples;component/Data/world.dbf"
+	                                    Source="/Silverlight.Help.RadMapSamples;component/Data/world.shp">
+                            <telerik:MapShapeReader.ToolTipTemplate>
+                                <DataTemplate>
+                                    <StackPanel Margin="10,5">
+                                        <TextBlock FontWeight="Bold"
+	                                        Text="{Binding Converter={StaticResource ExtendedDataConverter}, ConverterParameter='CNTRY_NAME'}" />
+                                        <TextBlock Text="{Binding Converter={StaticResource ExtendedDataConverter}, ConverterParameter='SQKM', StringFormat='Area: {0:#,#.0} sq.km.'}" />
+                                    </StackPanel>
+                                </DataTemplate>
+                            </telerik:MapShapeReader.ToolTipTemplate>
+                        </telerik:MapShapeReader>
+                    </telerik:InformationLayer.Reader>
+                </telerik:InformationLayer>
+            </telerik:RadMap>
+        </Grid>
+        <!-- << radmap-features-information-layer-shape-reder-block_10-xaml -->
+
+    </Grid>
+</Window>

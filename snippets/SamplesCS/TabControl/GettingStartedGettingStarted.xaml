@@ -1,0 +1,81 @@
+<Window x:Class="WpfApplication.SamplesCS.TabControl.GettingStartedGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtabcontrol-getting-started-getting-started-block_1-xaml -->
+        <telerik:RadTabControl />
+        <!-- << radtabcontrol-getting-started-getting-started-block_1-xaml -->
+
+        <!-- >> radtabcontrol-getting-started-getting-started-block_2-xaml -->
+        <telerik:RadTabControl>
+            <telerik:RadTabControl.Items>
+                <telerik:RadTabItem Header="Tab 1" />
+                <telerik:RadTabItem Header="Tab 2" />
+                <telerik:RadTabItem Header="Tab 3" />
+                <telerik:RadTabItem Header="Tab 4" />
+            </telerik:RadTabControl.Items>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-getting-started-getting-started-block_2-xaml -->
+
+        <!-- >> radtabcontrol-getting-started-getting-started-block_5-xaml -->
+        <telerik:RadTabControl>
+            <telerik:RadTabControl.Items>
+                <telerik:RadTabItem Header="Tab 1" Content="The content of tab item 1"/>
+                <telerik:RadTabItem Header="Tab 2" />
+                <telerik:RadTabItem Header="Tab 3" />
+            </telerik:RadTabControl.Items>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-getting-started-getting-started-block_5-xaml -->
+
+        <!-- >> radtabcontrol-getting-started-getting-started-block_6-xaml -->
+        <telerik:RadTabControl>
+            <telerik:RadTabItem Header="Tab 1">
+                <telerik:RadTabItem.Content>
+                    <Border Background="Bisque">
+                        <TextBlock Text="The content of tab item 1" 
+							   FontWeight="Bold" 
+							   VerticalAlignment="Center" 
+							   TextAlignment="Center" />
+                    </Border>
+                </telerik:RadTabItem.Content>
+            </telerik:RadTabItem>
+            <telerik:RadTabItem Header="Tab 2" />
+            <telerik:RadTabItem Header="Tab 3" />
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-getting-started-getting-started-block_6-xaml -->
+
+        <!-- >> radtabcontrol-getting-started-getting-started-block_11-xaml -->
+        <telerik:RadTabControl  ItemsSource="{Binding}">
+            <telerik:RadTabControl.ItemTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding Header}" />
+                </DataTemplate>
+            </telerik:RadTabControl.ItemTemplate>
+            <telerik:RadTabControl.ContentTemplate>
+                <DataTemplate>
+                    <Border Background="Bisque">
+                        <TextBlock Text="{Binding Content}" 
+							   FontWeight="Bold" 
+							   VerticalAlignment="Center" 
+							   TextAlignment="Center" />
+                    </Border>
+                </DataTemplate>
+            </telerik:RadTabControl.ContentTemplate>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-getting-started-getting-started-block_11-xaml -->
+
+        <!-- >> radtabcontrol-getting-started-getting-started-block_12-xaml -->
+        <telerik:RadTabControl TabOrientation="Vertical">
+            <telerik:RadTabItem Header="Tab 1" />
+            <telerik:RadTabItem Header="Tab 2" />
+            <telerik:RadTabItem Header="Tab 3" />
+            <telerik:RadTabItem Header="Tab 4" />
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-getting-started-getting-started-block_12-xaml -->
+
+
+
+    </Grid>
+</Window>

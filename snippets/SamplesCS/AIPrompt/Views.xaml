@@ -1,0 +1,46 @@
+<Window x:Class="WpfApplication.SamplesCS.AIPrompt.Views"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Views" Height="450" Width="800">
+    <Grid>
+        <!-- >> radaiprompt-views-adding_the_input_view_in_the_radaiprompt-xaml -->
+        <telerik:RadAIPrompt>
+            <telerik:RadAIPromptInputItem/>
+        </telerik:RadAIPrompt>
+        <!-- << radaiprompt-views-adding_the_input_view_in_the_radaiprompt-xaml -->
+
+        <!-- >> radaiprompt-views-adding_the_output_view_in_the_radaiprompt-xaml -->
+        <telerik:RadAIPrompt>
+            <telerik:RadAIPromptInputItem/>
+            <telerik:RadAIPromptOutputItem/>
+        </telerik:RadAIPrompt>
+        <!-- << radaiprompt-views-adding_the_output_view_in_the_radaiprompt-xaml -->
+
+        <!-- >> radaiprompt-views-adding_the_commands_view_in_the_radaiprompt-xaml -->
+        <telerik:RadAIPrompt Commands="{Binding MyCommandsCollection}">
+            <telerik:RadAIPromptCommandsItem/>
+        </telerik:RadAIPrompt>
+        <!-- << radaiprompt-views-adding_the_commands_view_in_the_radaiprompt-xaml -->
+
+        <!-- >> radaiprompt-views-customizing_the_views-xaml -->
+        <telerik:RadAIPrompt>
+            <telerik:RadAIPromptInputItem Header="My Input View">
+                <telerik:RadAIPromptInputItem.IconTemplate>
+                    <DataTemplate>
+                        <Rectangle Width="8" Height="8" Fill="Red"/>
+                    </DataTemplate>
+                </telerik:RadAIPromptInputItem.IconTemplate>
+            </telerik:RadAIPromptInputItem>
+            <telerik:RadAIPromptOutputItem Header="My Output View">
+                <telerik:RadAIPromptOutputItem.IconTemplate>
+                    <DataTemplate>
+                        <Ellipse Width="8" Height="8" Fill="LightGreen"/>
+                    </DataTemplate>
+                </telerik:RadAIPromptOutputItem.IconTemplate>
+            </telerik:RadAIPromptOutputItem>
+        </telerik:RadAIPrompt>
+        <!-- << radaiprompt-views-customizing_the_views-xaml -->
+
+    </Grid>
+</Window>

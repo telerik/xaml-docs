@@ -1,0 +1,99 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesQueryabledataproviderQueryableGroupFiltering"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot" xmlns:sys="clr-namespace:System;assembly=netstandard"
+        Title="FeaturesQueryabledataproviderQueryableGroupFiltering" Height="450" Width="800">
+    <Grid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:QueryableDataProvider>
+                    <pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                        <!-- >> radpivotgrid-features-queryabledataprovider-queryable-group-filtering-block_1-xaml -->
+                        <pivot:QueryablePropertyGroupDescription PropertyName="ShipCountry">
+                            <pivot:QueryablePropertyGroupDescription.GroupFilter>
+                                <pivot:LabelGroupFilter>
+                                    <pivot:LabelGroupFilter.Condition>
+                                        <pivot:TextCondition Comparison="Contains" Pattern="C"/>
+                                    </pivot:LabelGroupFilter.Condition>
+                                </pivot:LabelGroupFilter>
+                            </pivot:QueryablePropertyGroupDescription.GroupFilter>
+                        </pivot:QueryablePropertyGroupDescription>
+                        <!-- << radpivotgrid-features-queryabledataprovider-queryable-group-filtering-block_1-xaml -->
+                    </pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                </pivot:QueryableDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:QueryableDataProvider>
+                    <pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                        <!-- >> radpivotgrid-features-queryabledataprovider-queryable-group-filtering-block_3-xaml -->
+                        <pivot:QueryablePropertyGroupDescription PropertyName="ShipCountry">
+                            <pivot:QueryablePropertyGroupDescription.GroupFilter>
+                                <pivot:LabelGroupFilter>
+                                    <pivot:LabelGroupFilter.Condition>
+                                        <pivot:ItemsFilterCondition>
+                                            <pivot:ItemsFilterCondition.DistinctCondition>
+                                                <pivot:SetCondition Comparison="Includes">
+                                                    <pivot:SetCondition.Items>
+                                                        <sys:String>Brazil</sys:String>
+                                                        <sys:String>Canada</sys:String>
+                                                        <sys:String>Denmark</sys:String>
+                                                    </pivot:SetCondition.Items>
+                                                </pivot:SetCondition>
+                                            </pivot:ItemsFilterCondition.DistinctCondition>
+                                            <pivot:ItemsFilterCondition.Condition>
+                                                <pivot:TextCondition Comparison="Contains" Pattern="n" />
+                                            </pivot:ItemsFilterCondition.Condition>
+                                        </pivot:ItemsFilterCondition>
+                                    </pivot:LabelGroupFilter.Condition>
+                                </pivot:LabelGroupFilter>
+                            </pivot:QueryablePropertyGroupDescription.GroupFilter>
+                        </pivot:QueryablePropertyGroupDescription>
+                        <!-- << radpivotgrid-features-queryabledataprovider-queryable-group-filtering-block_3-xaml -->
+                    </pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                </pivot:QueryableDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:QueryableDataProvider>
+                    <pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                        <!-- >> radpivotgrid-features-queryabledataprovider-queryable-group-filtering-block_5-xaml -->
+                        <pivot:QueryablePropertyGroupDescription PropertyName="ShipCountry">
+                            <pivot:QueryablePropertyGroupDescription.GroupFilter>
+                                <pivot:ValueGroupFilter AggregateIndex="0">
+                                    <pivot:ValueGroupFilter.Condition>
+                                        <pivot:IntervalCondition Condition="IsBetween" From="50" To="70"/>
+                                    </pivot:ValueGroupFilter.Condition>
+                                </pivot:ValueGroupFilter>
+                            </pivot:QueryablePropertyGroupDescription.GroupFilter>
+                        </pivot:QueryablePropertyGroupDescription>
+                        <!-- << radpivotgrid-features-queryabledataprovider-queryable-group-filtering-block_5-xaml -->
+                    </pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                </pivot:QueryableDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:QueryableDataProvider>
+                    <pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                        <!-- >> radpivotgrid-features-queryabledataprovider-queryable-group-filtering-block_7-xaml -->
+                        <pivot:QueryablePropertyGroupDescription PropertyName="ShipCountry">
+                            <pivot:QueryablePropertyGroupDescription.GroupFilter>
+                                <pivot:GroupsCountFilter AggregateIndex="0" Count="4" Selection="Top"/>
+                            </pivot:QueryablePropertyGroupDescription.GroupFilter>
+                        </pivot:QueryablePropertyGroupDescription>
+                        <!-- << radpivotgrid-features-queryabledataprovider-queryable-group-filtering-block_7-xaml -->
+                    </pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                </pivot:QueryableDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+    </Grid>
+</Window>

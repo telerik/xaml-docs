@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.FeaturesToolWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesToolWindow" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-features-tool-window-setting_raddocking_floatingsize_and_raddocking_floatinglocation-xaml -->
+        <telerik:RadDocking>
+            <telerik:RadSplitContainer InitialPosition="FloatingOnly">
+                <telerik:RadPaneGroup>
+                    <telerik:RadPane telerik:RadDocking.FloatingSize="500, 500" telerik:RadDocking.FloatingLocation="400, 400"/>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+        </telerik:RadDocking>
+        <!-- << raddocking-features-tool-window-setting_raddocking_floatingsize_and_raddocking_floatinglocation-xaml -->
+
+        <!-- >> raddocking-features-tool-window-setting_the_captionheight_property_via_a_style-xaml -->
+        <!--Set BasedOn property if NoXaml assemblies are used: BasedOn="{StaticResource ToolWindowStyle}"-->
+        <Style TargetType="telerik:ToolWindow">
+            <Setter Property="CaptionHeight" Value="50"/>
+        </Style>
+        <!-- << raddocking-features-tool-window-setting_the_captionheight_property_via_a_style-xaml -->
+
+    </Grid>
+</Window>

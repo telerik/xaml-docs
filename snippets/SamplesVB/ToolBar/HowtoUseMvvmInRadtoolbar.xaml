@@ -1,0 +1,71 @@
+<Window x:Class="WpfApplication.SamplesCS.ToolBar.HowtoUseMvvmInRadtoolbar"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ToolBar"
+        Title="HowtoUseMvvmInRadtoolbar" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radtoolbar-howto-use-mvvm-in-radtoolbar-block_6-xaml -->
+            <DataTemplate x:Key="TextBlockTemplate">
+                <TextBlock FontWeight="Bold" Text="{Binding Text}"/>
+            </DataTemplate>
+
+            <DataTemplate x:Key="RadColorPickerTemplate">
+                <telerik:RadColorPicker HeaderPaletteVisibility="Collapsed" 
+                                StandardPaletteVisibility="Collapsed"
+                                MainPaletteItemsSource="{Binding MainPaletteColors}" 
+                                MainPaletteHeaderText="Custom Colors"  
+                                MainPaletteColumnsCount="5" 
+                                MainPaletteOrientation="Horizontal" />
+            </DataTemplate>
+            <!-- << radtoolbar-howto-use-mvvm-in-radtoolbar-block_6-xaml -->
+        </Grid.Resources>
+
+
+        <!-- >> radtoolbar-howto-use-mvvm-in-radtoolbar-block_3-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <local:ToolBarItemTemplateSelector 	x:Key="TemplateSelector"
+                                            TextBlockTemplate="{StaticResource TextBlockTemplate}"
+                                            ColorPickerTemplate="{StaticResource RadColorPickerTemplate}"/>
+            </Grid.Resources>
+
+            <telerik:RadToolBar ItemTemplateSelector="{StaticResource TemplateSelector}" />
+        </Grid>
+        <!-- << radtoolbar-howto-use-mvvm-in-radtoolbar-block_3-xaml -->
+
+
+        <Window>
+            <!-- >> radtoolbar-howto-use-mvvm-in-radtoolbar-block_9-xaml -->
+            <Window.Resources>
+                <DataTemplate x:Key="TextBlockTemplate">
+                    <TextBlock FontWeight="Bold" Text="{Binding Text}"/>
+                </DataTemplate>
+
+                <DataTemplate x:Key="RadColorPickerTemplate">
+                    <telerik:RadColorPicker HeaderPaletteVisibility="Collapsed" 
+                                StandardPaletteVisibility="Collapsed"
+                                MainPaletteItemsSource="{Binding MainPaletteColors}" 
+                                MainPaletteHeaderText="Custom Colors"  
+                                MainPaletteColumnsCount="5" 
+                                MainPaletteOrientation="Horizontal"/>
+                </DataTemplate>
+
+                <local:ToolBarItemTemplateSelector 	x:Key="TemplateSelector"
+                                            TextBlockTemplate="{StaticResource TextBlockTemplate}"
+                                            ColorPickerTemplate="{StaticResource RadColorPickerTemplate}"/>
+
+                <local:MainViewModel x:Key="MainViewModel" />
+            </Window.Resources>
+
+            <telerik:RadToolBar DataContext="{StaticResource MainViewModel}"
+                        VerticalAlignment="Center" 
+                        Margin="20 0 20 50"
+                        ItemsSource="{Binding Items}"
+                        ItemTemplateSelector="{StaticResource TemplateSelector}"/>
+            <!-- << radtoolbar-howto-use-mvvm-in-radtoolbar-block_9-xaml -->
+        </Window>
+
+    </Grid>
+</Window>

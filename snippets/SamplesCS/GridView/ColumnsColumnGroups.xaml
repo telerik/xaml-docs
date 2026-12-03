@@ -1,0 +1,63 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsColumnGroups"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsColumnGroups" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-column-groups-example_1_define_column_groups-xaml -->
+        <telerik:RadGridView x:Name="RadGridView1" GridLinesVisibility="Vertical" Width="450" CanUserFreezeColumns="False" AutoGenerateColumns="False" IsFilteringAllowed="False" ShowGroupPanel="False" RowIndicatorVisibility="Collapsed">
+            <telerik:RadGridView.ColumnGroups>
+                <telerik:GridViewColumnGroup Name="VehicleInfo" Header="Vehicle info" />
+                <telerik:GridViewColumnGroup Name="Dimensions" Header="Dimensions" />
+            </telerik:RadGridView.ColumnGroups>
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Make}" ColumnGroupName="VehicleInfo" />
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Model}" ColumnGroupName="VehicleInfo" />
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Length}" ColumnGroupName="Dimensions" />
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Width}" ColumnGroupName="Dimensions" />
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Height}" ColumnGroupName="Dimensions" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-column-groups-example_1_define_column_groups-xaml -->
+
+        <telerik:RadGridView>
+            <!-- >> radgridview-columns-column-groups-example_2_nested_column_groups-xaml -->
+            <telerik:RadGridView.ColumnGroups>
+                <telerik:GridViewColumnGroup Name="Data" Header="Data">
+                    <telerik:GridViewColumnGroup Name="VehicleInfo" Header="Vehicle info" />
+                    <telerik:GridViewColumnGroup Name="Dimensions" Header="Dimensions" />
+                </telerik:GridViewColumnGroup>
+            </telerik:RadGridView.ColumnGroups>
+            <!-- << radgridview-columns-column-groups-example_2_nested_column_groups-xaml -->
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.ColumnGroups>
+                <!-- >> radgridview-columns-column-groups-example_3_define_gridviewcolumngroup_headertemplate-xaml -->
+                <telerik:GridViewColumnGroup Name="Data">
+                    <telerik:GridViewColumnGroup.HeaderTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="Data"/>
+                        </DataTemplate>
+                    </telerik:GridViewColumnGroup.HeaderTemplate>
+                </telerik:GridViewColumnGroup>
+                <!-- << radgridview-columns-column-groups-example_3_define_gridviewcolumngroup_headertemplate-xaml -->
+            </telerik:RadGridView.ColumnGroups>
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <!-- >> radgridview-columns-column-groups-example_6_sample_column_groups_setup-xaml -->
+            <telerik:RadGridView.ColumnGroups>
+                <telerik:GridViewColumnGroup Name="Level2group1">
+                    <telerik:GridViewColumnGroup Name="Level1group11"/>
+                    <telerik:GridViewColumnGroup Name="Level1group12"/>
+                </telerik:GridViewColumnGroup>
+                <telerik:GridViewColumnGroup Name="Level2group2">
+                    <telerik:GridViewColumnGroup Name="Level1group21"/>
+                    <telerik:GridViewColumnGroup Name="Level1group22"/>
+                </telerik:GridViewColumnGroup>
+            </telerik:RadGridView.ColumnGroups>
+            <!-- << radgridview-columns-column-groups-example_6_sample_column_groups_setup-xaml -->
+        </telerik:RadGridView>
+    </Grid>
+</Window>

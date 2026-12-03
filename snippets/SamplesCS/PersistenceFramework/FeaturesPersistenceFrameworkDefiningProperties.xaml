@@ -1,0 +1,75 @@
+<Window x:Class="WpfApplication.SamplesCS.PersistenceFramework.FeaturesPersistenceFrameworkDefiningProperties"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesPersistenceFrameworkDefiningProperties" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpersistenceframework-features-persistence-framework-defining-properties-block_1-xaml -->
+        <telerik:RadButton>
+            <telerik:PersistenceManager.SerializationOptions>
+                <telerik:SerializationMetadataCollection>
+                    <telerik:PropertyNameMetadata Condition="Only" Expression="^\b(Width)\b$" SearchType="PropertyName" />
+                </telerik:SerializationMetadataCollection>
+            </telerik:PersistenceManager.SerializationOptions>
+        </telerik:RadButton>
+        <!-- << radpersistenceframework-features-persistence-framework-defining-properties-block_1-xaml -->
+
+        <!-- >> radpersistenceframework-features-persistence-framework-defining-properties-block_2-xaml -->
+        <telerik:RadButton>
+            <telerik:PersistenceManager.SerializationOptions>
+                <telerik:SerializationMetadataCollection>
+                    <telerik:PropertyNameMetadata Condition="Only" Expression="Width" SearchType="PropertyName" />
+                </telerik:SerializationMetadataCollection>
+            </telerik:PersistenceManager.SerializationOptions>
+        </telerik:RadButton>
+        <!-- << radpersistenceframework-features-persistence-framework-defining-properties-block_2-xaml -->
+
+        <!-- >> radpersistenceframework-features-persistence-framework-defining-properties-block_3-xaml -->
+        <telerik:RadButton>
+            <telerik:PersistenceManager.SerializationOptions>
+                <telerik:SerializationMetadataCollection>
+                    <!-- Searching (and serializing) all properties of RadButton, except Background -->
+                    <telerik:PropertyNameMetadata Condition="Except" Expression="^\b(Background)\b$" SearchType="PropertyName" />
+                </telerik:SerializationMetadataCollection>
+            </telerik:PersistenceManager.SerializationOptions>
+        </telerik:RadButton>
+        <!-- << radpersistenceframework-features-persistence-framework-defining-properties-block_3-xaml -->
+
+        <!-- >> radpersistenceframework-features-persistence-framework-defining-properties-block_4-xaml -->
+        <telerik:RadButton>
+            <telerik:PersistenceManager.SerializationOptions>
+                <telerik:SerializationMetadataCollection>
+                    <!-- Searching (and serializing) only properties of type Thickness -->
+                    <telerik:PropertyTypeMetadata Condition="Only" Type="{x:Type Thickness}"/>
+                </telerik:SerializationMetadataCollection>
+            </telerik:PersistenceManager.SerializationOptions>
+        </telerik:RadButton>
+        <!-- << radpersistenceframework-features-persistence-framework-defining-properties-block_4-xaml -->
+
+        <!-- >> radpersistenceframework-features-persistence-framework-defining-properties-block_5-xaml -->
+        <telerik:RadButton>
+            <telerik:PersistenceManager.SerializationOptions>
+                <telerik:SerializationMetadataCollection>
+                    <!-- Searching (and serializing) only properties of type Thickness -->
+                    <telerik:PropertyTypeMetadata Condition="Only" TypeString="System.Windows.Thickness"/>
+                </telerik:SerializationMetadataCollection>
+            </telerik:PersistenceManager.SerializationOptions>
+        </telerik:RadButton>
+        <!-- << radpersistenceframework-features-persistence-framework-defining-properties-block_5-xaml -->
+
+        <!-- >> radpersistenceframework-features-persistence-framework-defining-properties-block_6-xaml -->
+        <telerik:RadButton>
+            <telerik:PersistenceManager.SerializationOptions>
+                <telerik:SerializationMetadataCollection Operator="And">
+                    <!-- Searching (and serializing) only properties of type Double that don't contain the string "Width" in their names -->
+                    <telerik:PropertyTypeMetadata Condition="Only" TypeString="System.Double"/>
+                    <telerik:PropertyNameMetadata Condition="Except" Expression="Width" SearchType="PropertyName" />
+                </telerik:SerializationMetadataCollection>
+            </telerik:PersistenceManager.SerializationOptions>
+        </telerik:RadButton>
+        <!-- << radpersistenceframework-features-persistence-framework-defining-properties-block_6-xaml -->
+
+
+
+    </Grid>
+</Window>

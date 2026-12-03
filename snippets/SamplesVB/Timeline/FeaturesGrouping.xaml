@@ -1,0 +1,106 @@
+<Window x:Class="WpfApplication.SamplesCS.Timeline.FeaturesGrouping"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Timeline"
+        Title="FeaturesGrouping" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtimeline-features-grouping-block_3-xaml -->
+        <!-- GroupPath is specified and GroupExpandMode is set to None -->
+        <Grid>
+            <Grid.DataContext>
+                <local:RadTimelineGroupingViewModel />
+            </Grid.DataContext>
+            <telerik:RadTimeline PeriodStart="{Binding PeriodStart}"
+								PeriodEnd="{Binding PeriodEnd}"
+								VisiblePeriodStart="{Binding VisiblePeriodStart}"
+								VisiblePeriodEnd="{Binding VisiblePeriodEnd}"
+								StartPath="StartDate"
+								DurationPath="Duration"
+								GroupPath="GroupName"
+								GroupExpandMode="None"
+								ItemsSource="{Binding TimelineItems}">
+                <telerik:RadTimeline.Intervals>
+                    <telerik:YearInterval />
+                    <telerik:MonthInterval />
+                    <telerik:WeekInterval />
+                    <telerik:DayInterval />
+                </telerik:RadTimeline.Intervals>
+            </telerik:RadTimeline>
+        </Grid>
+        <!-- << radtimeline-features-grouping-block_3-xaml -->
+
+        <!-- >> radtimeline-features-grouping-block_4-xaml -->
+        <!-- GroupPath is specified and GroupExpandMode is set to Single -->
+        <Grid>
+            <Grid.DataContext>
+                <local:RadTimelineGroupingViewModel />
+            </Grid.DataContext>
+            <telerik:RadTimeline PeriodStart="{Binding PeriodStart}"
+								PeriodEnd="{Binding PeriodEnd}"
+								VisiblePeriodStart="{Binding VisiblePeriodStart}"
+								VisiblePeriodEnd="{Binding VisiblePeriodEnd}"
+								StartPath="StartDate"
+								DurationPath="Duration"
+								GroupPath="GroupName"
+								GroupExpandMode="Single"
+								ItemsSource="{Binding TimelineItems}">
+                <telerik:RadTimeline.Intervals>
+                    <telerik:YearInterval />
+                    <telerik:MonthInterval />
+                    <telerik:WeekInterval />
+                    <telerik:DayInterval />
+                </telerik:RadTimeline.Intervals>
+            </telerik:RadTimeline>
+        </Grid>
+        <!-- << radtimeline-features-grouping-block_4-xaml -->
+
+        <!-- >> radtimeline-features-grouping-block_5-xaml -->
+        <!-- GroupPath is specified and GroupExpandMode is set to Multiple -->
+        <Grid>
+            <Grid.DataContext>
+                <local:RadTimelineGroupingViewModel />
+            </Grid.DataContext>
+            <telerik:RadTimeline PeriodStart="{Binding PeriodStart}"
+								PeriodEnd="{Binding PeriodEnd}"
+								VisiblePeriodStart="{Binding VisiblePeriodStart}"
+								VisiblePeriodEnd="{Binding VisiblePeriodEnd}"
+								StartPath="StartDate"
+								DurationPath="Duration"
+								GroupPath="GroupName"
+								GroupExpandMode="Multiple"
+								ItemsSource="{Binding TimelineItems}">
+                <telerik:RadTimeline.Intervals>
+                    <telerik:YearInterval />
+                    <telerik:MonthInterval />
+                    <telerik:WeekInterval />
+                    <telerik:DayInterval />
+                </telerik:RadTimeline.Intervals>
+            </telerik:RadTimeline>
+        </Grid>
+        <!-- << radtimeline-features-grouping-block_5-xaml -->
+
+        <Window>
+            <!-- >> radtimeline-features-grouping-block_6-xaml -->
+            <!-- If you don't use NoXAML dlls you don't need the BasedOn setting. See the note in the begining of this help section. -->
+            <Window.Resources>
+                <Style TargetType="telerik:TimelineItemGroupControl" BasedOn="{StaticResource TimelineItemGroupControlStyle}">
+                    <Setter Property="IsExpanded" Value="True" />
+                </Style>
+            </Window.Resources>
+            <!-- << radtimeline-features-grouping-block_6-xaml -->
+        </Window>
+
+        <Window>
+            <!-- >> radtimeline-features-grouping-block_7-xaml -->
+            <!-- If you don't use NoXAML dlls you don't need the BasedOn setting. See the note in the begining of this help section. -->
+            <Window.Resources>
+                <Style TargetType="telerik:TimelineItemGroupControl" BasedOn="{StaticResource TimelineItemGroupControlStyle}">
+                    <Setter Property="IsExpanded" Value="{Binding GroupKey, Converter={StaticResource groupKeyToIsExpandedConverter}}" />
+                </Style>
+            </Window.Resources>
+            <!-- << radtimeline-features-grouping-block_7-xaml -->
+        </Window>
+
+    </Grid>
+</Window>

@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesGridviewLightweightTextRendering"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesGridviewLightweightTextRendering" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-gridview-lightweight-text-rendering-enabling_the_lightweight_rendering_mode-xaml -->
+        <telerik:RadGridView EnableLightweightTextRendering="True" GroupRenderMode="Flat"/>
+        <!-- << radgridview-features-gridview-lightweight-text-rendering-enabling_the_lightweight_rendering_mode-xaml -->
+
+    </Grid>
+</Window>

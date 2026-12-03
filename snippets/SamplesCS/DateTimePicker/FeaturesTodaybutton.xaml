@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.FeaturesTodaybutton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesTodaybutton" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatetimepicker-features-todaybutton-todaybuttonvisibility_and_todaybuttoncontent-xaml -->
+        <telerik:RadDateTimePicker TodayButtonVisibility="Visible" TodayButtonContent="Select Today/Now"/>
+        <!-- << raddatetimepicker-features-todaybutton-todaybuttonvisibility_and_todaybuttoncontent-xaml -->
+
+    </Grid>
+</Window>

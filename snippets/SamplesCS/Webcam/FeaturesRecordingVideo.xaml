@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.Webcam.FeaturesRecordingVideo"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRecordingVideo" Height="450" Width="800">
+    <Grid>
+        <!-- >> radwebcam-features-recording-video-block_1-xaml -->
+        <telerik:RadWebCam RecordingFilePath="C:\\temp\\video.mp4"/>
+        <!-- << radwebcam-features-recording-video-block_1-xaml -->
+
+        <!-- >> radwebcam-features-recording-video-block_4-xaml -->
+        <telerik:RadWebCam VideoRecordingElapsedTimeFormat="ss" />
+        <!-- << radwebcam-features-recording-video-block_4-xaml -->
+
+    </Grid>
+</Window>

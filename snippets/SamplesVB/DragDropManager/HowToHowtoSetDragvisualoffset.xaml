@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.DragDropManagerCode.HowToHowtoSetDragvisualoffsetNs.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoSetDragvisualoffset" Height="450" Width="800">
+    <Grid>
+        <!-- >> dragdropmanager-how-to-howto-set-dragvisualoffset-example_1_setting_up_the_view-xaml -->
+        <Border x:Name="element" Background="#27A306" Width="100" Height="100" telerik:DragDropManager.AllowDrag="True" AllowDrop="True" />
+        <!-- << dragdropmanager-how-to-howto-set-dragvisualoffset-example_1_setting_up_the_view-xaml -->
+
+    </Grid>
+</Window>

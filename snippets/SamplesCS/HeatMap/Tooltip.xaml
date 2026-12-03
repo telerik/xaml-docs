@@ -1,0 +1,35 @@
+<Window x:Class="WpfApplication.SamplesCS.HeatMap.Tooltip"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Tooltip" Height="450" Width="800">
+    <Grid>
+        <!-- >> radheatmap-tooltip-example_1_enabling_the_tooltip_behavior_of_the_radheatmap-xaml -->
+        <telerik:RadHeatMap ShowToolTips="True" />
+        <!-- << radheatmap-tooltip-example_1_enabling_the_tooltip_behavior_of_the_radheatmap-xaml -->
+
+        <!-- >> radheatmap-tooltip-example_4_customizing_the_tooltip-xaml -->
+        <telerik:RadHeatMap ShowToolTips="True" CellBorderColor="Black" CellBorderThickness="1" >
+            <telerik:RadHeatMap.ToolTipSettings>
+                <telerik:HeatMapToolTipSettings>
+                    <telerik:HeatMapToolTipSettings.ToolTipTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" Background="White">
+                                <TextBlock Text="Value: " FontSize="12"/>
+                                <TextBlock Text="{Binding Value}" FontSize="12"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </telerik:HeatMapToolTipSettings.ToolTipTemplate>
+                </telerik:HeatMapToolTipSettings>
+            </telerik:RadHeatMap.ToolTipSettings>
+            <telerik:RadHeatMap.Definition>
+                <telerik:CategoricalDefinition x:Name="categoricalDefinition" ItemsSource="{Binding}"
+        								RowGroupMemberPath="Year" 
+        								ColumnGroupMemberPath="Month" 
+        								ValuePath="Temperature" />
+            </telerik:RadHeatMap.Definition>
+        </telerik:RadHeatMap>
+        <!-- << radheatmap-tooltip-example_4_customizing_the_tooltip-xaml -->
+
+    </Grid>
+</Window>

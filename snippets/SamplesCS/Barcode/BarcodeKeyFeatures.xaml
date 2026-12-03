@@ -1,0 +1,43 @@
+<Window x:Class="WpfApplication.SamplesCS.Barcode.BarcodeKeyFeatures"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="BarcodeKeyFeatures" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbarcode-barcode-key-features-example_1_code39_symbology-xaml -->
+        <telerik:RadBarcode Width="250" Height="150" Value="58000106" Foreground="Black" 
+        									HorizontalAlignment="Center" VerticalAlignment="Center">
+            <telerik:RadBarcode.Symbology>
+                <telerik:Code39 HorizontalTextAlignment="Center"
+        							SizingMode="Stretch" 
+        							ShowText="True"  
+        							CodeTextSpacing="10"/>
+            </telerik:RadBarcode.Symbology>
+        </telerik:RadBarcode>
+        <!-- << radbarcode-barcode-key-features-example_1_code39_symbology-xaml -->
+
+        <!-- >> radbarcode-barcode-key-features-example_2_code39_sizingmode-xaml -->
+        <telerik:RadBarcode Width="250" Height="150" Value="58000106" Foreground="Black" 
+        									HorizontalAlignment="Center" VerticalAlignment="Center">
+            <telerik:RadBarcode.Symbology>
+                <telerik:Code39 HorizontalTextAlignment="Center" 
+        						SizingMode="Manual"
+        						Module="2" 
+        						ShowText="True"  
+        						CodeTextSpacing="10"/>
+            </telerik:RadBarcode.Symbology>
+        </telerik:RadBarcode>
+        <!-- << radbarcode-barcode-key-features-example_2_code39_sizingmode-xaml -->
+
+        <!-- >> radbarcode-barcode-key-features-example_3_changing_the_colors-xaml -->
+        <telerik:RadBarcode Width="250" Height="150" Foreground="DarkBlue" Background="Beige"
+                                        HorizontalAlignment="Center" VerticalAlignment="Center"                               
+                                        Value="58000106">
+            <telerik:RadBarcode.Symbology>
+                <telerik:Code39 SizingMode="Stretch" />
+            </telerik:RadBarcode.Symbology>
+        </telerik:RadBarcode>
+        <!-- << radbarcode-barcode-key-features-example_3_changing_the_colors-xaml -->
+
+    </Grid>
+</Window>

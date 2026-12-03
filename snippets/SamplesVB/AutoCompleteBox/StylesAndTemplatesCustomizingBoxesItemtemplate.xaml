@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.AutoCompleteBox.StylesAndTemplatesCustomizingBoxesItemtemplate"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesCustomizingBoxesItemtemplate" Height="450" Width="800">
+    <Window.Resources>
+        <Style x:Key="ContinentToColorConverter"/>
+        <!-- >> radautocompletebox-styles-and-templates-customizing-boxes-itemtemplate-declaring_the_boxesitemtemplate-xaml -->
+        <DataTemplate x:Key="CustomBoxesItemTemplate">
+            <StackPanel Orientation="Horizontal">
+                <Image Width="14"
+   	         Height="12"
+   	         Margin="2"
+   	         Source="{Binding Flag}" />
+                <TextBlock Foreground="{Binding Converter={StaticResource ContinentToColorConverter}}"
+   	           Margin="2"
+   	           FontWeight="Bold"
+   	           Text="{Binding Name}" />
+            </StackPanel>
+        </DataTemplate>
+        <!-- << radautocompletebox-styles-and-templates-customizing-boxes-itemtemplate-declaring_the_boxesitemtemplate-xaml -->
+    </Window.Resources>
+    <Grid>
+
+
+        <!-- >> radautocompletebox-styles-and-templates-customizing-boxes-itemtemplate-setting_the_boxesitemtemplate-xaml -->
+        <telerik:RadAutoCompleteBox ItemsSource="{Binding Countries}"
+        	                            DisplayMemberPath="Name"
+        	                            BoxesItemTemplate="{StaticResource CustomBoxesItemTemplate}"/>
+        <!-- << radautocompletebox-styles-and-templates-customizing-boxes-itemtemplate-setting_the_boxesitemtemplate-xaml -->
+
+    </Grid>
+</Window>

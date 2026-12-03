@@ -1,0 +1,48 @@
+<Window x:Class="WpfApplication.SamplesCS.AutoSuggestBox.AppearanceCustomizeDropDownItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.AutoSuggestBox"
+        Title="AppearanceCustomizeDropDownItems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radautosuggestbox-appearance-customize-drop-down-items-example_1_setting_itemtemplate-xaml -->
+        <telerik:RadAutoSuggestBox x:Name="radAutoSuggestBox"
+        							   TextMemberPath="Name">
+            <telerik:RadAutoSuggestBox.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <Rectangle Fill="OrangeRed" Width="3" Height="12"/>
+                        <TextBlock Text="{Binding Name}" Margin="3 0 0 0" TextDecorations="Underline" />
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadAutoSuggestBox.ItemTemplate>
+        </telerik:RadAutoSuggestBox>
+        <!-- << radautosuggestbox-appearance-customize-drop-down-items-example_1_setting_itemtemplate-xaml -->
+
+        <!-- >> radautosuggestbox-appearance-customize-drop-down-items-example_3_setting_itemtemplateselector-xaml -->
+        <telerik:RadAutoSuggestBox x:Name="radAutoSuggestBox1" TextMemberPath="Name">
+            <telerik:RadAutoSuggestBox.ItemTemplateSelector>
+                <local:AutoSuggestBoxItemTemplateSelector>
+                    <local:AutoSuggestBoxItemTemplateSelector.DefaultTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Name}" FontWeight="Bold" />
+                        </DataTemplate>
+                    </local:AutoSuggestBoxItemTemplateSelector.DefaultTemplate>
+                    <local:AutoSuggestBoxItemTemplateSelector.AlternateTemplate>
+                        <DataTemplate>
+                            <Border Background="#15D7FF" Padding="4">
+                                <TextBlock Text="{Binding Name}" Foreground="White" />
+                            </Border>
+                        </DataTemplate>
+                    </local:AutoSuggestBoxItemTemplateSelector.AlternateTemplate>
+                </local:AutoSuggestBoxItemTemplateSelector>
+            </telerik:RadAutoSuggestBox.ItemTemplateSelector>
+        </telerik:RadAutoSuggestBox>
+        <!-- << radautosuggestbox-appearance-customize-drop-down-items-example_3_setting_itemtemplateselector-xaml -->
+
+        <!-- >> radautosuggestbox-appearance-customize-drop-down-items-example_6_setting_drop_down_sizes-xaml -->
+        <telerik:RadAutoSuggestBox MaxDropDownHeight="150" MaxDropDownWidth="100"/>
+        <!-- << radautosuggestbox-appearance-customize-drop-down-items-example_6_setting_drop_down_sizes-xaml -->
+
+    </Grid>
+</Window>

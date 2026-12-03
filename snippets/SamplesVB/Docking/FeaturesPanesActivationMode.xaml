@@ -1,0 +1,27 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.FeaturesPanesActivationMode"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesPanesActivationMode" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-features-panes-activation-mode-example_1_activate_panes-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Button Content="Set IsActive" Click="Button_Click"/>
+            <telerik:RadDocking Grid.Row="1" >
+                <telerik:RadSplitContainer>
+                    <telerik:RadPaneGroup>
+                        <telerik:RadPane Header="Pane 1" IsActive="True"/>
+                        <telerik:RadPane Header="Pane 2"/>
+                        <telerik:RadPane Header="Pane 3" x:Name="Pane3"/>
+                    </telerik:RadPaneGroup>
+                </telerik:RadSplitContainer>
+            </telerik:RadDocking>
+        </Grid>
+        <!-- << raddocking-features-panes-activation-mode-example_1_activate_panes-xaml -->
+
+    </Grid>
+</Window>

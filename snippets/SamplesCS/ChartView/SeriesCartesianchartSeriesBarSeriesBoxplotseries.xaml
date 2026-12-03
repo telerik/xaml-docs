@@ -1,0 +1,92 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesCartesianchartSeriesBarSeriesBoxplotseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SeriesCartesianchartSeriesBarSeriesBoxplotseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-cartesianchart-series-bar-series-boxplotseries-example_1_defining_boxplotseries_in_xaml-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BoxPlotSeries>
+                    <telerik:BoxPlotSeries.DataPoints>
+                        <telerik:BoxPlotDataPoint Category="A" Minimum="15" Maximum="80" LowerQuartile="40" UpperQuartile="70" Median="55"/>
+                        <telerik:BoxPlotDataPoint Category="B" Minimum="10" Maximum="60" LowerQuartile="25" UpperQuartile="45" Median="40"/>
+                        <telerik:BoxPlotDataPoint Category="C" Minimum="25" Maximum="75" LowerQuartile="35" UpperQuartile="55" Median="43"/>
+                    </telerik:BoxPlotSeries.DataPoints>
+                </telerik:BoxPlotSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-series-cartesianchart-series-bar-series-boxplotseries-example_1_defining_boxplotseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-bar-series-boxplotseries-example_4_defining_boxplotseries_in_data_binding_scenario-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BoxPlotSeries x:Name="boxPlotSeries" 
+        							   CategoryBinding="Category"
+        							   MinimumBinding="Min"
+        							   MaximumBinding="Max"
+        							   LowerQuartileBinding="Q1Value"
+        							   UpperQuartileBinding="Q3Value"
+        							   MedianBinding="Median"/>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-series-cartesianchart-series-bar-series-boxplotseries-example_4_defining_boxplotseries_in_data_binding_scenario-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-bar-series-boxplotseries-example_5_using_serieslegendsettings-xaml -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition />
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            <telerik:RadCartesianChart x:Name="chart" Palette="Fluent">
+                <telerik:RadCartesianChart.VerticalAxis>
+                    <telerik:LinearAxis />
+                </telerik:RadCartesianChart.VerticalAxis>
+                <telerik:RadCartesianChart.HorizontalAxis>
+                    <telerik:CategoricalAxis />
+                </telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:RadCartesianChart.Series>
+                    <telerik:BoxPlotSeries>
+                        <telerik:BoxPlotSeries.DataPoints>
+                            <telerik:BoxPlotDataPoint Category="A" Minimum="15" Maximum="80" LowerQuartile="40" UpperQuartile="70" Median="55"/>
+                            <telerik:BoxPlotDataPoint Category="B" Minimum="10" Maximum="60" LowerQuartile="25" UpperQuartile="45" Median="40"/>
+                            <telerik:BoxPlotDataPoint Category="C" Minimum="25" Maximum="75" LowerQuartile="35" UpperQuartile="55" Median="43"/>
+                        </telerik:BoxPlotSeries.DataPoints>
+                        <telerik:BoxPlotSeries.LegendSettings>
+                            <telerik:SeriesLegendSettings Title="First Series" />
+                        </telerik:BoxPlotSeries.LegendSettings>
+                    </telerik:BoxPlotSeries>
+                    <telerik:BoxPlotSeries>
+                        <telerik:BoxPlotSeries.DataPoints>
+                            <telerik:BoxPlotDataPoint Category="A" Minimum="10" Maximum="60" LowerQuartile="25" UpperQuartile="45" Median="40"/>
+                            <telerik:BoxPlotDataPoint Category="B" Minimum="25" Maximum="75" LowerQuartile="35" UpperQuartile="55" Median="43"/>
+                            <telerik:BoxPlotDataPoint Category="C" Minimum="15" Maximum="80" LowerQuartile="40" UpperQuartile="70" Median="55"/>
+                        </telerik:BoxPlotSeries.DataPoints>
+                        <telerik:BoxPlotSeries.LegendSettings>
+                            <telerik:SeriesLegendSettings Title="Second Series" />
+                        </telerik:BoxPlotSeries.LegendSettings>
+                    </telerik:BoxPlotSeries>
+                </telerik:RadCartesianChart.Series>
+            </telerik:RadCartesianChart>
+            <telerik:RadLegend Items="{Binding ElementName=chart, Path=LegendItems}" Grid.Column="1" Margin="10"/>
+        </Grid>
+        <!-- << radchartview-series-cartesianchart-series-bar-series-boxplotseries-example_5_using_serieslegendsettings-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-bar-series-boxplotseries-example_3_setting_limiterslength-xaml -->
+        <telerik:BoxPlotSeries LimitersLength="1" />
+        <!-- << radchartview-series-cartesianchart-series-bar-series-boxplotseries-example_3_setting_limiterslength-xaml -->
+
+    </Grid>
+</Window>

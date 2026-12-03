@@ -1,0 +1,78 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.FeaturesPalettes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="FeaturesPalettes" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview3d-features-palettes-example_3_defining_a_custom_palette-xaml -->
+        <Grid.Resources>
+            <MaterialCollection x:Key="customPalette">
+                <DiffuseMaterial Brush="#0078D7"/>
+                <DiffuseMaterial Brush="#EE5315"/>
+                <DiffuseMaterial Brush="#FFCE43"/>
+            </MaterialCollection>
+        </Grid.Resources>
+        <!-- << radchartview3d-features-palettes-example_3_defining_a_custom_palette-xaml -->
+
+        <!-- >> radchartview3d-features-palettes-example_1_setting_a_palette_in_xaml-xaml -->
+        <telerik:RadCartesianChart3D Palette="Windows8" />
+        <!-- << radchartview3d-features-palettes-example_1_setting_a_palette_in_xaml-xaml -->
+
+
+
+        <!-- >> radchartview3d-features-palettes-example_4_applying_the_custom_palette-xaml -->
+        <telerik:RadCartesianChart3D Palette="{StaticResource customPalette}"/>
+        <!-- << radchartview3d-features-palettes-example_4_applying_the_custom_palette-xaml -->
+
+        <!-- >> radchartview3d-features-palettes-example_5_complete_example_of_setting_a_custom_palette-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <MaterialCollection x:Key="customPalette">
+                    <DiffuseMaterial Brush="#0078D7"/>
+                    <DiffuseMaterial Brush="#EE5315"/>
+                    <DiffuseMaterial Brush="#FFCE43"/>
+                </MaterialCollection>
+            </Grid.Resources>
+            <telerik:RadCartesianChart3D Palette="{StaticResource customPalette}">
+                <telerik:RadCartesianChart3D.XAxis>
+                    <telerik:CategoricalAxis3D />
+                </telerik:RadCartesianChart3D.XAxis>
+                <telerik:RadCartesianChart3D.YAxis>
+                    <telerik:CategoricalAxis3D />
+                </telerik:RadCartesianChart3D.YAxis>
+                <telerik:RadCartesianChart3D.ZAxis>
+                    <telerik:LinearAxis3D />
+                </telerik:RadCartesianChart3D.ZAxis>
+                <telerik:RadCartesianChart3D.Series>
+                    <telerik:BarSeries3D>
+                        <telerik:BarSeries3D.DataPoints>
+                            <telerik:XyzDataPoint3D XValue="R1" YValue="2013" ZValue="40" />
+                            <telerik:XyzDataPoint3D XValue="R1" YValue="2014" ZValue="50" />
+                            <telerik:XyzDataPoint3D XValue="R1" YValue="2015" ZValue="60" />
+                        </telerik:BarSeries3D.DataPoints>
+                    </telerik:BarSeries3D>
+                    <telerik:BarSeries3D>
+                        <telerik:BarSeries3D.DataPoints>
+                            <telerik:XyzDataPoint3D XValue="R2" YValue="2013" ZValue="30" />
+                            <telerik:XyzDataPoint3D XValue="R2" YValue="2014" ZValue="40" />
+                            <telerik:XyzDataPoint3D XValue="R2" YValue="2015" ZValue="50" />
+                        </telerik:BarSeries3D.DataPoints>
+                    </telerik:BarSeries3D>
+                    <telerik:BarSeries3D>
+                        <telerik:BarSeries3D.DataPoints>
+                            <telerik:XyzDataPoint3D XValue="R3" YValue="2013" ZValue="20" />
+                            <telerik:XyzDataPoint3D XValue="R3" YValue="2014" ZValue="30" />
+                            <telerik:XyzDataPoint3D XValue="R3" YValue="2015" ZValue="40" />
+                        </telerik:BarSeries3D.DataPoints>
+                    </telerik:BarSeries3D>
+                </telerik:RadCartesianChart3D.Series>
+                <telerik:RadCartesianChart3D.Grid>
+                    <telerik:CartesianChart3DGrid />
+                </telerik:RadCartesianChart3D.Grid>
+            </telerik:RadCartesianChart3D>
+        </Grid>
+        <!-- << radchartview3d-features-palettes-example_5_complete_example_of_setting_a_custom_palette-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsColumntypesColumnTypesBasicColumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsColumntypesColumnTypesBasicColumn" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-columntypes-column-types-basic-column-example_1_define_gridviewcolumn_in_xaml-xaml -->
+        <telerik:RadGridView x:Name="radGridView" AutoGenerateColumns="False">
+        	<telerik:RadGridView.Resources>
+        		<DataTemplate x:Key="gridViewColumCellTemplate">
+        		    <telerik:RadButton Content="More Details"/>
+        		</DataTemplate>
+        	</telerik:RadGridView.Resources>
+        	<telerik:RadGridView.Columns>
+        		<telerik:GridViewColumn Header="My Column" CellTemplate="{StaticResource gridViewColumCellTemplate}"/>
+        	</telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-columntypes-column-types-basic-column-example_1_define_gridviewcolumn_in_xaml-xaml -->
+    </Grid>
+</Window>

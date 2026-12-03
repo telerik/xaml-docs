@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.ToolBar.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtoolbar-getting-started-block_1-xaml -->
+        <telerik:RadToolBar />
+        <!-- << radtoolbar-getting-started-block_1-xaml -->
+
+        <!-- >> radtoolbar-getting-started-block_2-xaml -->
+        <telerik:RadToolBar>
+            <telerik:RadButton Content="FILE" />
+            <telerik:RadButton Content="EDIT " />
+            <telerik:RadButton Content="VIEW" />
+            <telerik:RadButton Content="BUILD" />
+            <telerik:RadButton Content="DEBUG" />
+            <telerik:RadButton Content="HELP" />
+        </telerik:RadToolBar>
+        <!-- << radtoolbar-getting-started-block_2-xaml -->
+
+
+
+    </Grid>
+</Window>

@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.Buttons.FeaturesHyperlinkButton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesHyperlinkButton" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbuttons-features-hyperlink-button-example_1_setting_the_navigateuri_and_content-xaml -->
+        <telerik:RadHyperlinkButton NavigateUri="http://www.progress.com" Content="Hyperlink Button" TargetName="_blank"/>
+        <!-- << radbuttons-features-hyperlink-button-example_1_setting_the_navigateuri_and_content-xaml -->
+
+    </Grid>
+</Window>

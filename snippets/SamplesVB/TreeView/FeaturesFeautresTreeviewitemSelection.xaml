@@ -1,0 +1,65 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesFeautresTreeviewitemSelection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesFeautresTreeviewitemSelection" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-feautres-treeviewitem-selection-block_1-xaml -->
+        <telerik:RadTreeViewItem x:Name="radTreeViewItem" IsSelected="True"/>
+        <!-- << radtreeview-features-feautres-treeviewitem-selection-block_1-xaml -->
+
+        <!-- >> radtreeview-features-feautres-treeviewitem-selection-block_8-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView" SelectionMode="Multiple">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-feautres-treeviewitem-selection-block_8-xaml -->
+
+        <!-- >> radtreeview-features-feautres-treeviewitem-selection-block_11-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView2"
+	        PreviewSelected="radTreeView_PreviewSelected"
+	        Selected="radTreeView_Selected"
+	        PreviewUnselected="radTreeView_PreviewUnselected"
+	        Unselected="radTreeView_Unselected"
+			PreviewSelectionChanged="radTreeView_PreviewSelectionChanged"
+	        SelectionChanged="radTreeView_SelectionChanged"/>
+        <!-- << radtreeview-features-feautres-treeviewitem-selection-block_11-xaml -->
+
+        <!-- >> radtreeview-features-feautres-treeviewitem-selection-block_18-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView3" SelectedValuePath="Price">
+            <telerik:RadTreeView.ItemTemplate>
+                <HierarchicalDataTemplate ItemsSource="{Binding RelatedItems}">
+                    <TextBlock Text="{Binding Title}" />
+                </HierarchicalDataTemplate>
+            </telerik:RadTreeView.ItemTemplate>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-feautres-treeviewitem-selection-block_18-xaml -->
+
+        <Grid>
+            <!-- >> radtreeview-features-feautres-treeviewitem-selection-block_19-xaml -->
+            <Grid.Resources>
+                <Style x:Key="ItemContainerStyle" TargetType="telerik:RadTreeViewItem">
+                    <Setter Property="IsSelected" Value="{Binding IsSelected, Mode=TwoWay}"/>
+                </Style>
+            </Grid.Resources>
+            <!-- -->
+            <telerik:RadTreeView ItemContainerStyle="{StaticResource ItemContainerStyle}"/>
+            <!-- << radtreeview-features-feautres-treeviewitem-selection-block_19-xaml -->
+        </Grid>
+
+        <!-- >> radtreeview-features-feautres-treeviewitem-selection-block_20-xaml -->
+        <UserControl>
+            <UserControl.Resources>
+                <Style x:Key="ItemContainerStyle" TargetType="telerik:RadTreeViewItem">
+                    <Setter Property="IsSelectable" Value="{Binding IsSelectable}"/>
+                </Style>
+            </UserControl.Resources>
+            <!-- -->
+            <telerik:RadTreeView ItemContainerStyle="{StaticResource ItemContainerStyle}"/>
+        </UserControl>
+        <!-- << radtreeview-features-feautres-treeviewitem-selection-block_20-xaml -->
+
+        <!-- >> radtreeview-features-feautres-treeviewitem-selection-block_21-xaml -->
+        <telerik:RadTreeView PerformSelectionOnMouseUp="True"/>
+        <!-- << radtreeview-features-feautres-treeviewitem-selection-block_21-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.DateRangePicker.ProgrammaticSelection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ProgrammaticSelection" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddaterangepicker-programmatic-selection-setting_the_selection_range_in_xaml-xaml -->
+        <telerik:RadDateRangePicker StartDate="2024/1/19" EndDate="2024/2/5" />
+        <!-- << raddaterangepicker-programmatic-selection-setting_the_selection_range_in_xaml-xaml -->
+
+        <!-- >> raddaterangepicker-programmatic-selection-setting_the_selection_range_in_c-xaml -->
+        this.dateRangePicker.StartDate = new DateTime(2024, 1, 19);
+        this.dateRangePicker.EndDate = new DateTime(2024, 2, 5);
+        <!-- << raddaterangepicker-programmatic-selection-setting_the_selection_range_in_c-xaml -->
+
+        <!-- >> raddaterangepicker-programmatic-selection-setting_the_selection_range_in_xaml-xaml -->
+        <telerik:RadDateRangePicker SelectableDateStart="2024/3/7" SelectableDateEnd="2024/3/27" />
+        <!-- << raddaterangepicker-programmatic-selection-setting_the_selection_range_in_xaml-xaml -->
+
+        <!-- >> raddaterangepicker-programmatic-selection-setting_the_selection_range_in_c-xaml -->
+        this.dateRangePicker.SelectableDateStart = new DateTime(2024, 3, 7);
+        this.dateRangePicker.SelectableDateEnd = new DateTime(2024, 3, 27);
+        <!-- << raddaterangepicker-programmatic-selection-setting_the_selection_range_in_c-xaml -->
+
+    </Grid>
+</Window>

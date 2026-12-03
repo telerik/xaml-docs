@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeMap.LayoutStrategies"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="LayoutStrategies" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreemap-layout-strategies-block_1-xaml -->
+        <telerik:RadTreeMap>
+            <telerik:RadTreeMap.LayoutStrategy>
+                <telerik:SliceDiceStrategy SortDirection="Ascending" Orientation="Smart"/>
+            </telerik:RadTreeMap.LayoutStrategy>
+        </telerik:RadTreeMap>
+        <!-- << radtreemap-layout-strategies-block_1-xaml -->
+
+        <!-- >> radtreemap-layout-strategies-block_2-xaml -->
+        <telerik:RadTreeMap Background="#57391A" BorderThickness="0"
+	LayoutStrategy="Squarified" Padding="1" />
+        <!-- << radtreemap-layout-strategies-block_2-xaml -->
+
+        <!-- >> radtreemap-layout-strategies-block_3-xaml -->
+        <telerik:RadPivotMap>
+            <telerik:RadPivotMap.LayoutStrategy>
+                <telerik:SquarifiedStrategy/>
+            </telerik:RadPivotMap.LayoutStrategy>
+        </telerik:RadPivotMap>
+        <!-- << radtreemap-layout-strategies-block_3-xaml -->
+
+        <!-- >> radtreemap-layout-strategies-block_4-xaml -->
+        <telerik:RadPivotMap ItemsSource="{Binding Data}" LayoutStrategy="Squarified" />
+        <!-- << radtreemap-layout-strategies-block_4-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,90 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.PopulatingWithDataBindingTheColorOfSeriesItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataBindingTheColorOfSeriesItems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-populating-with-data-binding-the-color-of-series-items-example_3_barseries_definition-xaml -->
+        <telerik:RadCartesianChart x:Name="chart" Width="400" Height="300">
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries CategoryBinding="Category" ValueBinding="Value" ItemsSource="{Binding}" />
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-populating-with-data-binding-the-color-of-series-items-example_3_barseries_definition-xaml -->
+
+        <!-- >> radchartview-populating-with-data-binding-the-color-of-series-items-example_4_setting_barseries_defaultvisualstyle-xaml -->
+        <telerik:BarSeries CategoryBinding="Category" ValueBinding="Value" ItemsSource="{Binding}">
+            <telerik:BarSeries.DefaultVisualStyle>
+                <Style TargetType="Border">
+                    <Setter Property="Background" Value="{Binding DataItem.Color}" />
+                </Style>
+            </telerik:BarSeries.DefaultVisualStyle>
+        </telerik:BarSeries>
+        <!-- << radchartview-populating-with-data-binding-the-color-of-series-items-example_4_setting_barseries_defaultvisualstyle-xaml -->
+
+        <!-- >> radchartview-populating-with-data-binding-the-color-of-series-items-example_5_setting_barseries_pointtemplate-xaml -->
+        <telerik:BarSeries CategoryBinding="Category" ValueBinding="Value" ItemsSource="{Binding}">
+            <telerik:BarSeries.PointTemplate>
+                <DataTemplate>
+                    <Rectangle Fill="{Binding DataItem.Color}"/>
+                </DataTemplate>
+            </telerik:BarSeries.PointTemplate>
+        </telerik:BarSeries>
+        <!-- << radchartview-populating-with-data-binding-the-color-of-series-items-example_5_setting_barseries_pointtemplate-xaml -->
+
+        <!-- >> radchartview-populating-with-data-binding-the-color-of-series-items-example_3_scatterpointseries_definition-xaml -->
+        <telerik:RadCartesianChart x:Name="chart1" Width="400" Height="300">
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:ScatterPointSeries XValueBinding="Category" YValueBinding="Value" ItemsSource="{Binding}" />
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-populating-with-data-binding-the-color-of-series-items-example_3_scatterpointseries_definition-xaml -->
+
+        <!-- >> radchartview-populating-with-data-binding-the-color-of-series-items-example_6_setting_point_series_defaultvisualstyle-xaml -->
+        <telerik:ScatterPointSeries XValueBinding="Category" YValueBinding="Value" ItemsSource="{Binding}">
+            <telerik:ScatterPointSeries.DefaultVisualStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="{Binding RelativeSource={RelativeSource Mode=Self}, Path=Tag.DataItem.Color}" />
+                    <Setter Property="Width" Value="10" />
+                    <Setter Property="Height" Value="10" />
+                </Style>
+            </telerik:ScatterPointSeries.DefaultVisualStyle>
+        </telerik:ScatterPointSeries>
+        <!-- << radchartview-populating-with-data-binding-the-color-of-series-items-example_6_setting_point_series_defaultvisualstyle-xaml -->
+
+        <!-- >> radchartview-populating-with-data-binding-the-color-of-series-items-example_7_setting_point_series_pointtemplate-xaml -->
+        <telerik:ScatterPointSeries XValueBinding="Category" YValueBinding="Value" ItemsSource="{Binding}">
+            <telerik:ScatterPointSeries.PointTemplate>
+                <DataTemplate>
+                    <Ellipse Width="10" Height="10" Fill="{Binding DataItem.Color}"/>
+                </DataTemplate>
+            </telerik:ScatterPointSeries.PointTemplate>
+        </telerik:ScatterPointSeries>
+        <!-- << radchartview-populating-with-data-binding-the-color-of-series-items-example_7_setting_point_series_pointtemplate-xaml -->
+
+        <!-- >> radchartview-populating-with-data-binding-the-color-of-series-items-example_8_setting_pie_series_default_visual_style-xaml -->
+        <telerik:RadPieChart x:Name="chart4">
+            <telerik:PieSeries ValueBinding="Value" ItemsSource="{Binding}">
+                <telerik:PieSeries.DefaultSliceStyle>
+                    <Style TargetType="Path">
+                        <Setter Property="Fill" Value="{Binding DataItem.Color}" />
+                    </Style>
+                </telerik:PieSeries.DefaultSliceStyle>
+            </telerik:PieSeries>
+        </telerik:RadPieChart>
+        <!-- << radchartview-populating-with-data-binding-the-color-of-series-items-example_8_setting_pie_series_default_visual_style-xaml -->
+
+    </Grid>
+</Window>

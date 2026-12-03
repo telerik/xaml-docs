@@ -1,0 +1,91 @@
+<Window x:Class="WpfApplication.SamplesCS.TransitionControl.FeaturesRadtransitionTransitions"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:telerikTransitions="clr-namespace:Telerik.Windows.Controls.TransitionEffects;assembly=Telerik.Windows.Controls"
+        Title="FeaturesRadtransitionTransitions" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtransitioncontrol-features-radtransition-transitions-block_1-xaml -->
+        <telerik:RadTransitionControl Transition="Fade" />
+        <!-- << radtransitioncontrol-features-radtransition-transitions-block_1-xaml -->
+
+        <!-- >> radtransitioncontrol-features-radtransition-transitions-block_2-xaml -->
+        <telerik:RadTransitionControl x:Name="radTRansitionControl1">
+            <telerik:RadTransitionControl.Transition>
+                <telerikTransitions:FadeTransition />
+            </telerik:RadTransitionControl.Transition>
+        </telerik:RadTransitionControl>
+        <!-- << radtransitioncontrol-features-radtransition-transitions-block_2-xaml -->
+
+        <ContentControl>
+            <ContentControl.ContentTemplate>
+                <DataTemplate>
+                    <!-- >> radtransitioncontrol-features-radtransition-transitions-block_3-xaml -->
+                    <telerik:RadTransitionControl x:Name="radTRansitionControl1">
+                        <telerik:RadTransitionControl.Transition>
+                            <telerikTransitions:FlipWarpTransition />
+                        </telerik:RadTransitionControl.Transition>
+                    </telerik:RadTransitionControl>
+                    <!-- << radtransitioncontrol-features-radtransition-transitions-block_3-xaml -->
+                </DataTemplate>
+            </ContentControl.ContentTemplate>
+        </ContentControl>
+
+        <!-- >> radtransitioncontrol-features-radtransition-transitions-block_4-xaml -->
+        <telerik:RadTransitionControl x:Name="radTRansitionControl2">
+            <telerik:RadTransitionControl.Transition>
+                <telerikTransitions:LinearFadeTransition Darker="0.5"
+	                                         Angle="0.5"
+	                                         Thickness="0.5" />
+            </telerik:RadTransitionControl.Transition>
+        </telerik:RadTransitionControl>
+        <!-- << radtransitioncontrol-features-radtransition-transitions-block_4-xaml -->
+
+        <!-- >> radtransitioncontrol-features-radtransition-transitions-block_5-xaml -->
+        <telerik:RadTransitionControl x:Name="radTRansitionControl3">
+            <telerik:RadTransitionControl.Transition>
+                <telerikTransitions:MotionBlurredZoomTransition Center="0.5,0.5"
+	                                                InBlurRatio="0.3"
+	                                                OutBlurRatio="-0.3"
+	                                                Samples="7" />
+            </telerik:RadTransitionControl.Transition>
+        </telerik:RadTransitionControl>
+        <!-- << radtransitioncontrol-features-radtransition-transitions-block_5-xaml -->
+
+        <!-- >> radtransitioncontrol-features-radtransition-transitions-block_6-xaml -->
+        <telerik:RadTransitionControl x:Name="radTRansitionControl4">
+            <telerik:RadTransitionControl.Transition>
+                <telerikTransitions:RollTransition InterpolationFunction="2"
+	                                    IsRollOut="False"
+	                                    IsTopToBottom="True"
+	                                    Orientation="Vertical"
+	                                    LightIntensity="0.5"
+	                                    RelativeRollWidth="0.15"
+	                                    RollSize="0.15" />
+            </telerik:RadTransitionControl.Transition>
+        </telerik:RadTransitionControl>
+        <!-- << radtransitioncontrol-features-radtransition-transitions-block_6-xaml -->
+
+        <!-- >> radtransitioncontrol-features-radtransition-transitions-block_7-xaml -->
+        <telerik:RadTransitionControl x:Name="radTRansitionControl5">
+            <telerik:RadTransitionControl.Transition>
+                <telerikTransitions:SlideAndZoomTransition MinAlpha="0.1"
+	                                            MinZoom="0.9"
+	                                            SlideDirection="LeftToRight"
+	                                            StartSlideAt="0.25" />
+            </telerik:RadTransitionControl.Transition>
+        </telerik:RadTransitionControl>
+        <!-- << radtransitioncontrol-features-radtransition-transitions-block_7-xaml -->
+
+        <!-- >> radtransitioncontrol-features-radtransition-transitions-block_8-xaml -->
+        <telerik:RadTransitionControl x:Name="radTRansitionControl6">
+            <telerik:RadTransitionControl.Transition>
+                <telerikTransitions:WaveTransition Amplitude="0.2"
+	                                    Angle="0.5"
+	                                    Fade="0.7" />
+            </telerik:RadTransitionControl.Transition>
+        </telerik:RadTransitionControl>
+        <!-- << radtransitioncontrol-features-radtransition-transitions-block_8-xaml -->
+
+    </Grid>
+</Window>

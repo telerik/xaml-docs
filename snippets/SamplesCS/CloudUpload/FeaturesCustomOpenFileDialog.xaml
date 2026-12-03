@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.CloudUpload.FeaturesCustomOpenFileDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCustomOpenFileDialog" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcloudupload-features-custom-open-file-dialog-example_1_defining_the_cloud_upload_control-xaml -->
+        <telerik:RadCloudUpload x:Name="RadCloudUpload" />
+        <!-- << radcloudupload-features-custom-open-file-dialog-example_1_defining_the_cloud_upload_control-xaml -->
+
+    </Grid>
+</Window>

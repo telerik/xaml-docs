@@ -1,0 +1,54 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.FeaturesBehaviorsCamerabehavior"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="FeaturesBehaviorsCamerabehavior" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview3d-features-behaviors-camerabehavior-example_1_defining_camera_behavior-xaml -->
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.Behaviors>
+                <telerik:Chart3DCameraBehavior/>
+            </telerik:RadCartesianChart3D.Behaviors>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-features-behaviors-camerabehavior-example_1_defining_camera_behavior-xaml -->
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.Behaviors>
+                <!-- >> radchartview3d-features-behaviors-camerabehavior-example_2_setting_the_camera_angles-xaml -->
+                <telerik:Chart3DCameraBehavior FirstAngle="300" SecondAngle="80" />
+                <!-- << radchartview3d-features-behaviors-camerabehavior-example_2_setting_the_camera_angles-xaml -->
+            </telerik:RadCartesianChart3D.Behaviors>
+        </telerik:RadCartesianChart3D>
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.Behaviors>
+                <!-- >> radchartview3d-features-behaviors-camerabehavior-example_4_changing_the_distance-xaml -->
+                <telerik:Chart3DCameraBehavior Distance="2300" />
+                <!-- << radchartview3d-features-behaviors-camerabehavior-example_4_changing_the_distance-xaml -->
+            </telerik:RadCartesianChart3D.Behaviors>
+        </telerik:RadCartesianChart3D>
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.Behaviors>
+                <!-- >> radchartview3d-features-behaviors-camerabehavior-example_5_manually_setting_the_field_of_view-xaml -->
+                <telerik:Chart3DCameraBehavior FieldOfView="45" />
+                <!-- << radchartview3d-features-behaviors-camerabehavior-example_5_manually_setting_the_field_of_view-xaml -->
+            </telerik:RadCartesianChart3D.Behaviors>
+        </telerik:RadCartesianChart3D>
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.Behaviors>
+                <!-- >> radchartview3d-features-behaviors-camerabehavior-example_7_restricting_the_camera-xaml -->
+                <telerik:Chart3DCameraBehavior MinDistance="400"
+        							   MaxDistance="4000"
+                                          MinSecondAngle="20"                                               
+        						       MaxSecondAngle="130" />
+                <!-- << radchartview3d-features-behaviors-camerabehavior-example_7_restricting_the_camera-xaml -->
+            </telerik:RadCartesianChart3D.Behaviors>
+        </telerik:RadCartesianChart3D>
+        <telerik:RadCartesianChart3D>
+            <!-- >> radchartview3d-features-behaviors-camerabehavior-example_8_disabling_the_automatic_rotation_of_a_light_in_xaml-xaml -->
+            <telerik:RadCartesianChart3D.Lights>
+                <DirectionalLight telerik:Chart3DCameraBehavior.IsRotationEnabled="False" />
+            </telerik:RadCartesianChart3D.Lights>
+            <!-- << radchartview3d-features-behaviors-camerabehavior-example_8_disabling_the_automatic_rotation_of_a_light_in_xaml-xaml -->
+        </telerik:RadCartesianChart3D>
+    </Grid>
+</Window>

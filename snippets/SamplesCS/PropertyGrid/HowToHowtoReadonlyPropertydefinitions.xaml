@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.HowToHowtoReadonlyPropertydefinitions"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoReadonlyPropertydefinitions" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpropertygrid-how-to-howto-readonly-propertydefinitions-block_1-xaml -->
+        <telerik:PropertyDefinition 
+	            Binding="{Binding FirstName}" 
+	            DisplayName="First Name"
+	            IsReadOnly="{Binding  Path=IsActive, Source={StaticResource MyViewModel}}">
+        </telerik:PropertyDefinition>
+        <!-- << radpropertygrid-how-to-howto-readonly-propertydefinitions-block_1-xaml -->
+
+    </Grid>
+</Window>

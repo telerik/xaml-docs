@@ -1,0 +1,38 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesNavigation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesNavigation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-navigation-block_1-xaml -->
+        <telerik:RadMap x:Name="radMap"
+	                NavigationVisibility="Collapsed">
+        </telerik:RadMap>
+        <!-- << radmap-features-navigation-block_1-xaml -->
+
+        <!-- >> radmap-features-navigation-block_2-xaml -->
+        <telerik:RadMap x:Name="radMap1"
+	                NavigationVisibility="Collapsed"
+	                MouseWheelMode="None"
+	                IsKeyboardNavigationEnabled="False"
+	                MouseClickMode="None"
+	                MouseDoubleClickMode="None"
+	                MouseDragMode="None"
+	                ZoomBarVisibility="Collapsed">
+        </telerik:RadMap>
+        <!-- << radmap-features-navigation-block_2-xaml -->
+
+        <!-- >> radmap-features-navigation-block_3-xaml -->
+        <StackPanel>
+            <telerik:RadMap x:Name="radMap2"
+	                    Width="600"
+	                    Height="480"
+	                    NavigationVisibility="Collapsed">
+            </telerik:RadMap>
+            <telerik:MapNavigation MapControl="{Binding ElementName=radMap}"
+	                            Margin="10" />
+        </StackPanel>
+        <!-- << radmap-features-navigation-block_3-xaml -->
+
+    </Grid>
+</Window>

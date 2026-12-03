@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingEditorpresenter"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingEditorpresenter" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-editorpresenter-example_1_styling_the_gridvieweditorpresenter-xaml -->
+            <Style TargetType="{x:Type telerik:GridViewEditorPresenter}">
+                <Setter Property="Template" Value="{StaticResource GridViewEditorPresenterTemplate}"/>
+                <Setter Property="Padding" Value="5"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-editorpresenter-example_1_styling_the_gridvieweditorpresenter-xaml -->
+        </Grid.Resources>
+    </Grid>
+</Window>

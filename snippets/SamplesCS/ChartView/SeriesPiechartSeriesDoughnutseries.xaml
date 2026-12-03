@@ -1,0 +1,67 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesPiechartSeriesDoughnutseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SeriesPiechartSeriesDoughnutseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-piechart-series-doughnutseries-example_1_declaring_an_doughnutseries_in_xaml-xaml -->
+        <telerik:RadPieChart Palette="Windows8">
+            <telerik:RadPieChart.Series>
+                <telerik:DoughnutSeries>
+                    <telerik:DoughnutSeries.DataPoints>
+                        <telerik:PieDataPoint Label="43.46%" Value="43.46"/>
+                        <telerik:PieDataPoint Label="27.53%" Value="27.53"/>
+                        <telerik:PieDataPoint Label="15.11%" Value="15.11"/>
+                        <telerik:PieDataPoint Label="10.35%" Value="10.35"/>
+                        <telerik:PieDataPoint Label="3.55%" Value="3.55"/>
+                    </telerik:DoughnutSeries.DataPoints>
+                </telerik:DoughnutSeries>
+            </telerik:RadPieChart.Series>
+        </telerik:RadPieChart>
+        <!-- << radchartview-series-piechart-series-doughnutseries-example_1_declaring_an_doughnutseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-piechart-series-doughnutseries-example_3_specify_a_doughnutseries_in_xaml-xaml -->
+        <telerik:DoughnutSeries ItemsSource="{Binding}" ValueBinding="Value" />
+        <!-- << radchartview-series-piechart-series-doughnutseries-example_3_specify_a_doughnutseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-piechart-series-doughnutseries-example_4_setting_radiusfactor_and_innerradiusfactor-xaml -->
+        <telerik:DoughnutSeries RadiusFactor="1" InnerRadiusFactor="0.3"/>
+        <!-- << radchartview-series-piechart-series-doughnutseries-example_4_setting_radiusfactor_and_innerradiusfactor-xaml -->
+
+        <!-- >> radchartview-series-piechart-series-doughnutseries-example_5_offsetting_pie_slices-xaml -->
+        <telerik:RadPieChart Palette="Windows8">
+            <telerik:RadPieChart.Series>
+                <telerik:DoughnutSeries>
+                    <telerik:DoughnutSeries.DataPoints>
+                        <telerik:PieDataPoint Label="43.46%" Value="43.46"/>
+                        <telerik:PieDataPoint Label="27.53%" Value="27.53"/>
+                        <telerik:PieDataPoint Label="15.11%" Value="15.11" OffsetFromCenter="0.2"/>
+                        <telerik:PieDataPoint Label="10.35%" Value="10.35" />
+                        <telerik:PieDataPoint Label="3.55%" Value="3.55"/>
+                    </telerik:DoughnutSeries.DataPoints>
+                </telerik:DoughnutSeries>
+            </telerik:RadPieChart.Series>
+        </telerik:RadPieChart>
+        <!-- << radchartview-series-piechart-series-doughnutseries-example_5_offsetting_pie_slices-xaml -->
+
+        <!-- >> radchartview-series-piechart-series-doughnutseries-example_6_setting_selectedpointoffset-xaml -->
+        <telerik:RadPieChart Palette="Windows8">
+            <telerik:RadPieChart.Series>
+                <telerik:DoughnutSeries SelectedPointOffset="0.25" RadiusFactor="0.7">
+                    <telerik:DoughnutSeries.DataPoints>
+                        <telerik:PieDataPoint Label="43.46%" Value="43.46"/>
+                        <telerik:PieDataPoint Label="27.53%" Value="27.53"/>
+                        <telerik:PieDataPoint Label="15.11%" Value="15.11" />
+                        <telerik:PieDataPoint Label="10.35%" Value="10.35" />
+                        <telerik:PieDataPoint Label="3.55%" Value="3.55" />
+                    </telerik:DoughnutSeries.DataPoints>
+                </telerik:DoughnutSeries>
+            </telerik:RadPieChart.Series>
+            <telerik:RadPieChart.Behaviors>
+                <telerik:ChartSelectionBehavior />
+            </telerik:RadPieChart.Behaviors>
+        </telerik:RadPieChart>
+        <!-- << radchartview-series-piechart-series-doughnutseries-example_6_setting_selectedpointoffset-xaml -->
+
+    </Grid>
+</Window>

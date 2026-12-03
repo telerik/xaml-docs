@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.ColorEditor.OverviewGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="OverviewGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcoloreditor-overview-getting-started-example_1_adding_radcoloreditor_in_xaml-xaml -->
+        <Grid>
+            <telerik:RadColorEditor x:Name="colorEditor" />
+        </Grid>
+        <!-- << radcoloreditor-overview-getting-started-example_1_adding_radcoloreditor_in_xaml-xaml -->
+
+        <!-- >> radcoloreditor-overview-getting-started-example_2_setting_the_selectedcolor_property-xaml -->
+        <telerik:RadColorEditor SelectedColor="Red" />
+        <!-- << radcoloreditor-overview-getting-started-example_2_setting_the_selectedcolor_property-xaml -->
+
+        <!-- >> radcoloreditor-overview-getting-started-example_3_subscribing_to_selectedcolorchanged_event-xaml -->
+        <telerik:RadColorEditor  SelectedColorChanged="colorEditor_SelectedColorChanged" />
+        <!-- << radcoloreditor-overview-getting-started-example_3_subscribing_to_selectedcolorchanged_event-xaml -->
+
+        <!-- >> radcoloreditor-overview-getting-started-example_5_setting_the_colorsettingspanelwidth_property-xaml -->
+        <telerik:RadColorEditor  ColorSettingsPanelWidth="450" />
+        <!-- << radcoloreditor-overview-getting-started-example_5_setting_the_colorsettingspanelwidth_property-xaml -->
+
+    </Grid>
+</Window>

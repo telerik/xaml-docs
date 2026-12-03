@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.EventsValidation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="EventsValidation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-events-validation-block_1-xaml -->
+        <telerik:RadGridView CellValidating="radGridView_CellValidating"/>
+        <!-- << radgridview-events-validation-block_1-xaml -->
+
+        <!-- >> radgridview-events-validation-block_4-xaml -->
+        <telerik:RadGridView CellValidated="radGridView_CellValidated"/>
+        <!-- << radgridview-events-validation-block_4-xaml -->
+
+        <!-- >> radgridview-events-validation-block_6-xaml -->
+        <telerik:RadGridView RowValidating="radGridView_RowValidating"/>
+        <!-- << radgridview-events-validation-block_6-xaml -->
+
+        <!-- >> radgridview-events-validation-block_10-xaml -->
+        <telerik:RadGridView RowValidated="radGridView_RowValidated"/>
+        <!-- << radgridview-events-validation-block_10-xaml -->
+
+    </Grid>
+</Window>

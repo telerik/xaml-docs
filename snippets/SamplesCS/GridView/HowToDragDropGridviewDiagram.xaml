@@ -1,0 +1,84 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.HowToDragDropGridviewDiagram"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.GridView"
+        Title="HowToDragDropGridviewDiagram" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-how-to-drag-drop-gridview-diagram-example_2_defining_raddiagram_and_radgridview_in_xaml-xaml -->
+        <Grid>
+               <Grid.ColumnDefinitions>
+                   <ColumnDefinition Width="Auto"/>
+                   <ColumnDefinition Width="*"/>
+               </Grid.ColumnDefinitions>
+        
+               <telerik:RadGridView x:Name="gridView" Margin="5" Grid.Column="0" 
+                                    CanUserReorderColumns="False"                          
+                                    ItemsSource="{Binding EmployeeData}"                              
+                                    VerticalAlignment="Top">
+               </telerik:RadGridView>
+        
+               <telerik:RadDiagram Grid.Column="1" GraphSource="{Binding EmployeeGraphSource}" 
+                                   x:Name="xDiagram">
+                   <telerik:RadDiagram.ShapeStyle>
+                       <Style TargetType="telerik:RadDiagramShape" BasedOn="{StaticResource RadDiagramShapeStyle}">
+                           <Setter Property="Width" Value="120"/>
+                           <Setter Property="Height" Value="30"/>
+                           <Setter Property="ContentTemplate">
+                               <Setter.Value>
+                                   <DataTemplate>
+                                       <TextBlock Text="{Binding Content}"/>
+                                   </DataTemplate>
+                               </Setter.Value>
+                           </Setter>
+                           <Setter Property="Position" Value="{Binding Position,Mode=TwoWay}"/>
+                       </Style>
+                   </telerik:RadDiagram.ShapeStyle>
+                   <telerik:RadDiagram.ContainerShapeStyle>
+                       <Style TargetType="telerik:RadDiagramContainerShape" BasedOn="{StaticResource RadDiagramContainerShapeStyle}">
+                           <Setter Property="ContentTemplate">
+                               <Setter.Value>
+                                   <DataTemplate>
+                                       <TextBlock Text="{Binding Content}"/>
+                                   </DataTemplate>
+                               </Setter.Value>
+                           </Setter>
+                           <Setter Property="Position" Value="{Binding Position}"/>
+                       </Style>
+                   </telerik:RadDiagram.ContainerShapeStyle>
+               </telerik:RadDiagram>
+           </Grid>
+        <!-- << radgridview-how-to-drag-drop-gridview-diagram-example_2_defining_raddiagram_and_radgridview_in_xaml-xaml -->
+
+        <telerik:RadGridView>
+            <!-- >> radgridview-how-to-drag-drop-gridview-diagram-example_4_setting_allowdrag_attached_property-xaml -->
+            <telerik:RadGridView.RowStyle>
+                <Style TargetType="telerik:GridViewRow" BasedOn="{StaticResource GridViewRowStyle}">
+                    <Setter Property="telerik:DragDropManager.AllowDrag" Value="True" />
+                </Style>
+            </telerik:RadGridView.RowStyle>
+            <!-- << radgridview-how-to-drag-drop-gridview-diagram-example_4_setting_allowdrag_attached_property-xaml -->
+        </telerik:RadGridView>
+
+        <!-- >> radgridview-how-to-drag-drop-gridview-diagram-example_7_subcribe_to_the_previewdrop_event-cs -->
+        <telerik:RadDiagram Grid.Column="1" 
+                            GraphSource= "{Binding EmployeeGraphSource}"                            
+                            PreviewDrop="RadDiagram_PreviewDrop" />
+        <!-- << radgridview-how-to-drag-drop-gridview-diagram-example_7_subcribe_to_the_previewdrop_event-cs -->
+
+        <!-- >> radgridview-how-to-drag-drop-gridview-diagram-example_6_setting_the_attached_property_to_the_radgridview-cs -->
+        <telerik:RadGridView Margin="5" Grid.Column="0" 
+       					 CanUserReorderColumns="False"                          
+       					 ItemsSource="{Binding EmployeeData}"                              
+       					 VerticalAlignment="Top"
+       					 local:DragDropBehavior.IsEnabled="True">
+            <telerik:RadGridView.RowStyle>
+                <Style TargetType = "telerik:GridViewRow" >
+
+                    <Setter Property="telerik:DragDropManager.AllowDrag" Value="True" />
+                </Style>
+            </telerik:RadGridView.RowStyle>
+        </telerik:RadGridView>
+        <!-- << radgridview-how-to-drag-drop-gridview-diagram-example_6_setting_the_attached_property_to_the_radgridview-cs -->
+    </Grid>
+</Window>

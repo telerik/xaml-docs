@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.SelectionColumnSelection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SelectionColumnSelection" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-selection-column-selection-example_2_setting_radgridview_s_columnsselectionbuttonvisibility_property_in_xaml-xaml -->
+        <telerik:RadGridView CanUserSelectColumns="True" ColumnsSelectionButtonVisibility="Collapsed" />
+        <!-- << radgridview-selection-column-selection-example_2_setting_radgridview_s_columnsselectionbuttonvisibility_property_in_xaml-xaml -->
+
+    </Grid>
+</Window>

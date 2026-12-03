@@ -1,0 +1,23 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ResourceDictionary.MergedDictionaries>
+        <!-- >> raddesktopalert-styles-and-templates-setting-theme-example_1_merging_the_xaml_files-xaml -->
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/Telerik.Windows.Themes.VisualStudio2013;component/Themes/Telerik.Windows.Controls.xaml" />
+                <ResourceDictionary Source="/Telerik.Windows.Themes.VisualStudio2013;component/Themes/Telerik.Windows.Controls.Navigation.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+        <!-- << raddesktopalert-styles-and-templates-setting-theme-example_1_merging_the_xaml_files-xaml -->
+
+        <!-- >> raddesktopalert-styles-and-templates-setting-theme-example_2_merging_the_xaml_files-xaml -->
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Themes/Telerik.Windows.Controls.xaml" />
+                <ResourceDictionary Source="Themes/Telerik.Windows.Controls.Navigation.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+        <!-- << raddesktopalert-styles-and-templates-setting-theme-example_2_merging_the_xaml_files-xaml -->
+    </ResourceDictionary.MergedDictionaries>
+
+</ResourceDictionary>

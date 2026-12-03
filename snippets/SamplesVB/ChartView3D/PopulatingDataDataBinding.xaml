@@ -1,0 +1,44 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.PopulatingDataDataBinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="PopulatingDataDataBinding" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview3d-populating-data-data-binding-example_2_setting_propertynamedatapointbinding_in_xaml-xaml -->
+        <telerik:BarSeries3D XValueBinding="MyXValue"/>
+        <!-- << radchartview3d-populating-data-data-binding-example_2_setting_propertynamedatapointbinding_in_xaml-xaml -->
+
+        <!-- >> radchartview3d-populating-data-data-binding-example_4_setting_binding_properties_in_xaml-xaml -->
+        <telerik:BarSeries3D XValueBinding="MyXValue" 
+                                YValueBinding="MyYValue" 
+                                ZValueBinding="MyZValue" 
+                                ItemsSource="{Binding MyBusinessObjects}"/>
+        <!-- << radchartview3d-populating-data-data-binding-example_4_setting_binding_properties_in_xaml-xaml -->
+
+        <!-- >> radchartview3d-populating-data-data-binding-step_2_set_up_the_chart_in_xaml-xaml -->
+        <telerik:RadCartesianChart3D x:Name="chart">
+            <telerik:RadCartesianChart3D.XAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.XAxis>
+            <telerik:RadCartesianChart3D.YAxis>
+                <telerik:CategoricalAxis3D />
+            </telerik:RadCartesianChart3D.YAxis>
+            <telerik:RadCartesianChart3D.ZAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.ZAxis>
+            <telerik:RadCartesianChart3D.Grid>
+                <telerik:CartesianChart3DGrid />
+            </telerik:RadCartesianChart3D.Grid>
+
+            <telerik:RadCartesianChart3D.Series>
+                <telerik:BarSeries3D XValueBinding="XValue" 
+        							 YValueBinding="YValue" 
+        							 ZValueBinding="ZValue" 
+        							 ItemsSource="{Binding}"/>
+            </telerik:RadCartesianChart3D.Series>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-populating-data-data-binding-step_2_set_up_the_chart_in_xaml-xaml -->
+
+    </Grid>
+</Window>

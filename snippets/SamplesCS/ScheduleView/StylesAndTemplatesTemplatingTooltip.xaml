@@ -1,0 +1,71 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.StylesAndTemplatesTemplatingTooltip"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesTemplatingTooltip" Height="450" Width="800">
+    <Window.Resources>
+        <!-- >> radscheduleview-styles-and-templates-templating-tooltip-block_2-xaml -->
+        <DataTemplate x:Key="ToolTipTemplate">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition />
+                    <RowDefinition />
+                    <RowDefinition />
+                    <RowDefinition />
+                </Grid.RowDefinitions>
+                <StackPanel Grid.Row="0" Orientation="Horizontal">
+                    <TextBlock Text="Subject: " />
+                    <TextBlock Text="{Binding Subject}" TextWrapping="Wrap"  FontWeight="Bold" />
+                </StackPanel>
+                <StackPanel Grid.Row="1" Orientation="Horizontal">
+                    <TextBlock Text="Body: " />
+                    <TextBlock Text="{Binding Body}" TextWrapping="Wrap" />
+                </StackPanel>
+                <StackPanel Grid.Row="2" Orientation="Horizontal">
+                    <TextBlock Text="Location: " />
+                    <TextBlock Text="{Binding Appointment.Resources[0].ResourceName}" />
+                </StackPanel>
+                <StackPanel Grid.Row="3" Margin="0 5 0 0">
+                    <StackPanel Orientation="Horizontal" Margin="0 0 0 0">
+                        <TextBlock Text="{Binding Start, StringFormat='hh:mm tt'}" TextWrapping="Wrap" FontSize="10" />
+                        <TextBlock Text=" - " FontSize="10" />
+                        <TextBlock Text="{Binding End, StringFormat='hh:mm tt'}" TextWrapping="Wrap" FontSize="10" />
+                    </StackPanel>
+                    <TextBlock Text="{Binding Start, StringFormat='dddd dd MMM yyyy'}" Margin="0 3" FontSize="10" />
+                </StackPanel>
+            </Grid>
+        </DataTemplate>
+        <!-- << radscheduleview-styles-and-templates-templating-tooltip-block_2-xaml -->
+    </Window.Resources>
+    <Grid>
+        <!-- >> radscheduleview-styles-and-templates-templating-tooltip-block_1-xaml -->
+        <telerik:RadScheduleView AppointmentsSource="{Binding Appointments}" xmlns:scheduleView="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls.ScheduleView">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:DayViewDefinition />
+            </telerik:RadScheduleView.ViewDefinitions>
+            <telerik:RadScheduleView.ResourceTypesSource>
+                <telerik:ResourceTypeCollection>
+                    <scheduleView:ResourceType x:Name="Location">
+                        <scheduleView:Resource ResourceName="Room 1" />
+                        <scheduleView:Resource ResourceName="Room 2" />
+                    </scheduleView:ResourceType>
+                </telerik:ResourceTypeCollection>
+            </telerik:RadScheduleView.ResourceTypesSource>
+            <telerik:RadScheduleView.GroupDescriptionsSource>
+                <scheduleView:GroupDescriptionCollection>
+                    <scheduleView:DateGroupDescription />
+                    <scheduleView:ResourceGroupDescription ResourceType="Location" />
+                </scheduleView:GroupDescriptionCollection>
+            </telerik:RadScheduleView.GroupDescriptionsSource>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-styles-and-templates-templating-tooltip-block_1-xaml -->
+
+
+
+        <!-- >> radscheduleview-styles-and-templates-templating-tooltip-block_3-xaml -->
+        <telerik:RadScheduleView ToolTipTemplate="{StaticResource ToolTipTemplate}" />
+
+        <!-- << radscheduleview-styles-and-templates-templating-tooltip-block_3-xaml -->
+
+    </Grid>
+</Window>

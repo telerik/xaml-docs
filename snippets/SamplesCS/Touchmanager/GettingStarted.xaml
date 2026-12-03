@@ -1,0 +1,47 @@
+<Window x:Class="WpfApplication.SamplesCS.Touchmanager.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> touchmanager-getting-started-block_1-xaml -->
+        <Window 
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="MainWindow">
+            <Grid Background="#323232">
+                <Border x:Name="galleryContainer"
+					Background="#E4E4E4" 
+					Width="800" 
+					Height="320">
+                    <Border.Clip>
+                        <RectangleGeometry Rect="0, 0, 800, 320"/>
+                    </Border.Clip>
+                    <StackPanel x:Name="galleryPanel" Orientation="Horizontal">
+                        <Image Source="Images/001.jpg" Height="320" Stretch="UniformToFill" Width="150" Margin="5 0 5 0" />
+                        <Image Source="Images/002.jpg" Height="320" Stretch="UniformToFill" Width="150" Margin="5 0 5 0" />
+                        <Image Source="Images/003.jpg" Height="320" Stretch="UniformToFill" Width="150" Margin="5 0 5 0" />
+                        <Image Source="Images/004.jpg" Height="320" Stretch="UniformToFill" Width="150" Margin="5 0 5 0" />
+                        <Image Source="Images/005.jpg" Height="320" Stretch="UniformToFill" Width="150" Margin="5 0 5 0" />
+                        <Image Source="Images/006.jpg" Height="320" Stretch="UniformToFill" Width="150" Margin="5 0 5 0" />
+                        <Image Source="Images/007.jpg" Height="320" Stretch="UniformToFill" Width="150" Margin="5 0 5 0" />
+                        <Image Source="Images/008.jpg" Height="320" Stretch="UniformToFill" Width="150" Margin="5 0 5 0" />
+                        <Image Source="Images/009.jpg" Height="320" Stretch="UniformToFill" Width="150" Margin="5 0 5 0" />
+                        <Image Source="Images/010.jpg" Height="320" Stretch="UniformToFill" Width="150" Margin="5 0 5 0" />
+                        <Image Source="Images/011.jpg" Height="320" Stretch="UniformToFill" Width="150" Margin="5 0 5 0" />
+                    </StackPanel>
+                </Border>
+
+                <Border x:Name="largeImageContainer" Visibility="Collapsed" Width="500" Height="500">
+                    <Border.Clip>
+                        <RectangleGeometry Rect="0, 0, 500, 500"/>
+                    </Border.Clip>
+                    <Image x:Name="largeImage" Stretch="UniformToFill" />
+                </Border>
+            </Grid>
+        </Window>
+        <!-- << touchmanager-getting-started-block_1-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.SlideView.Animations"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Animations" Height="450" Width="800">
+    <Grid>
+        <!-- >> radslideview-animations-block_1-xaml -->
+        <telerik:RadSlideView>
+            <telerik:AnimationManager.AnimationSelector>
+                <telerik:AnimationSelector>
+                    <telerik:AnimationGroup AnimationName="SlideTransitionAnimation">
+                        <telerik:MoveAnimation AnimationName="InAnimation" TargetElementName="PART_CurrentItemHost" Duration="00:00:01">
+                            <telerik:MoveAnimation.Easing>
+                                <QuadraticEase EasingMode="EaseOut"/>
+                            </telerik:MoveAnimation.Easing>
+                        </telerik:MoveAnimation>
+                        <telerik:MoveAnimation AnimationName="OutAnimation" TargetElementName="PART_NextItemHost" Duration="00:00:01">
+                            <telerik:MoveAnimation.Easing>
+                                <QuadraticEase EasingMode="EaseIn"/>
+                            </telerik:MoveAnimation.Easing>
+                        </telerik:MoveAnimation>
+                    </telerik:AnimationGroup>
+                </telerik:AnimationSelector>
+            </telerik:AnimationManager.AnimationSelector>
+        </telerik:RadSlideView>
+        <!-- << radslideview-animations-block_1-xaml -->
+
+        <!-- >> radslideview-animations-block_2-xaml -->
+        <telerik:RadSlideView telerik:AnimationManager.IsAnimationEnabled="False"/>
+        <!-- << radslideview-animations-block_2-xaml -->
+
+    </Grid>
+</Window>

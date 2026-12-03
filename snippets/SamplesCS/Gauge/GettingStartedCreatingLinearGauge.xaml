@@ -1,0 +1,63 @@
+<Window x:Class="WpfApplication.SamplesCS.Gauge.GettingStartedCreatingLinearGauge"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedCreatingLinearGauge" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgauge-getting-started-creating-linear-gauge-example_1_creating_radverticallineargauge_with_a_verticallinearscale-xaml -->
+        <telerik:RadVerticalLinearGauge Width="100" Height="200">
+            <telerik:VerticalLinearScale Min="0" 
+                            Max="20"
+                            RelativeHeight="1"
+                            RelativeY="0"
+                            MiddleTickRelativeWidth="0.05\*"
+                            MiddleTickRelativeHeight="0.003\*"
+                            MinorTickRelativeHeight="0.003\*"
+                            MajorTickRelativeHeight="0.003\*">
+            </telerik:VerticalLinearScale>
+        </telerik:RadVerticalLinearGauge>
+        <!-- << radgauge-getting-started-creating-linear-gauge-example_1_creating_radverticallineargauge_with_a_verticallinearscale-xaml -->
+
+        <!-- >> radgauge-getting-started-creating-linear-gauge-example_2_adding_indicators-xaml -->
+        <telerik:RadVerticalLinearGauge Width="100" Height="200">
+            <telerik:VerticalLinearScale Min="0" 
+                                 Max="20"
+                                 RelativeHeight="1"
+                                 RelativeY="0"
+                                 MiddleTickRelativeWidth="0.05\*"
+                                 MiddleTickRelativeHeight="0.003\*"
+                                 MinorTickRelativeHeight="0.003\*"
+                                 MajorTickRelativeHeight="0.003\*">
+                <telerik:VerticalLinearScale.Indicators>
+                    <telerik:Marker telerik:LinearScale.RotateForVertical="True"
+                                    telerik:ScaleObject.RelativeWidth="0.08\*"
+                                    telerik:ScaleObject.RelativeHeight="0.03\*" 
+                                    telerik:ScaleObject.Location="OverCenter" />
+                </telerik:VerticalLinearScale.Indicators>
+            </telerik:VerticalLinearScale>
+        </telerik:RadVerticalLinearGauge>
+        <!-- << radgauge-getting-started-creating-linear-gauge-example_2_adding_indicators-xaml -->
+
+        <!-- >> radgauge-getting-started-creating-linear-gauge-example_3_setting_indicator_s_position-xaml -->
+        <telerik:RadVerticalLinearGauge Width="100" Height="200">
+            <telerik:VerticalLinearScale Min="0" 
+                                 Max="20"
+                                 RelativeHeight="1"
+                                 RelativeY="0"
+                                 MiddleTickRelativeWidth="0.05\*"
+                                 MiddleTickRelativeHeight="0.003\*"
+                                 MinorTickRelativeHeight="0.003\*"
+                                 MajorTickRelativeHeight="0.003\*">
+                <telerik:VerticalLinearScale.Indicators>
+                    <telerik:Marker Value="5"
+                                    telerik:LinearScale.RotateForVertical="True"
+                                    telerik:ScaleObject.RelativeWidth="0.08\*"
+                                    telerik:ScaleObject.RelativeHeight="0.03\*" 
+                                    telerik:ScaleObject.Location="OverCenter" />
+                </telerik:VerticalLinearScale.Indicators>
+            </telerik:VerticalLinearScale>
+        </telerik:RadVerticalLinearGauge>
+        <!-- << radgauge-getting-started-creating-linear-gauge-example_3_setting_indicator_s_position-xaml -->
+
+    </Grid>
+</Window>

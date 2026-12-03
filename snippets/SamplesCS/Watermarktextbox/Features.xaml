@@ -1,0 +1,84 @@
+<Window x:Class="WpfApplication.SamplesCS.Watermarktextbox.Features"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Features" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <DataTemplate x:Key="Block7Template">
+                <!-- >> radwatermarktextbox-features-block_7-xaml -->
+                <StackPanel>
+                    <telerik:RadWatermarkTextBox x:Name="watermarkTextBox" />
+
+                    <telerik:RadButton Command="telerik:RadWatermarkTextBoxCommands.Clear"
+                           CommandTarget="{Binding ElementName=watermarkTextBox}">
+                        <telerik:RadGlyph Glyph="&#xe11b;"  />
+                    </telerik:RadButton>
+                </StackPanel>
+                <!-- << radwatermarktextbox-features-block_7-xaml -->
+            </DataTemplate>
+            <DataTemplate x:Key="Block8Template">
+                <!-- >> radwatermarktextbox-features-block_8-xaml -->
+                <Grid>
+                    <Grid.Resources>
+                        <DataTemplate x:Key="ClearWatermarkTextBoxAdditionalContentTemplate">
+                            <telerik:RadButton Focusable="False" 
+	                       IsBackgroundVisible="False" 
+	                       Command="telerik:RadWatermarkTextBoxCommands.Clear" 
+	                       CommandTarget="{Binding ElementName=watermarkTextBox}">
+                                <telerik:RadGlyph Glyph="{Binding}"/>
+                            </telerik:RadButton>
+                        </DataTemplate>
+                    </Grid.Resources>
+                    <telerik:RadWatermarkTextBox Name="watermarkTextBox"
+	                                 AdditionalContent="&#xe11b;"
+	                                 AdditionalContentTemplate="{StaticResource ClearWatermarkTextBoxAdditionalContentTemplate}"/>
+                </Grid>
+                <!-- << radwatermarktextbox-features-block_8-xaml -->
+            </DataTemplate>
+        </Grid.Resources>
+
+        <!-- >> radwatermarktextbox-features-block_1-xaml -->
+        <telerik:RadWatermarkTextBox x:Name="radWatermarkTextBox" WatermarkContent="Please Enter Four Digits:" />
+        <!-- << radwatermarktextbox-features-block_1-xaml -->
+
+        <!-- >> radwatermarktextbox-features-block_2-xaml -->
+        <telerik:RadWatermarkTextBox x:Name="radWatermarkTextBox1">
+            <telerik:RadWatermarkTextBox.WatermarkContent>
+                <StackPanel Orientation="Horizontal">
+                    <Image Source="/Silverlight.Help.RadMaskedTextBox;component/Images/EURFlag.png" />
+                    <TextBlock Margin="3,0,0,0" Text="Please Enter Four Digits" />
+                </StackPanel>
+            </telerik:RadWatermarkTextBox.WatermarkContent>
+        </telerik:RadWatermarkTextBox>
+        <!-- << radwatermarktextbox-features-block_2-xaml -->
+
+        <!-- >> radwatermarktextbox-features-block_3-xaml -->
+        <telerik:RadWatermarkTextBox x:Name="radWatermarkTextBox2">
+            <telerik:RadWatermarkTextBox.WatermarkTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <Image Source="/Silverlight.Help.RadMaskedTextBox;component/Images/EURFlag.png" />
+                        <TextBlock Margin="3,0,0,0" Text="Please Enter Four Digits" />
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadWatermarkTextBox.WatermarkTemplate>
+        </telerik:RadWatermarkTextBox>
+        <!-- << radwatermarktextbox-features-block_3-xaml -->
+
+        <!-- >> radwatermarktextbox-features-block_4-xaml -->
+        <telerik:RadWatermarkTextBox x:Name="radWatermarkTextBox3" 
+	                             SelectionOnFocus="SelectAll"
+	                             WatermarkContent="Please Enter Four Digits:" />
+        <!-- << radwatermarktextbox-features-block_4-xaml -->
+
+        <!-- >> radwatermarktextbox-features-block_5-xaml -->
+        <telerik:RadWatermarkTextBox WatermarkContent="Please Enter Four Digits:" IsEnabled="False" DisabledBackground="DarkGray" />
+        <!-- << radwatermarktextbox-features-block_5-xaml -->
+
+        <!-- >> radwatermarktextbox-features-block_6-xaml -->
+        <telerik:RadWatermarkTextBox WatermarkContent="Please Enter Four Digits:" IsReadOnly="True" ReadOnlyBackground="DarkGray" />
+        <!-- << radwatermarktextbox-features-block_6-xaml -->
+
+    </Grid>
+</Window>

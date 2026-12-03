@@ -1,0 +1,48 @@
+<Window x:Class="WpfApplication.SamplesCS.RadialMenu.FeaturesContextmenu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesContextmenu" Height="450" Width="800">
+    <Grid>
+        <!-- >> radradialmenu-features-contextmenu-block_1-xaml -->
+        <TextBox Text="Some Text">
+            <telerik:RadRadialMenu.RadialContextMenu>
+                <telerik:RadRadialMenu ShowEventName="GotFocus" HideEventName="LostFocus">
+                    <telerik:RadRadialMenuItem Header="Item 1" />
+                    <telerik:RadRadialMenuItem Header="Item 2" />
+                    <telerik:RadRadialMenuItem Header="Item 3" />
+                </telerik:RadRadialMenu>
+            </telerik:RadRadialMenu.RadialContextMenu>
+        </TextBox>
+        <!-- << radradialmenu-features-contextmenu-block_1-xaml -->
+
+        <!-- >> radradialmenu-features-contextmenu-block_2-xaml -->
+        <TextBox Text="Some Text">
+            <telerik:EventToCommandBehavior.EventBindings>
+                <telerik:EventBinding EventName="GotFocus" Command="{x:Static telerik:RadialMenuCommands.Show}" />
+                <telerik:EventBinding EventName="LostFocus" Command="{x:Static telerik:RadialMenuCommands.Hide}" />
+            </telerik:EventToCommandBehavior.EventBindings>
+            <telerik:RadRadialMenu.RadialContextMenu>
+                <telerik:RadRadialMenu>
+                    <!--...-->
+                </telerik:RadRadialMenu>
+            </telerik:RadRadialMenu.RadialContextMenu>
+        </TextBox>
+        <!-- << radradialmenu-features-contextmenu-block_2-xaml -->
+
+        <!-- >> radradialmenu-features-contextmenu-block_3-xaml -->
+        <TextBox Text="Some Text">
+            <TextBox.InputBindings>
+                <KeyBinding Modifiers="Control" Key="M" Command="{x:Static telerik:RadialMenuCommands.Show}" />
+                <KeyBinding Key="Escape" Command="{x:Static telerik:RadialMenuCommands.Hide}" />
+            </TextBox.InputBindings>
+            <telerik:RadRadialMenu.RadialContextMenu>
+                <telerik:RadRadialMenu>
+                    <!--...-->
+                </telerik:RadRadialMenu>
+            </telerik:RadRadialMenu.RadialContextMenu>
+        </TextBox>
+        <!-- << radradialmenu-features-contextmenu-block_3-xaml -->
+
+    </Grid>
+</Window>

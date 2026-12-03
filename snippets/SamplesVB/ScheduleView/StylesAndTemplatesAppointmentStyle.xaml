@@ -1,0 +1,150 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.StylesAndTemplatesAppointmentStyle"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:scheduleView="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls.ScheduleView"
+        xmlns:example="clr-namespace:WpfApplication.SamplesCS.ScheduleView"
+        Title="StylesAndTemplatesAppointmentStyle" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radscheduleview-styles-and-templates-appointment-style-block_1-xaml -->
+            <telerik:OrientedAppointmentItemStyleSelector x:Key="AppointmentItemStyleSelector">
+                <telerik:OrientedAppointmentItemStyleSelector.MonthViewStyle>
+                    <Style TargetType="telerik:AppointmentItem" BasedOn="{StaticResource AppointmentItemBaseStyle}">
+                        <Setter Property="Margin" Value="2 1 2 0" />
+                    </Style>
+                </telerik:OrientedAppointmentItemStyleSelector.MonthViewStyle>
+                <telerik:OrientedAppointmentItemStyleSelector.HorizontalStyle>
+                    <Style TargetType="telerik:AppointmentItem" BasedOn="{StaticResource AppointmentItemBaseStyle}">
+                        <Setter Property="Margin" Value="0 1 0 0" />
+                    </Style>
+                </telerik:OrientedAppointmentItemStyleSelector.HorizontalStyle>
+                <telerik:OrientedAppointmentItemStyleSelector.VerticalStyle>
+                    <Style TargetType="telerik:AppointmentItem" BasedOn="{StaticResource AppointmentItemBaseStyle}">
+                        <Setter Property="Template" Value="{StaticResource AppointmentItemVerticalControlTemplate}"/>
+                        <Setter Property="ResizeCursor" Value="SizeNS"></Setter>
+                        <Setter Property="Margin" Value="1 0 0 0" />
+                    </Style>
+                </telerik:OrientedAppointmentItemStyleSelector.VerticalStyle>
+            </telerik:OrientedAppointmentItemStyleSelector>
+            <!-- << radscheduleview-styles-and-templates-appointment-style-block_1-xaml -->
+
+            <!-- >> radscheduleview-styles-and-templates-appointment-style-block_7-xaml -->
+            <SolidColorBrush x:Key="Room402ABackground_Normal" Color="#FF3366CC" />
+            <SolidColorBrush x:Key="Room401BBackground_Normal" Color="#FF8EC441" />
+            <SolidColorBrush x:Key="Room605ABackground_Normal" Color="#FFFFB520" />
+
+            <example:AppointmentStyleSelector x:Key="CustomAppointmentStyleSelector">
+                <example:AppointmentStyleSelector.Room402AHorizontalStyle>
+                    <Style TargetType="telerik:AppointmentItem" >
+                        <Setter Property="Background" Value="{StaticResource Room402ABackground_Normal}" />
+                    </Style>
+                </example:AppointmentStyleSelector.Room402AHorizontalStyle>
+                <example:AppointmentStyleSelector.Room401BHorizontalStyle>
+                    <Style TargetType="telerik:AppointmentItem" >
+                        <Setter Property="Background" Value="{StaticResource Room401BBackground_Normal}" />
+                    </Style>
+                </example:AppointmentStyleSelector.Room401BHorizontalStyle>
+                <example:AppointmentStyleSelector.Room605AHorizontalStyle>
+                    <Style TargetType="telerik:AppointmentItem" >
+                        <Setter Property="Background" Value="{StaticResource Room605ABackground_Normal}" />
+                    </Style>
+                </example:AppointmentStyleSelector.Room605AHorizontalStyle>
+                <example:AppointmentStyleSelector.Room402AVerticalStyle>
+                    <Style TargetType="telerik:AppointmentItem">
+                        <Setter Property="Background" Value="{StaticResource Room402ABackground_Normal}" />
+                    </Style>
+                </example:AppointmentStyleSelector.Room402AVerticalStyle>
+                <example:AppointmentStyleSelector.Room401BVerticalStyle>
+                    <Style TargetType="telerik:AppointmentItem">
+                        <Setter Property="Background" Value="{StaticResource Room401BBackground_Normal}" />
+                    </Style>
+                </example:AppointmentStyleSelector.Room401BVerticalStyle>
+                <example:AppointmentStyleSelector.Room605AVerticalStyle>
+                    <Style TargetType="telerik:AppointmentItem">
+                        <Setter Property="Background" Value="{StaticResource Room605ABackground_Normal}" />
+                    </Style>
+                </example:AppointmentStyleSelector.Room605AVerticalStyle>
+            </example:AppointmentStyleSelector>
+            <!-- << radscheduleview-styles-and-templates-appointment-style-block_7-xaml -->
+        </Grid.Resources>
+
+        <TextBlock>
+
+<!-- >> radscheduleview-styles-and-templates-appointment-style-block_2-xaml -->
+	xmlns:local="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls.ScheduleView"
+<!-- << radscheduleview-styles-and-templates-appointment-style-block_2-xaml -->
+        </TextBlock>
+
+        <Grid>
+            <Grid.Resources>
+                <!-- >> radscheduleview-styles-and-templates-appointment-style-block_3-xaml -->
+                <telerik:OrientedAppointmentItemStyleSelector x:Key="AppointmentItemStyleSelector">
+                    <telerik:OrientedAppointmentItemStyleSelector.MonthViewStyle>
+                        <Style TargetType="telerik:AppointmentItem" BasedOn="{StaticResource AppointmentItemBaseStyle}">
+                            <Setter Property="Margin" Value="2 1 2 0" />
+                        </Style>
+                    </telerik:OrientedAppointmentItemStyleSelector.MonthViewStyle>
+                    <telerik:OrientedAppointmentItemStyleSelector.HorizontalStyle>
+                        <Style TargetType="telerik:AppointmentItem" BasedOn="{StaticResource AppointmentItemBaseStyle}">
+                            <Setter Property="Margin" Value="0 1 0 0" />
+                            <Setter Property="Background" Value="Orange" />
+                            <Setter Property="FontStyle" Value="Italic" />
+                        </Style>
+                    </telerik:OrientedAppointmentItemStyleSelector.HorizontalStyle>
+                    <telerik:OrientedAppointmentItemStyleSelector.VerticalStyle>
+                        <Style TargetType="telerik:AppointmentItem" BasedOn="{StaticResource AppointmentItemBaseStyle}">
+                            <Setter Property="Template" Value="{StaticResource AppointmentItemVerticalControlTemplate}"/>
+                            <Setter Property="ResizeCursor" Value="SizeNS"></Setter>
+                            <Setter Property="Margin" Value="1 0 0 0" />
+                            <Setter Property="Background" Value="Yellow" />
+                            <Setter Property="FontStyle" Value="Italic" />
+                        </Style>
+                    </telerik:OrientedAppointmentItemStyleSelector.VerticalStyle>
+                </telerik:OrientedAppointmentItemStyleSelector>
+                <!-- << radscheduleview-styles-and-templates-appointment-style-block_3-xaml -->
+            </Grid.Resources>
+        </Grid>
+
+        <!-- >> radscheduleview-styles-and-templates-appointment-style-block_4-xaml -->
+        <telerik:RadScheduleView AppointmentsSource="{Binding Appointments}" 
+							 AppointmentStyleSelector="{StaticResource AppointmentItemStyleSelector}"/>
+        <!-- << radscheduleview-styles-and-templates-appointment-style-block_4-xaml -->
+
+        <!-- >> radscheduleview-styles-and-templates-appointment-style-block_6-xaml -->
+        <telerik:RadScheduleView AppointmentsSource="{Binding Appointments}" xmlns:scheduleView="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls.ScheduleView">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:DayViewDefinition />
+                <telerik:WeekViewDefinition />
+                <telerik:MonthViewDefinition />
+                <telerik:TimelineViewDefinition />
+            </telerik:RadScheduleView.ViewDefinitions>
+
+            <telerik:RadScheduleView.GroupDescriptionsSource>
+                <scheduleView:GroupDescriptionCollection>
+                    <scheduleView:ResourceGroupDescription ResourceType="Room" />
+                </scheduleView:GroupDescriptionCollection>
+            </telerik:RadScheduleView.GroupDescriptionsSource>
+
+            <telerik:RadScheduleView.ResourceTypesSource>
+                <telerik:ResourceTypeCollection>
+                    <scheduleView:ResourceType x:Name="Room">
+                        <scheduleView:Resource ResourceName="402A" />
+                        <scheduleView:Resource ResourceName="401B" />
+                        <scheduleView:Resource ResourceName="605A" />
+                    </scheduleView:ResourceType>
+                </telerik:ResourceTypeCollection>
+            </telerik:RadScheduleView.ResourceTypesSource>
+
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-styles-and-templates-appointment-style-block_6-xaml -->
+
+
+
+        <!-- >> radscheduleview-styles-and-templates-appointment-style-block_8-xaml -->
+        <telerik:RadScheduleView AppointmentsSource="{Binding Appointments}" 
+							 AppointmentStyleSelector="{StaticResource CustomAppointmentStyleSelector}"/>
+        <!-- << radscheduleview-styles-and-templates-appointment-style-block_8-xaml -->
+
+    </Grid>
+</Window>

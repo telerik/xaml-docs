@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.DataServiceDataSource.HowToConnectToWebApi"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DataServiceDataSource"
+        Title="HowToConnectToWebApi" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddataservicedatasource-how-to-connect-to-web-api-example_2_setting_the_dataservicecontext_and_displaying_the_data_in_a_radgridview-xaml -->
+        <Grid>
+            <telerik:RadDataServiceDataSource Name="productsDataSource" QueryName="Products" AutoLoad="True">
+                <telerik:RadDataServiceDataSource.DataServiceContext>
+                    <local:ODataContext/>
+                </telerik:RadDataServiceDataSource.DataServiceContext>
+            </telerik:RadDataServiceDataSource>
+            <telerik:RadGridView ItemsSource="{Binding DataView, ElementName=productsDataSource}" Deleted="RadGridView_Deleted" RowEditEnded="RadGridView_RowEditEnded"
+                                IsBusy="{Binding IsBusy, ElementName=productsDataSource}" />
+        </Grid>
+        <!-- << raddataservicedatasource-how-to-connect-to-web-api-example_2_setting_the_dataservicecontext_and_displaying_the_data_in_a_radgridview-xaml -->
+
+    </Grid>
+</Window>

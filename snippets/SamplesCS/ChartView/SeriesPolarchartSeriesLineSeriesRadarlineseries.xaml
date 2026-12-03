@@ -1,0 +1,44 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesPolarchartSeriesLineSeriesRadarlineseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SeriesPolarchartSeriesLineSeriesRadarlineseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-polarchart-series-line-series-radarlineseries-example_1_declaring_an_radarlineseries_in_xaml-xaml -->
+        <telerik:RadPolarChart Palette="Windows8">
+            <telerik:RadPolarChart.PolarAxis>
+                <telerik:PolarAxis />
+            </telerik:RadPolarChart.PolarAxis>
+            <telerik:RadPolarChart.RadialAxis>
+                <telerik:CategoricalRadialAxis />
+            </telerik:RadPolarChart.RadialAxis>
+            <telerik:RadPolarChart.Series>
+                <telerik:RadarLineSeries>
+                    <telerik:RadarLineSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="A" Value="4" />
+                        <telerik:CategoricalDataPoint Category="B" Value="4" />
+                        <telerik:CategoricalDataPoint Category="C" Value="4" />
+                        <telerik:CategoricalDataPoint Category="D" Value="4" />
+                        <telerik:CategoricalDataPoint Category="E" Value="4" />
+                        <telerik:CategoricalDataPoint Category="F" Value="4" />
+                        <telerik:CategoricalDataPoint Category="G" Value="4" />
+                        <telerik:CategoricalDataPoint Category="H" Value="4" />
+                        <telerik:CategoricalDataPoint Category="J" Value="4" />
+                        <telerik:CategoricalDataPoint Category="K" Value="4" />
+                        <telerik:CategoricalDataPoint Category="L" Value="4" />
+                        <telerik:CategoricalDataPoint Category="M" Value="4" />
+                    </telerik:RadarLineSeries.DataPoints>
+                </telerik:RadarLineSeries>
+            </telerik:RadPolarChart.Series>
+        </telerik:RadPolarChart>
+        <!-- << radchartview-series-polarchart-series-line-series-radarlineseries-example_1_declaring_an_radarlineseries_in_xaml-xaml -->
+
+        <telerik:RadPolarChart>
+            <!-- >> radchartview-series-polarchart-series-line-series-radarlineseries-example_3_specify_a_pointseries_in_xaml-xaml -->
+            <telerik:RadPolarChart.Series>
+                <telerik:RadarLineSeries ItemsSource="{Binding Data}" ValueBinding="Value" CategoryBinding="Category"/>
+            </telerik:RadPolarChart.Series>
+            <!-- << radchartview-series-polarchart-series-line-series-radarlineseries-example_3_specify_a_pointseries_in_xaml-xaml -->
+        </telerik:RadPolarChart>
+    </Grid>
+</Window>

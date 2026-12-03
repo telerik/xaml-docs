@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.TimeBar.PopulatingWithDataPopulatingTimebarFromWcfServiceWithLinqToSql"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:viewModel="clr-namespace:WpfApplication.SamplesCS.TimeBar"
+        Title="PopulatingWithDataPopulatingTimebarFromWcfServiceWithLinqToSql" Height="450" Width="800">
+    <Grid>
+        <UserControl>
+            <!-- >> radtimebar-populating-with-data-populating-timebar-from-wcf-service-with-linq-to-sql-block_5-xaml -->
+            <UserControl.DataContext>
+                <viewModel:ViewModel />
+            </UserControl.DataContext>
+            <Grid x:Name="LayoutRoot" Background="White">
+                <StackPanel Orientation="Vertical">
+                    <telerik:RadTimeBar x:Name="timeBar" Height="200"
+									PeriodStart="{Binding StartDate, Mode=TwoWay}"
+									PeriodEnd="{Binding EndDate, Mode=TwoWay}"
+									VisiblePeriodStart="{Binding VisibleStartDate, Mode=TwoWay}"
+									VisiblePeriodEnd="{Binding VisibleEndDate, Mode=TwoWay}"
+									SelectionStart="{Binding SelectionStartDate, Mode=TwoWay}"
+									SelectionEnd="{Binding SelectionEndDate, Mode=TwoWay}">
+                        <telerik:RadTimeBar.Intervals>
+                            <telerik:MonthInterval />
+                            <telerik:WeekInterval />
+                            <telerik:DayInterval />
+                        </telerik:RadTimeBar.Intervals>
+                    </telerik:RadTimeBar>
+                </StackPanel>
+            </Grid>
+            <!-- << radtimebar-populating-with-data-populating-timebar-from-wcf-service-with-linq-to-sql-block_5-xaml -->
+        </UserControl>
+
+    </Grid>
+</Window>

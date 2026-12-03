@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.TroubleshootingUpdatesourcetriggerIgnored"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="TroubleshootingUpdatesourcetriggerIgnored" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-troubleshooting-updatesourcetrigger-ignored-example_1_setting_the_updatesourcetrigger_of_a_binding_to_a_property_of_the_element_in_the_celledittemplate-xaml -->
+                <!-- In this example we have a column bound to the Name property of our model-->
+                   <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}">
+                       <telerik:GridViewDataColumn.CellEditTemplate>
+                           <DataTemplate>
+                               <TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" />
+                           </DataTemplate>
+                       </telerik:GridViewDataColumn.CellEditTemplate>
+                   </telerik:GridViewDataColumn>
+                <!-- << radgridview-troubleshooting-updatesourcetrigger-ignored-example_1_setting_the_updatesourcetrigger_of_a_binding_to_a_property_of_the_element_in_the_celledittemplate-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+    </Grid>
+</Window>

@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToDragAndDropCancelDrop"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToDragAndDropCancelDrop" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-how-to-drag-and-drop-cancel-drop-block_3-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView" IsDragDropEnabled="True">
+            <telerik:RadTreeViewItem Header="Sport Categories" IsExpanded="True">
+                <telerik:RadTreeViewItem Header="Football" IsExpanded="True">
+                    <telerik:RadTreeViewItem Header="Futsal"/>
+                    <telerik:RadTreeViewItem Header="Soccer"/>
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Tennis"/>
+                <telerik:RadTreeViewItem Header="Cycling"/>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-how-to-drag-and-drop-cancel-drop-block_3-xaml -->
+
+    </Grid>
+</Window>

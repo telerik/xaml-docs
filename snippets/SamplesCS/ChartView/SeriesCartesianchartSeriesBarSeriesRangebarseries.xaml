@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesCartesianchartSeriesBarSeriesRangebarseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SeriesCartesianchartSeriesBarSeriesRangebarseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-cartesianchart-series-bar-series-rangebarseries-example_1_declaring_a_rangebarseries_in_xaml-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:RangeBarSeries>
+                    <telerik:RangeBarSeries.DataPoints>
+                        <telerik:RangeDataPoint Category="January"  High="5" Low="0"/>
+                        <telerik:RangeDataPoint Category="February" High="7" Low="2"/>
+                        <telerik:RangeDataPoint Category="March" High="6" Low="4"/>
+                        <telerik:RangeDataPoint Category="April" High="8" Low="5"/>
+                        <telerik:RangeDataPoint Category="May" High="4" Low="3"/>
+                        <telerik:RangeDataPoint Category="June" High="9" Low="7"/>
+                        <telerik:RangeDataPoint Category="July" High="3" Low="1"/>
+                    </telerik:RangeBarSeries.DataPoints>
+                </telerik:RangeBarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-series-cartesianchart-series-bar-series-rangebarseries-example_1_declaring_a_rangebarseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-bar-series-rangebarseries-example_3_specify_a_rangebarseries_in_xaml-xaml -->
+        <telerik:RangeBarSeries ItemsSource="{Binding}" HighBinding="HighValue" LowBinding="LowValue" CategoryBinding="Category"/>
+        <!-- << radchartview-series-cartesianchart-series-bar-series-rangebarseries-example_3_specify_a_rangebarseries_in_xaml-xaml -->
+
+    </Grid>
+</Window>

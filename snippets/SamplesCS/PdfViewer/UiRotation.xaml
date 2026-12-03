@@ -1,0 +1,13 @@
+<Window x:Class="WpfApplication.SamplesCS.PdfViewer.UiRotation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="UiRotation" Height="450" Width="800">
+    <Grid>
+<!-- >> radpdfviewer-ui-rotation-block_1-xaml -->
+	        <telerik:RadButton Content="Clockwise" Command="{Binding ElementName=radPdfViewer, Path=CommandDescriptors.RotateClockwiseCommandDescriptor.Command}"/>
+	        <telerik:RadButton Content="Counterclockwise" Command="{Binding ElementName=radPdfViewer, Path=CommandDescriptors.RotateCounterClockwiseCommandDescriptor.Command}" />
+<!-- << radpdfviewer-ui-rotation-block_1-xaml -->
+
+    </Grid>
+</Window>

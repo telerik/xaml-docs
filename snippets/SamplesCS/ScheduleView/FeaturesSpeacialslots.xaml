@@ -1,0 +1,56 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.FeaturesSpeacialslots"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ScheduleView"
+        xmlns:scheduleView="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls.ScheduleView"
+        
+        Title="FeaturesSpeacialslots" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radscheduleview-features-speacialslots-block_3-xaml -->
+            <local:SpecialHourSlotStyleSelector x:Key="SpecialSlotStyleSelector">
+                <local:SpecialHourSlotStyleSelector.NonworkingHourStyle>
+                    <Style TargetType="scheduleView:HighlightItem">
+                        <Setter Property="Template">
+                            <Setter.Value>
+                                <ControlTemplate>
+                                    <Border Background="CornflowerBlue"/>
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                    </Style>
+                </local:SpecialHourSlotStyleSelector.NonworkingHourStyle>
+            </local:SpecialHourSlotStyleSelector>
+            <!-- << radscheduleview-features-speacialslots-block_3-xaml -->
+        </Grid.Resources>
+
+        <!-- >> radscheduleview-features-speacialslots-block_4-xaml -->
+        <telerik:RadScheduleView x:Name="scheduleView"
+	           SpecialSlotsSource="{Binding NonWorkingHours}"
+	           SpecialSlotStyleSelector="{StaticResource SpecialSlotStyleSelector}"/>
+        <!-- << radscheduleview-features-speacialslots-block_4-xaml -->
+
+        <!-- >> radscheduleview-features-speacialslots-block_5-xaml -->
+        <telerik:RadScheduleView >
+            <telerik:RadScheduleView.ResourceTypesSource>
+                <telerik:ResourceTypeCollection>
+                    <scheduleView:ResourceType x:Name="Calendar">
+                        <scheduleView:Resource ResourceName="John" DisplayName="My Calendar" />
+                        <scheduleView:Resource ResourceName="Team" DisplayName="Team Calendar" />
+                    </scheduleView:ResourceType>
+                </telerik:ResourceTypeCollection>
+            </telerik:RadScheduleView.ResourceTypesSource>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-speacialslots-block_5-xaml -->
+
+        <!-- >> radscheduleview-features-speacialslots-block_7-xaml -->
+        <telerik:RadScheduleView  SpecialSlotsSource="{Binding ReadOnlySlots}"/>
+        <!-- << radscheduleview-features-speacialslots-block_7-xaml -->
+
+        <!-- >> radscheduleview-features-speacialslots-block_8-xaml -->
+        <telerik:RadScheduleView ShowDialog="scheduleView_ShowDialog"/>
+        <!-- << radscheduleview-features-speacialslots-block_8-xaml -->
+
+    </Grid>
+</Window>

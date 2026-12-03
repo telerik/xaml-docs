@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.Spreadsheet.FeaturesCopyAndPaste"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCopyAndPaste" Height="450" Width="800">
+    <Grid>
+        <!-- >> radspreadsheet-features-copy-and-paste-block_1-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <StackPanel Orientation="Horizontal">
+                <telerik:RadButton Content="Copy cells from this worksheet"
+                               Click="OnCopyCellsButtonClicked"/>
+                <telerik:RadButton Content="Paste copied cells in the second worksheet"
+                               Click="OnPasteCellsButtonClicked"/>
+            </StackPanel>
+            <telerik:RadSpreadsheet x:Name="spreadsheet" Grid.Row="1"/>
+        </Grid>
+        <!-- << radspreadsheet-features-copy-and-paste-block_1-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingValidationRow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingValidationRow" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-validation-row-example_1_invalid_row_in_the_office_black_theme-xaml -->
+            <ControlTemplate x:Key="GridViewRowTemplate" TargetType="telerik:GridViewRow">
+                <Border x:Name="Background_Invalid"
+                               Margin="1 1 1 2"
+                               BorderThickness="1"
+                               CornerRadius="1"
+                               BorderBrush="{StaticResource ItemOuterBorder_Invalid}"
+                               Grid.Column="2"
+                               Grid.ColumnSpan="2"
+                               Visibility="Collapsed"
+                               telerik:SelectiveScrollingGrid.SelectiveScrollingClip="True">
+                    <Border BorderThickness="1" BorderBrush="{StaticResource ItemInnerBorder_Invalid}" Background="{StaticResource ItemBackground_Invalid}"/>
+                </Border>
+            </ControlTemplate>
+            <!-- << radgridview-styles-and-templates-styling-validation-row-example_1_invalid_row_in_the_office_black_theme-xaml -->
+        </Grid.Resources>
+    </Grid>
+</Window>

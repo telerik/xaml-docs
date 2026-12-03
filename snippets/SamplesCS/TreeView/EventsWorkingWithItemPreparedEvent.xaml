@@ -1,0 +1,61 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.EventsWorkingWithItemPreparedEvent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:example="clr-namespace:WpfApplication.SamplesCS.TreeView"
+        Title="EventsWorkingWithItemPreparedEvent" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <example:RawDataSource x:Key="DataSource"/>
+            <HierarchicalDataTemplate x:Key="ItemTemplate" ItemsSource="{Binding Items}">
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="{Binding Name}" />
+                </StackPanel>
+            </HierarchicalDataTemplate>
+        </Grid.Resources>
+
+        <!-- >> radtreeview-events-working-with-item-prepared-event-block_5-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView" IsOptionElementsEnabled="True" IsTriStateMode="True"/>
+        <!-- << radtreeview-events-working-with-item-prepared-event-block_5-xaml -->
+
+        <UserControl>
+            <!-- >> radtreeview-events-working-with-item-prepared-event-block_6-xaml -->
+            <UserControl.Resources>
+                <example:RawDataSource x:Key="DataSource"/>
+            </UserControl.Resources>
+            <telerik:RadTreeView x:Name="radTreeView2" 
+							 IsOptionElementsEnabled="True" 
+							 IsTriStateMode="True" 
+							 ItemsSource="{StaticResource DataSource}"/>
+            <!-- << radtreeview-events-working-with-item-prepared-event-block_6-xaml -->
+        </UserControl>
+
+        <Window>
+            <!-- >> radtreeview-events-working-with-item-prepared-event-block_7-xaml -->
+            <Window.Resources>
+                <example:RawDataSource x:Key="DataSource"/>
+                <HierarchicalDataTemplate x:Key="ItemTemplate" ItemsSource="{Binding Items}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="{Binding Name}" />
+                    </StackPanel>
+                </HierarchicalDataTemplate>
+            </Window.Resources>
+            <telerik:RadTreeView x:Name="radTreeView3" 
+							 IsOptionElementsEnabled="True"
+							 IsTriStateMode="True"
+							 ItemsSource="{StaticResource DataSource}" 
+							 ItemTemplate="{StaticResource ItemTemplate}"/>
+            <!-- << radtreeview-events-working-with-item-prepared-event-block_7-xaml -->
+        </Window>
+
+        <!-- >> radtreeview-events-working-with-item-prepared-event-block_8-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView4"
+								   IsOptionElementsEnabled="True"
+								   IsTriStateMode="True"
+								   ItemsSource="{StaticResource DataSource}"
+								   ItemTemplate="{StaticResource ItemTemplate}"
+								   ItemPrepared="radTreeView_ItemPrepared"/>
+        <!-- << radtreeview-events-working-with-item-prepared-event-block_8-xaml -->
+
+    </Grid>
+</Window>

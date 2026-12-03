@@ -1,0 +1,45 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesOverviewLightweightTemplate"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesOverviewLightweightTemplate" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <SolidColorBrush x:Key="GridViewCell_CurrentBorder">Bisque</SolidColorBrush>
+            
+            <!-- >> radgridview-features-overview-lightweight-template-example_3_deleting_the_iscurrent_property_trigger-xaml -->
+            <ControlTemplate x:Key="GridViewCellCoreTemplate" TargetType="telerik:GridViewCell">
+                <Grid>
+                    <Border x:Name="PART_CellBorder" />
+                    <!-- other xaml here -->
+                </Grid>
+                <ControlTemplate.Triggers>
+                    <!-- other xaml here -->
+                    <Trigger Property="IsCurrent" Value="True">
+                        <Setter TargetName="PART_CellBorder" Property="BorderBrush" Value="{StaticResource GridViewCell_CurrentBorder}"/>
+                        <Setter TargetName="PART_CellBorder" Property="BorderThickness" Value="1"/>
+                    </Trigger>
+                </ControlTemplate.Triggers>
+            </ControlTemplate>
+            <!-- << radgridview-features-overview-lightweight-template-example_3_deleting_the_iscurrent_property_trigger-xaml -->
+
+            <!-- >> radgridview-features-overview-lightweight-template-example_4_deleting_the_iscurrent_property_trigger_when_lightweight_templates_with_validation_are_applied-xaml -->
+            <ControlTemplate x:Key="GridViewCellCoreValidationTemplate" TargetType="telerik:GridViewCell">
+                <Grid>
+                    <Border x:Name="PART_CellBorder" />
+                    <!-- other xaml here -->
+                </Grid>
+                <ControlTemplate.Triggers>
+                    <!-- other xaml here -->
+                    <Trigger Property="IsCurrent" Value="True">
+                        <Setter TargetName="PART_CellBorder" Property="BorderBrush" Value="{StaticResource GridViewCell_CurrentBorder}"/>
+                        <Setter TargetName="PART_CellBorder" Property="BorderThickness" Value="1"/>
+                        <Setter TargetName="PART_CellBorder" Property="Margin" Value="0,0,1,1"/>
+                    </Trigger>
+                    <!-- other xaml here -->
+                </ControlTemplate.Triggers>
+            </ControlTemplate>
+            <!-- << radgridview-features-overview-lightweight-template-example_4_deleting_the_iscurrent_property_trigger_when_lightweight_templates_with_validation_are_applied-xaml -->
+        </Grid.Resources>
+    </Grid>
+</Window>

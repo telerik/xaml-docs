@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.OfficeNavigationBar.DisplayModes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="DisplayModes" Height="450" Width="800">
+    <Grid>
+        <!-- >> radofficenavigationbar-display-modes-block_1-xaml -->
+        <telerik:RadOfficeNavigationBar x:Name="radOfficeNavigationBar" IsInCompactMode="True"/>
+        <!-- << radofficenavigationbar-display-modes-block_1-xaml -->
+
+    </Grid>
+</Window>

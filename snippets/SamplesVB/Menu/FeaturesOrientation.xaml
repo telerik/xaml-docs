@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.Menu.FeaturesOrientation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesOrientation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmenu-features-orientation-block_1-xaml -->
+        <telerik:RadMenu Orientation="Vertical">
+            ...
+        </telerik:RadMenu>
+        <!-- << radmenu-features-orientation-block_1-xaml -->
+
+        <!-- >> radmenu-features-orientation-block_2-xaml -->
+        <telerik:RadMenu>
+            ...
+            <telerik:RadMenuItem Header="Edit" DropDownPlacement="Bottom">
+                ...
+                <telerik:RadMenuItem Header="Sub Menu" DropDownPlacement="Right">
+                    <telerik:RadMenuItem Header="Item 1" />
+                    <telerik:RadMenuItem Header="Item 2" />
+                </telerik:RadMenuItem>
+                ...
+            </telerik:RadMenuItem>
+            ...
+        </telerik:RadMenu>
+        <!-- << radmenu-features-orientation-block_2-xaml -->
+
+    </Grid>
+</Window>

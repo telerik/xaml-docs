@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.FeaturesSlotSelectionBehavior"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ScheduleView"
+        Title="FeaturesSlotSelectionBehavior" Height="450" Width="800">
+    <Grid>
+        <!-- >> radscheduleview-features-slot-selection-behavior-block_3-xaml -->
+        <telerik:RadScheduleView>
+
+            <telerik:RadScheduleView.SlotSelectionBehavior>
+                <local:CustomSlotSelectionBehavior/>
+            </telerik:RadScheduleView.SlotSelectionBehavior>
+
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-slot-selection-behavior-block_3-xaml -->
+
+        <!-- >> radscheduleview-features-slot-selection-behavior-block_4-xaml -->
+        <telerik:RadScheduleView>
+
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:DayViewDefinition MinorTickLength="30min" MajorTickLength="2h"/>
+            </telerik:RadScheduleView.ViewDefinitions>
+            <telerik:RadScheduleView.SlotSelectionBehavior>
+                <local:CustomSlotSelectionBehavior/>
+            </telerik:RadScheduleView.SlotSelectionBehavior>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-slot-selection-behavior-block_4-xaml -->
+
+    </Grid>
+</Window>

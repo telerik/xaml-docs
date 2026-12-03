@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.Timeline.FeaturesProperties"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesProperties" Height="450" Width="800">
+    <Grid>
+        <telerik:RadTimeline>
+            <!-- >> radtimeline-features-properties-block_1-xaml -->
+            <telerik:RadTimeline.Intervals>
+                <telerik:CenturyInterval />
+                <telerik:DecadeInterval />
+                <telerik:YearInterval />
+                <telerik:MonthInterval/>
+            </telerik:RadTimeline.Intervals>
+            <!-- << radtimeline-features-properties-block_1-xaml -->
+        </telerik:RadTimeline>
+
+        <telerik:RadTimeline>
+            <!-- >> radtimeline-features-properties-block_2-xaml -->
+            <telerik:RadTimeline.Intervals>
+                <telerik:YearInterval IntervalSpans="10"/>
+            </telerik:RadTimeline.Intervals>
+            <!-- << radtimeline-features-properties-block_2-xaml -->
+        </telerik:RadTimeline>
+
+        <telerik:RadTimeline>
+            <!-- >> radtimeline-features-properties-block_3-xaml -->
+            <telerik:RadTimeline.Intervals>
+                <telerik:YearInterval IntervalSpans="1,5" />
+                <telerik:MonthInterval IntervalSpans="1,6" />
+            </telerik:RadTimeline.Intervals>
+            <!-- << radtimeline-features-properties-block_3-xaml -->
+        </telerik:RadTimeline>
+
+    </Grid>
+</Window>

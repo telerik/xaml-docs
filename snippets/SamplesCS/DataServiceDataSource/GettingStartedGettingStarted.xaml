@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.DataServiceDataSource.GettingStartedGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DataServiceDataSource"
+        Title="GettingStartedGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddataservicedatasource-getting-started-getting-started-using_raddataservicedatasource_with_radgridview-xaml -->
+        <telerik:RadDataServiceDataSource Name="customersDataSource" QueryName="Products" AutoLoad="True">
+            <telerik:RadDataServiceDataSource.DataServiceContext>
+                <local:ProductsContext/>
+            </telerik:RadDataServiceDataSource.DataServiceContext>
+        </telerik:RadDataServiceDataSource>
+
+        <telerik:RadGridView Grid.Row="0" ItemsSource="{Binding DataView, ElementName=customersDataSource}"
+                            IsBusy="{Binding IsBusy, ElementName=customersDataSource}" 
+                            ShowGroupPanel="False"/>
+        <!-- << raddataservicedatasource-getting-started-getting-started-using_raddataservicedatasource_with_radgridview-xaml -->
+
+    </Grid>
+</Window>

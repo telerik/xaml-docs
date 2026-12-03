@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.OutlookBar.FeaturesResizing"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesResizing" Height="450" Width="800">
+    <Grid>
+        <!-- >> radoutlookbar-features-resizing-block_1-xaml -->
+        <telerik:RadOutlookBar>
+            <telerik:RadOutlookBarItem Header="Item 1" />
+            <telerik:RadOutlookBarItem Header="Item 2" />
+            <telerik:RadOutlookBarItem Header="Item 3" />
+            <telerik:RadOutlookBarItem Header="Item 4" />
+            <telerik:RadOutlookBarItem Header="Item 5" />
+            <telerik:RadOutlookBarItem Header="Item 6" />
+        </telerik:RadOutlookBar>
+        <!-- << radoutlookbar-features-resizing-block_1-xaml -->
+
+        <!-- >> radoutlookbar-features-resizing-block_2-xaml -->
+        <telerik:RadOutlookBar ActiveItemsMaxCount="2" />
+        <!-- << radoutlookbar-features-resizing-block_2-xaml -->
+
+        <!-- >> radoutlookbar-features-resizing-block_3-xaml -->
+        <telerik:RadOutlookBar MinContentHeight="250" />
+        <!-- << radoutlookbar-features-resizing-block_3-xaml -->
+
+        <!-- >> radoutlookbar-features-resizing-block_4-xaml -->
+        <telerik:RadOutlookBar MinimizedAreaMinHeight="100" />
+        <!-- << radoutlookbar-features-resizing-block_4-xaml -->
+
+        <!-- >> radoutlookbar-features-resizing-block_5-xaml -->
+        <telerik:RadOutlookBar ActiveItemsCount="2" />
+        <!-- << radoutlookbar-features-resizing-block_5-xaml -->
+
+        <!-- >> radoutlookbar-features-resizing-block_6-xaml -->
+        <telerik:RadOutlookBar ItemPositionChanged="RadOutlookBar_ItemPositionChanged" />
+        <!-- << radoutlookbar-features-resizing-block_6-xaml -->
+
+
+
+    </Grid>
+</Window>

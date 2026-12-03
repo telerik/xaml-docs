@@ -1,0 +1,46 @@
+<Window x:Class="WpfApplication.SamplesCS.RibbonView.FeaturesRibbonControlsQat"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRibbonControlsQat" Height="450" Width="800">
+    <Grid>
+        <!-- >> radribbonview-features-ribbon-controls-qat-block_1-xaml -->
+        <telerik:RadRibbonView x:Name="radRibbonView" Title="My Title" ApplicationName="My Application">
+            <telerik:RadRibbonView.QuickAccessToolBar>
+                <telerik:QuickAccessToolBar />
+            </telerik:RadRibbonView.QuickAccessToolBar>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-features-ribbon-controls-qat-block_1-xaml -->
+
+        <!-- >> radribbonview-features-ribbon-controls-qat-block_4-xaml -->
+        <telerik:RadRibbonView>
+            <telerik:RadRibbonView.QuickAccessToolBar>
+                <telerik:QuickAccessToolBar>
+                    <telerik:RadRibbonButton Text="Save" SmallImage="Images/IconMSOffice/16/save.png"
+	                                        Size="Small"
+	                                        telerik:KeyTipService.AccessText="1" />
+                    <telerik:RadRibbonButton Text="Undo" SmallImage="Images/IconMSOffice/16/undo.png"
+	                                        Size="Small"
+	                                        telerik:KeyTipService.AccessText="2" />
+                    <telerik:RadRibbonButton Text="Print" SmallImage="Images/IconMSOffice/16/print.png"
+	                                        Size="Small"
+	                                        telerik:KeyTipService.AccessText="3" />
+                </telerik:QuickAccessToolBar>
+            </telerik:RadRibbonView.QuickAccessToolBar>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-features-ribbon-controls-qat-block_4-xaml -->
+
+        <!-- >> radribbonview-features-ribbon-controls-qat-block_5-xaml -->
+        <telerik:RadRibbonView  QuickAccessToolBarPosition="BelowRibbon"/>
+        <!-- << radribbonview-features-ribbon-controls-qat-block_5-xaml -->
+
+        <!-- >> radribbonview-features-ribbon-controls-qat-block_8-xaml -->
+        <telerik:RadRibbonView  QuickAccessToolBarPosition="NotHosted"/>
+        <!-- << radribbonview-features-ribbon-controls-qat-block_8-xaml -->
+
+        <!-- >> radribbonview-features-ribbon-controls-qat-block_11-xaml -->
+        <telerik:RadRibbonView ToolBarPositionChanged="radRibbonView_ToolBarPositionChanged"/>
+        <!-- << radribbonview-features-ribbon-controls-qat-block_11-xaml -->
+
+    </Grid>
+</Window>

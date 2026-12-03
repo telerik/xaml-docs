@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsReorderingColumns"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsReorderingColumns" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-reordering-columns-example_1_disable_reordering-xaml -->
+        <telerik:RadGridView CanUserReorderColumns="False"/>
+        <!-- << radgridview-columns-reordering-columns-example_1_disable_reordering-xaml -->
+            
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-reordering-columns-example_3_disable_reordering_for_a_particular_column-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"
+                        Header="Name"
+                        IsReorderable="False" />
+                <!-- << radgridview-columns-reordering-columns-example_3_disable_reordering_for_a_particular_column-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <!-- >> radgridview-columns-reordering-columns-example_5_reorder_using_displayindex-xaml -->
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" DisplayIndex="0"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Number}" DisplayIndex="2"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Country}" DisplayIndex="1"/>
+            </telerik:RadGridView.Columns>
+            <!-- << radgridview-columns-reordering-columns-example_5_reorder_using_displayindex-xaml -->
+        </telerik:RadGridView>
+
+        <!-- >> radgridview-columns-reordering-columns-example_7_using_the_scrollingsettingsbehavior-xaml -->
+        <telerik:RadGridView x:Name="radGridView" 
+                            ScrollViewer.HorizontalScrollBarVisibility="Visible"
+                            telerik:ScrollingSettingsBehavior.IsEnabled="True"
+                            telerik:ScrollingSettingsBehavior.ScrollAreaPadding="5 20 5 20"
+                            telerik:ScrollingSettingsBehavior.ScrollStep="1.5"
+                            telerik:ScrollingSettingsBehavior.ScrollStepTime="00:00:00.5"/>
+        <!-- << radgridview-columns-reordering-columns-example_7_using_the_scrollingsettingsbehavior-xaml -->
+    </Grid>
+</Window>

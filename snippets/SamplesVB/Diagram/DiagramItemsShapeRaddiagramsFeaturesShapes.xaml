@@ -1,0 +1,174 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.DiagramItemsShapeRaddiagramsFeaturesShapes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="DiagramItemsShapeRaddiagramsFeaturesShapes" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_1-xaml -->
+        <telerik:RadDiagramShape Width="80"
+                                 Height="80"
+                                 Geometry="M16.35,6.39 C16.28,7.36 12.26,20.45 12.26,20.45 L20.56,20.45 C20.56,20.45 16.64,7.54 16.53,6.39 z M12.30,0.50 L20.97,0.50 L32.50,33.50 L24.54,33.50 L22.23,26.16 L10.70,26.16 L8.42,33.50 L0.50,33.50 z"
+                                 Position="160,80" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_1-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_2-xaml -->
+        <telerik:RadDiagramShape x:Name="ConditionShape"
+                        Width="80"
+                        Height="80"
+                        Content="condition"
+                        FontWeight="Bold"
+                        Geometry="{telerik:FlowChartShape ShapeType=PredefinedShape}"
+                        Position="160,80" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_2-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_4-xaml -->
+        <Grid>
+            <telerik:RadDiagram x:Name="MyDiagram">
+                <telerik:RadDiagramShape Content="RadDiagramShape" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_4-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_5-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape x:Name="EndShape"
+        									Width="50"
+        									Height="50"
+        									FontWeight="Bold"
+        									Geometry="{telerik:CommonShape ShapeType=EllipseShape}"
+        									Position="185,450">
+                    <telerik:RadDiagramShape.ContentTemplate>
+                        <DataTemplate>
+                            <Ellipse Width="25"
+        							 Height="25"
+        							 Fill="#FF333333" />
+                        </DataTemplate>
+                    </telerik:RadDiagramShape.ContentTemplate>
+                </telerik:RadDiagramShape>
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_5-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_7-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape Content="{Binding LastName}"
+        								 Position="20,40" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_7-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_8-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape Content="{Binding}"
+        								 Position="20,40"
+        				 Padding="0">
+                    <telerik:RadDiagramShape.ContentTemplate>
+                        <DataTemplate>
+                            <Grid Width="200"
+        						  Height="74"
+        						  Background="#FF9F9E9E">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <Image Width="61"
+        							   Height="70"
+        							   Margin="2"
+        							   Source="{Binding ImagePath}"
+        							   Stretch="Fill" />
+                                <StackPanel Grid.Column="1"
+        									Margin="5 0 0 0"
+        									HorizontalAlignment="Left"
+        									VerticalAlignment="Top">
+                                    <TextBlock Margin="0 5 0 0"
+        									   FontWeight="Bold"
+        									   Text="{Binding JobPosition}" />
+                                    <TextBlock Width="80"
+        									   HorizontalAlignment="Left"
+        									   FontFamily="Segoe UI Light"
+        									   FontSize="19"
+        									   Foreground="#FFFFFFFF"
+        									   Text="{Binding FirstName}"
+        									   TextWrapping="Wrap" />
+                                    <TextBlock Width="80"
+        									   HorizontalAlignment="Left"
+        									   FontFamily="Segoe UI Light"
+        									   FontSize="19"
+        									   Foreground="#FFFFFFFF"
+        									   Text="{Binding LastName}"
+        									   TextWrapping="Wrap" />
+                                </StackPanel>
+                            </Grid>
+                        </DataTemplate>
+                    </telerik:RadDiagramShape.ContentTemplate>
+                </telerik:RadDiagramShape>
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_8-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_9-xaml -->
+        <Grid>
+            <telerik:RadDiagram>
+                <telerik:RadDiagramShape Content="{Binding}"
+                                         Position="20,40">
+                    <telerik:RadDiagramShape.ContentTemplate>
+                        <DataTemplate>
+                            <Grid Width="200"
+                                  Height="74"
+                                  Background="#FF9F9E9E">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <Image Width="61"
+                                       Height="70"
+                                       Margin="2"
+                                       Source="{Binding ImagePath}"
+                                       Stretch="Fill" />
+                                <StackPanel Grid.Column="1"
+                                            Margin="5 0 0 0"
+                                            HorizontalAlignment="Left"
+                                            VerticalAlignment="Top">
+                                    <TextBlock Margin="0 5 0 0"
+                                               FontWeight="Bold"
+                                               Text="{Binding JobPosition}" />
+                                    <TextBlock Width="80"
+                                               HorizontalAlignment="Left"
+                                               FontFamily="Segoe UI Light"
+                                               FontSize="19"
+                                               Foreground="#FFFFFFFF"
+                                               Text="{Binding FirstName}"
+                                               TextWrapping="Wrap" />
+                                    <TextBlock Width="80"
+                                               HorizontalAlignment="Left"
+                                               FontFamily="Segoe UI Light"
+                                               FontSize="19"
+                                               Foreground="#FFFFFFFF"
+                                               Text="{Binding LastName}"
+                                               TextWrapping="Wrap" />
+                                </StackPanel>
+                            </Grid>
+                        </DataTemplate>
+                    </telerik:RadDiagramShape.ContentTemplate>
+                    <telerik:RadDiagramShape.EditTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal"
+                                        VerticalAlignment="Center"
+                                        HorizontalAlignment="Center">
+                                <TextBox Text="{Binding FirstName}"
+                                         Margin="5,0" />
+                                <TextBox Text="{Binding LastName}"
+                                         Margin="5,0" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </telerik:RadDiagramShape.EditTemplate>
+                </telerik:RadDiagramShape>
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-block_9-xaml -->
+
+    </Grid>
+</Window>

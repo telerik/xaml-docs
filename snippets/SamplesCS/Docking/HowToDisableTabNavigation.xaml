@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.HowToDisableTabNavigation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToDisableTabNavigation" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-how-to-disable-tab-navigation-example_1_simple_raddocking_definition-xaml -->
+        <telerik:RadDocking Width="240" Height="200">
+            <telerik:RadDocking.DocumentHost>
+                <telerik:RadSplitContainer>
+                    <telerik:RadPaneGroup>
+                        <telerik:RadPane Header="Description">
+                            <TextBox Text="Some text here"  Width="100" Margin="10" />
+                        </telerik:RadPane>
+                    </telerik:RadPaneGroup>
+                </telerik:RadSplitContainer>
+            </telerik:RadDocking.DocumentHost>
+        </telerik:RadDocking>
+        <!-- << raddocking-how-to-disable-tab-navigation-example_1_simple_raddocking_definition-xaml -->
+
+    </Grid>
+</Window>

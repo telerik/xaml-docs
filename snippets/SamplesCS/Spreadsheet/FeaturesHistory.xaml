@@ -1,0 +1,49 @@
+<Window x:Class="WpfApplication.SamplesCS.Spreadsheet.FeaturesHistory"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:Txt="clr-namespace:Telerik.Documents.Spreadsheet.FormatProviders.TextBased.Txt;assembly=Telerik.Windows.Documents.Spreadsheet"
+        xmlns:Csv="clr-namespace:Telerik.Documents.Spreadsheet.FormatProviders.TextBased.Csv;assembly=Telerik.Windows.Documents.Spreadsheet"
+        Title="FeaturesHistory" Height="450" Width="800">
+    <Grid>
+        <!-- >> radspreadsheet-features-history-block_1-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <StackPanel HorizontalAlignment="Left" Orientation="Horizontal">
+                <telerik:RadButton Content="Undo last action" 
+                               Click="OnUndoButtonClicked">
+                    <telerik:RadButton.ContentTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <telerik:RadGlyph Glyph="{StaticResource GlyphUndo}"/>
+                                <TextBlock Text="{Binding}" Margin="3 0 0 0"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </telerik:RadButton.ContentTemplate>
+                </telerik:RadButton>
+                <telerik:RadButton Content="Redo last action"
+                               Click="OnRedoButtonClicked">
+                    <telerik:RadButton.ContentTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <telerik:RadGlyph Glyph="{StaticResource GlyphRedo}"/>
+                                <TextBlock Text="{Binding}" Margin="3 0 0 0"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </telerik:RadButton.ContentTemplate>
+                </telerik:RadButton>
+            </StackPanel>
+            <telerik:RadSpreadsheet x:Name="radSpreadsheet" Grid.Row="1">
+                <telerik:RadSpreadsheet.FormatProviders>
+                    <Txt:TxtFormatProvider/>
+                    <Csv:CsvFormatProvider/>
+                </telerik:RadSpreadsheet.FormatProviders>
+            </telerik:RadSpreadsheet>
+        </Grid>
+        <!-- << radspreadsheet-features-history-block_1-xaml -->
+
+    </Grid>
+</Window>

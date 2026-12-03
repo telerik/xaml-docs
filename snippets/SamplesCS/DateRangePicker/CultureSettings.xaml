@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.DateRangePicker.CultureSettings"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="CultureSettings" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddaterangepicker-culture-settings-setting_monday_as_the_first_day_of_the_week-xaml -->
+        <telerik:RadDateRangePicker FirstDayOfWeek="Monday" AreWeekNamesVisible="True" />
+        <!-- << raddaterangepicker-culture-settings-setting_monday_as_the_first_day_of_the_week-xaml -->
+
+        <!-- >> raddaterangepicker-culture-settings-setting_the_first_week_of_the_year_rule-xaml -->
+        <telerik:RadDateRangePicker CalendarWeekRule="FirstFullWeek"/>
+        <!-- << raddaterangepicker-culture-settings-setting_the_first_week_of_the_year_rule-xaml -->
+
+    </Grid>
+</Window>

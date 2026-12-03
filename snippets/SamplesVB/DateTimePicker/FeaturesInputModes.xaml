@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.FeaturesInputModes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesInputModes" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatetimepicker-features-input-modes-block_1-xaml -->
+        <telerik:RadDateTimePicker InputMode="DatePicker"/>
+        <!-- << raddatetimepicker-features-input-modes-block_1-xaml -->
+
+        <!-- >> raddatetimepicker-features-input-modes-block_2-xaml -->
+        <telerik:RadDateTimePicker InputMode="TimePicker"/>
+        <!-- << raddatetimepicker-features-input-modes-block_2-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,46 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.GroupingProgrammaticGrouping"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GroupingProgrammaticGrouping" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.GroupDescriptors>
+                <!-- >> radgridview-grouping-programmatic-grouping-example_2_define_group_descriptors_in_xaml-xaml -->
+                <telerik:GroupDescriptor Member="Country"
+                     SortDirection="Ascending" />
+                <!-- << radgridview-grouping-programmatic-grouping-example_2_define_group_descriptors_in_xaml-xaml -->
+            </telerik:RadGridView.GroupDescriptors>
+        </telerik:RadGridView>
+        
+        <!-- >> radgridview-grouping-programmatic-grouping-example_3_add_descriptor_to_groupdescriptors_collection-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                         AutoGenerateColumns="False">
+            <telerik:RadGridView.GroupDescriptors>
+                <telerik:GroupDescriptor Member="Country"
+                                     SortDirection="Ascending" />
+            </telerik:RadGridView.GroupDescriptors>
+            <!--...-->
+        </telerik:RadGridView>
+        <!-- << radgridview-grouping-programmatic-grouping-example_3_add_descriptor_to_groupdescriptors_collection-xaml -->
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.GroupDescriptors>
+                <!-- >> radgridview-grouping-programmatic-grouping-example_4_set_the_displaycontent_property-xaml -->
+                <telerik:GroupDescriptor Member="Country"
+                     SortDirection="Ascending"                                         
+                     DisplayContent="Country Group" />
+                <!-- << radgridview-grouping-programmatic-grouping-example_4_set_the_displaycontent_property-xaml -->
+            </telerik:RadGridView.GroupDescriptors>
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.GroupDescriptors>
+                <!-- >> radgridview-grouping-programmatic-grouping-example_5_add_columngroupdescriptor_to_radgridview-xaml -->
+                <telerik:ColumnGroupDescriptor Column="{Binding Columns[\Name\], ElementName=clubsGrid}"
+                     SortDirection="Descending"  />
+                <!-- << radgridview-grouping-programmatic-grouping-example_5_add_columngroupdescriptor_to_radgridview-xaml -->
+            </telerik:RadGridView.GroupDescriptors>
+        </telerik:RadGridView>
+    </Grid>
+</Window>

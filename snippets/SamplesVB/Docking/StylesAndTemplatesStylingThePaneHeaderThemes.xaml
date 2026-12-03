@@ -1,0 +1,48 @@
+<UserControl xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+                    xmlns:common="clr-namespace:WpfApplication.SamplesCS.Common">
+    <Grid>
+        <!-- >> raddocking-styles-and-templates-styling-the-pane-header-example_1_creating_an_implicit_style_targeting_paneheader-xaml -->
+        <Grid.Resources>
+            <!-- If you are using the NoXaml binaries, you will have to base the style on the default one for the theme like so: 
+    	<Style TargetType="telerik:PaneHeader" BasedOn="{StaticResource PaneHeaderStyle}">-->
+
+            <Style TargetType="telerik:PaneHeader">
+                <Setter Property="Background" Value="Red" />
+            </Style>
+        </Grid.Resources>
+
+        <Grid>
+            <telerik:RadDocking>
+                <telerik:RadDocking.DocumentHost>
+                    <telerik:RadSplitContainer>
+                        <telerik:RadPaneGroup>
+                            <telerik:RadPane Header="Pane 1" />
+                            <telerik:RadPane Header="Test 2"/>
+                            <telerik:RadPane Header="Test 3" />
+                            <telerik:RadPane Header="Test 4" />
+                        </telerik:RadPaneGroup>
+                    </telerik:RadSplitContainer>
+                </telerik:RadDocking.DocumentHost>
+                <telerik:RadSplitContainer >
+                    <telerik:RadPaneGroup >
+                        <telerik:RadPane Header="Pane 1" />
+                        <telerik:RadPane Header="Test 2"/>
+                        <telerik:RadPane Header="Test 3" />
+                        <telerik:RadPane Header="Test 4" />
+                    </telerik:RadPaneGroup>
+                </telerik:RadSplitContainer>
+                <telerik:RadSplitContainer InitialPosition="DockedRight" >
+                    <telerik:RadPaneGroup  >
+                        <telerik:RadPane Header="Pane 1" />
+                        <telerik:RadPane Header="Test 2"/>
+                        <telerik:RadPane Header="Test 3" />
+                        <telerik:RadPane Header="Test 4" />
+                    </telerik:RadPaneGroup>
+                </telerik:RadSplitContainer>
+            </telerik:RadDocking>
+        </Grid>
+        <!-- << raddocking-styles-and-templates-styling-the-pane-header-example_1_creating_an_implicit_style_targeting_paneheader-xaml -->
+    </Grid>
+</UserControl>

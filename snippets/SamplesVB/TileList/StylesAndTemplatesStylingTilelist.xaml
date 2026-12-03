@@ -1,0 +1,49 @@
+<Window x:Class="WpfApplication.SamplesCS.TileList.StylesAndTemplatesStylingTilelist"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingTilelist" Height="450" Width="800">
+    <!-- >> radtilelist-styles-and-templates-styling-tilelist-block_2-xaml -->
+    <Window.Resources>
+        <Style TargetType="telerik:Tile">
+            <Setter Property="Width" Value="250"/>
+            <Setter Property="FontWeight" Value="ExtraBlack"/>
+            <Setter Property="Background" Value="LightSlateGray"/>
+        </Style>
+    </Window.Resources>
+    <!-- << radtilelist-styles-and-templates-styling-tilelist-block_2-xaml -->
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radtilelist-styles-and-templates-styling-tilelist-block_3-xaml -->
+            <Style TargetType="telerik:TileGroupContainer">
+                <Setter Property="Width" Value="250"/>
+                <Setter Property="FontWeight" Value="Bold"/>
+                <Setter Property="Foreground" Value="DarkRed"/>
+            </Style>
+            <!-- << radtilelist-styles-and-templates-styling-tilelist-block_3-xaml -->
+        </Grid.Resources>
+        <!-- >> radtilelist-styles-and-templates-styling-tilelist-block_1-xaml -->
+        <telerik:RadTileList >
+            <telerik:RadTileList.Groups>
+                <telerik:TileGroup Header="Europe" DisplayIndex="0">
+                    <telerik:TileGroup.Items>
+                        <telerik:Tile Content="Italy" />
+                        <telerik:Tile  Content="Germany" />
+                    </telerik:TileGroup.Items>
+                </telerik:TileGroup>
+                <telerik:TileGroup Header="Asia" DisplayIndex="1">
+                    <telerik:TileGroup.Items>
+                        <telerik:Tile Content="China" />
+                        <telerik:Tile Content="India" />
+                    </telerik:TileGroup.Items>
+                </telerik:TileGroup>
+            </telerik:RadTileList.Groups>
+        </telerik:RadTileList>
+        <!-- << radtilelist-styles-and-templates-styling-tilelist-block_1-xaml -->
+
+
+
+
+
+    </Grid>
+</Window>

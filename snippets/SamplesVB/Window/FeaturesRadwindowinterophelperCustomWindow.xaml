@@ -1,0 +1,17 @@
+<!-- >> radwindow-features-radwindowinterophelper-block_1-xaml -->
+<telerik:RadWindow x:Class="ProjectNamespace.CustomWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+		xmlns:navigation="clr-namespace:Telerik.Windows.Controls.Navigation;assembly=Telerik.Windows.Controls.Navigation" 
+		navigation:RadWindowInteropHelper.ClipMaskCornerRadius="0"
+		navigation:RadWindowInteropHelper.AllowTransparency="False"
+		navigation:RadWindowInteropHelper.OpaqueWindowBackground="Red"
+		navigation:RadWindowInteropHelper.Title="Custom Window"
+		navigation:RadWindowInteropHelper.Icon="icon.png"
+		navigation:RadWindowInteropHelper.ShowInTaskbar="True" >
+    <Grid>
+        <!-- ... -->
+    </Grid>
+</telerik:RadWindow>
+<!-- << radwindow-features-radwindowinterophelper-block_1-xaml -->

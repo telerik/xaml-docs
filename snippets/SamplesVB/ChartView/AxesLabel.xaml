@@ -1,0 +1,127 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.AxesLabel"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView"
+        Title="AxesLabel" Height="450" Width="800">
+    <Grid>
+
+        <!-- >> radchartview-axes-label-defining_the_view-xaml -->
+        <Grid.Resources>
+            <DataTemplate x:Key="GrayTemplate">
+                <Border BorderThickness="2"
+                BorderBrush="Gray">
+                    <TextBlock Text="{Binding}"/>
+                </Border>
+            </DataTemplate>
+            <DataTemplate x:Key="WhiteTemplate">
+                <Border BorderThickness="2"
+                BorderBrush="White">
+                    <TextBlock Text="{Binding}"/>
+                </Border>
+            </DataTemplate>
+
+            <local:BinaryTemplateSelector x:Key="Selector"
+                                  Template1="{StaticResource GrayTemplate}"
+                                  Template2="{StaticResource WhiteTemplate}"/>
+        </Grid.Resources>
+
+        <telerik:RadCartesianChart x:Name="chart">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:LinearAxis Maximum="100"
+                            LineStroke="Gray"
+                            LineDashArray="5, 10, 15"
+                            TickThickness="5"
+                            LabelTemplateSelector="{StaticResource Selector}">
+                    <telerik:LinearAxis.MajorTickTemplate>
+                        <DataTemplate>
+                            <Ellipse Fill="White"/>
+                        </DataTemplate>
+                    </telerik:LinearAxis.MajorTickTemplate>
+                </telerik:LinearAxis>
+            </telerik:RadCartesianChart.HorizontalAxis>
+
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis Maximum="100"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-axes-label-defining_the_view-xaml -->
+
+
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-axes-label-setting_showlabels-xaml -->
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis ShowLabels="False" />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <!-- << radchartview-axes-label-setting_showlabels-xaml -->
+        </telerik:RadCartesianChart>
+
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-axes-label-setting_labelinterval-xaml -->
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis LabelInterval="2" />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <!-- << radchartview-axes-label-setting_labelinterval-xaml -->
+        </telerik:RadCartesianChart>
+
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-axes-label-setting_labelformat-xaml -->
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis LabelFormat="C" />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <!-- << radchartview-axes-label-setting_labelformat-xaml -->
+        </telerik:RadCartesianChart>
+
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-axes-label-setting_labelfitmode_to_rotate-xaml -->
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis LabelFitMode="Rotate" LabelRotationAngle="-90"/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <!-- << radchartview-axes-label-setting_labelfitmode_to_rotate-xaml -->
+        </telerik:RadCartesianChart>
+
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-axes-label-setting_labelfitmode_to_multiline-xaml -->
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis LabelFitMode="MultiLine" />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <!-- << radchartview-axes-label-setting_labelfitmode_to_multiline-xaml -->
+        </telerik:RadCartesianChart>
+
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-axes-label-setting_labelstyle-xaml -->
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis>
+                    <telerik:LinearAxis.LabelStyle>
+                        <Style TargetType="TextBlock">
+                            <Setter Property="Foreground" Value="White" />
+                            <Setter Property="Background" Value="Black" />
+                            <Setter Property="Padding" Value="4" />
+                            <Setter Property="Margin" Value="0 0 5 0" />
+                        </Style>
+                    </telerik:LinearAxis.LabelStyle>
+                </telerik:LinearAxis>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <!-- << radchartview-axes-label-setting_labelstyle-xaml -->
+        </telerik:RadCartesianChart>
+
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-axes-label-setting_labeltemplate-xaml -->
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis>
+                    <telerik:LinearAxis.LabelTemplate>
+                        <DataTemplate>
+                            <Border BorderBrush="Black" BorderThickness="1" Background="Bisque" Margin="0 0 5 0">
+                                <TextBlock Padding="4" Text="{Binding}"/>
+                            </Border>
+                        </DataTemplate>
+                    </telerik:LinearAxis.LabelTemplate>
+                </telerik:LinearAxis>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <!-- << radchartview-axes-label-setting_labeltemplate-xaml -->
+        </telerik:RadCartesianChart>
+
+
+
+    </Grid>
+</Window>

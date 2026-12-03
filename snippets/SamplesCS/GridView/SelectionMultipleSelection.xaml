@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.SelectionMultipleSelection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SelectionMultipleSelection" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-selection-multiple-selection-example_1_set_selectionmode-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                                 SelectionMode="Extended">
+            <!--...-->
+        </telerik:RadGridView>
+        <!-- << radgridview-selection-multiple-selection-example_1_set_selectionmode-xaml -->
+
+        <!-- >> radgridview-selection-multiple-selection-example_2_use_the_selecteditems_property-xaml -->
+        <ListBox x:Name="listBoxSelectedItems"
+         DisplayMemberPath="Name"
+         ItemsSource="{Binding SelectedItems, ElementName=radGridView}" />
+        <!-- << radgridview-selection-multiple-selection-example_2_use_the_selecteditems_property-xaml -->
+
+    </Grid>
+</Window>

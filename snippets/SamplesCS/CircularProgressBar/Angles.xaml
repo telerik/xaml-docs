@@ -1,0 +1,13 @@
+<Window x:Class="WpfApplication.SamplesCS.CircularProgressBar.Angles"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.CircularProgressBar"
+        Title="Angles" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcircularprogressbar-angles-setting_start_and_end_angles-xaml -->
+        <telerik:RadCircularProgressBar Name="circularProgressBar" Value="0.5" SecondaryValue="0.75" StartAngle="220" EndAngle="500"/>
+        <!-- << radcircularprogressbar-angles-setting_start_and_end_angles-xaml -->
+
+    </Grid>
+</Window>

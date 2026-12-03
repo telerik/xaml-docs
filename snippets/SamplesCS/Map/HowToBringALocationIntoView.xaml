@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.HowToBringALocationIntoView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToBringALocationIntoView" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-how-to-bring-a-location-into-view-block_1-xaml -->
+        <telerik:RadMap x:Name="radMap"
+	                Width="600"
+	                Height="480" />
+        <!-- << radmap-how-to-bring-a-location-into-view-block_1-xaml -->
+
+    </Grid>
+</Window>

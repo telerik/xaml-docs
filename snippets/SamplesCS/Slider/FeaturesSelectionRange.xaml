@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.Slider.FeaturesSelectionRange"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSelectionRange" Height="450" Width="800">
+    <Grid>
+        <!-- >> radslider-features-selection-range-block_1-xaml -->
+        <telerik:RadSlider x:Name="slider" IsSelectionRangeEnabled="True" />
+        <!-- << radslider-features-selection-range-block_1-xaml -->
+
+        <!-- >> radslider-features-selection-range-block_2-xaml -->
+        <telerik:RadSlider IsSelectionRangeEnabled="True" SelectionStart="0.2" SelectionEnd="0.4" />
+        <!-- << radslider-features-selection-range-block_2-xaml -->
+
+        <!-- >> radslider-features-selection-range-block_5-xaml -->
+        <telerik:RadSlider IsSelectionRangeEnabled="True" MinimumRangeSpan="5" MaximumRangeSpan="30" />
+        <!-- << radslider-features-selection-range-block_5-xaml -->
+
+        <!-- >> radslider-features-selection-range-block_8-xaml -->
+        <telerik:RadSlider IsCoercionSuppressed="True" IsSelectionRangeEnabled="True" MinimumRangeSpan="5" MaximumRangeSpan="30" />
+        <!-- << radslider-features-selection-range-block_8-xaml -->
+
+    </Grid>
+</Window>

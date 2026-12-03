@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.PanelBar.HowtoDisplayHierarchicalData"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoDisplayHierarchicalData" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpanelbar-howto-display-hierarchical-data-block_3-xaml -->
+        <Grid.Resources>
+            <DataTemplate x:Key="PanelBarItemTemplate">
+                <StackPanel>
+                    <TextBlock Text="{Binding Title}"/>
+                    <TextBlock Text="{Binding DateCreated}"/>
+                    <TextBlock Text="{Binding Price}"/>
+                </StackPanel>
+            </DataTemplate>
+
+            <HierarchicalDataTemplate x:Key="PanelBarHeaderTemplate"
+		               ItemsSource="{Binding RelatedItems}"
+		               ItemTemplate="{StaticResource PanelBarItemTemplate}">
+                <TextBlock Text="{Binding Title}" />
+            </HierarchicalDataTemplate>
+        </Grid.Resources>
+        <!-- << radpanelbar-howto-display-hierarchical-data-block_3-xaml -->
+
+        <!-- >> radpanelbar-howto-display-hierarchical-data-block_4-xaml -->
+        <telerik:RadPanelBar x:Name="radPanelBar" Width="200" 
+		               HorizontalAlignment="Center" VerticalAlignment="Top"
+		               ItemTemplate="{StaticResource PanelBarHeaderTemplate}">
+        </telerik:RadPanelBar>
+        <!-- << radpanelbar-howto-display-hierarchical-data-block_4-xaml -->
+
+    </Grid>
+</Window>

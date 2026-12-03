@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingRowDetails"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingRowDetails" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-row-details-example_1_styling_all_row_details_of_an_application-xaml -->
+            <Style TargetType="telerik:DetailsPresenter">
+                <Setter Property="Background" Value="Red"/>
+                <Setter Property="HorizontalContentAlignment" Value="Right"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-row-details-example_1_styling_all_row_details_of_an_application-xaml -->
+        </Grid.Resources>
+        <!-- >> radgridview-styles-and-templates-styling-row-details-example_2_setting_radgridview_s_rowdetailsstyle-xaml -->
+        <telerik:RadGridView RowDetailsStyle="{StaticResource RowDetailsStyle}" />
+        <!-- << radgridview-styles-and-templates-styling-row-details-example_2_setting_radgridview_s_rowdetailsstyle-xaml -->
+
+    </Grid>
+</Window>

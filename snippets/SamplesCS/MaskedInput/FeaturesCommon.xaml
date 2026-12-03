@@ -1,0 +1,85 @@
+<Window x:Class="WpfApplication.SamplesCS.MaskedInput.FeaturesCommon"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.MaskedInput"
+        xmlns:maskedInput="clr-namespace:Telerik.Windows.Controls.MaskedInput;assembly=Telerik.Windows.Controls.Input"
+        Title="FeaturesCommon" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmaskedinput-features-common-block_1-xaml -->
+        <telerik:RadMaskedTextInput  Mask=""/>
+        <telerik:RadMaskedCurrencyInput  Mask=""/>
+        <telerik:RadMaskedDateTimeInput  Mask=""/>
+        <telerik:RadMaskedNumericInput Mask=""/>
+        <!-- << radmaskedinput-features-common-block_1-xaml -->
+
+        <!-- >> radmaskedinput-features-common-block_2-xaml -->
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Margin="10, 10, 10, 0" 
+				   FontWeight="Bold"
+				   Text="TextMode: MaskedText" />
+            <telerik:RadMaskedNumericInput Margin="10, 10, 10, 0" 
+									   Mask="#6.2"
+									   TextMode="MaskedText"
+									   Value="123" />
+            <TextBlock Margin="10, 10, 10, 0" 
+				   FontWeight="Bold"
+				   Text="TextMode: PlainText" />
+            <telerik:RadMaskedNumericInput Margin="10, 10, 10, 0" 
+									   Mask="#6.2"
+									   TextMode="PlainText"
+									   Value="123" />
+        </StackPanel>
+        <!-- << radmaskedinput-features-common-block_2-xaml -->
+
+        <!-- >> radmaskedinput-features-common-block_4-xaml -->
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel.Resources>
+                <local:NumericValueToTextConverter x:Key="numericValueToTextConverter" />
+            </StackPanel.Resources>
+            <telerik:RadMaskedNumericInput Grid.Row="0" 
+									   Width="220"
+									   Margin="10, 10, 10, 0"
+									   IsClearButtonVisible="False"
+									   TextMode="PlainText"
+									   ValueToTextConverter="{StaticResource numericValueToTextConverter}"
+									   Value="123.45" />
+        </StackPanel>
+        <!-- << radmaskedinput-features-common-block_4-xaml -->
+
+        <!-- >> radmaskedinput-features-common-block_5-xaml -->
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock FontWeight="Bold" Text="IsClearButtonVisible='True'" />
+            <telerik:RadMaskedTextInput Margin="10" 
+									Mask="llll"
+									Value="abcd" />
+            <TextBlock FontWeight="Bold" Text="IsClearButtonVisible='False'" />
+            <telerik:RadMaskedTextInput Margin="10" 
+									IsClearButtonVisible="False"
+									Mask="llll"
+									Value="abcd" />
+        </StackPanel>
+        <!-- << radmaskedinput-features-common-block_5-xaml -->
+
+        <!-- >> radmaskedinput-features-common-block_6-xaml -->
+        <telerik:RadMaskedTextInput>
+            <!-- This ResourceDictionary is not required if you use the NoXaml version of the Telerik dlls -->
+            <!-- It is used to access the MaskedInputTextBoxStyle resource used with the BasedOn setting -->
+            <!-- You can consider moving the ResourceDictionary to a parent element's Resources, like Window.Resources or UserControl.Resources  -->
+            <telerik:RadMaskedTextInput.Resources>
+                <!-- The .xaml file here will vary based on the used Telerik theme. For example, if you use Windows 11, the file should be GenericWindows11.xaml. For VisualStudio2019, GenericVisualStudio2019.xaml -->
+                <ResourceDictionary Source="/Telerik.Windows.Controls.Input;component/Themes/GenericOffice2019.xaml" />
+            </telerik:RadMaskedTextInput.Resources>
+            <telerik:RadMaskedTextInput.TextBoxStyle>
+                <!-- The "maskedInput" namespace points to: -->
+                <!-- xmlns:maskedInput="clr-namespace:Telerik.Windows.Controls.MaskedInput;assembly=Telerik.Windows.Controls.Input" -->
+                <Style TargetType="maskedInput:PreviewInputTextBox" BasedOn="{StaticResource MaskedInputTextBoxStyle}">
+                    <Setter Property="TextWrapping" Value="Wrap" />
+                    <Setter Property="SelectionBrush" Value="Green" />
+                </Style>
+            </telerik:RadMaskedTextInput.TextBoxStyle>
+        </telerik:RadMaskedTextInput>
+        <!-- << radmaskedinput-features-common-block_6-xaml -->
+
+    </Grid>
+</Window>

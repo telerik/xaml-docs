@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.Calendar.FeaturesKeyProperties"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesKeyProperties" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcalendar-features-key-properties-setting_displaydate-xaml -->
+        <telerik:RadCalendar DisplayDate="4/1/2018"/>
+        <!-- << radcalendar-features-key-properties-setting_displaydate-xaml -->
+
+        <!-- >> radcalendar-features-key-properties-setting_monthviewheaderformat-xaml -->
+        <telerik:RadCalendar MonthViewHeaderFormat="MMMM" />
+        <!-- << radcalendar-features-key-properties-setting_monthviewheaderformat-xaml -->
+
+        <!-- >> radcalendar-features-key-properties-removing_the_highlight_of_today_s_date-xaml -->
+        <telerik:RadCalendar IsTodayHighlighted="False"/>
+        <!-- << radcalendar-features-key-properties-removing_the_highlight_of_today_s_date-xaml -->
+
+    </Grid>
+</Window>

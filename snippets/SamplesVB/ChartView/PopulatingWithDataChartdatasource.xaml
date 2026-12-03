@@ -1,0 +1,65 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.PopulatingWithDataChartdatasource"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView"
+        Title="PopulatingWithDataChartdatasource" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-populating-with-data-chartdatasource-example_1_defining_chartdatasource-xaml -->
+        <telerik:ChartDataSource x:Name="chartDataSource1"
+                                 ItemsSource="{Binding Data}"
+                                 SamplingThreshold="300"/>
+        <!-- << radchartview-populating-with-data-chartdatasource-example_1_defining_chartdatasource-xaml -->
+
+        <!-- >> radchartview-populating-with-data-chartdatasource-example_2_defining_the_chart_and_binding_the_sampling_source-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:DateTimeCategoricalAxis LabelFormat="MMM" />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries ItemsSource="{Binding ElementName=chartDataSource2, Path=.}"
+                           CategoryBinding="Category"
+                           ValueBinding="Value" />
+                <telerik:SplineSeries ItemsSource="{Binding ElementName=chartDataSource2, Path=.}"
+                              CategoryBinding="Category"
+                              ValueBinding="Value" />
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <telerik:ChartDataSource x:Name="chartDataSource2"
+                                 ItemsSource="{Binding Data}"
+                                 SamplingThreshold="5"
+                                 SamplingUnit="Day"
+                                 SamplingUnitInterval="5"/>
+        <!-- << radchartview-populating-with-data-chartdatasource-example_2_defining_the_chart_and_binding_the_sampling_source-xaml -->
+
+        <!-- >> radchartview-populating-with-data-chartdatasource-example_4_defining_the_chart_and_binding_the_sampling_source-xaml -->
+        <telerik:ChartDataSource x:Name="chartDataSource4"
+                         ItemsSource="{Binding Data}"
+                         SamplingThreshold="5"
+                         SamplingUnit="Day"
+                         SamplingUnitInterval="5" />
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:DateTimeCategoricalAxis LabelFormat="MMM" />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <local:MyBarSeries ItemsSource="{Binding ElementName=chartDataSource4, Path=.}"
+                           CategoryBinding="Category"
+                           ValueBinding="Value" />
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-populating-with-data-chartdatasource-example_4_defining_the_chart_and_binding_the_sampling_source-xaml -->
+
+        <telerik:RadCartesianChart >
+            <telerik:RadCartesianChart.Behaviors>
+                <telerik:ChartTrackBallBehavior TrackInfoUpdated="ChartTrackBallBehavior_TrackInfoUpdated"/>
+            </telerik:RadCartesianChart.Behaviors>
+        </telerik:RadCartesianChart>
+    </Grid>
+</Window>

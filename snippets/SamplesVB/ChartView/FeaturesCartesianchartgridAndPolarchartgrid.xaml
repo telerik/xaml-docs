@@ -1,0 +1,191 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesCartesianchartgridAndPolarchartgrid"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCartesianchartgridAndPolarchartgrid" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_1_setting_up_the_grid-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:LineSeries>
+                <telerik:LineSeries.DataPoints>
+                    <telerik:CategoricalDataPoint Category="A" Value="20" />
+                    <telerik:CategoricalDataPoint Category="B" Value="40" />
+                    <telerik:CategoricalDataPoint Category="C" Value="35" />
+                    <telerik:CategoricalDataPoint Category="D" Value="40" />
+                    <telerik:CategoricalDataPoint Category="E" Value="30" />
+                    <telerik:CategoricalDataPoint Category="F" Value="50" />
+                </telerik:LineSeries.DataPoints>
+            </telerik:LineSeries>
+            <telerik:RadCartesianChart.Grid>
+                <telerik:CartesianChartGrid MajorLinesVisibility="XY" />
+            </telerik:RadCartesianChart.Grid>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_1_setting_up_the_grid-xaml -->
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_2_enabling_strip_lines-xaml -->
+            <telerik:RadCartesianChart.Grid>
+                <telerik:CartesianChartGrid MajorLinesVisibility="XY" StripLinesVisibility="XY" />
+            </telerik:RadCartesianChart.Grid>
+            <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_2_enabling_strip_lines-xaml -->
+        </telerik:RadCartesianChart>
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_3_dashing_the_grid_lines-xaml -->
+            <telerik:RadCartesianChart.Grid>
+                <telerik:CartesianChartGrid MajorXLineDashArray="5 5" MajorYLineDashArray="5 5" MajorLinesVisibility="XY" />
+            </telerik:RadCartesianChart.Grid>
+            <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_3_dashing_the_grid_lines-xaml -->
+        </telerik:RadCartesianChart>
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_4_setting_line_interval-xaml -->
+            <telerik:RadCartesianChart.Grid>
+                <telerik:CartesianChartGrid MajorXLineInterval="2" MajorYLineInterval="3" MajorLinesVisibility="XY" />
+            </telerik:RadCartesianChart.Grid>
+            <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_4_setting_line_interval-xaml -->
+        </telerik:RadCartesianChart>
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_5_styling_the_grid_lines-xaml -->
+            <telerik:RadCartesianChart.Grid>
+                <telerik:CartesianChartGrid MajorLinesVisibility="XY">
+                    <telerik:CartesianChartGrid.MajorXLineStyle>
+                        <Style TargetType="Line">
+                            <Setter Property="Stroke" Value="#FFCE44" />
+                        </Style>
+                    </telerik:CartesianChartGrid.MajorXLineStyle>
+                    <telerik:CartesianChartGrid.MajorYLineStyle>
+                        <Style TargetType="Line">
+                            <Setter Property="Stroke" Value="#DD5145" />
+                        </Style>
+                    </telerik:CartesianChartGrid.MajorYLineStyle>
+                </telerik:CartesianChartGrid>
+            </telerik:RadCartesianChart.Grid>
+            <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_5_styling_the_grid_lines-xaml -->
+        </telerik:RadCartesianChart>
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_6_coloring_the_strip_lines-xaml -->
+            <telerik:RadCartesianChart.Grid>
+                <telerik:CartesianChartGrid StripLinesVisibility="XY">
+                    <telerik:CartesianChartGrid.XStripeBrushes>
+                        <SolidColorBrush Color="Transparent" />
+                        <SolidColorBrush Color="Yellow" Opacity="0.2"/>
+                    </telerik:CartesianChartGrid.XStripeBrushes>
+                    <telerik:CartesianChartGrid.YStripeBrushes>
+                        <SolidColorBrush Color="Red" Opacity="0.2"/>
+                        <SolidColorBrush Color="Green" Opacity="0.2" />
+                        <SolidColorBrush Color="Transparent" />
+                    </telerik:CartesianChartGrid.YStripeBrushes>
+                </telerik:CartesianChartGrid>
+            </telerik:RadCartesianChart.Grid>
+            <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_6_coloring_the_strip_lines-xaml -->
+        </telerik:RadCartesianChart>
+
+        <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_7_setting_the_grid_lines_render_mode-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis Visibility="Collapsed"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:LineSeries>
+                <telerik:LineSeries.DataPoints>
+                    <telerik:CategoricalDataPoint Category="A" Value="20" />
+                    <telerik:CategoricalDataPoint Category="B" Value="40" />
+                    <telerik:CategoricalDataPoint Category="C" Value="35" />
+                    <telerik:CategoricalDataPoint Category="D" Value="40" />
+                    <telerik:CategoricalDataPoint Category="E" Value="30" />
+                    <telerik:CategoricalDataPoint Category="F" Value="50" />
+                </telerik:LineSeries.DataPoints>
+            </telerik:LineSeries>
+            <telerik:RadCartesianChart.Grid>
+                <telerik:CartesianChartGrid MajorLinesVisibility="X" MajorXLinesRenderMode="Inner">
+                    <telerik:CartesianChartGrid.MajorXLineStyle>
+                        <Style TargetType="Line">
+                            <Setter Property="Stroke" Value="Black" />
+                        </Style>
+                    </telerik:CartesianChartGrid.MajorXLineStyle>
+                </telerik:CartesianChartGrid>
+            </telerik:RadCartesianChart.Grid>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_7_setting_the_grid_lines_render_mode-xaml -->
+
+        <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_8_setting_up_the_polar_grid-xaml -->
+        <telerik:RadPolarChart>
+            <telerik:RadPolarChart.RadialAxis>
+                <telerik:CategoricalRadialAxis />
+            </telerik:RadPolarChart.RadialAxis>
+            <telerik:RadPolarChart.PolarAxis>
+                <telerik:PolarAxis Minimum="0" Maximum="5" />
+            </telerik:RadPolarChart.PolarAxis>
+            <telerik:RadarLineSeries>
+                <telerik:RadarLineSeries.DataPoints>
+                    <telerik:CategoricalDataPoint Category="A" Value="3.2" />
+                    <telerik:CategoricalDataPoint Category="B" Value="3.6" />
+                    <telerik:CategoricalDataPoint Category="C" Value="3.8" />
+                    <telerik:CategoricalDataPoint Category="D" Value="4.5" />
+                    <telerik:CategoricalDataPoint Category="E" Value="3.5" />
+                    <telerik:CategoricalDataPoint Category="F" Value="3.6" />
+                </telerik:RadarLineSeries.DataPoints>
+            </telerik:RadarLineSeries>
+            <telerik:RadPolarChart.Grid>
+                <telerik:PolarChartGrid GridLineVisibility="Both" />
+            </telerik:RadPolarChart.Grid>
+        </telerik:RadPolarChart>
+        <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_8_setting_up_the_polar_grid-xaml -->
+        <telerik:RadPolarChart>
+            <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_9_enabling_polar_strip_lines-xaml -->
+            <telerik:RadPolarChart.Grid>
+                <telerik:PolarChartGrid StripesVisibility="Radial"/>
+            </telerik:RadPolarChart.Grid>
+            <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_9_enabling_polar_strip_lines-xaml -->
+        </telerik:RadPolarChart>
+
+        <telerik:RadPolarChart>
+            <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_10_dashing_the_polar_grid_lines-xaml -->
+            <telerik:RadPolarChart.Grid>
+                <telerik:PolarChartGrid GridLineVisibility="Both" PolarLineDashArray="4 4" RadialLineDashArray="10 5"/>
+            </telerik:RadPolarChart.Grid>
+            <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_10_dashing_the_polar_grid_lines-xaml -->
+        </telerik:RadPolarChart>
+        <telerik:RadPolarChart>
+            <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_11_styling_the_polar_grid_lines-xaml -->
+            <telerik:RadPolarChart.Grid>
+                <telerik:PolarChartGrid GridLineVisibility="Both">
+                    <telerik:PolarChartGrid.PolarLineStyle>
+                        <Style TargetType="Line">
+                            <Setter Property="Stroke" Value="OrangeRed" />
+                            <Setter Property="StrokeThickness" Value="3" />
+                        </Style>
+                    </telerik:PolarChartGrid.PolarLineStyle>
+                    <telerik:PolarChartGrid.RadialLineStyle>
+                        <Style TargetType="Ellipse">
+                            <Setter Property="Stroke" Value="OliveDrab" />
+                        </Style>
+                    </telerik:PolarChartGrid.RadialLineStyle>
+                </telerik:PolarChartGrid>
+            </telerik:RadPolarChart.Grid>
+            <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_11_styling_the_polar_grid_lines-xaml -->
+        </telerik:RadPolarChart>
+        <telerik:RadPolarChart>
+            <!-- >> radchartview-features-cartesianchartgrid-and-polarchartgrid-example_12_coloring_the_strip_lines-xaml -->
+            <telerik:RadPolarChart.Grid>
+                <telerik:PolarChartGrid GridLineVisibility="Both" StripesVisibility="Both">
+                    <telerik:PolarChartGrid.PolarStripeBrushes>
+                        <SolidColorBrush Color="OrangeRed" Opacity="0.4" />
+                        <SolidColorBrush Color="YellowGreen" Opacity="0.4" />
+                    </telerik:PolarChartGrid.PolarStripeBrushes>
+                    <telerik:PolarChartGrid.RadialStripeBrushes>
+                        <SolidColorBrush Color="DarkOliveGreen"  />
+                        <SolidColorBrush Color="YellowGreen" />
+                    </telerik:PolarChartGrid.RadialStripeBrushes>
+                </telerik:PolarChartGrid>
+            </telerik:RadPolarChart.Grid>
+            <!-- << radchartview-features-cartesianchartgrid-and-polarchartgrid-example_12_coloring_the_strip_lines-xaml -->
+        </telerik:RadPolarChart>
+    </Grid>
+</Window>

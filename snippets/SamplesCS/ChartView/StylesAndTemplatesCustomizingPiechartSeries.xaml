@@ -1,0 +1,66 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.StylesAndTemplatesCustomizingPiechartSeries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesCustomizingPiechartSeries" Height="450" Width="800">
+    <Grid>
+        <telerik:PieSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-piechart-series-block_1-xaml -->
+            <telerik:PieSeries.DefaultSliceStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="YellowGreen"/>
+                </Style>
+            </telerik:PieSeries.DefaultSliceStyle>
+            <!-- << radchartview-styles-and-templates-customizing-piechart-series-block_1-xaml -->
+        </telerik:PieSeries>
+
+        <telerik:PieSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-piechart-series-block_2-xaml -->
+            <telerik:PieSeries.SliceStyles>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="YellowGreen"/>
+                </Style>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Red"/>
+                </Style>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Yellow"/>
+                </Style>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Green"/>
+                </Style>
+            </telerik:PieSeries.SliceStyles>
+            <!-- << radchartview-styles-and-templates-customizing-piechart-series-block_2-xaml -->
+        </telerik:PieSeries>
+
+        <telerik:DoughnutSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-piechart-series-block_3-xaml -->
+            <telerik:DoughnutSeries.DefaultSliceStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="YellowGreen"/>
+                </Style>
+            </telerik:DoughnutSeries.DefaultSliceStyle>
+            <!-- << radchartview-styles-and-templates-customizing-piechart-series-block_3-xaml -->
+        </telerik:DoughnutSeries>
+
+        <telerik:DoughnutSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-piechart-series-block_4-xaml -->
+            <telerik:DoughnutSeries.SliceStyles>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="YellowGreen"/>
+                </Style>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Red"/>
+                </Style>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Yellow"/>
+                </Style>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Green"/>
+                </Style>
+            </telerik:DoughnutSeries.SliceStyles>
+            <!-- << radchartview-styles-and-templates-customizing-piechart-series-block_4-xaml -->
+        </telerik:DoughnutSeries>
+
+    </Grid>
+</Window>

@@ -1,0 +1,108 @@
+<Window x:Class="WpfApplication.SamplesCS.CardView.AppearanceCustomizingCards"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AppearanceCustomizingCards" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcardview-appearance-customizing-cards-example_1_setting_cards_sizes-xaml -->
+        <telerik:RadCardView MinorLength="200"
+                                 MajorLength="210"
+        					     CollapsedLength="150"/>
+        <!-- << radcardview-appearance-customizing-cards-example_1_setting_cards_sizes-xaml -->
+
+        <!-- >> radcardview-appearance-customizing-cards-example_2_setting_cardmargin-xaml -->
+        <telerik:RadCardView CardMargin="5 10 0 5"/>
+        <!-- << radcardview-appearance-customizing-cards-example_2_setting_cardmargin-xaml -->
+
+        <!-- >> radcardview-appearance-customizing-cards-example_3_setting_card_header_template-xaml -->
+        <telerik:RadCardView CardHeaderBinding="{Binding MyHeaderProperty}">
+            <telerik:RadCardView.CardHeaderTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding}" Foreground="#CA5100" FontWeight="Bold"/>
+                </DataTemplate>
+            </telerik:RadCardView.CardHeaderTemplate>
+        </telerik:RadCardView>
+        <!-- << radcardview-appearance-customizing-cards-example_3_setting_card_header_template-xaml -->
+        <telerik:RadCardView>
+
+            <!-- >> radcardview-appearance-customizing-cards-example_4_setting_carddatafielddescriptor_isvisible_property-xaml -->
+            <telerik:RadCardView.DataFieldDescriptors>
+                <telerik:CardDataFieldDescriptor DataMemberBinding="{Binding Name}" IsVisible="False"/>
+            </telerik:RadCardView.DataFieldDescriptors>
+            <!-- << radcardview-appearance-customizing-cards-example_4_setting_carddatafielddescriptor_isvisible_property-xaml -->
+        </telerik:RadCardView>
+        <telerik:RadCardView>
+            <!-- >> radcardview-appearance-customizing-cards-example_5_setting_editortemplate_and_readonlytemplate-xaml -->
+            <telerik:RadCardView.DataFieldDescriptors>
+                <telerik:CardDataFieldDescriptor DataMemberBinding="{Binding Number}">
+                    <telerik:CardDataFieldDescriptor.ReadOnlyTemplate>
+                        <DataTemplate>
+                            <Border Padding="5" Background="#149F5B">
+                                <TextBlock Text="{Binding Number}" Foreground="White"/>
+                            </Border>
+                        </DataTemplate>
+                    </telerik:CardDataFieldDescriptor.ReadOnlyTemplate>
+                    <telerik:CardDataFieldDescriptor.EditorTemplate>
+                        <DataTemplate>
+                            <telerik:RadNumericUpDown Value="{Binding Number, Mode=TwoWay}" />
+                        </DataTemplate>
+                    </telerik:CardDataFieldDescriptor.EditorTemplate>
+                </telerik:CardDataFieldDescriptor>
+            </telerik:RadCardView.DataFieldDescriptors>
+            <!-- << radcardview-appearance-customizing-cards-example_5_setting_editortemplate_and_readonlytemplate-xaml -->
+        </telerik:RadCardView>
+        <!-- >> radcardview-appearance-customizing-cards-example_5_defining_cardreadonlytemplate_and_cardedittemplate-xaml -->
+        <telerik:RadCardView x:Name="cardView"  CardHeaderBinding="{Binding Header}" MinorLength="150">
+            <telerik:RadCardView.CardReadOnlyTemplate>
+                <DataTemplate>
+                    <Border Background="#7A7574">
+                        <Grid VerticalAlignment="Center">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+                            <telerik:RadGlyph Glyph="&#xe801;" Foreground="White" FontSize="32"/>
+                            <StackPanel Orientation="Horizontal" Grid.Row="1" HorizontalAlignment="Center" >
+                                <TextBlock Text="{Binding Name}" Foreground="White" VerticalAlignment="Center"/>
+                                <telerik:RadGlyph Glyph="&#xe10b;" Foreground="White" Cursor="Hand"
+        											  Margin="4 0 0 0" MouseLeftButtonDown="OnCardBeginEdit"
+        											  IsEnabled="{Binding RelativeSource={RelativeSource AncestorType=telerik:RadCardViewItem}, Path=IsSelected}"/>
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </telerik:RadCardView.CardReadOnlyTemplate>
+            <telerik:RadCardView.CardEditTemplate>
+                <DataTemplate>
+                    <Border Background="#7A7574">
+                        <Grid VerticalAlignment="Center" HorizontalAlignment="Center"  TextElement.Foreground="White">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="Header: " VerticalAlignment="Center"/>
+                            <TextBox Text="{Binding Header, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Margin="5 0 0 0" Padding="5 3 5 3" Grid.Column="1"/>
+                            <TextBlock Text="Name: " VerticalAlignment="Center"  Grid.Row="1" />
+                            <TextBox Text="{Binding Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Margin="5 2 0 0" Padding="5 3 5 3" Grid.Row="1" Grid.Column="1"/>
+                            <TextBlock Text="Number: " VerticalAlignment="Center"  Grid.Row="2" />
+                            <TextBox Text="{Binding Number, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Margin="5 2 0 0" Padding="5 3 5 3" Grid.Row="2" Grid.Column="1"/>
+                            <telerik:RadGlyph Glyph="&#xe118;" Foreground="White" Cursor="Hand" Grid.Row="3"
+        										  Grid.ColumnSpan="2" HorizontalAlignment="Right"
+        										  Margin="4 4 0 0" MouseLeftButtonDown="OnCardCommitEdit"/>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </telerik:RadCardView.CardEditTemplate>
+        </telerik:RadCardView>
+        <!-- << radcardview-appearance-customizing-cards-example_5_defining_cardreadonlytemplate_and_cardedittemplate-xaml -->
+
+
+
+    </Grid>
+</Window>

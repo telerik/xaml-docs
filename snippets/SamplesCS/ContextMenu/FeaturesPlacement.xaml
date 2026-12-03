@@ -1,0 +1,52 @@
+<Window x:Class="WpfApplication.SamplesCS.ContextMenu.FeaturesPlacement"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesPlacement" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcontextmenu-features-placement-block_1-xaml -->
+        <TextBox x:Name="InputBox"
+                 Width="200"
+                 VerticalAlignment="Top">
+            <telerik:RadContextMenu.ContextMenu>
+                <telerik:RadContextMenu x:Name="radContextMenu"
+                                        Placement="Bottom">
+                    ...
+                </telerik:RadContextMenu>
+            </telerik:RadContextMenu.ContextMenu>
+        </TextBox>
+        <!-- << radcontextmenu-features-placement-block_1-xaml -->
+
+        <!-- >> radcontextmenu-features-placement-block_2-xaml -->
+        <TextBox x:Name="InputBox1"
+         Width="200"
+         VerticalAlignment="Top">
+            <telerik:RadContextMenu.ContextMenu>
+                <telerik:RadContextMenu x:Name="radContextMenu1"
+                                        Placement="Bottom"
+                                        PlacementRectangle="0,0,100,100">
+                    ...
+                </telerik:RadContextMenu>
+            </telerik:RadContextMenu.ContextMenu>
+        </TextBox>
+        <!-- << radcontextmenu-features-placement-block_2-xaml -->
+
+        <!-- >> radcontextmenu-features-placement-block_4-xaml -->
+        <TextBox x:Name="InputBox2"
+                 Width="200"
+                 VerticalAlignment="Top">
+            <telerik:RadContextMenu.ContextMenu>
+                <telerik:RadContextMenu x:Name="radContextMenu2">
+                    ...
+                    <telerik:RadMenuItem Header="Sub Menu" DropDownPlacement="Right">
+                        <telerik:RadMenuItem Header="Item 1" />
+                        <telerik:RadMenuItem Header="Item 2" />
+                    </telerik:RadMenuItem>
+                    ...
+                </telerik:RadContextMenu>
+            </telerik:RadContextMenu.ContextMenu>
+        </TextBox>
+        <!-- << radcontextmenu-features-placement-block_4-xaml -->
+
+    </Grid>
+</Window>

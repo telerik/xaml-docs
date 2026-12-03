@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsCustomizingColumns"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsCustomizingColumns" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-customizing-columns-example_1_setting_the_text_properties_of_gridviewcolumn-xaml -->
+        <telerik:RadGridView Name="clubsGrid" 
+                            ItemsSource="{Binding Clubs}"
+                            AutoGenerateColumns="False"
+                            GroupRenderMode="Flat"
+                            Margin="5">
+                   <telerik:RadGridView.Columns>
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" 
+                                                TextWrapping="Wrap"/>
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding Established}"
+                                                TextAlignment="Right"
+                                                Header="Est." 
+                                                DataFormatString="{}{0:yyyy}"/>
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding StadiumCapacity}"
+                                                TextTrimming="WordEllipsis"
+                                                Header="Stadium" 
+                                                DataFormatString="{}{0:N0}"/>
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding FanClubCount}"
+                                               TextDecorations="Underline"/>
+           		</telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-customizing-columns-example_1_setting_the_text_properties_of_gridviewcolumn-xaml -->
+
+    </Grid>
+</Window>

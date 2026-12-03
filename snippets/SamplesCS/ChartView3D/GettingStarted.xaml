@@ -1,0 +1,102 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview3d-getting-started-example_1_empty_radcartesianchart3d-xaml -->
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.XAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.XAxis>
+            <telerik:RadCartesianChart3D.ZAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.ZAxis>
+            <telerik:RadCartesianChart3D.YAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.YAxis>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-getting-started-example_1_empty_radcartesianchart3d-xaml -->
+
+        <!-- >> radchartview3d-getting-started-example_2_defining_series-xaml -->
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.XAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.XAxis>
+            <telerik:RadCartesianChart3D.ZAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.ZAxis>
+            <telerik:RadCartesianChart3D.YAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.YAxis>
+            <telerik:RadCartesianChart3D.Series>
+                <telerik:PointSeries3D PointSize="60 60 60">
+                    <telerik:PointSeries3D.DataPoints>
+                        <telerik:XyzDataPoint3D XValue="66" YValue="48" ZValue="81" />
+                        <telerik:XyzDataPoint3D XValue="94" YValue="15" ZValue="67" />
+                        <telerik:XyzDataPoint3D XValue="26" YValue="32" ZValue="21" />
+                        <telerik:XyzDataPoint3D XValue="25" YValue="72" ZValue="59" />
+                        <telerik:XyzDataPoint3D XValue="15" YValue="73" ZValue="24" />
+                        <telerik:XyzDataPoint3D XValue="65" YValue="32" ZValue="17" />
+                        <telerik:XyzDataPoint3D XValue="20" YValue="44" ZValue="29" />
+                        <telerik:XyzDataPoint3D XValue="31" YValue="10" ZValue="43" />
+                        <telerik:XyzDataPoint3D XValue="17" YValue="55" ZValue="39" />
+                        <telerik:XyzDataPoint3D XValue="52" YValue="40" ZValue="94" />
+                        <telerik:XyzDataPoint3D XValue="98" YValue="60" ZValue="68" />
+                        <telerik:XyzDataPoint3D XValue="87" YValue="40" ZValue="35" />
+                        <telerik:XyzDataPoint3D XValue="20" YValue="27" ZValue="87" />
+                        <telerik:XyzDataPoint3D XValue="88" YValue="35" ZValue="87" />
+                        <telerik:XyzDataPoint3D XValue="91" YValue="60" ZValue="51" />
+                    </telerik:PointSeries3D.DataPoints>
+                </telerik:PointSeries3D>
+            </telerik:RadCartesianChart3D.Series>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-getting-started-example_2_defining_series-xaml -->
+
+        <telerik:RadCartesianChart3D>
+            <!-- >> radchartview3d-getting-started-example_3_adding_chart_grid-xaml -->
+            <telerik:RadCartesianChart3D.Grid>
+                <telerik:CartesianChart3DGrid />
+            </telerik:RadCartesianChart3D.Grid>
+            <!-- << radchartview3d-getting-started-example_3_adding_chart_grid-xaml -->
+        </telerik:RadCartesianChart3D>
+
+        <!-- >> radchartview3d-getting-started-example_6_set_up_the_view-xaml -->
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.XAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.XAxis>
+            <telerik:RadCartesianChart3D.ZAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.ZAxis>
+            <telerik:RadCartesianChart3D.YAxis>
+                <telerik:LinearAxis3D />
+            </telerik:RadCartesianChart3D.YAxis>
+            <telerik:RadCartesianChart3D.Grid>
+                <telerik:CartesianChart3DGrid />
+            </telerik:RadCartesianChart3D.Grid>
+            <telerik:RadCartesianChart3D.Series>
+                <telerik:PointSeries3D x:Name="series" 
+        							   PointSize="60 60 60"                                        
+        							   XValueBinding="XValue"
+        							   YValueBinding="YValue"
+        							   ZValueBinding="ZValue"
+        							   ItemsSource="{Binding}"/>
+            </telerik:RadCartesianChart3D.Series>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-getting-started-example_6_set_up_the_view-xaml -->
+
+        <!-- >> radchartview3d-getting-started-example_7_setting_plotareasize-xaml -->
+        <telerik:RadCartesianChart3D PlotAreaSize="500, 500, 500"/>
+        <!-- << radchartview3d-getting-started-example_7_setting_plotareasize-xaml -->
+
+        <telerik:RadCartesianChart3D>
+            <!-- >> radchartview3d-getting-started-example_8_defining_camera_behavior-xaml -->
+            <telerik:RadCartesianChart3D.Behaviors>
+                <telerik:Chart3DCameraBehavior />
+            </telerik:RadCartesianChart3D.Behaviors>
+            <!-- << radchartview3d-getting-started-example_8_defining_camera_behavior-xaml -->
+        </telerik:RadCartesianChart3D>
+    </Grid>
+</Window>

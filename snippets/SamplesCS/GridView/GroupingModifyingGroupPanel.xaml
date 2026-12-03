@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.GroupingModifyingGroupPanel"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GroupingModifyingGroupPanel" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-grouping-modifying-group-panel-block_1-xaml -->
+        <telerik:RadGridView GroupPanelBackground="Coral" />
+        <!-- << radgridview-grouping-modifying-group-panel-block_1-xaml -->
+
+        <!-- >> radgridview-grouping-modifying-group-panel-block_2-xaml -->
+        <telerik:RadGridView GroupPanelBackground="Coral" GroupPanelForeground="AntiqueWhite" />
+        <!-- << radgridview-grouping-modifying-group-panel-block_2-xaml -->
+
+    </Grid>
+</Window>

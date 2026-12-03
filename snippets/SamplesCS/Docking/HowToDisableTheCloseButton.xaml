@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.HowToDisableTheCloseButton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToDisableTheCloseButton" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-how-to-disable-the-close-button-block_1-xaml -->
+        <telerik:RadDocking x:Name="radDocking">
+            <telerik:RadDocking.DocumentHost>
+                <telerik:RadSplitContainer>
+                    <telerik:RadPaneGroup >
+                        <telerik:RadPane x:Name="radPane" Title="Pane 1">
+                            <TextBlock Text="Some simple text here"></TextBlock>
+                        </telerik:RadPane>
+                    </telerik:RadPaneGroup>
+                </telerik:RadSplitContainer>
+            </telerik:RadDocking.DocumentHost>
+        </telerik:RadDocking>
+        <!-- << raddocking-how-to-disable-the-close-button-block_1-xaml -->
+
+        <!-- >> raddocking-how-to-disable-the-close-button-block_2-xaml -->
+        <telerik:RadPane CanUserClose="False"/>
+        <!-- << raddocking-how-to-disable-the-close-button-block_2-xaml -->
+
+        <!-- >> raddocking-how-to-disable-the-close-button-block_4-xaml -->
+        <telerik:RadDocking x:Name="radDocking1" PreviewClose="radDocking_PreviewClose">
+            <!-- << raddocking-how-to-disable-the-close-button-block_4-xaml -->
+        </telerik:RadDocking>
+
+    </Grid>
+</Window>

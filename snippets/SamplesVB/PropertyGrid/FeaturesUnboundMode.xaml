@@ -1,0 +1,50 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.FeaturesUnboundMode"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesUnboundMode" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpropertygrid-features-unbound-mode-block_3-xaml -->
+        <telerik:RadPropertyGrid x:Name="rpg" 
+	                         AutoGenerateBindingPaths="False" 
+	                         AutoGeneratePropertyDefinitions="False" 
+	                         NestedPropertiesVisibility="Visible">
+            <telerik:RadPropertyGrid.PropertyDefinitions>
+                <telerik:PropertyDefinition DisplayName="Employee Info">
+                    <telerik:PropertyDefinition.NestedProperties>
+                        <telerik:PropertyDefinition DisplayName="Name" Binding="{Binding Name}" />
+                        <telerik:PropertyDefinition DisplayName="HireDate" Binding="{Binding HireDate}" />
+                    </telerik:PropertyDefinition.NestedProperties>
+                </telerik:PropertyDefinition>
+                <telerik:PropertyDefinition DisplayName="Department Info">
+                    <telerik:PropertyDefinition.NestedProperties>
+                        <telerik:PropertyDefinition DisplayName="Department Name" Binding="{Binding Department.Name}" />
+                        <telerik:PropertyDefinition DisplayName="Department ID" Binding="{Binding Department.ID}" />
+                    </telerik:PropertyDefinition.NestedProperties>
+                </telerik:PropertyDefinition>
+            </telerik:RadPropertyGrid.PropertyDefinitions>
+        </telerik:RadPropertyGrid>
+        <!-- << radpropertygrid-features-unbound-mode-block_3-xaml -->
+
+        <!-- >> radpropertygrid-features-unbound-mode-block_4-xaml -->
+        <telerik:RadPropertyGrid x:Name="rpg1" 
+	                         AutoGenerateBindingPaths="False" 
+	                         AutoGeneratePropertyDefinitions="False" 
+	                         NestedPropertiesVisibility="Visible">
+            <telerik:RadPropertyGrid.PropertyDefinitions>
+                <telerik:PropertyDefinition DisplayName="Name" Binding="{Binding Name}" >
+                    <telerik:PropertyDefinition.NestedProperties>
+                        <telerik:PropertyDefinition DisplayName="Department Name" Binding="{Binding Department.Name}">
+                            <telerik:PropertyDefinition.NestedProperties>
+                                <telerik:PropertyDefinition DisplayName="Department ID" Binding="{Binding Department.ID}" />
+                            </telerik:PropertyDefinition.NestedProperties>
+                        </telerik:PropertyDefinition>
+                    </telerik:PropertyDefinition.NestedProperties>
+                </telerik:PropertyDefinition>
+                <telerik:PropertyDefinition DisplayName="HireDate" Binding="{Binding HireDate}" />
+            </telerik:RadPropertyGrid.PropertyDefinitions>
+        </telerik:RadPropertyGrid>
+        <!-- << radpropertygrid-features-unbound-mode-block_4-xaml -->
+
+    </Grid>
+</Window>

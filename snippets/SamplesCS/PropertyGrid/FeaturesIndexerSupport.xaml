@@ -1,0 +1,60 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.FeaturesIndexerSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesIndexerSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpropertygrid-features-indexer-support-block_2-xaml -->
+        <telerik:RadPropertyGrid Item="{Binding League}"  AutoGeneratePropertyDefinitions="False">
+            <telerik:RadPropertyGrid.PropertyDefinitions>
+                <telerik:PropertyDefinition Binding="{Binding Clubs[0]}" DisplayName="Name" />
+            </telerik:RadPropertyGrid.PropertyDefinitions>
+        </telerik:RadPropertyGrid>
+        <!-- << radpropertygrid-features-indexer-support-block_2-xaml -->
+
+        <!-- >> radpropertygrid-features-indexer-support-block_3-xaml -->
+        <telerik:RadPropertyGrid Item="{Binding League}" AutoGeneratePropertyDefinitions="False" NestedPropertiesVisibility="Visible">
+            <telerik:RadPropertyGrid.PropertyDefinitions>
+                <telerik:PropertyDefinition Binding="{Binding Clubs[0]}" DisplayName="Club">
+                    <telerik:PropertyDefinition.NestedProperties>
+                        <telerik:PropertyDefinition DisplayName="Goalkeeper Name" Binding="{Binding Players[0].Name}"/>
+                    </telerik:PropertyDefinition.NestedProperties>
+                </telerik:PropertyDefinition>
+            </telerik:RadPropertyGrid.PropertyDefinitions>
+        </telerik:RadPropertyGrid>
+        <!-- << radpropertygrid-features-indexer-support-block_3-xaml -->
+
+        <!-- >> radpropertygrid-features-indexer-support-block_4-xaml -->
+        <telerik:RadPropertyGrid Item="{Binding League}" AutoGeneratePropertyDefinitions="False" NestedPropertiesVisibility="Visible">
+            <telerik:RadPropertyGrid.PropertyDefinitions>
+                <telerik:PropertyDefinition Binding="{Binding ClubsDictionary[Liverpool]}" DisplayName="Club">
+                    <telerik:PropertyDefinition.NestedProperties>
+                        <telerik:PropertyDefinition DisplayName="Goalkeeper Name" Binding="{Binding Players[0].Name}"/>
+                    </telerik:PropertyDefinition.NestedProperties>
+                </telerik:PropertyDefinition>
+            </telerik:RadPropertyGrid.PropertyDefinitions>
+        </telerik:RadPropertyGrid>
+        <!-- << radpropertygrid-features-indexer-support-block_4-xaml -->
+
+        <!-- >> radpropertygrid-features-indexer-support-block_5-xaml -->
+        <telerik:RadPropertyGrid Item="{Binding League}" AutoGeneratePropertyDefinitions="False">
+            <telerik:RadPropertyGrid.PropertyDefinitions>
+                <telerik:PropertyDefinition Binding="{Binding ClubsDictionary[Liverpool][25]}" DisplayName="Player with number 25" />
+            </telerik:RadPropertyGrid.PropertyDefinitions>
+        </telerik:RadPropertyGrid>
+        <!-- << radpropertygrid-features-indexer-support-block_5-xaml -->
+
+        <!-- >> radpropertygrid-features-indexer-support-block_6-xaml -->
+        <telerik:RadPropertyGrid Item="{Binding League}" AutoGenerateBindingPaths="False" AutoGeneratePropertyDefinitions="False" NestedPropertiesVisibility="Visible">
+            <telerik:RadPropertyGrid.PropertyDefinitions>
+                <telerik:PropertyDefinition Binding="{Binding ClubsDictionary[Liverpool]}" DisplayName="Club">
+                    <telerik:PropertyDefinition.NestedProperties>
+                        <telerik:PropertyDefinition DisplayName="Chelsea Goalkeeper Name" Binding="{Binding Clubs[Chelsea].Players[0].Name}"/>
+                    </telerik:PropertyDefinition.NestedProperties>
+                </telerik:PropertyDefinition>
+            </telerik:RadPropertyGrid.PropertyDefinitions>
+        </telerik:RadPropertyGrid>
+        <!-- << radpropertygrid-features-indexer-support-block_6-xaml -->
+
+    </Grid>
+</Window>

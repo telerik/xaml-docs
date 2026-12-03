@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingHeaderRow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingHeaderRow" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-header-row-example_1_styling_all_header_rows_of_an_application-xaml -->
+            <Style TargetType="telerik:GridViewHeaderRow">
+                <Setter Property="Background" Value="Red"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-header-row-example_1_styling_all_header_rows_of_an_application-xaml -->
+        </Grid.Resources>
+        <!-- >> radgridview-styles-and-templates-styling-header-row-example_2_setting_radgridview_s_headerrowstyle-xaml -->
+        <telerik:RadGridView HeaderRowStyle="{StaticResource HeaderRowStyle}" />
+        <!-- << radgridview-styles-and-templates-styling-header-row-example_2_setting_radgridview_s_headerrowstyle-xaml -->
+
+    </Grid>
+</Window>

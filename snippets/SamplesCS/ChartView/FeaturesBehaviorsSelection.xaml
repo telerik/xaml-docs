@@ -1,0 +1,86 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesBehaviorsSelection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesBehaviorsSelection" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-behaviors-selection-example_3_using_the_chartselectionbehavior-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8" SelectionPalette="VisualStudio2019Selected">
+            <telerik:RadCartesianChart.Behaviors>
+                <telerik:ChartSelectionBehavior />
+            </telerik:RadCartesianChart.Behaviors>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:PointSeries CategoryBinding="Category" ValueBinding="Value" ItemsSource="{Binding}" />
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-behaviors-selection-example_3_using_the_chartselectionbehavior-xaml -->
+
+        <!-- >> radchartview-features-behaviors-selection-example_4_setting_the_selection_palette-xaml -->
+        <telerik:RadCartesianChart Palette="Green" SelectionPalette="GreenSelected">
+            <telerik:RadCartesianChart.Behaviors>
+                <telerik:ChartSelectionBehavior />
+            </telerik:RadCartesianChart.Behaviors>
+            <!-- other elements here (see Examples 1 to 3)-->
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-behaviors-selection-example_4_setting_the_selection_palette-xaml -->
+
+        <!-- >> radchartview-features-behaviors-selection-example_5_customizing_the_data_point_visual-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Behaviors>
+                <telerik:ChartSelectionBehavior />
+            </telerik:RadCartesianChart.Behaviors>
+            <telerik:BarSeries CategoryBinding="Category" ValueBinding="Value" ItemsSource="{Binding}">
+                <telerik:BarSeries.PointTemplate>
+                    <DataTemplate>
+                        <Border>
+                            <Border.Style>
+                                <Style TargetType="Border">
+                                    <Setter Property="Background" Value="#A8C6ED" />
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding IsSelected}" Value="True">
+                                            <Setter Property="Background" Value="#2E64D6" />
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Border.Style>
+                        </Border>
+                    </DataTemplate>
+                </telerik:BarSeries.PointTemplate>
+            </telerik:BarSeries>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-behaviors-selection-example_5_customizing_the_data_point_visual-xaml -->
+
+        <telerik:RadCartesianChart x:Name="radCartesianChart">
+            <!-- >> radchartview-features-behaviors-selection-example_6_setting_datapointselectionmode-xaml -->
+            <telerik:RadCartesianChart.Behaviors>
+                <telerik:ChartSelectionBehavior DataPointSelectionMode="Multiple"/>
+            </telerik:RadCartesianChart.Behaviors>
+            <!-- << radchartview-features-behaviors-selection-example_6_setting_datapointselectionmode-xaml -->
+        </telerik:RadCartesianChart>
+
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-features-behaviors-selection-example_7_setting_hittestmargin-xaml -->
+            <telerik:RadCartesianChart.Behaviors>
+                <telerik:ChartSelectionBehavior HitTestMargin="30"/>
+            </telerik:RadCartesianChart.Behaviors>
+            <!-- << radchartview-features-behaviors-selection-example_7_setting_hittestmargin-xaml -->
+        </telerik:RadCartesianChart>
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-features-behaviors-selection-example_8_subscribing_to_selectionchanged-xaml -->
+            <telerik:RadCartesianChart.Behaviors>
+                <telerik:ChartSelectionBehavior SelectionChanged="ChartSelectionBehavior_SelectionChanged"/>
+            </telerik:RadCartesianChart.Behaviors>
+            <!-- << radchartview-features-behaviors-selection-example_8_subscribing_to_selectionchanged-xaml -->
+        </telerik:RadCartesianChart>
+    </Grid>
+</Window>

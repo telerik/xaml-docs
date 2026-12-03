@@ -1,0 +1,67 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeListView.RadtreeliestviewGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.TreeListView"
+        Title="RadtreeliestviewGettingStarted" Height="450" Width="800">
+    <Grid>
+        <Window>
+            <Grid>
+                <!-- >> radtreelistview-radtreeliestview-getting-started-block_1-xaml -->
+
+                <telerik:RadTreeListView x:Name="radTreeListView">
+                </telerik:RadTreeListView>
+                <!-- << radtreelistview-radtreeliestview-getting-started-block_1-xaml -->
+            </Grid>
+        </Window>
+
+        <Window>
+            <!-- >> radtreelistview-radtreeliestview-getting-started-block_8-xaml -->
+
+            <Window.Resources>
+                <my:WarehouseViewModel x:Key="MyViewModel"/>
+            </Window.Resources>
+            <telerik:RadTreeListView DataContext="{StaticResource MyViewModel}"
+                             ItemsSource="{Binding WarehouseItems}"/>
+
+            <!-- << radtreelistview-radtreeliestview-getting-started-block_8-xaml -->
+        </Window>
+
+        <Window>
+            <Grid>
+                <!-- >> radtreelistview-radtreeliestview-getting-started-block_9-xaml -->
+
+                <telerik:RadTreeListView 
+	                            ItemsSource="{Binding WarehouseItems}">
+                    <telerik:RadTreeListView.ChildTableDefinitions>
+                        <telerik:TreeListViewTableDefinition ItemsSource="{Binding Items}" />
+                    </telerik:RadTreeListView.ChildTableDefinitions>
+                </telerik:RadTreeListView>
+                <!-- << radtreelistview-radtreeliestview-getting-started-block_9-xaml -->
+            </Grid>
+        </Window>
+
+        <Window>
+            <Grid>
+                <!-- >> radtreelistview-radtreeliestview-getting-started-block_10-xaml -->
+
+                <telerik:RadTreeListView AutoGenerateColumns="False"
+							ItemsSource="{Binding WarehouseItems}">
+                    <telerik:RadTreeListView.ChildTableDefinitions>
+                        <telerik:TreeListViewTableDefinition ItemsSource="{Binding Items}" />
+                    </telerik:RadTreeListView.ChildTableDefinitions>
+                    <telerik:RadTreeListView.Columns>
+                        <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"
+	                                    Header="Name" />
+                        <telerik:GridViewDataColumn DataMemberBinding="{Binding Count}"
+	                                    Header="Count" />
+                    </telerik:RadTreeListView.Columns>
+                </telerik:RadTreeListView>
+                <!-- << radtreelistview-radtreeliestview-getting-started-block_10-xaml -->
+            </Grid>
+        </Window>
+
+
+
+    </Grid>
+</Window>

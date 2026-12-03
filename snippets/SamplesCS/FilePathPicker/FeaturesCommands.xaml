@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.FilePathPicker.FeaturesCommands"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCommands" Height="450" Width="800">
+    <Grid>
+        <!-- >> radfilepathpicker-features-commands-example_1_binding_the_showdialog_command_the_command_property_of_a_button-xaml -->
+        <StackPanel xmlns:fileDialogs="clr-namespace:Telerik.Windows.Controls.FileDialogs;assembly=Telerik.Windows.Controls.FileDialogs">
+
+            <telerik:RadFilePathPicker x:Name="filePathPicker" />
+
+            <Button Content="Show Dialog" Command="{x:Static fileDialogs:RadFilePathPickerCommands.ShowDialog}" CommandTarget="{Binding ElementName=filePathPicker}" />
+        </StackPanel>
+        <!-- << radfilepathpicker-features-commands-example_1_binding_the_showdialog_command_the_command_property_of_a_button-xaml -->
+
+    </Grid>
+</Window>

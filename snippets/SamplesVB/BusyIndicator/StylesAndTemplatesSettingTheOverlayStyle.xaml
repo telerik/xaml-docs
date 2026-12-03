@@ -1,0 +1,60 @@
+<Window x:Class="WpfApplication.SamplesCS.BusyIndicator.StylesAndTemplatesSettingTheOverlayStyle"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesSettingTheOverlayStyle" Height="450" Width="800">
+    <Window.Resources>
+        <Style x:Key="OverlayStyle">
+
+        </Style>
+    </Window.Resources>
+    <Grid>
+
+        <!-- >> radbusyindicator-styles-and-templates-setting-the-overlay-style-overlaystyle_declaration-xaml -->
+        <Grid.Resources>
+            <Style x:Key="OverlayStyle"
+     	           TargetType="Rectangle">
+                <Setter Property="Stroke"
+     	                Value="#FFDA8282" />
+                <Setter Property="Fill">
+                    <Setter.Value>
+                        <LinearGradientBrush EndPoint="0.5,1"
+     	                                     MappingMode="RelativeToBoundingBox"
+     	                                     StartPoint="0.5,0">
+                            <GradientStop Color="#FF6BBDD2"
+     	                                  Offset="0" />
+                            <GradientStop Color="#FFD2CC34"
+     	                                  Offset="0.209" />
+                            <GradientStop Color="#FFC2CE8E"
+     	                                  Offset="0.512" />
+                            <GradientStop Color="#FF86C0CE"
+     	                                  Offset="0.897" />
+                            <GradientStop Color="#FF8E9334"
+     	                                  Offset="0" />
+                        </LinearGradientBrush>
+                    </Setter.Value>
+                </Setter>
+                <Setter Property="Opacity"
+     	                Value="0.5" />
+            </Style>
+        </Grid.Resources>
+        <!-- << radbusyindicator-styles-and-templates-setting-the-overlay-style-overlaystyle_declaration-xaml  -->
+
+
+        <!-- >> radbusyindicator-styles-and-templates-setting-the-overlay-style-defining_radbusyindicator-xaml -->
+        <Grid x:Name="LayoutRoot"
+        	      Background="White">
+            <telerik:RadBusyIndicator OverlayStyle="{StaticResource OverlayStyle}"
+        	                              IsBusy="True"/>
+        </Grid>
+        <!-- << radbusyindicator-styles-and-templates-setting-the-overlay-style-defining_radbusyindicator-xaml -->
+
+
+
+
+        <!-- >> radbusyindicator-styles-and-templates-setting-the-overlay-style-remove_the_busycontent_s_background-xaml -->
+        <telerik:RadBusyIndicator Background="Transparent"/>
+        <!-- << radbusyindicator-styles-and-templates-setting-the-overlay-style-remove_the_busycontent_s_background-xaml -->
+
+    </Grid>
+</Window>

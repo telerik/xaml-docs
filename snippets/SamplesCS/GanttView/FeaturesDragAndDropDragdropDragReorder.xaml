@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.GanttView.FeaturesDragAndDropDragdropDragReorder"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.GanttView.FeaturesDragAndDropDragdropDragReorderNS"
+        Title="FeaturesDragAndDropDragdropDragReorder" Height="450" Width="800">
+    <Grid>
+        <!-- >> radganttview-features-drag-and-drop-dragdrop-drag-reorder-block_3-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}" Margin="20"
+        VerticalAlignment="Top" 
+        VisibleRange="{Binding VisibleTime}">
+            <telerik:RadGanttView.DragDropBehavior>
+                <local:CustomGanttDragDropBehavior/>
+            </telerik:RadGanttView.DragDropBehavior>
+            <telerik:RadGanttView.Columns>
+                <telerik:TreeColumnDefinition Header="Title" MemberBinding="{Binding Title}" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding Start}" Header="Start" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding End}" Header="End" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding IsDragReorderAllowed}" Header="Is Drag Reorder Allowed" Width="AutoHeaderAndContent"/>
+            </telerik:RadGanttView.Columns>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-drag-and-drop-dragdrop-drag-reorder-block_3-xaml -->
+
+    </Grid>
+</Window>

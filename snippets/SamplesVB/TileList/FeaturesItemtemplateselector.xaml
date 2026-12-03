@@ -1,0 +1,58 @@
+<Window x:Class="WpfApplication.SamplesCS.TileList.FeaturesItemtemplateselector"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.TileList"
+        Title="FeaturesItemtemplateselector" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtilelist-features-itemtemplateselector-block_2-xaml -->
+        <Grid.Resources>
+            <my:MyTileTemplateSelector x:Key="myTileTemplateSelector">
+                <my:MyTileTemplateSelector.BigStadium>
+                    <DataTemplate>
+                        <Grid Background="Purple">
+                            <Grid.RowDefinitions>
+                                <RowDefinition />
+                                <RowDefinition />
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition/>
+                                <ColumnDefinition/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Grid.Row="0" Grid.Column="0" Text="First Name"/>
+                            <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding Name}" />
+                            <TextBlock Grid.Row="1" Grid.Column="0" Text="Stadium Capacity"/>
+                            <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding StadiumCapacity}" />
+                        </Grid>
+                    </DataTemplate>
+                </my:MyTileTemplateSelector.BigStadium>
+                <my:MyTileTemplateSelector.SmallStadium>
+                    <DataTemplate>
+                        <Grid Background="Blue">
+                            <Grid.RowDefinitions>
+                                <RowDefinition />
+                                <RowDefinition />
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition/>
+                                <ColumnDefinition/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Grid.Row="0" Grid.Column="0" Text="First Name"/>
+                            <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding Name}" />
+                            <TextBlock Grid.Row="1" Grid.Column="0" Text="Stadium Capacity"/>
+                            <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding StadiumCapacity}" />
+                        </Grid>
+                    </DataTemplate>
+                </my:MyTileTemplateSelector.SmallStadium>
+            </my:MyTileTemplateSelector>
+        </Grid.Resources>
+        <!-- << radtilelist-features-itemtemplateselector-block_2-xaml -->
+
+        <!-- >> radtilelist-features-itemtemplateselector-block_3-xaml -->
+        <telerik:RadTileList  x:Name="RadTileList"
+	                      ItemTemplateSelector="{StaticResource myTileTemplateSelector}"
+	                      ItemsSource="{Binding Clubs}"/>
+        <!-- << radtilelist-features-itemtemplateselector-block_3-xaml -->
+
+    </Grid>
+</Window>

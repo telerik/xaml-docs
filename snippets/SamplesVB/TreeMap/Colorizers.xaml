@@ -1,0 +1,68 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeMap.Colorizers"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Colorizers" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreemap-colorizers-block_3-xaml -->
+        <telerik:RadTreeMap x:Name="treeMap1" LayoutStrategy="Squarified" BorderThickness="1" BorderBrush="#FF5F031C">
+            <telerik:RadTreeMap.TypeDefinitions>
+                <telerik:TypeDefinition TargetTypeName="GdpInfo" 
+									ValuePath="Gdp" 
+									LabelPath="Country" 
+									ToolTipPath="Gdp" 
+									ToolTipFormat="{}{0:C2} mln" >
+                </telerik:TypeDefinition>
+            </telerik:RadTreeMap.TypeDefinitions>
+        </telerik:RadTreeMap>
+        <!-- << radtreemap-colorizers-block_3-xaml -->
+
+        <telerik:RadTreeMap>
+            <telerik:RadTreeMap.TypeDefinitions>
+                <telerik:TypeDefinition>
+                    <!-- >> radtreemap-colorizers-block_4-xaml -->
+                    <telerik:TypeDefinition.Mappings>
+                        <telerik:ValueGradientColorizer RangeMinimum="318" RangeMaximum="5310">
+                            <GradientStop Offset="0" Color="#FFFFD000" />
+                            <GradientStop Offset="0.50" Color="#FFD11010" />
+                            <GradientStop Offset="1" Color="#de290b" />
+                        </telerik:ValueGradientColorizer>
+                    </telerik:TypeDefinition.Mappings>
+                    <!-- << radtreemap-colorizers-block_4-xaml -->
+                </telerik:TypeDefinition>
+            </telerik:RadTreeMap.TypeDefinitions>
+        </telerik:RadTreeMap>
+
+
+
+
+
+        <telerik:RadTreeMap>
+            <telerik:RadTreeMap.TypeDefinitions>
+                <telerik:TypeDefinition>
+                    <!-- >> radtreemap-colorizers-block_7-xaml -->
+                    <telerik:TypeDefinition.Mappings>
+                        <telerik:DesaturationColorizer From="1" To="0.2" StartColor="#69C7D3"/>
+                    </telerik:TypeDefinition.Mappings>
+                    <!-- << radtreemap-colorizers-block_7-xaml -->
+                </telerik:TypeDefinition>
+            </telerik:RadTreeMap.TypeDefinitions>
+        </telerik:RadTreeMap>
+
+
+
+        <telerik:RadTreeMap>
+            <telerik:RadTreeMap.TypeDefinitions>
+                <telerik:TypeDefinition>
+                    <!-- >> radtreemap-colorizers-block_9-xaml -->
+                    <telerik:TypeDefinition.Mappings>
+                        <telerik:BrushColorizer Brush="#F0B32D" />
+                        <telerik:BrushColorizer Brush="#D2412C" TargetPropertyName="BorderBrush" />
+                    </telerik:TypeDefinition.Mappings>
+                    <!-- << radtreemap-colorizers-block_9-xaml -->
+                </telerik:TypeDefinition>
+            </telerik:RadTreeMap.TypeDefinitions>
+        </telerik:RadTreeMap>
+
+    </Grid>
+</Window>

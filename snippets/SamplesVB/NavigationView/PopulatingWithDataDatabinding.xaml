@@ -1,0 +1,48 @@
+<Window x:Class="WpfApplication.SamplesCS.NavigationView.PopulatingWithDataDatabinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.NavigationView"
+        Title="PopulatingWithDataDatabinding" Height="450" Width="800">
+    <Grid>
+        <!-- >> radnavigationview-populating-with-data-databinding-block_2-xaml -->
+        <Grid.Resources>
+
+            <local:MainViewModel x:Key="ViewModel" />
+            <telerik:StringToGlyphConverter x:Key="StringToGlyphConverter" />
+
+            <!-- If you are using the NoXaml binaries, you will have to base the style on the default one for the theme like so:
+        <Style TargetType="telerik:RadNavigationViewItem" BasedOn="{StaticResource RadNavigationViewItemStyle}">-->
+
+            <Style TargetType="telerik:RadNavigationViewItem" >
+                <Setter Property="Content" Value="{Binding Title}" />
+                <Setter Property="Icon" Value="{Binding IconGlyph}" />
+                <Setter Property="IconTemplate">
+                    <Setter.Value>
+                        <DataTemplate>
+                            <telerik:RadGlyph Glyph="{Binding Converter={StaticResource StringToGlyphConverter}}" />
+                        </DataTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+
+            <DataTemplate x:Key="TransitionControlContentTemplate">
+                <TextBlock Margin="10" Text="{Binding Title}" />
+            </DataTemplate>
+        </Grid.Resources>
+
+        <Grid>
+            <telerik:RadNavigationView DataContext="{StaticResource ViewModel}"  ItemsSource="{Binding Items}" PaneHeader="Header">
+                <telerik:RadNavigationView.Content>
+                    <telerik:RadTransitionControl Content="{Binding SelectedItem, RelativeSource={RelativeSource AncestorType=telerik:RadNavigationView}}" ContentTemplate="{StaticResource TransitionControlContentTemplate}" Foreground="Black" Duration="0:0:0.4">
+                        <telerik:RadTransitionControl.Transition>
+                            <telerik:FadeTransition />
+                        </telerik:RadTransitionControl.Transition>
+                    </telerik:RadTransitionControl>
+                </telerik:RadNavigationView.Content>
+            </telerik:RadNavigationView>
+        </Grid>
+        <!-- << radnavigationview-populating-with-data-databinding-block_2-xaml -->
+
+    </Grid>
+</Window>

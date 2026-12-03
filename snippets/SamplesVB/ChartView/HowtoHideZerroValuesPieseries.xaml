@@ -1,0 +1,99 @@
+﻿<Window x:Class="WpfApplication.SamplesCS.ChartView.HowtoHideZerroValuesPieseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView"
+        Title="HowtoHideZerroValuesPieseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-howto-hide-zerro-values-pieseries-example_1_declaring_pieseries_in_xaml-xaml -->
+        <telerik:RadPieChart Palette="Windows8">
+            <telerik:PieSeries ValueBinding="Value" >
+                <telerik:PieSeries.DataPoints>
+                    <telerik:PieDataPoint  Value="43.46"/>
+                    <telerik:PieDataPoint  Value="27.53"/>
+                    <telerik:PieDataPoint  Value="15.11"/>
+                    <telerik:PieDataPoint  Value="10.35"/>
+                    <telerik:PieDataPoint  Value="0"/>
+                </telerik:PieSeries.DataPoints>
+                <telerik:PieSeries.LabelConnectorsSettings>
+                    <telerik:ChartSeriesLabelConnectorsSettings/>
+                </telerik:PieSeries.LabelConnectorsSettings>
+                <telerik:PieSeries.LabelDefinitions>
+                    <telerik:ChartSeriesLabelDefinition Margin="-20">
+                        <telerik:ChartSeriesLabelDefinition.Template>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding Value}" />
+                            </DataTemplate>
+                        </telerik:ChartSeriesLabelDefinition.Template>
+                    </telerik:ChartSeriesLabelDefinition>
+                </telerik:PieSeries.LabelDefinitions>
+            </telerik:PieSeries>
+        </telerik:RadPieChart>
+        <!-- << radchartview-howto-hide-zerro-values-pieseries-example_1_declaring_pieseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-howto-hide-zerro-values-pieseries-example_3_apply_the_ivalueconverter_to_the_opacity_property_binding-cs -->
+
+        <Grid>
+            <Grid.Resources>
+                <local:OpacityConverter x:Key="OpacityConverter"/>
+            </Grid.Resources>
+            <telerik:RadPieChart Palette="Windows8">
+                <telerik:PieSeries ValueBinding="Value">
+                    <telerik:PieSeries.DataPoints>
+                        <telerik:PieDataPoint Value="43.46"/>
+                        <telerik:PieDataPoint Value="27.53"/>
+                        <telerik:PieDataPoint Value="15.11"/>
+                        <telerik:PieDataPoint Value="10.35"/>
+                        <telerik:PieDataPoint Value="0"/>
+                    </telerik:PieSeries.DataPoints>
+                    <telerik:PieSeries.LabelConnectorsSettings>
+                        <telerik:ChartSeriesLabelConnectorsSettings/>
+                    </telerik:PieSeries.LabelConnectorsSettings>
+                    <telerik:PieSeries.LabelDefinitions>
+                        <telerik:ChartSeriesLabelDefinition Margin="-20">
+                            <telerik:ChartSeriesLabelDefinition.Template>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding Value}" Opacity="{Binding Value, Converter={StaticResource OpacityConverter}}" />
+                                </DataTemplate>
+                            </telerik:ChartSeriesLabelDefinition.Template>
+                        </telerik:ChartSeriesLabelDefinition>
+                    </telerik:PieSeries.LabelDefinitions>
+                </telerik:PieSeries>
+            </telerik:RadPieChart>
+        </Grid>
+        <!-- << radchartview-howto-hide-zerro-values-pieseries-example_3_apply_the_ivalueconverter_to_the_opacity_property_binding-cs -->
+
+        <!-- >> radchartview-howto-hide-zerro-values-pieseries-example_5_replace_the_pieseries_with_the_custom_class-xaml -->
+
+        <Grid>
+            <Grid.Resources>
+                <local:OpacityConverter x:Key="OpacityConverter"/>
+            </Grid.Resources>
+            <telerik:RadPieChart Palette="Windows8">
+                <local:CustomPieSeries ValueBinding="Value" >
+                    <local:CustomPieSeries.DataPoints>
+                        <telerik:PieDataPoint  Value="43.46"/>
+                        <telerik:PieDataPoint  Value="27.53"/>
+                        <telerik:PieDataPoint  Value="15.11"/>
+                        <telerik:PieDataPoint  Value="10.35"/>
+                        <telerik:PieDataPoint  Value="0"/>
+                    </local:CustomPieSeries.DataPoints>
+                    <local:CustomPieSeries.LabelConnectorsSettings>
+                        <telerik:ChartSeriesLabelConnectorsSettings/>
+                    </local:CustomPieSeries.LabelConnectorsSettings>
+                    <local:CustomPieSeries.LabelDefinitions>
+                        <telerik:ChartSeriesLabelDefinition Margin="-20">
+                            <telerik:ChartSeriesLabelDefinition.Template>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding Value}" Opacity="{Binding Value,Converter={StaticResource OpacityConverter}}"/>
+                                </DataTemplate>
+                            </telerik:ChartSeriesLabelDefinition.Template>
+                        </telerik:ChartSeriesLabelDefinition>
+                    </local:CustomPieSeries.LabelDefinitions>
+                </local:CustomPieSeries>
+            </telerik:RadPieChart>
+        </Grid>
+        <!-- << radchartview-howto-hide-zerro-values-pieseries-example_5_replace_the_pieseries_with_the_custom_class-xaml -->
+
+    </Grid>
+</Window>

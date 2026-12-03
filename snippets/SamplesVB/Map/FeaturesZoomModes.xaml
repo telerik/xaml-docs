@@ -1,0 +1,49 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesZoomModes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesZoomModes" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-zoom-modes-block_1-xaml -->
+        <telerik:RadMap Zoom="8.2" />
+        <!-- << radmap-features-zoom-modes-block_1-xaml -->
+
+        <!-- >> radmap-features-zoom-modes-block_2-xaml -->
+        <telerik:RadMap ZoomStep="0.2" />
+        <!-- << radmap-features-zoom-modes-block_2-xaml -->
+
+        <!-- >> radmap-features-zoom-modes-block_3-xaml -->
+        <telerik:RadMap MinZoomLevel="3" ZoomLevel="6" MaxZoomLevel="13" />
+        <!-- << radmap-features-zoom-modes-block_3-xaml -->
+
+        <!-- >> radmap-features-zoom-modes-block_4-xaml -->
+        <telerik:RadMap MouseWheelMode="None" />
+        <!-- << radmap-features-zoom-modes-block_4-xaml -->
+
+        <!-- >> radmap-features-zoom-modes-block_5-xaml -->
+        <telerik:RadMap ZoomBarVisibility="Collapsed"
+	                MouseWheelMode="None"
+	                MouseDoubleClickMode="None" />
+        <!-- << radmap-features-zoom-modes-block_5-xaml -->
+
+        <!-- >> radmap-features-zoom-modes-block_6-xaml -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <telerik:MapZoomBar MapControl="{Binding ElementName=map}" />
+            <telerik:RadMap Grid.Column="1" ZoomBarVisibility="Collapsed" />
+        </Grid>
+        <!-- << radmap-features-zoom-modes-block_6-xaml -->
+
+        <!-- >> radmap-features-zoom-modes-block_7-xaml -->
+        <telerik:RadMap ZoomBarPresetsVisibility="Collapsed" />
+        <!-- << radmap-features-zoom-modes-block_7-xaml -->
+
+        <!-- >> radmap-features-zoom-modes-block_10-xaml -->
+        <telerik:RadMap ZoomBarDropDownHeight="300" />
+        <!-- << radmap-features-zoom-modes-block_10-xaml -->
+
+    </Grid>
+</Window>

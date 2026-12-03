@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.FeaturesParsingWithoutSeparators"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesParsingWithoutSeparators" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatetimepicker-features-parsing-without-separators-example_1_setting_the_allowparsingwithoutseparator_in_xaml-xaml -->
+        <telerik:RadDateTimePicker x:Name="radDateTimePicker" AllowParsingWithoutSeparator="True" />
+        <!-- << raddatetimepicker-features-parsing-without-separators-example_1_setting_the_allowparsingwithoutseparator_in_xaml-xaml -->
+
+    </Grid>
+</Window>

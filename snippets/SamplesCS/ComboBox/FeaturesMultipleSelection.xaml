@@ -1,0 +1,85 @@
+<Window x:Class="WpfApplication.SamplesCS.ComboBox.FeaturesMultipleSelection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesMultipleSelection" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcombobox-features-multiple-selection-example_1_allowing_multiple_selection-xaml -->
+        <telerik:RadComboBox x:Name="radComboBox" AllowMultipleSelection="True"/>
+        <!-- << radcombobox-features-multiple-selection-example_1_allowing_multiple_selection-xaml -->
+
+        <!-- >> radcombobox-features-multiple-selection-example_2_changing_multiple_selection_separator-xaml -->
+        <telerik:RadComboBox AllowMultipleSelection="True" MultipleSelectionSeparator="-">
+            <telerik:RadComboBoxItem Content="Alapattah" />
+            <telerik:RadComboBoxItem Content="Brickell Avenue" />
+            <telerik:RadComboBoxItem Content="Downtown Miami" />
+            <telerik:RadComboBoxItem Content="El Portal" />
+        </telerik:RadComboBox>
+        <!-- << radcombobox-features-multiple-selection-example_2_changing_multiple_selection_separator-xaml -->
+
+        <!-- >> radcombobox-features-multiple-selection-example_3_changing_multiple_selection_separator_stringformat-xaml -->
+        <telerik:RadComboBox AllowMultipleSelection="True" MultipleSelectionSeparator="-"
+        					 MultipleSelectionSeparatorStringFormat="{}&ast;{0}&ast;">
+            <telerik:RadComboBoxItem Content="Alapattah" />
+            <telerik:RadComboBoxItem Content="Brickell Avenue" />
+            <telerik:RadComboBoxItem Content="Downtown Miami" />
+            <telerik:RadComboBoxItem Content="El Portal" />
+        </telerik:RadComboBox>
+        <!-- << radcombobox-features-multiple-selection-example_3_changing_multiple_selection_separator_stringformat-xaml -->
+
+        <!-- >> radcombobox-features-multiple-selection-example_4_selectall_command-xaml -->
+        <telerik:RadButton Content="SelectAll" Command="{x:Static telerik:RadComboBoxCommands.SelectAll}"
+                           CommandTarget="{Binding ElementName=radComboBox}"/>
+        <telerik:RadComboBox AllowMultipleSelection="True">
+            <telerik:RadComboBoxItem Content="Alapattah" />
+            <telerik:RadComboBoxItem Content="Brickell Avenue" />
+            <telerik:RadComboBoxItem Content="Downtown Miami" />
+            <telerik:RadComboBoxItem Content="El Portal" />
+        </telerik:RadComboBox>
+        <!-- << radcombobox-features-multiple-selection-example_4_selectall_command-xaml -->
+
+        <!-- >> radcombobox-features-multiple-selection-example_5_unselectall_command-xaml -->
+        <telerik:RadButton Content="UnselectAll" Command="{x:Static telerik:RadComboBoxCommands.UnselectAll}"
+        				   CommandTarget="{Binding ElementName=radComboBox}"/>
+        <telerik:RadComboBox AllowMultipleSelection="True">
+            <telerik:RadComboBoxItem Content="Alapattah" />
+            <telerik:RadComboBoxItem Content="Brickell Avenue" />
+            <telerik:RadComboBoxItem Content="Downtown Miami" />
+            <telerik:RadComboBoxItem Content="El Portal" />
+        </telerik:RadComboBox>
+        <!-- << radcombobox-features-multiple-selection-example_5_unselectall_command-xaml -->
+
+        <!-- >> radcombobox-features-multiple-selection-example_6_toggleselectall_command-xaml -->
+        <CheckBox Content="ToggleSelectAll" Command="{x:Static telerik:RadComboBoxCommands.ToggleSelectAll}"
+                     CommandParameter="{Binding RelativeSource={RelativeSource Self}, Path=IsChecked}"
+                     CommandTarget="{Binding ElementName=radComboBox}"/>
+        <telerik:RadComboBox AllowMultipleSelection="True">
+            <telerik:RadComboBoxItem Content="Alapattah" />
+            <telerik:RadComboBoxItem Content="Brickell Avenue" />
+            <telerik:RadComboBoxItem Content="Downtown Miami" />
+            <telerik:RadComboBoxItem Content="El Portal" />
+        </telerik:RadComboBox>
+        <!-- << radcombobox-features-multiple-selection-example_6_toggleselectall_command-xaml -->
+
+        <UserControl>
+            <!-- >> radcombobox-features-multiple-selection-example_7_custom_datatemplate-xaml -->
+            <UserControl.Resources>
+                <DataTemplate x:Key="MultipleSelectionBoxTemplate">
+                    <TextBlock Text="{Binding ElementName=radComboBox, Path=SelectedItems.Count, StringFormat='Selected Items Count: {0}'}" Foreground="Red" FontWeight="Bold" />
+                </DataTemplate>
+            </UserControl.Resources>
+            <!-- << radcombobox-features-multiple-selection-example_7_custom_datatemplate-xaml -->
+        </UserControl>
+
+        <!-- >> radcombobox-features-multiple-selection-example_8_set_the_multipleselectionboxtemplate-xaml -->
+        <telerik:RadComboBox AllowMultipleSelection="True"
+                            MultipleSelectionBoxTemplate="{StaticResource MultipleSelectionBoxTemplate}">
+            <telerik:RadComboBoxItem Content="Alapattah" />
+            <telerik:RadComboBoxItem Content="Brickell Avenue" />
+            <telerik:RadComboBoxItem Content="Downtown Miami" />
+            <telerik:RadComboBoxItem Content="El Portal" />
+        </telerik:RadComboBox>
+        <!-- << radcombobox-features-multiple-selection-example_8_set_the_multipleselectionboxtemplate-xaml -->
+
+    </Grid>
+</Window>

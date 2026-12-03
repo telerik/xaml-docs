@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.RowsAddingRows"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="RowsAddingRows" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-rows-adding-rows-setting_the_new_row_position-xaml -->
+        <telerik:RadGridView NewRowPosition="Top" />
+        <!-- << radgridview-rows-adding-rows-setting_the_new_row_position-xaml -->
+
+    </Grid>
+</Window>

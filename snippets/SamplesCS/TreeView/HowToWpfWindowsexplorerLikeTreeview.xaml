@@ -1,0 +1,122 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToWpfWindowsexplorerLikeTreeview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:example="clr-namespace:WpfApplication.SamplesCS.TreeView"
+        Title="HowToWpfWindowsexplorerLikeTreeview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_1-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView" Margin="8"/>
+        <!-- << radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_1-xaml -->
+
+        <!-- >> radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_12-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView2" Margin="8" ItemsSource="{Binding Source={x:Static example:ServiceFacade.Instance}, Path=Drives}"/>
+        <!-- << radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_12-xaml -->
+
+        <!-- >> radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_13-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <DataTemplate DataType="{x:Type example:File}">
+                    <TextBlock Text="{Binding Name}" />
+                </DataTemplate>
+
+                <HierarchicalDataTemplate DataType="{x:Type example:Directory}" ItemsSource="{Binding Children}">
+                    <TextBlock Text="{Binding Name}" />
+                </HierarchicalDataTemplate>
+
+                <HierarchicalDataTemplate DataType="{x:Type example:Drive}" ItemsSource="{Binding Children}">
+                    <Grid>
+                        <TextBlock Text="{Binding Name}" />
+                    </Grid>
+                </HierarchicalDataTemplate>
+                <!-- << radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_13-xaml -->
+            </Grid.Resources>
+        </Grid>
+
+        <!-- >> radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_16-xaml -->
+        <UserControl>
+            <UserControl.Resources>
+                <Style x:Key="DriveItemStyle" TargetType="{x:Type telerik:RadTreeViewItem}">
+                    <Setter Property="IsLoadOnDemandEnabled" Value="{Binding IsReady}"/>
+                    <Setter Property="IsEnabled" Value="{Binding IsReady}"/>
+                    <Setter Property="DefaultImageSrc" Value="/Images/Drive.png"/>
+                    <Style.Triggers>
+                        <Trigger Property="IsExpanded" Value="True">
+                            <Trigger.Setters>
+                                <Setter Property="Foreground" Value="Blue"/>
+                                <Setter Property="FontStyle" Value="Italic"/>
+                            </Trigger.Setters>
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+
+                <example:ItemStyleSelector x:Key="ItemStyleSelector"
+				DriveStyle="{StaticResource DriveItemStyle}"/>
+
+                <HierarchicalDataTemplate DataType="{x:Type example:Drive}" ItemsSource="{Binding Path=Children}">
+                    <Grid>
+                        <TextBlock Text="{Binding Name}"/>
+                    </Grid>
+                </HierarchicalDataTemplate>
+
+            </UserControl.Resources>
+            <telerik:RadTreeView x:Name="radTreeView3"
+							 Margin="8"
+							 IsLoadOnDemandEnabled="True" 
+							 ItemsSource="{Binding Source={x:Static example:ServiceFacade.Instance},
+														   Path=Drives}">
+                <telerik:EventToCommandBehavior.EventBindings>
+                    <telerik:EventBinding EventName="LoadOnDemand" Command="{Binding LoadOnDemandCommand}" PassEventArgsToCommand="True"/>
+                    <telerik:EventBinding EventName="ItemPrepared" Command="{Binding ItemPreparedCommand}" PassEventArgsToCommand="True"/>
+                </telerik:EventToCommandBehavior.EventBindings>
+            </telerik:RadTreeView>
+            <!-- << radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_16-xaml -->
+        </UserControl>
+
+        <!-- >> radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_17-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView4"
+							 Margin="8"
+							 IsLoadOnDemandEnabled="True" 
+							 ItemsSource="{Binding Source={x:Static example:ServiceFacade.Instance},
+														   Path=Drives}"
+							 ItemContainerStyleSelector="{StaticResource ItemStyleSelector}">
+            <telerik:EventToCommandBehavior.EventBindings>
+                <telerik:EventBinding EventName="LoadOnDemand" Command="{Binding LoadOnDemandCommand}" PassEventArgsToCommand="True"/>
+                <telerik:EventBinding EventName="ItemPrepared" Command="{Binding ItemPreparedCommand}" PassEventArgsToCommand="True"/>
+            </telerik:EventToCommandBehavior.EventBindings>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_17-xaml -->
+
+        <!-- >> radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_21-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <Style x:Key="DirectoryItemStyle" TargetType="{x:Type telerik:RadTreeViewItem}">
+                    <Setter Property="Foreground" Value="Black"/>
+                    <Setter Property="FontStyle" Value="Normal"/>
+                    <Setter Property="DefaultImageSrc" Value="/Images/Folder.png"/>
+                    <Style.Triggers>
+                        <Trigger Property="IsExpanded" Value="True">
+                            <Trigger.Setters>
+                                <Setter Property="Foreground" Value="Blue"/>
+                                <Setter Property="FontStyle" Value="Italic"/>
+                            </Trigger.Setters>
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+
+                <Style x:Key="FileItemStyle" TargetType="{x:Type telerik:RadTreeViewItem}">
+                    <Setter Property="Foreground" Value="Black"/>
+                    <Setter Property="FontStyle" Value="Normal"/>
+                    <Setter Property="DefaultImageSrc" Value="/Images/File.png"/>
+                </Style>
+
+                <example:ItemStyleSelector x:Key="ItemStyleSelector"
+			DriveStyle="{StaticResource DriveItemStyle}"
+			DirectoryStyle="{StaticResource DirectoryItemStyle}"
+			FileStyle="{StaticResource FileItemStyle}"/>
+                <!-- << radtreeview-how-to-wpf-windowsexplorer-like-treeview-block_21-xaml -->
+            </Grid.Resources>
+        </Grid>
+
+    </Grid>
+</Window>

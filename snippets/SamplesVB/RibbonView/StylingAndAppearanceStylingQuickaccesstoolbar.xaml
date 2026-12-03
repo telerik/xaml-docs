@@ -1,0 +1,43 @@
+<Window x:Class="WpfApplication.SamplesCS.RibbonView.StylingAndAppearanceStylingQuickaccesstoolbar"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.RibbonView"
+        Title="StylingAndAppearanceStylingQuickaccesstoolbar" Height="450" Width="800">
+    <Window.Resources>
+        <!-- >> radribbonview-styling-and-appearance-styling-quickaccesstoolbar-block_4-xaml -->
+        <Style x:Key="PrintStyle" TargetType="telerik:RadRibbonButton" BasedOn="{StaticResource RadRibbonButtonStyle}">
+            <Setter Property="Background" Value="Red" />
+            <Setter Property="Size" Value="Medium" />
+        </Style>
+
+        <Style x:Key="SaveStyle" TargetType="telerik:RadRibbonButton" BasedOn="{StaticResource RadRibbonButtonStyle}">
+            <Setter Property="Background" Value="Blue" />
+            <Setter Property="Size" Value="Medium" />
+        </Style>
+
+        <local:QATItemContainerStyleSelector x:Key="QATItemContainerStyleSelector"
+                    PrintStyle="{StaticResource PrintStyle}"
+                    SaveStyle="{StaticResource SaveStyle}" />
+
+        <Style BasedOn="{StaticResource QuickAccessToolBarStyle}" TargetType="telerik:QuickAccessToolBar">
+            <Setter Property="ItemContainerStyleSelector" Value="{StaticResource QATItemContainerStyleSelector}" />
+        </Style>
+        <!-- << radribbonview-styling-and-appearance-styling-quickaccesstoolbar-block_4-xaml -->
+    </Window.Resources>
+    <Grid>
+        <!-- >> radribbonview-styling-and-appearance-styling-quickaccesstoolbar-block_1-xaml -->
+        <telerik:RadRibbonView ApplicationButtonContent="File">
+            <telerik:RadRibbonView.QuickAccessToolBar>
+                <telerik:QuickAccessToolBar>
+                    <telerik:RadRibbonButton Text="Save" Foreground="White" />
+                    <telerik:RadRibbonButton Text="Print" Foreground="White"/>
+                </telerik:QuickAccessToolBar>
+            </telerik:RadRibbonView.QuickAccessToolBar>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-styling-and-appearance-styling-quickaccesstoolbar-block_1-xaml -->
+
+
+
+    </Grid>
+</Window>

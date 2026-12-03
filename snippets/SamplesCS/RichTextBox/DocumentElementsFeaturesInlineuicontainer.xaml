@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.RichTextBox.DocumentElementsFeaturesInlineuicontainer"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="DocumentElementsFeaturesInlineuicontainer" Height="450" Width="800">
+    <Grid>
+<!-- >> radrichtextbox-document-elements-features-inlineuicontainer-block_1-xaml -->
+	<telerik:RadRichTextBox Name="radRichTextBox">
+	    <telerik:RadDocument>
+	        <telerik:Section>
+	            <telerik:Paragraph>
+	                <telerik:InlineUIContainer Height="25" Width="70">
+	                    <Button Name="button" Content="Button" />
+	                </telerik:InlineUIContainer>
+	            </telerik:Paragraph>
+	        </telerik:Section>
+	    </telerik:RadDocument>
+	</telerik:RadRichTextBox>
+<!-- << radrichtextbox-document-elements-features-inlineuicontainer-block_1-xaml -->
+
+    </Grid>
+</Window>

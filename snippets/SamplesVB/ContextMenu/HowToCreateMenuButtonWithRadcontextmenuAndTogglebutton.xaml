@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.ContextMenu.HowToCreateMenuButtonWithRadcontextmenuAndTogglebutton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToCreateMenuButtonWithRadcontextmenuAndTogglebutton" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcontextmenu-how-to-create-menu-button-with-radcontextmenu-and-togglebutton-block_1-xaml -->
+        <ToggleButton Content="Click me"
+                      HorizontalAlignment="Left"
+                      IsChecked="{Binding IsOpen, ElementName=radContextMenu, Mode=TwoWay}">
+            <telerik:RadContextMenu.ContextMenu>
+                <telerik:RadContextMenu x:Name="radContextMenu" Placement="Bottom">
+                    <telerik:RadMenuItem Header="Item 1" />
+                    <telerik:RadMenuItem Header="Item 2" />
+                    <telerik:RadMenuItem Header="Item 3" />
+                </telerik:RadContextMenu>
+            </telerik:RadContextMenu.ContextMenu>
+        </ToggleButton>
+        <!-- << radcontextmenu-how-to-create-menu-button-with-radcontextmenu-and-togglebutton-block_1-xaml -->
+
+    </Grid>
+</Window>

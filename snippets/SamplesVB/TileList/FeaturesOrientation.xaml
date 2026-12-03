@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.TileList.FeaturesOrientation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesOrientation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtilelist-features-orientation-block_1-xaml -->
+        <telerik:RadTileList Orientation="Horizontal" />
+        <!-- << radtilelist-features-orientation-block_1-xaml -->
+
+        <!-- >> radtilelist-features-orientation-block_2-xaml -->
+        <telerik:RadTileList Orientation="Horizontal" HorizontalTilesAlignment="Center" />
+        <!-- << radtilelist-features-orientation-block_2-xaml -->
+
+        <!-- >> radtilelist-features-orientation-block_3-xaml -->
+        <telerik:RadTileList Orientation="Vertical" VerticalTilesAlignment="Center" />
+        <!-- << radtilelist-features-orientation-block_3-xaml -->
+
+    </Grid>
+</Window>

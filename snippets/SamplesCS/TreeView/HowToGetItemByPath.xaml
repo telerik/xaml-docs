@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToGetItemByPath"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToGetItemByPath" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-how-to-get-item-by-path-block_1-xaml -->
+        <telerik:RadTreeView TextSearch.TextPath="Header">
+            <telerik:RadTreeViewItem Header="Sport Categories">
+                <telerik:RadTreeViewItem Header="Football">
+                    <telerik:RadTreeViewItem Header="Futsal" />
+                    <telerik:RadTreeViewItem Header="Soccer" />
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Tennis">
+                    <telerik:RadTreeViewItem Header="Court" />
+                    <telerik:RadTreeViewItem Header="Table" />
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Cycling">
+                    <telerik:RadTreeViewItem Header="Road" />
+                    <telerik:RadTreeViewItem Header="Mountain" />
+                </telerik:RadTreeViewItem>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-how-to-get-item-by-path-block_1-xaml -->
+
+        <!-- >> radtreeview-how-to-get-item-by-path-block_2-xaml -->
+        <telerik:RadTreeView TextSearch.TextPath="Header" />
+        <!-- << radtreeview-how-to-get-item-by-path-block_2-xaml -->
+
+    </Grid>
+</Window>

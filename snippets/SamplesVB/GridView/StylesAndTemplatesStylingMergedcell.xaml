@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingMergedcell"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingMergedcell" Height="450" Width="800">
+    <Grid>
+        <FrameworkElement.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-mergedcell-example_1_styling_all_merged_cells_of_an_application-xaml -->
+            <Style TargetType="telerik:GridViewMergedCell">
+                <Setter Property="VerticalContentAlignment" Value="Top"/>
+                <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                <Setter Property="Background" Value="#ffcc00"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-mergedcell-example_1_styling_all_merged_cells_of_an_application-xaml -->
+        </FrameworkElement.Resources>
+
+        <Grid>
+            <!-- >> radgridview-styles-and-templates-styling-mergedcell-example_2_styling_merged_cells_of_a_specific_radgridview-xaml -->
+            <Grid.Resources>
+                <Style TargetType="telerik:GridViewMergedCell" x:Key="GridViewMergedCellsStyle">
+                    <Setter Property="VerticalContentAlignment" Value="Top"/>
+                    <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                    <Setter Property="Background" Value="#ffcc00"/>
+                </Style>
+            </Grid.Resources>
+
+            <telerik:RadGridView MergedCellsStyle="{StaticResource GridViewMergedCellsStyle}" />
+            <!-- << radgridview-styles-and-templates-styling-mergedcell-example_2_styling_merged_cells_of_a_specific_radgridview-xaml -->
+        </Grid>
+    </Grid>
+</Window>

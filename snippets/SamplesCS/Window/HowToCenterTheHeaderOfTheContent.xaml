@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.RadWindowCode.HowToCenterTheHeaderOfTheContent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToCenterTheHeaderOfTheContent" Height="450" Width="800">
+    <Grid>
+        <!-- >> radwindow-how-to-center-the-header-of-the-content-block_1-xaml -->
+        <telerik:RadWindow Width="380">
+            <telerik:RadWindow.Header>
+                <TextBlock Text="My Header" HorizontalAlignment="Center" />
+            </telerik:RadWindow.Header>
+        </telerik:RadWindow>
+        <!-- << radwindow-how-to-center-the-header-of-the-content-block_1-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.ImageEditor.FeaturesZooming"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:imageEditor="clr-namespace:Telerik.Windows.Media.Imaging;assembly=Telerik.Windows.Controls.ImageEditor"
+        Title="FeaturesZooming" Height="450" Width="800">
+    <Grid>
+        <!-- >> radimageeditor-features-zooming-example_1_setting_the_allowmousewheelscaling_property-xaml -->
+        <telerik:RadImageEditor AllowMouseWheelScaling="False" />
+        <!-- << radimageeditor-features-zooming-example_1_setting_the_allowmousewheelscaling_property-xaml -->
+
+        <!-- >> radimageeditor-features-zooming-example_2_setting_scalefactor_to_zoom_in_the_image-xaml -->
+        <telerik:RadImageEditor ScaleFactor="1.5" />
+        <!-- << radimageeditor-features-zooming-example_2_setting_scalefactor_to_zoom_in_the_image-xaml -->
+
+        <!-- >> radimageeditor-features-zooming-example_3_subscribing_to_the_scalefactorchanged_event-xaml -->
+        <telerik:RadImageEditor ScaleFactorChanged="RadImageEditor_ScaleFactorChanged" />
+        <!-- << radimageeditor-features-zooming-example_3_subscribing_to_the_scalefactorchanged_event-xaml -->
+
+        <!-- >> radimageeditor-features-zooming-example_5_using_zoomcontroller-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <telerik:RadImageEditor x:Name="ImageEditor"/>
+            <imageEditor:ZoomController ImageEditor="{Binding ElementName=ImageEditor}" Grid.Row="1" />
+            <!-- imageEditor points to xmlns:imageEditor="clr-namespace:Telerik.Windows.Media.Imaging;assembly=Telerik.Windows.Controls.ImageEditor" -->
+        </Grid>
+        <!-- << radimageeditor-features-zooming-example_5_using_zoomcontroller-xaml -->
+
+    </Grid>
+</Window>

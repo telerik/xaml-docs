@@ -1,0 +1,19 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+<DataTemplate x:Key="template1">
+        <Grid>
+            <!-- >> radprogressbar-styling-and-appearance-changing-colors-block_5-xaml -->
+            <FrameworkElement.Resources>
+                <Style x:Key="myStyle3" TargetType="telerik:RadProgressBar">
+                    <Setter Property="BorderBrush" Value="Red" />
+                </Style>
+            </FrameworkElement.Resources>
+            <!--  Set BorderBrush using a Style  -->
+            <telerik:RadProgressBar Value="50" Style="{StaticResource myStyle3}" />
+            <!--  Set BorderBrush directly  -->
+            <telerik:RadProgressBar Value="50" BorderBrush="Red" />
+            <!-- << radprogressbar-styling-and-appearance-changing-colors-block_5-xaml -->
+        </Grid>
+    </DataTemplate>
+</ResourceDictionary>

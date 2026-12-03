@@ -1,0 +1,96 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.AxesTitle"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AxesTitle" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-axes-title-setting_the_axis_title_to_a_string_value-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis Title="Month"/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis Title="Value" />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries>
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="2" />
+                        <telerik:CategoricalDataPoint Category="February" Value="5" />
+                        <telerik:CategoricalDataPoint Category="March" Value="3" />
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-axes-title-setting_the_axis_title_to_a_string_value-xaml -->
+
+        <!-- >> radchartview-axes-title-setting_the_axis_title_to_a_visual_element-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis>
+                    <telerik:CategoricalAxis.Title>
+                        <Border Background="Bisque" Padding="10 5">
+                            <TextBlock Text="Month" />
+                        </Border>
+                    </telerik:CategoricalAxis.Title>
+                </telerik:CategoricalAxis>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis>
+                    <telerik:LinearAxis.Title>
+                        <Border Background="BlueViolet" Padding="10 5">
+                            <TextBlock Text="Value" Foreground="White"/>
+                        </Border>
+                    </telerik:LinearAxis.Title>
+                </telerik:LinearAxis>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries>
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="2" />
+                        <telerik:CategoricalDataPoint Category="February" Value="5" />
+                        <telerik:CategoricalDataPoint Category="March" Value="3" />
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-axes-title-setting_the_axis_title_to_a_visual_element-xaml -->
+
+        <!-- >> radchartview-axes-title-setting_axis_titletemplate-xaml -->
+        <telerik:RadCartesianChart >
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis Title="Month">
+                    <telerik:CategoricalAxis.TitleTemplate>
+                        <DataTemplate>
+                            <Border Background="Bisque" Padding="10 5">
+                                <TextBlock Text="{Binding}" />
+                            </Border>
+                        </DataTemplate>
+                    </telerik:CategoricalAxis.TitleTemplate>
+                </telerik:CategoricalAxis>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis Title="Value">
+                    <telerik:LinearAxis.TitleTemplate>
+                        <DataTemplate>
+                            <Border Background="BlueViolet" Padding="10 5">
+                                <TextBlock Text="{Binding}" Foreground="White"/>
+                            </Border>
+                        </DataTemplate>
+                    </telerik:LinearAxis.TitleTemplate>
+                </telerik:LinearAxis>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries>
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="2" />
+                        <telerik:CategoricalDataPoint Category="February" Value="5" />
+                        <telerik:CategoricalDataPoint Category="March" Value="3" />
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-axes-title-setting_axis_titletemplate-xaml -->
+
+    </Grid>
+</Window>

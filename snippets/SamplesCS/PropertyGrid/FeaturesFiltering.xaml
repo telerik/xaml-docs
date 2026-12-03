@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.FeaturesFiltering"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.PropertyGrid"
+        Title="FeaturesFiltering" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpropertygrid-features-filtering-block_1-xaml -->
+        <telerik:RadPropertyGrid EnableCustomFiltering="True" />
+        <!-- << radpropertygrid-features-filtering-block_1-xaml -->
+
+        <telerik:RadPropertyGrid>
+            <!-- >> radpropertygrid-features-filtering-block_3-xaml -->
+            <telerik:RadPropertyGrid.PropertyDefinitions>
+                <my:MyPropertyDefinition Binding="{Binding Name}" DisplayName="Name" />
+                <my:MyPropertyDefinition Binding="{Binding Established}" DisplayName="Established" />
+                <my:MyPropertyDefinition Binding="{Binding StadiumCapacity}" DisplayName="StadiumCapacity" />
+            </telerik:RadPropertyGrid.PropertyDefinitions>
+            <!-- << radpropertygrid-features-filtering-block_3-xaml -->
+        </telerik:RadPropertyGrid>
+
+        <!-- >> radpropertygrid-features-filtering-block_4-xaml -->
+        <telerik:RadPropertyGrid x:Name="propertyGrid" 
+	                  EnableDeferredFiltering="True">
+        </telerik:RadPropertyGrid>
+        <!-- << radpropertygrid-features-filtering-block_4-xaml -->
+
+    </Grid>
+</Window>

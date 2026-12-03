@@ -1,0 +1,44 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.FeaturesImageExport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesImageExport" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-features-image-export-block_1-xaml -->
+        <telerik:RadDiagram x:Name="xDiagram">
+            <telerik:RadDiagramShape x:Name="Shape1"
+                                        Content="Shape1"
+                                        Geometry="{telerik:FlowChartShape ShapeType=Database1Shape}"
+                                        Position="100,80" />
+            <telerik:RadDiagramShape x:Name="Shape2"
+                                        Content="Shape2"
+                                        Geometry="{telerik:FlowChartShape ShapeType=Database2Shape}"
+                                        Position="200,180" />
+            <telerik:RadDiagramConnection Source="{Binding ElementName=Shape1}" Target="{Binding ElementName=Shape2}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-features-image-export-block_1-xaml -->
+
+        <!-- >> raddiagram-features-image-export-block_2-xaml -->
+        <telerik:RadButton Content="Export to Image" Click="ExportToImage" />
+        <!-- << raddiagram-features-image-export-block_2-xaml -->
+
+        <!-- >> raddiagram-features-image-export-block_8-xaml -->
+        <telerik:RadDiagram x:Name="xDiagram2">
+            <telerik:RadDiagramShape x:Name="Shape1_2"
+                                        Content="Shape1"
+                                        Geometry="{telerik:FlowChartShape ShapeType=Database1Shape}"
+                                        Position="100,80" />
+            <telerik:RadDiagramShape x:Name="Shape2_2"
+                                        Content="Shape2"
+                                        Geometry="{telerik:FlowChartShape ShapeType=Database2Shape}"
+                                        Position="200,180" />
+            <telerik:RadDiagramConnection Source="{Binding ElementName=Shape1_2}" Target="{Binding ElementName=Shape2_2}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-features-image-export-block_8-xaml -->
+
+        <!-- >> raddiagram-features-image-export-block_10-xaml -->
+        <telerik:RadButton Command="telerik:DiagramCommands.Export" CommandTarget="{Binding ElementName=xDiagram}" CommandParameter="bmp" Content="Export" />
+        <!-- << raddiagram-features-image-export-block_10-xaml -->
+
+    </Grid>
+</Window>

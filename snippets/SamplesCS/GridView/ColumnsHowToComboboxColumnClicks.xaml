@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsHowToComboboxColumnClicks"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsHowToComboboxColumnClicks" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-how-to-combobox-column-clicks-example_1_setting_the_opendropdownonfocus_through_the_editorstyle_property-xaml -->
+                <telerik:GridViewComboBoxColumn DataMemberBinding="{Binding ClubID}"
+                				SelectedValueMemberPath="ID"
+                				EditTriggers="CellClick"
+                				DisplayMemberPath="Name"
+                				ItemsSource="{Binding Clubs}">
+                    <telerik:GridViewComboBoxColumn.EditorStyle>
+                	<Style TargetType="telerik:RadComboBox">
+                	    <Setter Property="OpenDropDownOnFocus" Value="True"/>
+                	</Style>
+                    </telerik:GridViewComboBoxColumn.EditorStyle>
+                </telerik:GridViewComboBoxColumn>
+                <!-- << radgridview-columns-how-to-combobox-column-clicks-example_1_setting_the_opendropdownonfocus_through_the_editorstyle_property-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+    </Grid>
+</Window>

@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.PopulatingWithDataBindingToDataset"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+         xmlns:local="clr-namespace:WpfApplication.SamplesCS.GridView"
+        Title="PopulatingWithDataBindingToDataset" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-populating-with-data-binding-to-dataset-example_2_setting_up_the_radgridview-xaml -->
+        <Grid>
+               <Grid.DataContext>
+                   <!-- The namespace "local" refers to the namespace where the MainViewModel class is defined-->
+                   <local:MainViewModel />
+               </Grid.DataContext>
+               <telerik:RadGridView ItemsSource="{Binding DataSet}"
+                                    AutoGenerateColumns="False"
+                                    GroupRenderMode="Flat"
+                                    Margin="5">
+                   <telerik:RadGridView.Columns>
+                       <telerik:GridViewDataColumn DataMemberBinding="{Binding FirstName}"/>
+        			<telerik:GridViewDataColumn DataMemberBinding="{Binding LastName}"/>
+        			<telerik:GridViewDataColumn DataMemberBinding="{Binding City}" />
+        		</telerik:RadGridView.Columns>
+        	</telerik:RadGridView>
+        	
+        </Grid>
+        <!-- << radgridview-populating-with-data-binding-to-dataset-example_2_setting_up_the_radgridview-xaml -->
+
+    </Grid>
+</Window>

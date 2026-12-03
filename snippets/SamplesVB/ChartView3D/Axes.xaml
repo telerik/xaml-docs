@@ -1,0 +1,94 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.Axes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="Axes" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview3d-axes-example_1_setting_the_labels_visibility-xaml -->
+        <telerik:LinearAxis3D ShowLabels="False"/>
+        <!-- << radchartview3d-axes-example_1_setting_the_labels_visibility-xaml -->
+
+        <!-- >> radchartview3d-axes-example_2_setting_the_label_interval-xaml -->
+        <telerik:LinearAxis3D LabelInterval="2" />
+        <!-- << radchartview3d-axes-example_2_setting_the_label_interval-xaml -->
+
+        <!-- >> radchartview3d-axes-example_3_setting_the_label_style-xaml -->
+        <telerik:LinearAxis3D>
+            <telerik:LinearAxis3D.LabelStyle>
+                <Style TargetType="TextBlock">
+                    <Setter Property="Foreground" Value="#CA5100" />
+                    <Setter Property="FontWeight" Value="Bold" />
+                </Style>
+            </telerik:LinearAxis3D.LabelStyle>
+        </telerik:LinearAxis3D>
+        <!-- << radchartview3d-axes-example_3_setting_the_label_style-xaml -->
+
+        <!-- >> radchartview3d-axes-example_4_setting_the_label_template-xaml -->
+        <telerik:LinearAxis3D>
+            <telerik:LinearAxis3D.LabelTemplate>
+                <DataTemplate>
+                    <Grid Margin="2">
+                        <Rectangle Fill="#2DB245" Width="16" Height="16" />
+                        <TextBlock Text="{Binding}" Foreground="White" TextAlignment="Center"/>
+                    </Grid>
+                </DataTemplate>
+            </telerik:LinearAxis3D.LabelTemplate>
+        </telerik:LinearAxis3D>
+        <!-- << radchartview3d-axes-example_4_setting_the_label_template-xaml -->
+
+        <!-- >> radchartview3d-axes-example_5_setting_the_label_template-xaml -->
+        <telerik:LinearAxis3D MajorTickLength="15"/>
+        <!-- << radchartview3d-axes-example_5_setting_the_label_template-xaml -->
+
+        <!-- >> radchartview3d-axes-example_6_setting_the_plot_mode-xaml -->
+        <telerik:CategoricalAxis3D PlotMode="BetweenTicks"/>
+        <!-- << radchartview3d-axes-example_6_setting_the_plot_mode-xaml -->
+
+        <!-- >> radchartview3d-axes-example_7_setting_the_axis_title-xaml -->
+        <telerik:CategoricalAxis3D Title="Axis title"/>
+        <!-- << radchartview3d-axes-example_7_setting_the_axis_title-xaml -->
+
+        <!-- >> radchartview3d-axes-example_8_setting_the_axis_title_template-xaml -->
+        <telerik:LinearAxis3D Title="Axis title">
+            <telerik:LinearAxis3D.TitleTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding}" Background="#2DB245" Foreground="White" Padding="3"  />
+                </DataTemplate>
+            </telerik:LinearAxis3D.TitleTemplate>
+        </telerik:LinearAxis3D>
+        <!-- << radchartview3d-axes-example_8_setting_the_axis_title_template-xaml -->
+
+        <!-- >> radchartview3d-axes-example_9_enabling_the_axis_smart_labels-xaml -->
+        <telerik:CategoricalAxis3D SmartLabelsMode="SmartStep"/>
+        <!-- << radchartview3d-axes-example_9_enabling_the_axis_smart_labels-xaml -->
+
+        <!-- >> radchartview3d-axes-example_10_enabling_the_axis_smart_labels-xaml -->
+        <telerik:LinearAxis3D>
+            <telerik:LinearAxis3D.LineStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stroke" Value="Red" />
+                    <Setter Property="StrokeThickness" Value="3" />
+                </Style>
+            </telerik:LinearAxis3D.LineStyle>
+        </telerik:LinearAxis3D>
+        <!-- << radchartview3d-axes-example_10_enabling_the_axis_smart_labels-xaml -->
+
+        <!-- >> radchartview3d-axes-example_11_setting_the_desired_tick_count-xaml -->
+        <telerik:LinearAxis3D DesiredTickCount="3" />
+        <!-- << radchartview3d-axes-example_11_setting_the_desired_tick_count-xaml -->
+
+        <!-- >> radchartview3d-axes-example_12_setting_manual_range-xaml -->
+        <telerik:LinearAxis3D Minimum="0" Maximum="10" MajorStep="2.5" />
+        <!-- << radchartview3d-axes-example_12_setting_manual_range-xaml -->
+
+        <!-- >> radchartview3d-axes-example_13_setting_the_axis_tick_origin-xaml -->
+        <telerik:LinearAxis3D Minimum="0" Maximum="10" MajorStep="2.5" TickOrigin="5"/>
+        <!-- << radchartview3d-axes-example_13_setting_the_axis_tick_origin-xaml -->
+
+        <!-- >> radchartview3d-axes-example_14_setting_the_axis_label_format-xaml -->
+        <telerik:LinearAxis3D LabelFormat="P0"/>
+        <!-- << radchartview3d-axes-example_14_setting_the_axis_label_format-xaml -->
+
+    </Grid>
+</Window>

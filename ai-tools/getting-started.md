@@ -16,7 +16,7 @@ The Agentic UI Generator uses this MCP server to help AI-powered integrated deve
 
 ## How to Install the Telerik WPF MCP Server
 
-The MCP Server is available as a NuGet package. Beginning with .NET 10 it can be executed directly via the `dnx` command. For .NET 8 and .NET 9 (where `dnx` is not available) you can install it as a local dotnet tool and invoke its executable.
+The MCP Server is available as a NuGet package and can be executed directly via the .NET 10 `dnx` command.
 
 ## Install with Telerik CLI (Recommended)
 
@@ -30,57 +30,39 @@ This command automatically creates or updates the `.mcp.json` configuration file
 
 ## Install with .NET CLI Commands
 
-Another approach to install the Telerik WPF MCP Server is to use .NET10 or .NET8/9 commands.
+Another approach to install the Telerik WPF MCP Server is to use the .NET 10 `dnx` command.
 
 ## Prerequisites
 
 | Target Runtime | Required SDK | Invocation Method | Notes |
 |----------------|--------------|-------------------|-------|
-| .NET 10 (recommended) | .NET 10 SDK (Preview 6 or newer) | `dnx` dynamic execution | Simplest approach; no prior install step |
-| .NET 8 / .NET 9 | .NET 8 or .NET 9 SDK | Local dotnet tool (`telerik-wpf-assistant.exe`) | `dnx` not supported; install tool manually |
+| .NET 10 | .NET 10 SDK (Preview 6 or newer) | `dnx` dynamic execution | No prior install step |
 
 Common requirements:
 
 * An [MCP-compatible client](https://modelcontextprotocol.io/clients) that supports MCP tools (latest version recommended).
-* A WPF project targeting `net10.0-windows` (recommended), `net8.0-windows` or `net9.0-windows`
+* A WPF project targeting `net10.0-windows`.
 * A valid [Telerik UI for WPF license key file]({%slug installing-license-key%}).
 
 ## Summary of Installation Approaches
 
-| Aspect | .NET 10 | .NET 8 / 9 |
-|--------|------------|---------|
-| Availability of `dnx` | Available | Not available |
-| Install Command | None (resolved on demand) | `dotnet tool install --tool-path ./.tools Telerik.WPF.MCP` |
-| Executable Path | Handled by `dnx` | `./.tools/telerik-wpf-assistant.exe` |
-| .mcp.json Command | `dnx` | `.\\.tools\\telerik-wpf-assistant.exe` |
-| .mcp.json Args | `Telerik.WPF.MCP`, `--yes` | _None_ |
-| Update Version | Handled by latest package resolved by `dnx` | Re-run tool install with `--version` or `tool update` |
-| Offline Use | Requires prior NuGet cache warm-up | Requires prior tool install |
-
+| Aspect | .NET 10 |
+|--------|---------|
+| Availability of `dnx` | Available |
+| Install Command | None (resolved on demand) |
+| Executable Path | Handled by `dnx` |
+| .mcp.json Command | `dnx` |
+| .mcp.json Args | `Telerik.WPF.MCP`, `--yes` |
+| Update Version | Handled by latest package resolved by `dnx` |
+| Offline Use | Requires prior NuGet cache warm-up |
 
 ### .NET 10
 
 No manual install step is needed. The `dnx` command will download and execute the NuGet package on demand.
 
-### .NET 8 / .NET 9
-
-Install the MCP server as a local tool in your solution root (or another chosen path):
-
-```powershell
-dotnet tool install --tool-path ./.tools Telerik.WPF.MCP
-```
-
-If updating:
-
-```powershell
-dotnet tool update --tool-path ./.tools Telerik.WPF.MCP
-```
-
-This creates the executable at `./.tools/telerik-wpf-assistant.exe`.
-
 ## Server Configuration
 
-### .NET 10 (recommended) Configuration (`.mcp.json`)
+### .NET 10 Configuration (`.mcp.json`)
 
 Use these settings when configuring the server in your MCP client:
 
@@ -91,32 +73,6 @@ Use these settings when configuring the server in your MCP client:
 | Command | `dnx` |
 | Arguments | `Telerik.WPF.MCP`, `--yes` |
 | Server Name | `telerik-wpf-assistant` (customizable) |
-
-### .NET 8 / .NET 9 Configuration (`.mcp.json`)
-
-Add a `.mcp.json` file to your solution root (or to `%USERPROFILE%` for global usage). In the examples below, replace `<license-file-path>` with the path to your `telerik-license.txt` file. Escape backslashes as `\\` in JSON strings. If you use `<license-key>` instead, replace it with the contents of your license key file.
-
-```json
-{
-  "servers": {
-    "telerik-wpf-assistant": {
-      "type": "stdio",
-      "command": ".\\.tools\\telerik-wpf-assistant.exe",
-      "env": {
-        "TELERIK_LICENSE_PATH": "<license-file-path>"
-      }
-    }
-  }
-}
-```
-
-If you prefer embedding the license string directly:
-
-```json
-"env": {
-  "TELERIK_LICENSE": "<license-key>"
-}
-```
 
 ### Workspace-Specific Setup
 
@@ -139,22 +95,6 @@ Add a `.mcp.json` file to your solution (root) folder. Choose the variant that m
 }
 ```
 
-#### .NET 8 / .NET 9 Example
-
-```json
-{
-  "servers": {
-    "telerik-wpf-assistant": {
-      "type": "stdio",
-      "command": ".\\.tools\\telerik-wpf-assistant.exe",
-      "env": {
-        "TELERIK_LICENSE_PATH": "<license-file-path>"
-      }
-    }
-  }
-}
-```
-
 You may substitute `TELERIK_LICENSE` instead of `TELERIK_LICENSE_PATH` (see License Configuration section below for details and recommendations). The `inputs` array is optional and not required for current functionality.
 
 After saving the file, restart Visual Studio and enable the `telerik-wpf-assistant` tool in the [Visual Studio Copilot Chat tool selection dropdown](https://learn.microsoft.com/en-us/visualstudio/ide/mcp-servers?view=vs-2022#configuration-example-with-github-mcp-server).
@@ -163,7 +103,7 @@ After saving the file, restart Visual Studio and enable the `telerik-wpf-assista
 
 ### Global Setup
 
-To enable the server globally for all projects, add the `.mcp.json` file to your user directory (`%USERPROFILE%`, e.g., `C:\Users\YourName\.mcp.json`). The same distinction applies: use the executable path for .NET 8/9, or `dnx` for .NET 10.
+To enable the server globally for all projects, add the `.mcp.json` file to your user directory (`%USERPROFILE%`, e.g., `C:\Users\YourName\.mcp.json`). Use the same `dnx` command and arguments shown in the .NET 10 workspace configuration above.
 
 ### Telerik Visual Studio Extension Setup:
 

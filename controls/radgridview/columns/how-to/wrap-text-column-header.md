@@ -41,6 +41,90 @@ Set the `TextBlock.TextWrapping` property on the element assigned to the column'
 
 >important If another control uses the column's `Header` as its content, do not reuse the same `TextBlock` instance. This includes the checkboxes in the [Control Panel]({%slug gridview-overview-controlpanel%}) example. Create a separate `TextBlock` or use a converter that returns only its `Text` value.
 
+A WPF UI element cannot have two parents. If a column header already displays the `TextBlock`, a checkbox cannot display that same instance. The following alternatives replace the checkbox template in the Control Panel example.
+
+### Create a Separate TextBlock
+
+If each column header is a `TextBlock`, create another `TextBlock` in the checkbox and bind its `Text` to the header's `Text`. Each checkbox gets its own element, and its text updates when the header text changes.
+
+```xaml
+<ListBox.ItemTemplate>
+    <DataTemplate>
+        <CheckBox IsChecked="{Binding IsVisible, Mode=TwoWay}">
+            <TextBlock Text="{Binding Header.Text, Mode=OneWay}" />
+        </CheckBox>
+    </DataTemplate>
+</ListBox.ItemTemplate>
+```
+
+This approach copies the text, not the original element's formatting or other properties. Set any desired formatting on the new `TextBlock`.
+
+### Use a Converter
+
+If the columns use a mix of `TextBlock` and string headers, use a converter to provide text to the checkbox instead of the original element. Add the following class to your WPF project:
+
+```csharp
+using System;
+using System.Globalization;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Data;
+
+namespace SampleApp
+{
+    public class HeaderTextConverter : IValueConverter
+    {
+        public object Convert(object value, Type targetType, object parameter, CultureInfo culture)
+        {
+            var textBlock = value as TextBlock;
+            if (textBlock != null)
+            {
+                return textBlock.Text;
+            }
+
+            var text = value as string;
+            if (text != null)
+            {
+                return text;
+            }
+
+            return DependencyProperty.UnsetValue;
+        }
+
+        public object ConvertBack(object value, Type targetType, object parameter, CultureInfo culture)
+        {
+            throw new NotSupportedException();
+        }
+    }
+}
+```
+
+In the XAML file that defines the Control Panel, add a namespace declaration for the class and register the converter in the window's resources. Replace `SampleApp` with the namespace of your converter.
+
+```xaml
+<!-- Add this declaration to the Window element. -->
+xmlns:local="clr-namespace:SampleApp"
+```
+
+```xaml
+<Window.Resources>
+    <local:HeaderTextConverter x:Key="HeaderTextConverter" />
+</Window.Resources>
+```
+
+If the window already has a `Window.Resources` section, add only the converter resource to it. Then replace the checkbox template in the Control Panel example:
+
+```xaml
+<ListBox.ItemTemplate>
+    <DataTemplate>
+        <CheckBox Content="{Binding Header, Mode=OneWay, Converter={StaticResource HeaderTextConverter}}"
+                  IsChecked="{Binding IsVisible, Mode=TwoWay}" />
+    </DataTemplate>
+</ListBox.ItemTemplate>
+```
+
+The converter handles `TextBlock` and string headers. For other header types, adapt the converter to return suitable text. The binding re-evaluates when `Header` changes, but not when only the existing `TextBlock.Text` changes. Use the separate `TextBlock` approach if the header text must update dynamically.
+
 ## See Also
  * [Column Headers]({%slug gridview-columns-column-headers%})
  * [Foreground color does not change in a custom header]({%slug gridview-troubleshooting-styling-custom-header%})

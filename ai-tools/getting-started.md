@@ -41,7 +41,7 @@ Another approach to install the Telerik WPF MCP Server is to use the .NET 10 `dn
 Common requirements:
 
 * An [MCP-compatible client](https://modelcontextprotocol.io/clients) that supports MCP tools (latest version recommended).
-* A WPF project targeting `net10.0-windows`.
+* A WPF project targeting any supported .NET version, including .NET Framework. The .NET 10 SDK requirement applies to running the MCP server, not to the application's target framework.
 * A valid [Telerik UI for WPF license key file]({%slug installing-license-key%}).
 
 ## Summary of Installation Approaches

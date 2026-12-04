@@ -180,9 +180,6 @@ meta:
         position: 6
     controls/radscheduleview/populating-with-data/binding-to-database:
         title: Binding To Database
-    controls/radmenu/changes-and-backwards-compatibility:
-        title: Changes and Backwards Compatibility
-        position: 5
     controls/radmenu/features:
         title: Features
         position: 6
@@ -686,8 +683,6 @@ meta:
         title: Style and Templates
     controls/radcarousel:
         title: RadCarousel
-    controls/radcarousel/changes-and-backward-compability:
-        title: Changes and Backward Compability 
     controls/radcarousel/using-radcarousel:
         title: Using RadCarousel
     controls/radcarousel/using-radcarouselpanel:
@@ -696,8 +691,6 @@ meta:
         title: Styling and Appearance
     controls/radcollectionnavigator:
         title: RadCollectionNavigator
-    controls/radcollectionnavigator/changes-and-backward-compability:
-        title: Changes and Backward Compability 
     controls/raddatafilter:
         title: RadDataFilter
     controls/raddataform:
@@ -1025,6 +1018,90 @@ nuclia-labels:
   - Knowledge Base
 
 redirects:
+-
+    from: "^/controls/radwindow/changes-and-backwards-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radtileview/changes-and-backwards-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radtilelist/changes-and-backward-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radtabcontrol/changes-and-backwards-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radrating/changes-and-backward-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radpropertygrid/changes-and-backward-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radpivotgrid/changes-and-backwards-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radoutlookbar/changes-and-backwards-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radmenu/changes-and-backwards-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radmaskedinput/changes-and-backwards-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radmap/changes-and-backward-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radganttview/changes-and-backwards-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/raddatetimepicker/changes-and-backwards-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/raddataform/changes-and-backward-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/raddatafilter/changes-and-backward-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radcombobox/changes-and-backwards-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radcoloreditor/changes-and-backward-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radcollectionnavigator/changes-and-backward-compability/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radcarousel/changes-and-backward-compability/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radcalendar/changes-and-backwards-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
+-
+    from: "^/controls/radbook/changes-and-backward-compatibility/.*$"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
+    type: Permanent
 -
     from: "^/controls/radexpressioneditor/changes-and-backward-compatibility/changes/?$"
     to: "https://www.telerik.com/support/whats-new/wpf/release-history"
@@ -1967,15 +2044,15 @@ redirects:
     type: Permanent
 -
     from: "^/controls/radmap/features/geocode$"
-    to: "/controls/radmap/changes-and-backward-compatibility/changes#r2-2017"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
     type: Permanent
 -
     from: "^/controls/radmap/features/search$"
-    to: "/controls/radmap/changes-and-backward-compatibility/changes#r2-2017"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
     type: Permanent
 -
     from: "^/controls/radmap/features/routing$"
-    to: "/controls/radmap/changes-and-backward-compatibility/changes#r2-2017"
+    to: "https://www.telerik.com/support/whats-new/wpf/release-history"
     type: Permanent
 -
     from: "^/controls/radmap/features/providers/bing-map$"

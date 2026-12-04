@@ -53,6 +53,23 @@ __Example 3: Get the selected folder names__
 
 The __FileName__ property can be set manually. This will change the value displayed in the selected file autocomplete box area. Note that setting this won't change the selected item in the list with the files.
 
+## Selecting a Folder with RadFilePathPicker
+
+To select a folder through a `RadFilePathPicker`, set its `DialogType` property to `OpenFolder`. The picker then opens a `RadOpenFolderDialog` instead of the default `RadOpenFileDialog`.
+
+Add the picker to an existing WPF window:
+
+```xaml
+<telerik:RadFilePathPicker
+    xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+    Name="folderPicker"
+    DialogType="OpenFolder" />
+```
+
+After you select a folder and confirm the dialog, read its path from the picker's `FilePath` property. For example, use `folderPicker.FilePath` in the window's code-behind.
+
+For the required packages and assembly references, see [getting started with RadFilePathPicker]({%slug radfilepathpicker-getting-started%}). For other options, see the [picker dialog types]({%slug radfilepathpicker-dialog-types%}).
+
 ## Saving the Last Used Directory
 
 You can save the last used directory by setting the __RestoreDirectory__ property of the RadOpenFolderDialog. After setting this property to __True__ and opening a folder the __InitialDirectory__ of this RadOpenFolderDialog instance will be set to the parent of the opened folder.

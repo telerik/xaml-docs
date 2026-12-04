@@ -2,7 +2,8 @@
 name: docs-editor
 description: >
   Reviews and edits the currently active markdown documentation article based on
-  customer-supplied feedback. Invoke this agent by describing the change or
+  customer-supplied feedback and updates related snippet sources when the
+  request requires code changes. Invoke this agent by describing the change or
   improvement in plain language, for example: "The installation steps are
   confusing — simplify them" or "Customers cannot find the RadGridView package
   name". The agent reads the active file, interprets the feedback as an
@@ -115,8 +116,9 @@ references of either of these forms:
 If the article contains one or more placeholder snippets, invoke the
 `docs-code-reader` agent to resolve the snippet IDs or exact source-region
 references before finalizing scoring rationale or making code-related edits.
-The reader uses `DOCS_CODE_ROOT_URL` when it is available to the agent runtime,
-or an explicit `--snippets-root` local override.
+The reader uses an explicit `--snippets-root` first, this repository's local
+`snippets/` folder for its articles, or `DOCS_CODE_ROOT_URL` for other
+repositories.
 
 - Use `docs-code-reader` only for placeholder-backed code references.
 - Do not invoke it for ordinary fenced code blocks.
@@ -124,12 +126,12 @@ or an explicit `--snippets-root` local override.
   the exact path and region from the placeholder.
 - If `--snippets-root` is provided, pass it as an explicit local override to
   `docs-code-reader`. Do not infer this override from `docs-builder.yml`.
-- If no source root is available, a remote fetch fails, or an exact placeholder
+- If no source root is available, the selected source cannot be read, or an exact placeholder
   cannot be found, mark that reference `unresolved` with the reason. Continue
   with edits that do not depend on the missing source. Do not review or change
   code-dependent claims based on an unresolved placeholder.
-- Do not guess filenames or search outside the configured source root or
-  explicit local override.
+- Do not guess filenames, search outside the selected source root, or silently
+  fall back to another revision when a reference is missing.
 - In the final `Snippet resolution` status, list each unresolved ID or
   `source`/`region`, the failure reason, and which code-dependent checks remain
   unverified. Use `verified`, `unresolved`, or `not applicable` as the status.
@@ -210,6 +212,13 @@ source from `docs-code-reader` for any code-dependent rewording, accuracy
 checks, or technical clarifications. If the relevant placeholders remain
 unresolved, restrict your edits to verifiable editorial improvements and do not
 rewrite technical claims that depend on those snippets.
+
+When the requested edit requires creating, linking, updating, or removing
+external examples, load `.github/skills/documentation-snippets/SKILL.md` and
+follow the relevant workflow. Edit only the relevant local snippet files
+alongside the active article. Report excluded files and any build or runtime
+checks not performed. Do not modify a remote source or create unrelated
+examples. For editorial-only requests, leave snippet source files unchanged.
 
 **Preserve the existing document structure by default.** Do not reorder
 sections, merge or split headings, remove sections, change the heading
@@ -449,8 +458,9 @@ what changed relative to the original.
 
 ## Rules
 
-- Edit only the active file. Do not create a separate edit-summary file or
-  modify any other file in the workspace.
+- Edit the active article and, only when the requested change requires it, its
+  relevant local snippet sources. Do not create a separate edit-summary file
+  or modify unrelated files.
 - Make no change if the feedback cannot be mapped to a specific section or
   claim in the article, and no scoring violations exist; instead, ask the user
   to clarify.
@@ -471,13 +481,12 @@ what changed relative to the original.
   its root-level `.github/skills` folder before editing. Use any relevant local
   skills you find there.
 - When an article contains placeholder snippets, prefer verified snippet source
-- When an article contains placeholder snippets, prefer verified snippet source
   from `docs-code-reader` over guessing what the external code example
   contains.
-- If feedback depends on placeholder-backed code accuracy and remote lookup
-  fails, or an explicit local override is inaccessible or yields no exact
-  match, do not rewrite those technical claims. Continue unrelated edits, state
-  the unresolved-source limitation, and ask for the relevant source if needed.
+- If feedback depends on placeholder-backed code accuracy and the selected
+  source is inaccessible or yields no exact match, do not rewrite those
+  technical claims. Continue unrelated edits, state the unresolved-source
+  limitation, and ask for the relevant source if needed.
 - Never leave the article with duplicated frontmatter keys or duplicated meta
   tags after editing.
 - Ensure idempotent behavior across iterations. If this agent is invoked
@@ -486,4 +495,5 @@ what changed relative to the original.
   justified only when it resolves a concrete violation or addresses new user
   feedback. Re-running the agent on an article with no new feedback and no
   remaining violations must produce zero file changes.
-- Do not score or edit files other than the currently active markdown article.
+- Do not score other articles. Edit only the active article and the related
+  local snippet sources required by the requested change.

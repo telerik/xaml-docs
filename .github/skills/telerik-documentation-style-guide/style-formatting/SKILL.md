@@ -205,13 +205,17 @@ Validate XAML against the actual WPF control APIs. Check namespace declarations,
 
 ### Shared Snippet References
 
-Keep external snippet placeholders intact unless the source change is part of the task. Resolve WPF documentation code placeholders from the canonical source root configured through `DOCS_CODE_ROOT_URL`, not from the `xaml-docs/snippets` folder. Search the configured root recursively by exact snippet ID or read the exact source path and region from the placeholder. An explicitly supplied local snippets folder can override the remote source.
+Keep external snippet placeholders intact unless the source change is part of the task. For articles in this repository, resolve WPF documentation snippets from the local `snippets/` folder. An explicit `--snippets-root` overrides that location. For an article outside this repository, use the configured `DOCS_CODE_ROOT_URL` when no local override is supplied. Search the selected root recursively by exact snippet ID or read the exact source path and region from the placeholder. Do not fall back to another root after a missing match, because it may represent a different revision.
 
 ```xml
 <snippet id='snippet-id-from-article'/>
 ```
 
-Verify the referenced code, not just the placeholder. If the configured source is unavailable or the exact snippet cannot be found, mark the reference unresolved and report the reason. Continue formatting work that does not depend on the missing code, but skip claims about code accuracy, behavior, or compilation. Do not invent snippet IDs or imply that an unresolved sample was verified. When showing markdown that contains fenced code, use a longer outer fence so the inner code remains inside the example.
+Verify the referenced code, not just the placeholder. Compare all exact matches: some legacy XAML regions are mirrored across projects. If matching regions differ and the article does not identify the intended source, report the ambiguity rather than guessing. Read the marked region with the article; surrounding harness code is context, not necessarily recommended application code.
+
+For snippet lookup, linking, creation, updates, removal, and validation, load [documentation-snippets](../../documentation-snippets/SKILL.md). Preserve existing IDs and markers unless a coordinated change is requested.
+
+If the selected source is unavailable or the exact snippet cannot be found, mark the reference unresolved and report the reason. Continue formatting work that does not depend on the missing code, but skip claims about code accuracy, behavior, or compilation. Do not invent snippet IDs or imply that an unresolved sample was verified. When showing markdown that contains fenced code, use a longer outer fence so the inner code remains inside the example.
 
 ### Code Comments in Examples
 

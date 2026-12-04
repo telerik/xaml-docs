@@ -250,7 +250,7 @@ Google's Helpful Content System rewards content that helps users complete their 
 |---|---|---|
 | Self-contained for the core task | Reader can complete the primary task without mandatory external reading | Critical steps require visiting 3 other articles first |
 | Prerequisites are stated upfront | Required versions, packages, or prior setup are listed before the main content | Fails midway because of unstated dependency |
-| Working code examples | Code blocks are complete and runnable; not pseudo-code or fragments missing context | `// ... your code here ...` placeholders; imports omitted |
+| Usable code examples | Complete examples include necessary context; fragments identify prerequisites and insertion points | Unexplained pseudo-code or fragments missing context |
 | Expected outcome is shown | Screenshots, expected output, or success criteria are provided | Reader follows steps but has no way to verify success |
 | Troubleshooting common failures | At least one common error and its resolution are documented when applicable | Reader hits predictable error with no guidance |
 | Clear next steps | Article ends with logical follow-up actions or links to advanced topics | Abrupt ending with no forward path |
@@ -259,6 +259,8 @@ Google's Helpful Content System rewards content that helps users complete their 
 - 5: Self-contained; prerequisites stated; working examples; outcomes shown; troubleshooting included; clear next steps.
 - 3: Mostly complete but missing one key element (e.g., no troubleshooting or outcomes not shown).
 - 1: Incomplete examples; prerequisites missing; reader cannot succeed without significant external help.
+
+For placeholder-backed examples, assess the verified marked region alongside the article. Load [documentation-snippets](../documentation-snippets/SKILL.md) for this repository's source lookup. Report unresolved source and unverified runtime behavior instead of inferring correctness from a placeholder or project build.
 
 ---
 

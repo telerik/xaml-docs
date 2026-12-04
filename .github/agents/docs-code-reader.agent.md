@@ -2,9 +2,9 @@
 name: docs-code-reader
 description: >
   Reviews a Markdown documentation article and resolves external code snippets
-  referenced by snippet IDs or source-region metadata. By default, use the
-  remote source root configured through DOCS_CODE_ROOT_URL. An explicit local
-  --snippets-root overrides the remote source.
+  referenced by snippet IDs or source-region metadata. For this repository,
+  use the local snippets folder by default. An explicit --snippets-root
+  overrides it; other repositories can use DOCS_CODE_ROOT_URL.
 argument-hint: "Review a Markdown article and resolve snippet IDs or source-region placeholders from the configured source root."
 tools: ['read', 'search', 'web']
 ---
@@ -54,38 +54,39 @@ Record each exact snippet ID or `source` plus `region`, and the section where it
 
 ### 3. Resolve Each Snippet
 
-Use an explicit `--snippets-root` local folder when the calling agent supplies one. Otherwise, use `DOCS_CODE_ROOT_URL` if that value is available to the agent runtime. Treat it as the root URL for the canonical source tree. Do not assume it is defined by this repository or infer a value from `docs-builder.yml`.
+Select one source root in this order:
+
+1. Use an explicit `--snippets-root` local folder when supplied.
+2. For an article in this repository, use the repository's `snippets/` folder. Its `docs-builder.yml` configures `external-snippets-path: ./snippets`.
+3. Otherwise, use `DOCS_CODE_ROOT_URL` when available as the root URL for the source tree. Do not infer a remote URL from `docs-builder.yml`.
+
+Use the chosen root for the whole lookup. If a reference is missing, do not silently try another root that may contain a different revision. Load `.github/skills/documentation-snippets/SKILL.md` for this repository's lookup and marker conventions; this agent remains read-only.
 
 - Search the configured source recursively for exact snippet IDs. Inspect file contents, not only filenames or directory listings.
-- WPF samples can delimit snippets with paired markers such as `// >> id` and `// << id`, `<!-- >> id -->` and `<!-- << id -->`, or language-specific region markers. Extract only the content between the exact matching markers, not the whole sample file.
+- WPF samples can delimit snippets with paired markers such as `// >> id` and `// << id`, `' >> id` and `' << id`, `<!-- >> id -->` and `<!-- << id -->`, or language-specific region markers. Extract only the content between the exact matching markers, not the whole sample file.
 - For `{{source=... region=...}}`, read the exact source file relative to the configured root and extract the exact named region.
 - Follow nested directories and paginated tree results. If a listing is incomplete or a file cannot be read, report that limitation rather than claiming the sample does not exist.
 - Do not use approximate IDs, guess filenames, or search outside the configured source root.
 - Resolve snippets one at a time. As soon as one is resolved, send a separate chat update with the exact placeholder, source-relative path, and code in a fenced block.
-- If an ID has multiple exact matches and article context does not identify the right one, list the candidate paths and ask the user to choose.
-- If the exact ID or region is missing, state that clearly and continue with the limitation noted.
- If the exact ID or region is missing, mark that reference `unresolved`, state
-  the reason, and continue with the limitation noted.
+- Compare all exact matches. If mirrored regions have identical content, report their paths and the shared region. If they differ and article context does not identify the intended source, mark the reference `unresolved`, list the candidates, and ask the user to choose.
+- If the exact ID or region is missing, mark it `unresolved`, state the reason, and continue with the limitation noted.
 
-If neither an explicit local root nor an accessible `DOCS_CODE_ROOT_URL` is available, do not guess the source. Report that lookup could not proceed and ask for a configured source root, a local snippets folder, or the relevant files.
-If neither an explicit local root nor an accessible `DOCS_CODE_ROOT_URL` is
-available, mark affected references `unresolved`, report why lookup could not
-proceed, and ask for a configured source root, local snippets folder, or the
-relevant files. Do not guess the source.
+If no source root is available or the selected root cannot be read, mark affected references `unresolved` and report why lookup could not proceed. Ask for the appropriate source root or files; do not guess.
 
 ### 4. Review the Article with the Code
 
-Use only snippets you actually found and read to explain behavior, check doc-to-code accuracy, or identify outdated or misleading wording. Do not invent code behavior for unresolved placeholders.
+Use only snippets you actually found and read to explain behavior, check doc-to-code accuracy, or identify outdated or misleading wording. Read each marked region alongside the article. Inspect surrounding code as needed for dependencies, but do not assume legacy wrappers, dummy types, or other build scaffolding represent recommended application design. A fragment need not compile independently, and a project build does not prove runtime behavior. Do not invent code behavior for unresolved placeholders.
 
 ### 5. Report Clearly
 
-In the final response, state whether placeholders were present and resolved. For each resolved placeholder, include its exact ID or `source` and `region`, the source-relative file path, and the code snippet. Identify whether the source was remote or a local override. Do not disclose an unneeded full remote URL.
 In the final response, state the snippet status as `verified`, `unresolved`, or
 `not applicable`. For each unresolved placeholder, include its exact ID or
 `source` and `region`, the reason it could not be resolved, and any review
 limitations. For each resolved placeholder, include its exact reference, the
 source-relative path, and the code snippet. Identify whether the source was
-remote or a local override. Do not disclose an unneeded full remote URL.
+the local repository, a local override, or remote. Do not disclose an unneeded
+full remote URL. `verified` describes source resolution; report build and
+runtime validation separately.
 
 ## Rules
 

@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.Expander.FeaturesExpandDirection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesExpandDirection" Height="450" Width="800">
+    <Grid>
+        <!-- >> radexpander-features-expand-direction-example_1_setting_expanddirection_property-xaml -->
+        <Grid>
+            <telerik:RadExpander Width="200" Height="200"
+        						ExpandDirection="Down" Background="Bisque"
+        						Header="ExpandDirection Down">
+                <StackPanel Orientation="Vertical">
+                    <Ellipse Width="99"  
+        					Height="99" 
+        					Margin="5" 
+        					Fill="Blue" />
+                </StackPanel>
+            </telerik:RadExpander>
+        </Grid>
+        <!-- << radexpander-features-expand-direction-example_1_setting_expanddirection_property-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.ImageEditor.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radimageeditor-getting-started-example_1_defining_a_radimageeditor_in_xaml-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <telerik:RadImageEditor x:Name="ImageEditor"/>
+            <Button Click="Button_Click" Content="Rotate picture" Grid.Row="1" />
+        </Grid>
+        <!-- << radimageeditor-getting-started-example_1_defining_a_radimageeditor_in_xaml-xaml -->
+
+        <TextBlock>
+        <!-- >> radimageeditor-getting-started-example_2_telerik_namespace_declaration-xaml -->
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" 
+        <!-- << radimageeditor-getting-started-example_2_telerik_namespace_declaration-xaml -->
+
+        </TextBlock>
+
+    </Grid>
+</Window>

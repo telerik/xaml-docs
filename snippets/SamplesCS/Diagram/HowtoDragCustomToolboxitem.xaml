@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.HowtoDragCustomToolboxitem"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoDragCustomToolboxitem" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-howto-drag-custom-toolboxitem-block_1-xaml -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <telerik:RadDiagramToolbox x:Name="toolbox"
+                                        Title="Gallery"
+                                        Width="330"
+                                        HorizontalAlignment="Right"
+                                        Header="{Binding SelectedItem.Header,
+                                                        RelativeSource={RelativeSource Self}}"
+                                        ItemTemplate="{StaticResource ToolboxGroupTemplate}"
+                                        ItemsSource="{Binding Items}"
+                                        Visibility="{Binding IsChecked,
+                                                            ElementName=toolboxButton,
+                                                            Converter={StaticResource BooleanToVisibilityConverter}}" />
+            <telerik:RadDiagram Grid.Column="1" />
+        </Grid>
+        <!-- << raddiagram-howto-drag-custom-toolboxitem-block_1-xaml -->
+
+        <!-- >> raddiagram-howto-drag-custom-toolboxitem-block_3-xaml -->
+        <telerik:RadDiagram Grid.Column="1" ShapeDeserialized="RadDiagram_ShapeDeserialized"/>
+        <!-- << raddiagram-howto-drag-custom-toolboxitem-block_3-xaml -->
+
+    </Grid>
+</Window>

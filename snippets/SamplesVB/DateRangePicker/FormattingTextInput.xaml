@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.DateRangePicker.FormattingTextInput"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FormattingTextInput" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddaterangepicker-formatting-text-input-setting_the_formatstring_property-xaml -->
+        <telerik:RadDateRangePicker FormatString="{}Dates range: {0}" />
+        <!-- << raddaterangepicker-formatting-text-input-setting_the_formatstring_property-xaml -->
+
+        <!-- >> raddaterangepicker-formatting-text-input-setting_the_placeholder_property-xaml -->
+        <telerik:RadDateRangePicker Placeholder="t"/>
+        <!-- << raddaterangepicker-formatting-text-input-setting_the_placeholder_property-xaml -->
+
+        <!-- >> raddaterangepicker-formatting-text-input-setting_the_separator_property-xaml -->
+        <telerik:RadDateRangePicker Separator="to"/>
+        <!-- << raddaterangepicker-formatting-text-input-setting_the_separator_property-xaml -->
+
+        <!-- >> raddaterangepicker-formatting-text-input-setting_the_separator_property-xaml -->
+        <telerik:RadDateRangePicker DatePattern="d-M-yyyy"/>
+        <telerik:RadDateRangePicker DatePattern="yyyy/MM/dd"/>
+        <!-- << raddaterangepicker-formatting-text-input-setting_the_separator_property-xaml -->
+
+    </Grid>
+</Window>

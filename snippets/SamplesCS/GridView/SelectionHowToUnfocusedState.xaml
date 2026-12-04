@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.SelectionHowToUnfocusedState"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SelectionHowToUnfocusedState" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-selection-how-to-unfocused-state-block_1-xaml -->
+        <telerik:RadGridView EnableLostFocusSelectedState="False"/>
+        <!-- << radgridview-selection-how-to-unfocused-state-block_1-xaml -->
+
+    </Grid>
+</Window>

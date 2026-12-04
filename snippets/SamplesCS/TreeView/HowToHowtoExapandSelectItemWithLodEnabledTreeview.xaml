@@ -1,0 +1,68 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToHowtoExapandSelectItemWithLodEnabledTreeview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoExapandSelectItemWithLodEnabledTreeview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-how-to-howto-exapand-select-item-with-lod-enabled-treeview-block_1-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <HierarchicalDataTemplate x:Key="treeViewTemplate" ItemsSource="{Binding Children}">
+                    <TextBlock Text="{Binding Title}" />
+                </HierarchicalDataTemplate>
+            </Grid.Resources>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="300" />
+            </Grid.ColumnDefinitions>
+
+            <telerik:RadTreeView x:Name="treeView"
+	                             Margin="8"
+	                             HorizontalAlignment="Stretch"
+	                             IsLoadOnDemandEnabled="True"
+	                             IsVirtualizing="True"
+	                             ItemTemplate="{StaticResource treeViewTemplate}"
+	                             telerik:TextSearch.TextPath="Title" />
+
+            <StackPanel Grid.Column="1"
+	                    Width="300"
+	                    HorizontalAlignment="Right"
+	                    VerticalAlignment="Top">
+                <Button Click="Button_Click_1" Content="Bring Item" />
+                <TextBox x:Name="userInput" />
+            </StackPanel>
+        </Grid>
+        <!-- << radtreeview-how-to-howto-exapand-select-item-with-lod-enabled-treeview-block_1-xaml -->
+
+        <!-- >> radtreeview-how-to-howto-exapand-select-item-with-lod-enabled-treeview-block_2-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <HierarchicalDataTemplate x:Key="treeViewTemplate" ItemsSource="{Binding Children}">
+                    <TextBlock Text="{Binding Title}" />
+                </HierarchicalDataTemplate>
+            </Grid.Resources>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="300" />
+            </Grid.ColumnDefinitions>
+
+            <telerik:RadTreeView x:Name="treeView2"
+	                             Margin="8"
+	                             HorizontalAlignment="Stretch"
+	                             IsLoadOnDemandEnabled="True"
+	                             IsVirtualizing="True"
+	                             ItemTemplate="{StaticResource treeViewTemplate}"
+	                             telerik:TextSearch.TextPath="Title" />
+
+            <StackPanel Grid.Column="1"
+	                    Width="300"
+	                    HorizontalAlignment="Right"
+	                    VerticalAlignment="Top">
+                <Button Click="Button_Click_1" Content="Bring Item" />
+                <TextBox x:Name="userInput2" />
+            </StackPanel>
+        </Grid>
+        <!-- << radtreeview-how-to-howto-exapand-select-item-with-lod-enabled-treeview-block_2-xaml -->
+
+    </Grid>
+</Window>

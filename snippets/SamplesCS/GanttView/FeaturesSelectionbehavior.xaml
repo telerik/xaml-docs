@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.GanttView.FeaturesSelectionbehavior"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSelectionbehavior" Height="450" Width="800">
+    <Grid>
+        <!-- >> radganttview-features-selectionbehavior-example_1_setting_selectionbehavior-xaml -->
+        <telerik:RadGanttView>
+            <telerik:RadGanttView.SelectionBehavior>
+                <telerik:SingleSelectionBehavior />
+            </telerik:RadGanttView.SelectionBehavior>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-selectionbehavior-example_1_setting_selectionbehavior-xaml -->
+
+    </Grid>
+</Window>

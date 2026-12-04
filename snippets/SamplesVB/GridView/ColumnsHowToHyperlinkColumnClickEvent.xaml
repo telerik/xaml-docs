@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsHowToHyperlinkColumnClickEvent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsHowToHyperlinkColumnClickEvent" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-how-to-hyperlink-column-click-event-declare_the_gridviewhyperlinkcolumn_and_its_celltemplate-xaml -->
+        <FrameworkElement.Resources>
+            <Style x:Key="HyperlinkStyle" TargetType="TextBlock">
+                <Setter Property="Foreground" Value="Blue" />
+                <Setter Property="TextDecorations" Value="Underline" />
+            </Style>
+        </FrameworkElement.Resources>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}">
+                    <telerik:GridViewDataColumn.CellTemplate>
+                        <DataTemplate>
+                            <TextBlock Style="{StaticResource HyperlinkStyle}" Text="{Binding Name}" MouseLeftButtonUp="TextBlock_MouseLeftButtonUp"/>
+                        </DataTemplate>
+                    </telerik:GridViewDataColumn.CellTemplate>
+                </telerik:GridViewDataColumn>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-how-to-hyperlink-column-click-event-declare_the_gridviewhyperlinkcolumn_and_its_celltemplate-xaml -->
+    </Grid>
+</Window>

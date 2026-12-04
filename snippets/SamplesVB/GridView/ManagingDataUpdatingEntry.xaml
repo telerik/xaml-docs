@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ManagingDataUpdatingEntry"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ManagingDataUpdatingEntry" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-managing-data-updating-entry-block_2-xaml -->
+        <StackPanel x:Name="LayoutRoot">
+            <Button Content="Edit"
+            Click="Button_Click" />
+            <telerik:RadGridView AutoGenerateColumns="False">
+                <!--...-->
+            </telerik:RadGridView>
+        </StackPanel>
+        <!-- << radgridview-managing-data-updating-entry-block_2-xaml -->
+
+        <!-- >> radgridview-managing-data-updating-entry-block_4-xaml -->
+        <telerik:RadGridView BeginningEdit="radGridView_BeginningEdit"
+                     RowEditEnded="radGridView_RowEditEnded">
+            <!--...-->
+        </telerik:RadGridView>
+        <!-- << radgridview-managing-data-updating-entry-block_4-xaml -->
+
+    </Grid>
+</Window>

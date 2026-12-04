@@ -1,0 +1,275 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesAnimations"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView"
+        Title="FeaturesAnimations" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-animations-example_1_setting_move_animation_in_xaml-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries PaletteMode="DataPoint">
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="2" />
+                        <telerik:CategoricalDataPoint Category="February" Value="5" />
+                        <telerik:CategoricalDataPoint Category="March" Value="3" />
+                        <telerik:CategoricalDataPoint Category="April" Value="10" />
+                        <telerik:CategoricalDataPoint Category="May" Value="9" />
+                        <telerik:CategoricalDataPoint Category="June" Value="7" />
+                        <telerik:CategoricalDataPoint Category="July" Value="1" />
+                    </telerik:BarSeries.DataPoints>
+                    <telerik:BarSeries.PointAnimation>
+                        <telerik:ChartMoveAnimation Delay="0:0:0.125" Duration="0:0:1.55" MoveAnimationType="Top" >
+                            <telerik:ChartMoveAnimation.Easing>
+                                <BounceEase EasingMode="EaseOut" Bounces="20" Bounciness="5" />
+                            </telerik:ChartMoveAnimation.Easing>
+                        </telerik:ChartMoveAnimation>
+                    </telerik:BarSeries.PointAnimation>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-animations-example_1_setting_move_animation_in_xaml-xaml -->
+
+        <!-- >> radchartview-features-animations-example_2_setting_reveal_animation_in_xaml-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:AreaSeries>
+                    <telerik:AreaSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="2" />
+                        <telerik:CategoricalDataPoint Category="February" Value="5" />
+                        <telerik:CategoricalDataPoint Category="March" Value="3" />
+                        <telerik:CategoricalDataPoint Category="April" Value="10" />
+                        <telerik:CategoricalDataPoint Category="May" Value="9" />
+                        <telerik:CategoricalDataPoint Category="June" Value="7" />
+                        <telerik:CategoricalDataPoint Category="July" Value="1" />
+                    </telerik:AreaSeries.DataPoints>
+                    <telerik:AreaSeries.SeriesAnimation>
+                        <telerik:ChartRevealAnimation AnimationDirection="In" Orientation="Horizontal" >
+                            <telerik:ChartRevealAnimation.Easing>
+                                <QuarticEase EasingMode="EaseOut"/>
+                            </telerik:ChartRevealAnimation.Easing>
+                        </telerik:ChartRevealAnimation>
+                    </telerik:AreaSeries.SeriesAnimation>
+                </telerik:AreaSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-animations-example_2_setting_reveal_animation_in_xaml-xaml -->
+
+        <!-- >> radchartview-features-animations-example_3_setting_fade_animation_in_xaml-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BubbleSeries ShowLabels="True" PaletteMode="DataPoint">
+                    <telerik:BubbleSeries.DataPoints>
+                        <telerik:BubbleDataPoint BubbleSize="50" Category="Mexico" Value="20" />
+                        <telerik:BubbleDataPoint BubbleSize="100" Category="USA" Value="8" />
+                        <telerik:BubbleDataPoint BubbleSize="70" Category="UK" Value="13" />
+                        <telerik:BubbleDataPoint BubbleSize="50" Category="France" Value="20" />
+                        <telerik:BubbleDataPoint BubbleSize="42" Category="Germany" Value="5" />
+                    </telerik:BubbleSeries.DataPoints>
+                    <telerik:BubbleSeries.PointAnimation>
+                        <telerik:ChartFadeAnimation/>
+                    </telerik:BubbleSeries.PointAnimation>
+                </telerik:BubbleSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-animations-example_3_setting_fade_animation_in_xaml-xaml -->
+
+        <!-- >> radchartview-features-animations-example_4_setting_drop_and_fade_animation_in_xaml-xaml -->
+        <telerik:RadCartesianChart  Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:AreaSeries CombineMode="Stack">
+                    <telerik:AreaSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="6" />
+                        <telerik:CategoricalDataPoint Category="February" Value="8" />
+                        <telerik:CategoricalDataPoint Category="March" Value="7" />
+                        <telerik:CategoricalDataPoint Category="April" Value="15" />
+                        <telerik:CategoricalDataPoint Category="May" Value="2" />
+                        <telerik:CategoricalDataPoint Category="June" Value="5" />
+                        <telerik:CategoricalDataPoint Category="July" Value="8" />
+                    </telerik:AreaSeries.DataPoints>
+                    <telerik:AreaSeries.SeriesAnimation>
+                        <telerik:ChartDropFadeAnimation MoveAnimationType="Top" Duration="0:0:1.500" Delay="0:0:0.200"/>
+                    </telerik:AreaSeries.SeriesAnimation>
+                </telerik:AreaSeries>
+                <telerik:AreaSeries CombineMode="Stack">
+                    <telerik:AreaSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="2" />
+                        <telerik:CategoricalDataPoint Category="February" Value="5" />
+                        <telerik:CategoricalDataPoint Category="March" Value="3" />
+                        <telerik:CategoricalDataPoint Category="April" Value="10" />
+                        <telerik:CategoricalDataPoint Category="May" Value="9" />
+                        <telerik:CategoricalDataPoint Category="June" Value="7" />
+                        <telerik:CategoricalDataPoint Category="July" Value="1" />
+                    </telerik:AreaSeries.DataPoints>
+                    <telerik:AreaSeries.SeriesAnimation>
+                        <telerik:ChartDropFadeAnimation MoveAnimationType="Top" Duration="0:0:1.500" Delay="0:0:0.200"/>
+                    </telerik:AreaSeries.SeriesAnimation>
+                </telerik:AreaSeries>
+                <telerik:AreaSeries CombineMode="Stack">
+                    <telerik:AreaSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="8" />
+                        <telerik:CategoricalDataPoint Category="February" Value="12" />
+                        <telerik:CategoricalDataPoint Category="March" Value="19" />
+                        <telerik:CategoricalDataPoint Category="April" Value="11" />
+                        <telerik:CategoricalDataPoint Category="May" Value="7" />
+                        <telerik:CategoricalDataPoint Category="June" Value="14" />
+                        <telerik:CategoricalDataPoint Category="July" Value="7" />
+                    </telerik:AreaSeries.DataPoints>
+                    <telerik:AreaSeries.SeriesAnimation>
+                        <telerik:ChartDropFadeAnimation MoveAnimationType="Top" Duration="0:0:1.500" Delay="0:0:0.200" />
+                    </telerik:AreaSeries.SeriesAnimation>
+                </telerik:AreaSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-animations-example_4_setting_drop_and_fade_animation_in_xaml-xaml -->
+
+        <!-- >> radchartview-features-animations-example_5_setting_scale_animation_in_xaml-xaml -->
+        <telerik:RadCartesianChart  Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:AreaSeries CombineMode="Stack100">
+                    <telerik:AreaSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="6" />
+                        <telerik:CategoricalDataPoint Category="February" Value="8" />
+                        <telerik:CategoricalDataPoint Category="March" Value="7" />
+                        <telerik:CategoricalDataPoint Category="April" Value="15" />
+                        <telerik:CategoricalDataPoint Category="May" Value="2" />
+                        <telerik:CategoricalDataPoint Category="June" Value="5" />
+                        <telerik:CategoricalDataPoint Category="July" Value="8" />
+                    </telerik:AreaSeries.DataPoints>
+                    <telerik:AreaSeries.SeriesAnimation>
+                        <telerik:ChartScaleAnimation ScaleMode="Both" />
+                    </telerik:AreaSeries.SeriesAnimation>
+                </telerik:AreaSeries>
+                <telerik:AreaSeries CombineMode="Stack100">
+                    <telerik:AreaSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="2" />
+                        <telerik:CategoricalDataPoint Category="February" Value="5" />
+                        <telerik:CategoricalDataPoint Category="March" Value="3" />
+                        <telerik:CategoricalDataPoint Category="April" Value="10" />
+                        <telerik:CategoricalDataPoint Category="May" Value="9" />
+                        <telerik:CategoricalDataPoint Category="June" Value="7" />
+                        <telerik:CategoricalDataPoint Category="July" Value="1" />
+                    </telerik:AreaSeries.DataPoints>
+                    <telerik:AreaSeries.SeriesAnimation>
+                        <telerik:ChartScaleAnimation ScaleMode="Both" />
+                    </telerik:AreaSeries.SeriesAnimation>
+                </telerik:AreaSeries>
+                <telerik:AreaSeries CombineMode="Stack100">
+                    <telerik:AreaSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="8" />
+                        <telerik:CategoricalDataPoint Category="February" Value="12" />
+                        <telerik:CategoricalDataPoint Category="March" Value="19" />
+                        <telerik:CategoricalDataPoint Category="April" Value="11" />
+                        <telerik:CategoricalDataPoint Category="May" Value="7" />
+                        <telerik:CategoricalDataPoint Category="June" Value="14" />
+                        <telerik:CategoricalDataPoint Category="July" Value="7" />
+                    </telerik:AreaSeries.DataPoints>
+                    <telerik:AreaSeries.SeriesAnimation>
+                        <telerik:ChartScaleAnimation ScaleMode="Both" />
+                    </telerik:AreaSeries.SeriesAnimation>
+                </telerik:AreaSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-animations-example_5_setting_scale_animation_in_xaml-xaml -->
+
+        <!-- >> radchartview-features-animations-example_6_setting_pie_chart_angle_range_animation_in_xaml-xaml -->
+        <telerik:RadPieChart Palette="Windows8">
+            <telerik:RadPieChart.Series>
+                <telerik:PieSeries>
+                    <telerik:PieSeries.DataPoints>
+                        <telerik:PieDataPoint Label="43.46%" Value="43.46"/>
+                        <telerik:PieDataPoint Label="27.53%" Value="27.53"/>
+                        <telerik:PieDataPoint Label="15.11%" Value="15.11"/>
+                        <telerik:PieDataPoint Label="10.35%" Value="10.35"/>
+                        <telerik:PieDataPoint Label="3.55%" Value="3.55"/>
+                    </telerik:PieSeries.DataPoints>
+                    <telerik:PieSeries.SeriesAnimation>
+                        <telerik:PieChartAngleRangeAnimation InitialStartAngle="-90" InitialSweepAngle="180" Duration="0:0:0.8" />
+                    </telerik:PieSeries.SeriesAnimation>
+                </telerik:PieSeries>
+            </telerik:RadPieChart.Series>
+        </telerik:RadPieChart>
+        <!-- << radchartview-features-animations-example_6_setting_pie_chart_angle_range_animation_in_xaml-xaml -->
+
+        <!-- >> radchartview-features-animations-example_7_setting_pie_chart_radius_factor_animation_in_xaml-xaml -->
+        <telerik:RadPieChart Palette="Windows8">
+            <telerik:RadPieChart.Series>
+                <telerik:PieSeries>
+                    <telerik:PieSeries.DataPoints>
+                        <telerik:PieDataPoint Label="43.46%" Value="43.46"/>
+                        <telerik:PieDataPoint Label="27.53%" Value="27.53"/>
+                        <telerik:PieDataPoint Label="15.11%" Value="15.11"/>
+                        <telerik:PieDataPoint Label="10.35%" Value="10.35"/>
+                        <telerik:PieDataPoint Label="3.55%" Value="3.55"/>
+                    </telerik:PieSeries.DataPoints>
+                    <telerik:PieSeries.SeriesAnimation>
+                        <telerik:PieChartRadiusFactorAnimation Duration="0:0:1"/>
+                    </telerik:PieSeries.SeriesAnimation>
+                </telerik:PieSeries>
+            </telerik:RadPieChart.Series>
+        </telerik:RadPieChart>
+        <!-- << radchartview-features-animations-example_7_setting_pie_chart_radius_factor_animation_in_xaml-xaml -->
+
+        <!-- >> radchartview-features-animations-example_8_setting_custom_animation_in_xaml-xaml -->
+        <telerik:RadCartesianChart  x:Name="chart" Palette="Windows8" >
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BubbleSeries PaletteMode="DataPoint">
+                    <telerik:BubbleSeries.DataPoints>
+                        <telerik:BubbleDataPoint Category="January" Value="2" BubbleSize="83" />
+                        <telerik:BubbleDataPoint Category="February" Value="5" BubbleSize="75" />
+                        <telerik:BubbleDataPoint Category="March" Value="3" BubbleSize="65"/>
+                        <telerik:BubbleDataPoint Category="April" Value="6" BubbleSize="30"/>
+                        <telerik:BubbleDataPoint Category="May" Value="9" BubbleSize="45"/>
+                        <telerik:BubbleDataPoint Category="June" Value="7" BubbleSize="89"/>
+                        <telerik:BubbleDataPoint Category="July" Value="1" BubbleSize="35" />
+                    </telerik:BubbleSeries.DataPoints>
+                    <telerik:BubbleSeries.PointAnimation>
+                        <local:CustomAnimation Delay="0:0:0.125" Duration="0:0:1.55">
+                            <local:CustomAnimation.Easing>
+                                <BounceEase EasingMode="EaseOut" Bounces="20" Bounciness="5" />
+                            </local:CustomAnimation.Easing>
+                        </local:CustomAnimation>
+                    </telerik:BubbleSeries.PointAnimation>
+                </telerik:BubbleSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-animations-example_8_setting_custom_animation_in_xaml-xaml -->
+
+    </Grid>
+</Window>

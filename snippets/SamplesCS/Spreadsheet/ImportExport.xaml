@@ -1,0 +1,52 @@
+<Window x:Class="WpfApplication.SamplesCS.Spreadsheet.ImportExport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:Txt="clr-namespace:Telerik.Documents.Spreadsheet.FormatProviders.TextBased.Txt;assembly=Telerik.Windows.Documents.Spreadsheet"
+        xmlns:Csv="clr-namespace:Telerik.Documents.Spreadsheet.FormatProviders.TextBased.Csv;assembly=Telerik.Windows.Documents.Spreadsheet"
+        xmlns:Pdf="clr-namespace:Telerik.Documents.Spreadsheet.FormatProviders.Pdf;assembly=Telerik.Windows.Documents.Spreadsheet.FormatProviders.Pdf"
+        xmlns:Xlsx="clr-namespace:Telerik.Documents.Spreadsheet.FormatProviders.OpenXml.Xlsx;assembly=Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml"
+        Title="ImportExport" Height="450" Width="800">
+    <Grid>
+
+        <TextBlock>
+            <!-- >> radspreadsheet-import-export-block_1-xaml -->
+	        xmlns:Txt="clr-namespace:Telerik.Documents.Spreadsheet.FormatProviders.TextBased.Txt;assembly=Telerik.Windows.Documents.Spreadsheet" 
+            xmlns:Csv="clr-namespace:Telerik.Documents.Spreadsheet.FormatProviders.TextBased.Csv;assembly=Telerik.Windows.Documents.Spreadsheet" 
+            xmlns:Pdf="clr-namespace:Telerik.Documents.Spreadsheet.FormatProviders.Pdf;assembly=Telerik.Windows.Documents.Spreadsheet.FormatProviders.Pdf" 
+            xmlns:Xlsx="clr-namespace:Telerik.Documents.Spreadsheet.FormatProviders.OpenXml.Xlsx;assembly=Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml"            
+            <!-- << radspreadsheet-import-export-block_1-xaml -->
+        </TextBlock>
+        
+        <!-- >> radspreadsheet-import-export-block_2-xaml -->
+        <telerik:RadSpreadsheet x:Name="radSpreadsheet" DataContext="{Binding CommandDescriptors, ElementName=radSpreadsheet}" Grid.Row="2">
+            <telerik:RadSpreadsheet.FormatProviders>
+                <Txt:TxtFormatProvider/>
+                <Csv:CsvFormatProvider/>
+                <Pdf:PdfFormatProvider/>
+                <Xlsx:XlsxFormatProvider/>
+            </telerik:RadSpreadsheet.FormatProviders>
+        </telerik:RadSpreadsheet>
+        <!-- << radspreadsheet-import-export-block_2-xaml -->
+        
+        <TextBlock>            
+        <!-- >> radspreadsheet-import-export-block_3-xaml -->
+        xmlns:Txt="clr-namespace:Telerik.Windows.Documents.Spreadsheet.FormatProviders.TextBased.Txt;assembly=Telerik.Windows.Documents.Spreadsheet" 
+        xmlns:Csv="clr-namespace:Telerik.Windows.Documents.Spreadsheet.FormatProviders.TextBased.Csv;assembly=Telerik.Windows.Documents.Spreadsheet" 
+        xmlns:Pdf="clr-namespace:Telerik.Windows.Documents.Spreadsheet.FormatProviders.Pdf;assembly=Telerik.Windows.Documents.Spreadsheet.FormatProviders.Pdf" 
+        xmlns:Xlsx="clr-namespace:Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.Xlsx;assembly=Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml"
+        <!-- << radspreadsheet-import-export-block_3-xaml -->
+        </TextBlock>
+
+        <!-- >> radspreadsheet-import-export-block_4-xaml -->
+        <telerik:RadSpreadsheet x:Name="radSpreadsheet2" DataContext="{Binding CommandDescriptors, ElementName=radSpreadsheet2}" Grid.Row="2">
+            <telerik:RadSpreadsheet.FormatProviders>
+                <Txt:TxtFormatProvider/>
+                <Csv:CsvFormatProvider/>
+                <Pdf:PdfFormatProvider/>
+                <Xlsx:XlsxFormatProvider/>
+            </telerik:RadSpreadsheet.FormatProviders>
+        </telerik:RadSpreadsheet>
+        <!-- << radspreadsheet-import-export-block_4-xaml -->
+    </Grid>
+</Window>

@@ -1,0 +1,57 @@
+<Window x:Class="WpfApplication.SamplesCS.ColorPicker.Appearance"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Appearance" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcolorpicker-appearance-block_1-xaml -->
+        <telerik:RadColorPicker NoColorText="Select default" AutomaticColor="Green" />
+        <!-- << radcolorpicker-appearance-block_1-xaml -->
+
+        <!-- >> radcolorpicker-appearance-block_2-xaml -->
+        <telerik:RadColorPicker NoColorVisibility="Collapsed" />
+        <!-- << radcolorpicker-appearance-block_2-xaml -->
+
+        <!-- >> radcolorpicker-appearance-block_3-xaml -->
+        <telerik:RadColorPicker MainPaletteHeaderText="Main Palette"
+        			StandardPaletteHeaderText="Standard Palette"
+        			RecentColorsHeaderText="Recent Colors"
+        			IsRecentColorsActive="true"/>
+        <!-- << radcolorpicker-appearance-block_3-xaml -->
+
+        <!-- >> radcolorpicker-appearance-block_4-xaml -->
+        <telerik:RadColorPicker x:Name="colorPicker" SelectedColor="DeepSkyBlue" IsDropDownOpen="True">
+            <telerik:RadColorPicker.ContentTemplate>
+                <DataTemplate>
+                    <TextBlock Text="Ab">
+                        <TextBlock.Foreground>
+                            <SolidColorBrush Color="{Binding ElementName=colorPicker, Path=SelectedColor}"/>
+                        </TextBlock.Foreground>
+                    </TextBlock>
+                </DataTemplate>
+            </telerik:RadColorPicker.ContentTemplate>
+        </telerik:RadColorPicker>
+        <!-- << radcolorpicker-appearance-block_4-xaml -->
+
+        <telerik:RadColorPicker>
+            <!-- >> radcolorpicker-appearance-radcolorpicker_with_custom_button_content-xaml -->
+            <telerik:RadColorPicker.SplitButtonStyle>
+                <Style TargetType="telerik:RadSplitButton">
+                    <Setter Property="Foreground" Value="Purple"/>
+                </Style>
+            </telerik:RadColorPicker.SplitButtonStyle>
+            <!-- << radcolorpicker-appearance-radcolorpicker_with_custom_button_content-xaml -->
+        </telerik:RadColorPicker>
+
+        <telerik:RadColorPicker>
+            <!-- >> radcolorpicker-appearance-customizing_the_color_selector-xaml -->
+            <telerik:RadColorPicker.ColorSelectorStyle>
+                <Style TargetType="telerik:RadColorSelector">
+                    <Setter Property="Background" Value="OliveDrab"/>
+                </Style>
+            </telerik:RadColorPicker.ColorSelectorStyle>
+            <!-- << radcolorpicker-appearance-customizing_the_color_selector-xaml -->
+        </telerik:RadColorPicker>
+
+    </Grid>
+</Window>

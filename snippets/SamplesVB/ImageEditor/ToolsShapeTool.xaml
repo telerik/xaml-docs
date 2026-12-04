@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.ImageEditor.ToolsShapeTool"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:tools="clr-namespace:Telerik.Windows.Media.Imaging.Tools;assembly=Telerik.Windows.Controls.ImageEditor"
+        xmlns:shapes="clr-namespace:Telerik.Windows.Media.Imaging.Shapes;assembly=Telerik.Windows.Controls.ImageEditor"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ImageEditor"
+        Title="ToolsShapeTool" Height="450" Width="800">
+    <Grid>
+        <!-- >> radimageeditor-tools-shape-tool-example_1_add_shape_tool-xaml -->
+        <telerik:ImageToolItem ImageKey="Shape" telerik:LocalizationManager.ResourceKey="ImageEditor_Shape" Command="commands:ImageEditorRoutedCommands.ExecuteTool">
+            <telerik:ImageToolItem.CommandParameter>
+                <tools:ShapeTool>
+                    <tools:ShapeTool.Shapes>
+                        <shapes:RectangleShape />
+                    </tools:ShapeTool.Shapes>
+                </tools:ShapeTool>
+            </telerik:ImageToolItem.CommandParameter>
+        </telerik:ImageToolItem>
+        <!-- << radimageeditor-tools-shape-tool-example_1_add_shape_tool-xaml -->
+
+        <!-- >> radimageeditor-tools-shape-tool-example_2_register_namespaces-xaml -->
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:tools="clr-namespace:Telerik.Windows.Media.Imaging.Tools;assembly=Telerik.Windows.Controls.ImageEditor"  
+        xmlns:shapes="clr-namespace:Telerik.Windows.Media.Imaging.Shapes;assembly=Telerik.Windows.Controls.ImageEditor"
+        xmlns:commands="clr-namespace:Telerik.Windows.Media.Imaging.ImageEditorCommands.RoutedCommands;assembly=Telerik.Windows.Controls.ImageEditor"
+        <!-- << radimageeditor-tools-shape-tool-example_2_register_namespaces-xaml -->
+
+        <!-- >> radimageeditor-tools-shape-tool-example_5_add_custom_shape_to_the_shape_tool-xaml -->
+        <tools:ShapeTool>
+            <tools:ShapeTool.Shapes>
+                <shapes:RectangleShape />
+                <shapes:EllipseShape />
+                <shapes:LineShape />
+                <local:TelerikLogo />
+            </tools:ShapeTool.Shapes>
+        </tools:ShapeTool>
+        <!-- << radimageeditor-tools-shape-tool-example_5_add_custom_shape_to_the_shape_tool-xaml -->
+
+    </Grid>
+</Window>

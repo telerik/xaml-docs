@@ -1,0 +1,18 @@
+<Window x:Class="WpfApplication.SamplesCS.AIPrompt.Paging"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Paging" Height="450" Width="800">
+    <Grid>
+        <!-- >> radaiprompt-paging-enabling_the_paging_functionality-xaml -->
+        <telerik:RadAIPrompt x:Name="aiPrompt" 
+                                 PromptRequest="OnPromptRequested" 
+                                 IsPagingEnabled="True"
+                                 PageSize="3">
+            <telerik:RadAIPromptInputItem />
+            <telerik:RadAIPromptOutputItem />
+        </telerik:RadAIPrompt>
+        <!-- << radaiprompt-paging-enabling_the_paging_functionality-xaml -->
+
+    </Grid>
+</Window>

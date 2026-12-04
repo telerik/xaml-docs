@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.GettingStartedGettingstartedCustomizedPropertyDefinitions"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedGettingstartedCustomizedPropertyDefinitions" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpropertygrid-getting-started-gettingstarted-customized-property-definitions-block_1-xaml -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <telerik:RadButton x:Name="button1" Content="MyButton" Width="150" Height="70" />
+            <telerik:RadPropertyGrid Item="{Binding ElementName=button1}" AutoGeneratePropertyDefinitions="False" LabelColumnWidth="100" Grid.Column="1">
+                <telerik:RadPropertyGrid.PropertyDefinitions>
+                    <telerik:PropertyDefinition Binding="{Binding Width}" Description="Displays the Width property of the RadButton" DisplayName="Width">
+                        <telerik:PropertyDefinition.EditorTemplate>
+                            <DataTemplate>
+                                <telerik:RadNumericUpDown Value="{Binding Width, Mode=TwoWay}" />
+                            </DataTemplate>
+                        </telerik:PropertyDefinition.EditorTemplate>
+                    </telerik:PropertyDefinition>
+                    <telerik:PropertyDefinition Binding="{Binding Height}" Description="Displays the Height property of the RadButton" DisplayName="Height">
+                        <telerik:PropertyDefinition.EditorTemplate>
+                            <DataTemplate>
+                                <telerik:RadNumericUpDown Value="{Binding Height, Mode=TwoWay}" />
+                            </DataTemplate>
+                        </telerik:PropertyDefinition.EditorTemplate>
+                    </telerik:PropertyDefinition>
+                </telerik:RadPropertyGrid.PropertyDefinitions>
+            </telerik:RadPropertyGrid>
+        </Grid>
+        <!-- << radpropertygrid-getting-started-gettingstarted-customized-property-definitions-block_1-xaml -->
+
+    </Grid>
+</Window>

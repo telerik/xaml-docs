@@ -1,0 +1,143 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.HowtoCreateCustomShape"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DiagramCodeSnippets"
+        Title="HowtoCreateCustomShape" Height="450" Width="800">
+    <Window.Resources>
+        <!-- >> raddiagram-howto-create-custom-shape-block_2-xaml -->
+        <Style TargetType="{x:Type local:CustomShape}">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="{x:Type local:CustomShape}">
+                        <Border Background="{TemplateBinding Background}"
+      						BorderBrush="{TemplateBinding BorderBrush}"
+      						BorderThickness="{TemplateBinding BorderThickness}">
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <!-- << raddiagram-howto-create-custom-shape-block_2-xaml -->
+
+        <!-- >> raddiagram-howto-create-custom-shape-block_4-xaml -->
+        <Style TargetType="local:CustomShape">
+            <Setter Property="BorderThickness" Value="4" />
+            <Setter Property="BorderBrush" Value="#6C666666" />
+            <Setter Property="Width" Value="355" />
+            <Setter Property="Height" Value="160" />
+            <Setter Property="HorizontalAlignment" Value="Center" />
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="Background">
+                <Setter.Value>
+                    <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                        <GradientStop Color="White" />
+                        <GradientStop Offset="1" Color="#FFEDF4FF" />
+                    </LinearGradientBrush>
+                </Setter.Value>
+            </Setter>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="local:CustomShape">
+                        <Border Margin="{TemplateBinding Margin}"
+      						HorizontalAlignment="{TemplateBinding HorizontalAlignment}"
+      						BorderBrush="{TemplateBinding BorderBrush}"
+      						BorderThickness="{TemplateBinding BorderThickness}"
+      						CornerRadius="3">
+                            <Border Background="{TemplateBinding Background}"
+      							BorderBrush="#E6FBFDFF"
+      							BorderThickness="1"
+      							CornerRadius="1">
+                                <StackPanel>
+                                    <Grid Margin="40 5" VerticalAlignment="Center">
+                                        <TextBlock FontFamily="Segoe UI"
+      										   FontSize="14"
+      										   Text="MIX RADIO" />
+                                        <TextBlock HorizontalAlignment="Right"
+      										   FontFamily="Segoe UI"
+      										   FontSize="14"
+      										   Text="108.8 FM" />
+                                    </Grid>
+
+                                    <Border Height="90"
+      									BorderBrush="#6C666666"
+      									BorderThickness="0 1">
+                                        <Border.Background>
+                                            <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                                <GradientStop Offset="0" Color="#65FFFFFF" />
+                                                <GradientStop Offset="0.965" Color="#66E7E5E5" />
+                                                <GradientStop Offset="0.609" Color="#9DD9D9D9" />
+                                                <GradientStop Offset="0.826" Color="#A5D9D9D9" />
+                                            </LinearGradientBrush>
+                                        </Border.Background>
+                                        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                                            <TextBlock x:Name="BufferingPercentageLabel"
+      											   Margin="0 0 0 15"
+      											   HorizontalAlignment="Center"
+      											   FontFamily="Segoe UI"
+      											   FontSize="13">
+                                                <TextBlock.Foreground>
+                                                    <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                                        <GradientStop Offset="1" Color="Black" />
+                                                        <GradientStop Color="#FF727272" />
+                                                    </LinearGradientBrush>
+                                                </TextBlock.Foreground>
+                                            </TextBlock>
+                                            <telerik:RadProgressBar x:Name="BufferingProgressBar"
+      															Width="270"
+      															Height="30"
+      															Maximum="100"
+      															Minimum="0"
+      															Value="60" />
+                                        </StackPanel>
+                                    </Border>
+
+                                    <Border Padding="0 5">
+                                        <Border.Background>
+                                            <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                                <GradientStop Offset="0.07" Color="#7FFFFFFF" />
+                                                <GradientStop Offset="0.965" Color="#7EE7E5E5" />
+                                                <GradientStop Offset="0.61" Color="#FFD9D9D9" />
+                                                <GradientStop Offset="0.826" Color="#FFD9D9D9" />
+                                            </LinearGradientBrush>
+                                        </Border.Background>
+                                        <StackPanel HorizontalAlignment="Center" Orientation="Horizontal">
+                                            <TextBlock Margin="0 0 0 15"
+      											   HorizontalAlignment="Center"
+      											   VerticalAlignment="Center"
+      											   FontFamily="Segoe UI"
+      											   FontSize="13"
+      											   Text="VOTE">
+                                                <TextBlock.Foreground>
+                                                    <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                                        <GradientStop Offset="1" Color="Black" />
+                                                        <GradientStop Color="#FF727272" />
+                                                    </LinearGradientBrush>
+                                                </TextBlock.Foreground>
+                                            </TextBlock>
+                                            <telerik:RadRating x:Name="Rating"
+      													   Margin="15 0"
+      													   HorizontalAlignment="Center"
+      													   Value="3" />
+                                        </StackPanel>
+                                    </Border>
+                                </StackPanel>
+                            </Border>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <!-- << raddiagram-howto-create-custom-shape-block_4-xaml -->
+    </Window.Resources>
+    <Grid>
+
+
+        <!-- >> raddiagram-howto-create-custom-shape-block_5-xaml -->
+        <telerik:RadDiagram>
+            <local:CustomShape />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-howto-create-custom-shape-block_5-xaml -->
+
+    </Grid>
+</Window>

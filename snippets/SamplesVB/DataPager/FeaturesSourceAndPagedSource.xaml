@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.DataPager.FeaturesSourceAndPagedSource"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:telerikGrid="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSourceAndPagedSource" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatapager-features-source-and-paged-source-block_3-xaml -->
+        <ListBox Name="itemsControl"/>
+        <telerikGrid:RadDataPager Name="radDataPager" PageSize="10" DisplayMode="All"/>
+        <!-- << raddatapager-features-source-and-paged-source-block_3-xaml -->
+
+        <!-- >> raddatapager-features-source-and-paged-source-block_4-xaml -->
+        <ListBox Name="itemsControl2"
+                 ItemsSource="{Binding PagedSource, ElementName=radDataPager}"/>
+        <telerikGrid:RadDataPager Name="radDataPager2"
+                       Source="{Binding myItemsSource}"
+                       PageSize="10"
+                       DisplayMode="All"/>
+        <!-- << raddatapager-features-source-and-paged-source-block_4-xaml -->
+
+    </Grid>
+</Window>

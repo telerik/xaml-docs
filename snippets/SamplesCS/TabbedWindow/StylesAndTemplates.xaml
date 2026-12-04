@@ -1,0 +1,75 @@
+<Window x:Class="WpfApplication.SamplesCS.TabbedWindow.StylesAndTemplates"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.TabbedWindow"
+        Title="StylesAndTemplates" Height="450" Width="800">
+    <Grid>
+        <telerik:RadTabbedWindow>
+            <!-- >> radtabbedwindow-styles-and-templates-block_1-xaml -->
+            <telerik:RadTabbedWindow.AddButtonStyle>
+                <Style TargetType="telerik:RadButton" BasedOn="{StaticResource AddItemsButtonStyle}">
+                    <Setter Property="MinWidth" Value="36" />
+                    <Setter Property="MinHeight" Value="36" />
+                </Style>
+            </telerik:RadTabbedWindow.AddButtonStyle>
+            <!-- << radtabbedwindow-styles-and-templates-block_1-xaml -->
+        </telerik:RadTabbedWindow>
+
+        <telerik:RadTabbedWindow>
+            <!-- >> radtabbedwindow-styles-and-templates-block_2-xaml -->
+            <telerik:RadTabbedWindow.ItemContainerStyle>
+                <Style TargetType="telerik:RadTabItem" BasedOn="{StaticResource RadTabbedWindowTabItemStyle}">
+                    <Setter Property="MinHeight" Value="40" />
+                    <Setter Property="Background" Value="Red" />
+                    <Setter Property="FontWeight" Value="Bold" />
+                    <Setter Property="PinButtonVisibility" Value="Visible" />
+                    <Setter Property="CloseButtonVisibility" Value="Visible"/>
+                </Style>
+            </telerik:RadTabbedWindow.ItemContainerStyle>
+            <!-- << radtabbedwindow-styles-and-templates-block_2-xaml -->
+        </telerik:RadTabbedWindow>
+
+        <!-- >> radtabbedwindow-styles-and-templates-block_5-xaml -->
+        <telerik:RadTabbedWindow ItemContainerStyle="{x:Null}">
+            <telerik:RadTabbedWindow.ItemContainerStyleSelector>
+                <local:MyTabItemStyleSelector>
+                    <local:MyTabItemStyleSelector.ProgressStyle>
+                        <Style TargetType="telerik:RadTabItem" BasedOn="{StaticResource RadTabbedWindowTabItemStyle}">
+                            <Setter Property="Background" Value="LightGreen" />
+                            <Setter Property="FontWeight" Value="Bold" />
+                        </Style>
+                    </local:MyTabItemStyleSelector.ProgressStyle>
+                    <local:MyTabItemStyleSelector.NormalStyle>
+                        <Style TargetType="telerik:RadTabItem" BasedOn="{StaticResource RadTabbedWindowTabItemStyle}" />
+                    </local:MyTabItemStyleSelector.NormalStyle>
+                </local:MyTabItemStyleSelector>
+            </telerik:RadTabbedWindow.ItemContainerStyleSelector>
+        </telerik:RadTabbedWindow>
+        <!-- << radtabbedwindow-styles-and-templates-block_5-xaml -->
+
+        <telerik:RadTabbedWindow>
+            <!-- >> radtabbedwindow-styles-and-templates-block_6-xaml -->
+            <telerik:RadTabbedWindow.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <Ellipse Width="10" Height="10" Fill="LightGreen" />
+                        <TextBlock Text="{Binding Header}" FontWeight="Bold" Margin="5 0 0 0" />
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadTabbedWindow.ItemTemplate>
+            <!-- << radtabbedwindow-styles-and-templates-block_6-xaml -->
+        </telerik:RadTabbedWindow>
+
+        <telerik:RadTabbedWindow>
+            <!-- >> radtabbedwindow-styles-and-templates-block_7-xaml -->
+            <telerik:RadTabbedWindow.ContentTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding Content}" FontWeight="Bold" />
+                </DataTemplate>
+            </telerik:RadTabbedWindow.ContentTemplate>
+            <!-- << radtabbedwindow-styles-and-templates-block_7-xaml -->
+        </telerik:RadTabbedWindow>
+
+    </Grid>
+</Window>

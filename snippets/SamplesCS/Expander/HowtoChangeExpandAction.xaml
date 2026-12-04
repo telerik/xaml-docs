@@ -1,0 +1,56 @@
+<Window x:Class="WpfApplication.SamplesCS.Expander.HowtoChangeExpandAction"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoChangeExpandAction" Height="450" Width="800">
+    <Grid>
+        <!-- >> radexpander-howto-change-expand-action-example_1_setting_clickmode_to_release-xaml -->
+        <StackPanel>
+            <TextBox Text="Focused" />
+            <telerik:RadExpander ClickMode="Release"
+                                ExpandDirection="Down" 
+                                Header="Down">
+                <StackPanel Orientation="Horizontal">
+                    <Ellipse Width="99"  
+                            Height="99" 
+                            Margin="5" 
+                            Fill="Green" />
+                </StackPanel>
+            </telerik:RadExpander>
+        </StackPanel>
+        <!-- << radexpander-howto-change-expand-action-example_1_setting_clickmode_to_release-xaml -->
+
+        <!-- >> radexpander-howto-change-expand-action-example_2_setting_clickmode_to_press-xaml -->
+        <StackPanel>
+            <TextBox Text="Focused" />
+            <telerik:RadExpander ClickMode="Press"
+                                ExpandDirection="Down" 
+                                Header="Down">
+                <StackPanel Orientation="Horizontal">
+                    <Ellipse Width="99"  
+                            Height="99" 
+                            Margin="5" 
+                            Fill="Green" />
+                </StackPanel>
+            </telerik:RadExpander>
+        </StackPanel>
+        <!-- << radexpander-howto-change-expand-action-example_2_setting_clickmode_to_press-xaml -->
+
+        <!-- >> radexpander-howto-change-expand-action-example_3_setting_clickmode_to_hover-xaml -->
+        <StackPanel>
+            <TextBox Text="Focused" />
+            <telerik:RadExpander ClickMode="Hover"
+                                ExpandDirection="Down" 
+                                Header="Down">
+                <StackPanel Orientation="Horizontal">
+                    <Ellipse Width="99"  
+                            Height="99" 
+                            Margin="5" 
+                            Fill="Green" />
+                </StackPanel>
+            </telerik:RadExpander>
+        </StackPanel>
+        <!-- << radexpander-howto-change-expand-action-example_3_setting_clickmode_to_hover-xaml -->
+
+    </Grid>
+</Window>

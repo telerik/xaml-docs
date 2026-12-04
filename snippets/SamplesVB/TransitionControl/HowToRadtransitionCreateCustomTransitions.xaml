@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.TransitionControl.HowToRadtransitionCreateCustomTransitions"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:customTransitions="clr-namespace:WpfApplication.SamplesCS.TransitionControl.Scenario78"
+        Title="HowToRadtransitionCreateCustomTransitions" Height="450" Width="800">
+    <Grid>
+
+
+        <!-- >> radtransitioncontrol-how-to-radtransition-create-custom-transitions-block_10-xaml -->
+        <telerik:RadTransitionControl x:Name="radTransitionControl">
+            <telerik:RadTransitionControl.Transition>
+                <customTransitions:CircleRevealTransition FuzzyAmount="0.2" />
+            </telerik:RadTransitionControl.Transition>
+        </telerik:RadTransitionControl>
+        <!-- << radtransitioncontrol-how-to-radtransition-create-custom-transitions-block_10-xaml -->
+
+    </Grid>
+</Window>

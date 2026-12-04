@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesOriginvalue"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesOriginvalue" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-originvalue-example_1_barseries_with_originvalue-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries OriginValue="2" PaletteMode="DataPoint">
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="1" Value="10"/>
+                        <telerik:CategoricalDataPoint Category="2" Value="4"/>
+                        <telerik:CategoricalDataPoint Category="3" Value="7"/>
+                        <telerik:CategoricalDataPoint Category="4" Value="11"/>
+                        <telerik:CategoricalDataPoint Category="5" Value="15"/>
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-originvalue-example_1_barseries_with_originvalue-xaml -->
+
+    </Grid>
+</Window>

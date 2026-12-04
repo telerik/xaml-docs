@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesOverviewGrouping"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesOverviewGrouping" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-overview-grouping-example_1_grouping_applied_through_xaml-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                        AutoGenerateColumns="False">
+            <telerik:RadGridView.GroupDescriptors>
+                <telerik:GroupDescriptor Member="Country"
+                                    SortDirection="Ascending" />
+                <!--You can add more group descriptors here-->
+            </telerik:RadGridView.GroupDescriptors>
+        </telerik:RadGridView>
+        <!-- << radgridview-features-overview-grouping-example_1_grouping_applied_through_xaml-xaml -->
+
+    </Grid>
+</Window>

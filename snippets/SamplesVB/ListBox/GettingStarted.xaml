@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.ListBox.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radlistbox-getting-started-block_1-xaml -->
+        <telerik:RadListBox x:Name="radListBox" Width="200" />
+        <!-- << radlistbox-getting-started-block_1-xaml -->
+
+        <!-- >> radlistbox-getting-started-block_2-xaml -->
+        <telerik:RadListBox  Width="200" >
+            <telerik:RadListBoxItem Content="Australia" />
+            <telerik:RadListBoxItem Content="Brazil" />
+            <telerik:RadListBoxItem Content="Canada" />
+            <telerik:RadListBoxItem Content="China" />
+            <telerik:RadListBoxItem Content="England" />
+            <telerik:RadListBoxItem Content="Germany" />
+        </telerik:RadListBox>
+        <!-- << radlistbox-getting-started-block_2-xaml -->
+
+        <!-- >> radlistbox-getting-started-block_3-xaml -->
+        <telerik:RadListBox  Width="200" 
+						ItemsSource="{Binding Items}"/>
+        <!-- << radlistbox-getting-started-block_3-xaml -->
+
+    </Grid>
+</Window>

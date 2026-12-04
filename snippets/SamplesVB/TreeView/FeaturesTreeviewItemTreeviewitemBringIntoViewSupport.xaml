@@ -1,0 +1,35 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesTreeviewItemTreeviewitemBringIntoViewSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesTreeviewItemTreeviewitemBringIntoViewSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-treeview-item-treeviewitem-bring-into-view-support-block_1-xaml -->
+        <Grid x:Name="LayoutRoot"
+			Background="White">
+            <Grid.Resources>
+                <DataTemplate x:Key="treeViewTemplate">
+                    <TextBlock Text="{Binding Title}" />
+                </DataTemplate>
+            </Grid.Resources>
+            <telerik:RadTreeView x:Name="RadTreeView">
+                <telerik:RadTreeViewItem x:Name="RadTreeViewItem"
+									 Header="MyItems"
+									 ItemTemplate="{StaticResource treeViewTemplate}">
+                </telerik:RadTreeViewItem>
+            </telerik:RadTreeView>
+        </Grid>
+        <!-- << radtreeview-features-treeview-item-treeviewitem-bring-into-view-support-block_1-xaml -->
+
+        <!-- >> radtreeview-features-treeview-item-treeviewitem-bring-into-view-support-block_8-xaml -->
+        <telerik:RadTreeView x:Name="myTreeView" Width="300" IsVirtualizing="True" telerik:TextSearch.TextPath="Name">
+            <telerik:RadTreeView.ItemTemplate>
+                <HierarchicalDataTemplate ItemsSource="{Binding Children}">
+                    <TextBlock Text="{Binding Name}" />
+                </HierarchicalDataTemplate>
+            </telerik:RadTreeView.ItemTemplate>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-treeview-item-treeviewitem-bring-into-view-support-block_8-xaml -->
+
+    </Grid>
+</Window>

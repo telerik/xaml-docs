@@ -1,0 +1,15 @@
+<Window x:Class="WpfApplication.SamplesCS.DataPager.FeaturesInfinitePaging"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesInfinitePaging" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatapager-features-infinite-paging-block_1-xaml -->
+
+        <telerik:RadDataPager x:Name="radDataPager"
+                                PageSize="5"
+                                IsTotalItemCountFixed="True" />
+        <!-- << raddatapager-features-infinite-paging-block_1-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.GanttView.FeaturesItemsHighlighting"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesItemsHighlighting" Height="450" Width="800">
+    <Grid>
+        <!-- >> radganttview-features-items-highlighting-block_3-xaml -->
+        <telerik:RadGanttView x:Name="ganttView" 
+                              TasksSource="{Binding Tasks}" 
+                              HighlightedItemsSource="{Binding HighlightedTasks}" />
+        <!-- << radganttview-features-items-highlighting-block_3-xaml -->
+
+    </Grid>
+</Window>

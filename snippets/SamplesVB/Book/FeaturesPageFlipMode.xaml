@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.Book.FeaturesPageFlipMode"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesPageFlipMode" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbook-features-page-flip-mode-block_1-xaml -->
+        <telerik:RadBook Margin="50" x:Name="RadBook1" PageFlipMode="DoubleClick" />
+        <!-- << radbook-features-page-flip-mode-block_1-xaml -->
+
+    </Grid>
+</Window>

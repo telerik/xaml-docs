@@ -1,0 +1,13 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToDragAndDropDisableDropSpecificLocation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToDragAndDropDisableDropSpecificLocation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-how-to-drag-and-drop-disable-drop-specific-location-block_1-xaml -->
+        <telerik:RadTreeViewItem Header="Tennis" IsDropAllowed="False">
+        </telerik:RadTreeViewItem>
+        <!-- << radtreeview-how-to-drag-and-drop-disable-drop-specific-location-block_1-xaml -->
+
+    </Grid>
+</Window>

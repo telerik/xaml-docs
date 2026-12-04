@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FilteringHowToDisableFilteringForASpecificColumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FilteringHowToDisableFilteringForASpecificColumn" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-filtering-how-to-disable-filtering-for-a-specific-column-example_1_disable_the_filtering_of_the_name_column_in_xaml-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" IsFilterable="False" />
+                <!-- << radgridview-filtering-how-to-disable-filtering-for-a-specific-column-example_1_disable_the_filtering_of_the_name_column_in_xaml-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+    </Grid>
+</Window>

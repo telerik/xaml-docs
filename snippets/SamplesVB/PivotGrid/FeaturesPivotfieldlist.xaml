@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesPivotfieldlist"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="FeaturesPivotfieldlist" Height="450" Width="800">
+    <Grid>
+
+        <!-- >> radpivotgrid-features-pivotfieldlist-block_1-xaml -->
+        <pivot:RadPivotFieldList x:Name="radPivotFieldList1" Grid.Column="1" />
+        <!-- << radpivotgrid-features-pivotfieldlist-block_1-xaml -->
+
+        <!-- >> radpivotgrid-features-pivotfieldlist-block_2-xaml -->
+        <pivot:RadPivotFieldList x:Name="radPivotFieldList2" Grid.Column="1"  DataProvider="{StaticResource LocalDataProvider}"/>
+        <!-- << radpivotgrid-features-pivotfieldlist-block_2-xaml -->
+
+    </Grid>
+</Window>

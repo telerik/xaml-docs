@@ -1,0 +1,44 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.EmptyDataPoints"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="EmptyDataPoints" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-empty-data-points-adding_an_empty_data_point_in_lineseries-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis PlotMode="OnTicksPadded" />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:LineSeries>
+                <telerik:LineSeries.DefaultVisualStyle>
+                    <Style TargetType="Path">
+                        <Setter Property="Width" Value="8"/>
+                        <Setter Property="Height" Value="8"/>
+                        <Setter Property="Fill" Value="#27C106"/>
+                    </Style>
+                </telerik:LineSeries.DefaultVisualStyle>
+                <telerik:LineSeries.DataPoints>
+                    <telerik:CategoricalDataPoint Category="C1" Value="10" />
+                    <telerik:CategoricalDataPoint Category="C2" Value="5" />
+                    <telerik:CategoricalDataPoint Category="C3" Value="8" />
+                    <telerik:CategoricalDataPoint Category="C4" Value="{x:Null}" />
+                    <telerik:CategoricalDataPoint Category="C5" Value="10" />
+                    <telerik:CategoricalDataPoint Category="C6" Value="4" />
+                    <telerik:CategoricalDataPoint Category="C7" Value="10" />
+                    <telerik:CategoricalDataPoint Category="C8" Value="3" />
+                    <telerik:CategoricalDataPoint Category="C9" Value="8" />
+                    <telerik:CategoricalDataPoint Category="C10" Value="2" />
+                </telerik:LineSeries.DataPoints>
+            </telerik:LineSeries>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-empty-data-points-adding_an_empty_data_point_in_lineseries-xaml -->
+
+        <!-- >> radchartview-empty-data-points-setting_up_chart_series_in_data_binding_scenario-xaml -->
+        <telerik:LineSeries CategoryBinding="Category" ValueBinding="Value" ItemsSource="{Binding MyDataItems}" />
+        <!-- << radchartview-empty-data-points-setting_up_chart_series_in_data_binding_scenario-xaml -->
+
+    </Grid>
+</Window>

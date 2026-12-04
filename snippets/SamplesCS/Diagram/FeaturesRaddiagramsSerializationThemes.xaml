@@ -1,0 +1,13 @@
+<Application xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- >> raddiagram-features-raddiagrams-serialization-style_containing_position_binding_in_application_s_resources-xaml -->
+    <Application.Resources>
+        <Style TargetType="telerik:RadDiagramShape">
+            <Setter Property="Position" Value="{Binding Position, Mode=TwoWay}" />
+        </Style>
+    </Application.Resources>
+    <!-- << raddiagram-features-raddiagrams-serialization-style_containing_position_binding_in_application_s_resources-xaml -->
+
+</Application>

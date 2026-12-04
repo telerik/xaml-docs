@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.ExpressionEditor.ExpressionsErrorHandling"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ExpressionsErrorHandling" Height="450" Width="800">
+    <Grid>
+        <!-- >> radexpressioneditor-expressions-error-handling-example_1_handling_the_expressionerror_event-xaml -->
+        this.expressionEditor.ExpressionError += (s, e) =>
+        {
+            var errors = string.Join("\n", this.expressionEditor.Errors.Select(er => er.Message));
+        
+            // display the errors to the user
+        };
+        <!-- << radexpressioneditor-expressions-error-handling-example_1_handling_the_expressionerror_event-xaml -->
+
+    </Grid>
+</Window>

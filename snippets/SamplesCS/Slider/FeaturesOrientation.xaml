@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.Slider.FeaturesOrientation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesOrientation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radslider-features-orientation-block_1-xaml -->
+        <telerik:RadSlider Orientation="Horizontal" />
+        <!-- << radslider-features-orientation-block_1-xaml -->
+
+        <!-- >> radslider-features-orientation-block_2-xaml -->
+        <telerik:RadSlider Orientation="Vertical" />
+        <!-- << radslider-features-orientation-block_2-xaml -->
+
+    </Grid>
+</Window>

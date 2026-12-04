@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.DataForm.ValidationUseValidationsummaryOutsideRaddataform"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:telerikDataForm="clr-namespace:Telerik.Windows.Controls.Data.DataForm;assembly=Telerik.Windows.Controls.Data"
+        Title="ValidationUseValidationsummaryOutsideRaddataform" Height="450" Width="800">
+    <Grid>
+        <TextBlock>
+        <!-- >> raddataform-validation-use-validationsummary-outside-raddataform-block_1-xaml -->
+        xmlns:telerikDataForm="clr-namespace:Telerik.Windows.Controls.Data.DataForm;assembly=Telerik.Windows.Controls.Data"
+        <!-- << raddataform-validation-use-validationsummary-outside-raddataform-block_1-xaml -->
+        </TextBlock>
+
+        <!-- >> raddataform-validation-use-validationsummary-outside-raddataform-example_1_defining_the_dataformvalidationsummary_control-xaml -->
+        <telerikDataForm:DataFormValidationSummary x:Name="ValidationSummary" />
+        <!-- << raddataform-validation-use-validationsummary-outside-raddataform-example_1_defining_the_dataformvalidationsummary_control-xaml -->
+
+    </Grid>
+</Window>

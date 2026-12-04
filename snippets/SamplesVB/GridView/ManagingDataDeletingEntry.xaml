@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ManagingDataDeletingEntry"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ManagingDataDeletingEntry" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-managing-data-deleting-entry-block_1-xaml -->
+        <StackPanel x:Name="LayoutRoot">
+            <Button Content="Delete"
+            Click="Button_Click" />
+            <telerik:RadGridView x:Name="radGridView"
+                             AutoGenerateColumns="False">
+                <!--...-->
+            </telerik:RadGridView>
+        </StackPanel>
+        <!-- << radgridview-managing-data-deleting-entry-block_1-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,58 @@
+<Window x:Class="WpfApplication.SamplesCS.ContextMenu.HowToUseRadcontextmenuWithRadgridview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToUseRadcontextmenuWithRadgridview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcontextmenu-how-to-use-radcontextmenu-with-radgridview-example_1_radgridview_definition-xaml -->
+        <telerik:RadGridView x:Name="radGridView" AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding FirstName}" Header="First Name"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding LastName}" Header="Last Name"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Age}" Header="Age"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding IsMarried}" Header="Married"/>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radcontextmenu-how-to-use-radcontextmenu-with-radgridview-example_1_radgridview_definition-xaml -->
+
+        <!-- >> radcontextmenu-how-to-use-radcontextmenu-with-radgridview-example_2_add_radcontextmenu_to_radgridview-xaml -->
+        <telerik:RadGridView x:Name="radGridView1" AutoGenerateColumns="False">
+            <telerik:RadContextMenu.ContextMenu>
+                <telerik:RadContextMenu x:Name="GridContextMenu" />
+            </telerik:RadContextMenu.ContextMenu>
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding FirstName}" Header="First Name"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding LastName}" Header="Last Name"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Age}" Header="Age"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding IsMarried}" Header="Married"/>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radcontextmenu-how-to-use-radcontextmenu-with-radgridview-example_2_add_radcontextmenu_to_radgridview-xaml -->
+
+        <Grid>
+            <Grid.Resources>
+                <!-- >> radcontextmenu-how-to-use-radcontextmenu-with-radgridview-example_4_the_itemcontainerstyle-xaml -->
+                <Style x:Key="MenuItemContainerStyle" TargetType="telerik:RadMenuItem">
+                    <Setter Property="Header" Value="{Binding Text}"/>
+                    <Setter Property="ItemsSource" Value="{Binding SubItems}"/>
+                    <Setter Property="IsEnabled" Value="{Binding IsEnabled}"/>
+                </Style>
+                <!-- << radcontextmenu-how-to-use-radcontextmenu-with-radgridview-example_4_the_itemcontainerstyle-xaml -->
+            </Grid.Resources>
+        </Grid>
+
+        <!-- >> radcontextmenu-how-to-use-radcontextmenu-with-radgridview-example_8_attach_the_opened_event_handler-xaml -->
+        <telerik:RadContextMenu x:Name="GridContextMenu2"
+                                ItemContainerStyle="{StaticResource MenuItemContainerStyle}"
+                                Opened="GridContextMenu_Opened" />
+        <!-- << radcontextmenu-how-to-use-radcontextmenu-with-radgridview-example_8_attach_the_opened_event_handler-xaml -->
+
+        <!-- >> radcontextmenu-how-to-use-radcontextmenu-with-radgridview-example_10_attach_the_itemclick_event_handler-xaml -->
+        <telerik:RadContextMenu x:Name="GridContextMenu3"
+                                ItemContainerStyle="{StaticResource MenuItemContainerStyle}"
+                                Opened="GridContextMenu_Opened"
+                                ItemClick="GridContextMenu_ItemClick" />
+        <!-- << radcontextmenu-how-to-use-radcontextmenu-with-radgridview-example_10_attach_the_itemclick_event_handler-xaml -->
+
+    </Grid>
+</Window>

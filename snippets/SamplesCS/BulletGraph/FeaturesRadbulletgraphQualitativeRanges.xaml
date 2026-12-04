@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.BulletGraph.FeaturesRadbulletgraphQualitativeRanges"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRadbulletgraphQualitativeRanges" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbulletgraph-features-radbulletgraph-qualitative-ranges-example_1_showing_qualitative_ranges-xaml -->
+        <telerik:RadHorizontalBulletGraph FeaturedMeasure="40" 
+        									  ComparativeMeasure="65"                                           
+        									  ProjectedValue="60">
+            <telerik:RadHorizontalBulletGraph.QualitativeRanges>
+                <telerik:QualitativeRange Brush="#83904D" Value="30" />
+                <telerik:QualitativeRange Brush="#A2B44C" Value="70" />
+                <telerik:QualitativeRange Brush="#D8E841" Value="100"/>
+            </telerik:RadHorizontalBulletGraph.QualitativeRanges>
+        </telerik:RadHorizontalBulletGraph>
+        <!-- << radbulletgraph-features-radbulletgraph-qualitative-ranges-example_1_showing_qualitative_ranges-xaml -->
+
+        <!-- >> radbulletgraph-features-radbulletgraph-qualitative-ranges-example_2_using_the_quality_brushes-xaml -->
+        <telerik:RadHorizontalBulletGraph x:Name="radBulletGraph" 
+        									  FeaturedMeasure="40" 
+        									  ComparativeMeasure="65" 
+        									  ProjectedValue="60">
+            <telerik:RadHorizontalBulletGraph.QualitativeRanges>
+                <telerik:QualitativeRange Brush="{Binding ElementName=radBulletGraph, Path=QualityPoorBrush}" Value="30" />
+                <telerik:QualitativeRange Brush="{Binding ElementName=radBulletGraph, Path=QualitySatisfactoryBrush}" Value="70" />
+                <telerik:QualitativeRange Brush="{Binding ElementName=radBulletGraph, Path=QualityGoodBrush}" />
+            </telerik:RadHorizontalBulletGraph.QualitativeRanges>
+        </telerik:RadHorizontalBulletGraph>
+        <!-- << radbulletgraph-features-radbulletgraph-qualitative-ranges-example_2_using_the_quality_brushes-xaml -->
+
+    </Grid>
+</Window>

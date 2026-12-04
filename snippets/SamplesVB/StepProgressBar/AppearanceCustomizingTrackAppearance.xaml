@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.StepProgressBar.AppearanceCustomizingTrackAppearance"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AppearanceCustomizingTrackAppearance" Height="450" Width="800">
+    <Grid>
+        <!-- >> radstepprogressbar-appearance-customizing-track-appearance-block_1-xaml -->
+        <telerik:RadStepProgressBar TrackFill="#34A852" TrackThickness="30" SelectedIndex="1">
+            <telerik:RadStepProgressBarItem Content="Step 1" />
+            <telerik:RadStepProgressBarItem Content="Step 2" />
+            <telerik:RadStepProgressBarItem Content="Step 3" />
+        </telerik:RadStepProgressBar>
+        <!-- << radstepprogressbar-appearance-customizing-track-appearance-block_1-xaml -->
+
+    </Grid>
+</Window>

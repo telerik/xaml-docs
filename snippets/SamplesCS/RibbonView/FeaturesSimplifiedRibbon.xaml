@@ -1,0 +1,47 @@
+<Window x:Class="WpfApplication.SamplesCS.RibbonView.FeaturesSimplifiedRibbon"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSimplifiedRibbon" Height="450" Width="800">
+    <Grid>
+        <!-- >> radribbonview-features-simplified-ribbon-block_1-xaml -->
+        <telerik:RadRibbonView ApplicationName="Example" Title="RibbonView" ShowLayoutModeButton="True" SimplifiedContentHeight="40">
+            <telerik:RadRibbonView.Resources>
+                <DataTemplate x:Key="IconTemplate">
+                    <Image Stretch="Fill" Width="16" Height="16" Source="{Binding}" />
+                </DataTemplate>
+            </telerik:RadRibbonView.Resources>
+
+            <telerik:RadRibbonTab Header="Home">
+                <telerik:RadRibbonTab.SimplifiedItems>
+                    <telerik:RadRibbonGroup Header="Clipboard">
+                        <telerik:RadRibbonSplitButton SmallImage="{telerik:RadGlyph Glyph=&#xe65d;}"
+                        Size="Small">
+                            <telerik:RadRibbonSplitButton.DropDownContent>
+                                <telerik:RadContextMenu>
+                                    <telerik:RadMenuItem Header="Cut"  Icon="{telerik:RadGlyph Type=Image, Glyph=&#xe65e;}" IconTemplate="{StaticResource IconTemplate}" />
+                                    <telerik:RadMenuItem Header="Copy"   Icon="{telerik:RadGlyph Type=Image, Glyph=&#xe65d;}" IconTemplate="{StaticResource IconTemplate}" />
+                                    <telerik:RadMenuItem Header="Paste"  Icon="{telerik:RadGlyph Type=Image, Glyph=&#xe65f;}" IconTemplate="{StaticResource IconTemplate}" />
+                                </telerik:RadContextMenu>
+                            </telerik:RadRibbonSplitButton.DropDownContent>
+                        </telerik:RadRibbonSplitButton>
+                    </telerik:RadRibbonGroup>
+                </telerik:RadRibbonTab.SimplifiedItems>
+
+                <telerik:RadRibbonGroup Header="Clipboard">
+                    <telerik:RadCollapsiblePanel>
+                        <telerik:RadRibbonButton Text="Cut" SmallImage="{telerik:RadGlyph Glyph=&#xe65e;}" />
+                        <telerik:RadRibbonButton Text="Copy" SmallImage="{telerik:RadGlyph Glyph=&#xe65d;}" />
+                        <telerik:RadRibbonButton Text="Paste" SmallImage="{telerik:RadGlyph Glyph=&#xe65f;}" />
+                    </telerik:RadCollapsiblePanel>
+                </telerik:RadRibbonGroup>
+            </telerik:RadRibbonTab>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-features-simplified-ribbon-block_1-xaml -->
+
+        <!-- >> radribbonview-features-simplified-ribbon-block_2-xaml -->
+        <telerik:RadRibbonView x:Name="ribbonView" ApplicationName="Example"  Title="RibbonView" ShowLayoutModeButton="True" LayoutModeButtonContent="Simplify" />
+        <!-- << radribbonview-features-simplified-ribbon-block_2-xaml -->
+
+    </Grid>
+</Window>

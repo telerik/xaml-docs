@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.NumericUpDown.StylesAndTemplatesStylingTheRadnumericupdown"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingTheRadnumericupdown" Height="450" Width="800">
+    <Grid>
+        <!-- >> radnumericupdown-styles-and-templates-styling-the-radnumericupdown-block_1-xaml -->
+        <StackPanel>
+            <StackPanel.Resources>
+                <!-- If you are using the NoXaml binaries, you should base the style on the default one like so:-->
+                <!--<Style TargetType="telerik:RadNumericUpDown" BasedOn="{StaticResource RadNumericUpDownStyle}">-->
+
+                <Style TargetType="telerik:RadNumericUpDown">
+                    <Setter Property="Background" Value="Red" />
+                </Style>
+            </StackPanel.Resources>
+            <telerik:RadNumericUpDown Value="1" />
+        </StackPanel>
+        <!-- << radnumericupdown-styles-and-templates-styling-the-radnumericupdown-block_1-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.FeaturesDefiningPropertysets"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.PropertyGrid"
+        Title="FeaturesDefiningPropertysets" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpropertygrid-features-defining-propertysets-block_2-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <local:ViewModel x:Key="ViewModel" />
+            </Grid.Resources>
+            <telerik:RadPropertyGrid DataContext="{StaticResource ViewModel}" Item="{Binding Shapes}" />
+        </Grid>
+        <!-- << radpropertygrid-features-defining-propertysets-block_2-xaml -->
+
+        <!-- >> radpropertygrid-features-defining-propertysets-block_5-xaml -->
+        <Grid x:Name="LayoutRoot">
+            <Grid.Resources>
+                <local:ViewModel x:Key="vm" />
+                <local:MyConverter x:Key="cnv" />
+                <DataTemplate x:Key="editorTemplate">
+                    <telerik:RadNumericUpDown Value="{Binding CurrentPropertySet[CornersCount], Mode=TwoWay, Converter={StaticResource cnv}}" />
+                </DataTemplate>
+            </Grid.Resources>
+            <telerik:RadPropertyGrid DataContext="{StaticResource vm}" 
+	                         Item="{Binding Shapes}" 
+	                         PropertySetMode="Union" 
+	                         AutoGeneratingPropertyDefinition="RadPropertyGrid_AutoGeneratingPropertyDefinition"/>
+        </Grid>
+        <!-- << radpropertygrid-features-defining-propertysets-block_5-xaml -->
+
+        <!-- >> radpropertygrid-features-defining-propertysets-block_8-xaml -->
+        <telerik:RadPropertyGrid DataContext="{StaticResource vm}"
+								 Item="{Binding Shapes}"
+								 PropertySetMode="Union"
+								 telerik:PropertySet.ShouldAddNullForNonMatchingValues="True"/>
+        <!-- << radpropertygrid-features-defining-propertysets-block_8-xaml -->
+
+    </Grid>
+</Window>

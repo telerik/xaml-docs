@@ -1,0 +1,79 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.HowToFreezeTheLayout"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToFreezeTheLayout" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-how-to-freeze-the-layout-block_1-xaml -->
+        <telerik:RadDocking x:Name="radDocking">
+
+            <telerik:RadSplitContainer InitialPosition="DockedLeft">
+                <telerik:RadPaneGroup>
+                    <telerik:RadPane x:Name="radPane1" Header="Pane 1">
+                        <TextBlock Text="Some simple text here"/>
+                    </telerik:RadPane>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+
+            <telerik:RadSplitContainer InitialPosition="DockedRight">
+                <telerik:RadPaneGroup>
+                    <telerik:RadPane x:Name="radPane2" Header="Pane 2">
+                        <TextBlock Text="Some simple text here"/>
+                    </telerik:RadPane>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+
+            <telerik:RadSplitContainer InitialPosition="DockedTop">
+                <telerik:RadPaneGroup>
+                    <telerik:RadPane x:Name="radPane3" Header="Pane 3">
+                        <TextBlock Text="Some simple text here"/>
+                    </telerik:RadPane>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+
+            <telerik:RadSplitContainer InitialPosition="DockedBottom">
+                <telerik:RadPaneGroup>
+                    <telerik:RadPane x:Name="radPane4" Header="Pane 4">
+                        <TextBlock Text="Some simple text here"/>
+                    </telerik:RadPane>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+
+        </telerik:RadDocking>
+        <!-- << raddocking-how-to-freeze-the-layout-block_1-xaml -->
+
+        <!-- >> raddocking-how-to-freeze-the-layout-block_2-xaml -->
+        <!--...-->
+        <telerik:RadPane x:Name="radPane10" Header="Pane 1" CanUserClose="False"/>
+        <!--...-->
+        <telerik:RadPane x:Name="radPane20" Header="Pane 2" CanUserClose="False"/>
+        <!--...-->
+        <telerik:RadPane x:Name="radPane30" Header="Pane 3" CanUserClose="False"/>
+        <!--...-->
+        <telerik:RadPane x:Name="radPane40" Header="Pane 4" CanUserClose="False"/>
+        <!-- << raddocking-how-to-freeze-the-layout-block_2-xaml -->
+
+        <!-- >> raddocking-how-to-freeze-the-layout-block_3-xaml -->
+        <!--...-->
+        <telerik:RadPane x:Name="radPane11" Header="Pane 1" CanUserClose="False" CanUserPin="False"/>
+        <!--...-->
+        <telerik:RadPane x:Name="radPane21" Header="Pane 2" CanUserClose="False" CanUserPin="False"/>
+        <!--...-->
+        <telerik:RadPane x:Name="radPane31" Header="Pane 3" CanUserClose="False" CanUserPin="False"/>
+        <!--...-->
+        <telerik:RadPane x:Name="radPane41" Header="Pane 4" CanUserClose="False" CanUserPin="False"/>
+        <!-- << raddocking-how-to-freeze-the-layout-block_3-xaml -->
+
+        <!-- >> raddocking-how-to-freeze-the-layout-block_4-xaml -->
+        <!--...-->
+        <telerik:RadPane x:Name="radPane12" Header="Pane 1" CanUserClose="False" CanUserPin="False" CanFloat="False"/>
+        <!--...-->
+        <telerik:RadPane x:Name="radPane22" Header="Pane 2" CanUserClose="False" CanUserPin="False" CanFloat="False"/>
+        <!--...-->
+        <telerik:RadPane x:Name="radPane32" Header="Pane 3" CanUserClose="False" CanUserPin="False" CanFloat="False"/>
+        <!--...-->
+        <telerik:RadPane x:Name="radPane42" Header="Pane 4" CanUserClose="False" CanUserPin="False" CanFloat="False"/>
+        <!-- << raddocking-how-to-freeze-the-layout-block_4-xaml -->
+
+    </Grid>
+</Window>

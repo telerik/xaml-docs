@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.Spreadsheet.SheetSelector"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:spreadsheetControls="clr-namespace:Telerik.Windows.Controls.Spreadsheet.Controls;assembly=Telerik.Windows.Controls.Spreadsheet"
+        Title="SheetSelector" Height="450" Width="800">
+    <Grid>
+        <!-- >> radspreadsheet-sheet-selector-block_1-xaml -->
+        <telerik:RadSpreadsheet spreadsheetControls:RadSpreadsheetSheetSelector.IsSheetSelectorVisible="False"/>
+        <!-- << radspreadsheet-sheet-selector-block_1-xaml -->
+
+        <!-- >> radspreadsheet-sheet-selector-block_2-xaml -->
+        <telerik:RadSpreadsheet spreadsheetControls:RadSpreadsheetSheetSelector.IsAddButtonVisible="False"/>
+        <!-- << radspreadsheet-sheet-selector-block_2-xaml -->
+
+        <!-- >> radspreadsheet-sheet-selector-block_4-xaml -->
+        <telerik:RadSpreadsheet>
+            <telerik:RadSpreadsheet.SheetSelectorContextMenu>
+                <telerik:RadContextMenu>
+                    <telerik:RadMenuItem Header="Option A" Click="OnOptionAClick"/>
+                    <telerik:RadMenuItem Header="Option B" Click="OnOptionBClick"/>
+                </telerik:RadContextMenu>
+            </telerik:RadSpreadsheet.SheetSelectorContextMenu>
+        </telerik:RadSpreadsheet>
+        <!-- << radspreadsheet-sheet-selector-block_4-xaml -->
+
+    </Grid>
+</Window>

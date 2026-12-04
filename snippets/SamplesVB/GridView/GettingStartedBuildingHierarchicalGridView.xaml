@@ -1,0 +1,70 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.GettingStartedBuildingHierarchicalGridView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedBuildingHierarchicalGridView" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-getting-started-building-hierarchical-grid-view-defining_the_radgridview-xaml -->
+        <telerik:RadGridView x:Name="HierarchicalGridView"
+                         AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Id}"
+                                        Header="Id" />
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"
+                                        Header="Name" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-getting-started-building-hierarchical-grid-view-defining_the_radgridview-xaml -->
+
+        <!-- >> radgridview-getting-started-building-hierarchical-grid-view-defining_childtabledefinitions-xaml -->
+        <telerik:RadGridView AutoGenerateColumns="False">
+            <telerik:RadGridView.ChildTableDefinitions>
+        
+                <telerik:GridViewTableDefinition>
+                    <telerik:GridViewTableDefinition.Relation>
+                        <telerik:PropertyRelation ParentPropertyName="Teams" />
+                    </telerik:GridViewTableDefinition.Relation>
+                </telerik:GridViewTableDefinition>
+        
+            </telerik:RadGridView.ChildTableDefinitions>
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Id}"
+                                        Header="Id" />
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"
+                                        Header="Name" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-getting-started-building-hierarchical-grid-view-defining_childtabledefinitions-xaml -->
+
+        <!-- >> radgridview-getting-started-building-hierarchical-grid-view-setting_the_control_s_hierarchychildtemplate-xaml -->
+        <telerik:RadGridView AutoGenerateColumns="False" GroupRenderMode="Flat">
+        	<telerik:RadGridView.ChildTableDefinitions>
+        		<telerik:GridViewTableDefinition>
+        			<telerik:GridViewTableDefinition.Relation>
+        				<telerik:PropertyRelation ParentPropertyName="Teams" />
+        			</telerik:GridViewTableDefinition.Relation>
+        		</telerik:GridViewTableDefinition>
+        	</telerik:RadGridView.ChildTableDefinitions>
+        	<telerik:RadGridView.Columns>
+        		<telerik:GridViewDataColumn DataMemberBinding="{Binding Id}" 
+        						Header="Id" />
+        		<telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" 
+        						Header="Name" />
+        	</telerik:RadGridView.Columns>
+        	<telerik:RadGridView.HierarchyChildTemplate>
+        		<DataTemplate>
+        			<telerik:RadGridView ShowGroupPanel="False" AutoGenerateColumns="False" ItemsSource="{Binding Teams}" GroupRenderMode="Flat">
+        				<telerik:RadGridView.Columns>
+        					<telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" 
+        						Header="Name" />
+        					<telerik:GridViewDataColumn DataMemberBinding="{Binding Place}" 
+        						Header="Place" />
+        				</telerik:RadGridView.Columns>
+        			</telerik:RadGridView>
+        		</DataTemplate>
+        	</telerik:RadGridView.HierarchyChildTemplate>
+        </telerik:RadGridView>
+        <!-- << radgridview-getting-started-building-hierarchical-grid-view-setting_the_control_s_hierarchychildtemplate-xaml -->
+
+    </Grid>
+</Window>

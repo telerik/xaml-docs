@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.SortingProgrammatic"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SortingProgrammatic" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-sorting-programmatic-block_3-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                     AutoGenerateColumns="False">
+        
+            <telerik:RadGridView.SortDescriptors>
+                <telerik:SortDescriptor Member="Title"
+                                SortDirection="Ascending" />
+            </telerik:RadGridView.SortDescriptors>
+        </telerik:RadGridView>
+        <!-- << radgridview-sorting-programmatic-block_3-xaml -->
+
+        <!-- >> radgridview-sorting-programmatic-block_4-xaml -->
+        <telerik:RadGridView x:Name="clubsGrid" 
+                        AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+        
+            </telerik:RadGridView.Columns>
+            <telerik:RadGridView.SortDescriptors>
+                <telerik:ColumnSortDescriptor Column="{Binding Columns[\Title\], ElementName=clubsGrid}" SortDirection="Ascending"/>
+            </telerik:RadGridView.SortDescriptors>
+        </telerik:RadGridView>
+        <!-- << radgridview-sorting-programmatic-block_4-xaml -->
+
+    </Grid>
+</Window>

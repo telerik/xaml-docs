@@ -1,0 +1,45 @@
+<Window x:Class="WpfApplication.SamplesCS.TileView.HowtoUseFluidcontentcontrolInTileview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.TileView"
+        Title="HowtoUseFluidcontentcontrolInTileview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtileview-howto-use-fluidcontentcontrol-in-tileview-block_4-xaml -->
+        <Grid.Resources>
+            <local:FluidContentStateConverter x:Key="fluidContentStateConverter" />
+            <local:TileStateConverter x:Key="tileStateConverter" />
+            <DataTemplate x:Key="ItemTemplate">
+                <TextBlock Text="{Binding Header}" />
+            </DataTemplate>
+            <DataTemplate x:Key="ContentTemplate">
+                <telerik:RadFluidContentControl ContentChangeMode="Manual"
+						State="{Binding ContentState, Converter={StaticResource fluidContentStateConverter}}">
+                    <telerik:RadFluidContentControl.SmallContent>
+                        <Image Source="{Binding SmallImage}" />
+                    </telerik:RadFluidContentControl.SmallContent>
+                    <telerik:RadFluidContentControl.Content>
+                        <Image Source="{Binding Image}" />
+                    </telerik:RadFluidContentControl.Content>
+                    <telerik:RadFluidContentControl.LargeContent>
+                        <Image Source="{Binding LargeImage}" />
+                    </telerik:RadFluidContentControl.LargeContent>
+                </telerik:RadFluidContentControl>
+            </DataTemplate>
+            <Style TargetType="telerik:RadTileViewItem" x:Key="ItemContainerStyle">
+                <Setter Property="TileState" Value="{Binding ContentState, Mode=TwoWay, Converter={StaticResource tileStateConverter}}" />
+            </Style>
+        </Grid.Resources>
+        <Grid>
+            <telerik:RadTileView x:Name="radTileView" 
+								 ContentTemplate="{StaticResource ContentTemplate}"
+								 ItemContainerStyle="{StaticResource ItemContainerStyle}" 
+								 ItemTemplate="{StaticResource ItemTemplate}"	            
+								 MinimizedColumnWidth="200" 
+								 MinimizedItemsPosition="Right" 
+								 MinimizedRowHeight="200" />
+        </Grid>
+        <!-- << radtileview-howto-use-fluidcontentcontrol-in-tileview-block_4-xaml -->
+
+    </Grid>
+</Window>

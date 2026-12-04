@@ -1,0 +1,39 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.TroubleshootingBlankCells"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.GridView"
+        Title="TroubleshootingBlankCells" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-troubleshooting-blank-cells-example_2_exposing_the_viewmodel_as_a_static_resource-xaml -->
+        <FrameworkElement.Resources>
+            <local:MyViewModel x:Key="MyViewModel" />
+        </FrameworkElement.Resources>
+        <!-- << radgridview-troubleshooting-blank-cells-example_2_exposing_the_viewmodel_as_a_static_resource-xaml -->
+
+        <telerik:RadGridView x:Name="radGridView">
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-troubleshooting-blank-cells-example_1_binding_with_elementname-xaml -->
+                <telerik:GridViewComboBoxColumn Header="Category"
+                                                DataMemberBinding="{Binding CategoryID}"
+                                                ItemsSource="{Binding Path=DataContext.Categories, ElementName=RootElement}"
+                                                DisplayMemberPath="CategoryName"
+                                                SelectedValueMemberPath="CategoryID" />
+                <!-- << radgridview-troubleshooting-blank-cells-example_1_binding_with_elementname-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-troubleshooting-blank-cells-example_3_setting_the_itemssource_of_gridviewcombobox_declaratively-xaml -->
+                <telerik:GridViewComboBoxColumn Header="Category"
+                                                DataMemberBinding="{Binding CategoryID}"
+                                                ItemsSource="{Binding Path=Categories, Source={StaticResource MyViewModel}}"
+                                                DisplayMemberPath="CategoryName"
+                                                SelectedValueMemberPath="CategoryID" />
+                <!-- << radgridview-troubleshooting-blank-cells-example_3_setting_the_itemssource_of_gridviewcombobox_declaratively-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+    </Grid>
+</Window>

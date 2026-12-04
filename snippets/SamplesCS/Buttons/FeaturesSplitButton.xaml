@@ -1,0 +1,46 @@
+<Window x:Class="WpfApplication.SamplesCS.Buttons.FeaturesSplitButton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSplitButton" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbuttons-features-split-button-defining_a_button_in_xaml-xaml -->
+        <telerik:RadSplitButton Content="Click Me!" />
+        <!-- << radbuttons-features-split-button-defining_a_button_in_xaml-xaml -->
+
+        <!-- >> radbuttons-features-split-button-adding_listbox_as_a_drop_down_content-xaml -->
+        <telerik:RadSplitButton AutoOpenDelay="0:0:0.0" Content="Click or Choose an Item">
+            <telerik:RadSplitButton.DropDownContent>
+                <ListBox>
+                    <ListBoxItem Content="Item 1" />
+                    <ListBoxItem Content="Item 2" />
+                    <ListBoxItem Content="Item 3" />
+                </ListBox>
+            </telerik:RadSplitButton.DropDownContent>
+        </telerik:RadSplitButton>
+        <!-- << radbuttons-features-split-button-adding_listbox_as_a_drop_down_content-xaml -->
+
+        <!-- >> radbuttons-features-split-button-enable_toggle_mode-xaml -->
+        <telerik:RadSplitButton IsToggle="True" />
+        <!-- << radbuttons-features-split-button-enable_toggle_mode-xaml -->
+
+        <!-- >> radbuttons-features-split-button-setting_the_autoopendelay_property-xaml -->
+        <telerik:RadSplitButton AutoOpenDelay="0:0:0.5" />
+        <!-- << radbuttons-features-split-button-setting_the_autoopendelay_property-xaml -->
+
+        <!-- >> radbuttons-features-split-button-customizing_radsplitbutton-xaml -->
+        <telerik:RadSplitButton DropDownButtonPosition="Bottom" 
+        							Content="Click or Choose an Item" 
+        							DropDownWidth="{Binding ActualWidth, RelativeSource={RelativeSource Self}}">
+            <telerik:RadSplitButton.DropDownContent>
+                <ListBox>
+                    <ListBoxItem Content="Item 1" />
+                    <ListBoxItem Content="Item 2" />
+                    <ListBoxItem Content="Item 3" />
+                </ListBox>
+            </telerik:RadSplitButton.DropDownContent>
+        </telerik:RadSplitButton>
+        <!-- << radbuttons-features-split-button-customizing_radsplitbutton-xaml -->
+
+    </Grid>
+</Window>

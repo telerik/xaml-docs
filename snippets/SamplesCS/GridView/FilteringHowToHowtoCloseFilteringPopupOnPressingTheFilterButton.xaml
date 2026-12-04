@@ -1,0 +1,15 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FilteringHowToHowtoCloseFilteringPopupOnPressingTheFilterButton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.GridView"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FilteringHowToHowtoCloseFilteringPopupOnPressingTheFilterButton" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-filtering-how-to-howto-close-filtering-popup-on-pressing-the-filter-button-example_3_style_targetting_the_custom_control-xaml -->
+            <Style TargetType="my:MyFilteringControl" BasedOn="{StaticResource FilteringControlStyle}"/>
+            <!-- << radgridview-filtering-how-to-howto-close-filtering-popup-on-pressing-the-filter-button-example_3_style_targetting_the_custom_control-xaml -->
+        </Grid.Resources>
+        <telerik:RadGridView x:Name="radGridView" />
+    </Grid>
+</Window>

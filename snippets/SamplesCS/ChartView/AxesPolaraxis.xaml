@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.AxesPolaraxis"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AxesPolaraxis" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-axes-polaraxis-block_1-xaml -->
+        <telerik:RadPolarChart>
+            <telerik:RadPolarChart.Grid>
+                <telerik:PolarChartGrid/>
+            </telerik:RadPolarChart.Grid>
+
+            <telerik:RadPolarChart.PolarAxis>
+                <telerik:PolarAxis LabelInterval="2"
+                                  MajorStep="2"
+                                        Maximum="10"/>
+            </telerik:RadPolarChart.PolarAxis>
+
+            <telerik:RadPolarChart.RadialAxis>
+                <telerik:NumericRadialAxis/>
+            </telerik:RadPolarChart.RadialAxis>
+        </telerik:RadPolarChart>
+        <!-- << radchartview-axes-polaraxis-block_1-xaml -->
+
+    </Grid>
+</Window>

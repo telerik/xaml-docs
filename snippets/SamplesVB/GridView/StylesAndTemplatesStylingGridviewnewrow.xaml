@@ -1,0 +1,27 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingGridviewnewrow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingGridviewnewrow" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-gridviewnewrow-example_1_styling_the_gridviewnewrow_implicitly-xaml -->
+            <Style TargetType="telerik:GridViewNewRow">
+                <Setter Property="Background" Value="Red" />
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-gridviewnewrow-example_1_styling_the_gridviewnewrow_implicitly-xaml -->
+        </Grid.Resources>
+        
+        <!-- >> radgridview-styles-and-templates-styling-gridviewnewrow-example_2_styling_the_gridviewnewrow_explicitly-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <Style x:Key="NewRowStyle" TargetType="telerik:GridViewNewRow">
+                    <Setter Property="Background" Value="Red" />
+                </Style>
+            </Grid.Resources>
+            <telerik:RadGridView NewRowPosition="Top"
+                             NewRowStyle="{StaticResource NewRowStyle}"/>
+        </Grid>
+        <!-- << radgridview-styles-and-templates-styling-gridviewnewrow-example_2_styling_the_gridviewnewrow_explicitly-xaml -->
+    </Grid>
+</Window>

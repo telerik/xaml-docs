@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.Barcode.BarcodeGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="BarcodeGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbarcode-barcode-getting-started-example_1_defining_a_radbarcode-xaml -->
+        <telerik:RadBarcode Value="https://www.telerik.com/wpf"  Height="200" Width="200" x:Name="barcode">
+            <telerik:RadBarcode.Symbology>
+                <telerik:QRCode />
+            </telerik:RadBarcode.Symbology>
+        </telerik:RadBarcode>
+        <!-- << radbarcode-barcode-getting-started-example_1_defining_a_radbarcode-xaml -->
+
+    </Grid>
+</Window>

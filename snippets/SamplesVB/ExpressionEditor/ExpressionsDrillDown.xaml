@@ -1,0 +1,13 @@
+<Window x:Class="WpfApplication.SamplesCS.ExpressionEditor.ExpressionsDrillDown"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ExpressionsDrillDown" Height="450" Width="800">
+    <Grid>
+        <!-- >> radexpressioneditor-expressions-drill-down-example_1_enabling_drill_down_in_xaml-xaml -->
+        <telerik:RadExpressionEditor IsFieldsDrillDownEnabled="True" />
+        <!-- << radexpressioneditor-expressions-drill-down-example_1_enabling_drill_down_in_xaml-xaml -->
+
+        <telerik:RadExpressionEditor x:Name="radExpressionEditor" />
+    </Grid>
+</Window>

@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToDragAndDropEnableAutoExpandDragOver"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToDragAndDropEnableAutoExpandDragOver" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-how-to-drag-and-drop-enable-auto-expand-drag-over-block_3-xaml -->
+        <telerik:RadTreeView IsDragDropEnabled="True" DropExpandDelay="1:0:0"/>
+        <!-- << radtreeview-how-to-drag-and-drop-enable-auto-expand-drag-over-block_3-xaml -->
+
+    </Grid>
+</Window>

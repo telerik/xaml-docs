@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.AutoSuggestBox.FeaturesWatermark"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesWatermark" Height="450" Width="800">
+    <Grid>
+        <!-- >> radautosuggestbox-features-watermark-example_1_set_watermark_content-xaml -->
+        <telerik:RadAutoSuggestBox WatermarkContent="Type here" />
+        <!-- << radautosuggestbox-features-watermark-example_1_set_watermark_content-xaml -->
+
+        <!-- >> radautosuggestbox-features-watermark-example_2_set_watermark_content_template-xaml -->
+        <telerik:RadAutoSuggestBox WatermarkContent="Type here">
+            <telerik:RadAutoSuggestBox.WatermarkTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding}" Foreground="#DAB170" FontStyle="Normal" />
+                </DataTemplate>
+            </telerik:RadAutoSuggestBox.WatermarkTemplate>
+        </telerik:RadAutoSuggestBox>
+        <!-- << radautosuggestbox-features-watermark-example_2_set_watermark_content_template-xaml -->
+
+    </Grid>
+</Window>

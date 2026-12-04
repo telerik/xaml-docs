@@ -1,0 +1,97 @@
+<Window x:Class="WpfApplication.SamplesCS.LayoutControl.GettingStartedGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radlayoutcontrol-getting-started-getting-started-example_1_adding_radlayoutcontrol_in_xaml-xaml -->
+        <telerik:RadLayoutControl />
+        <!-- << radlayoutcontrol-getting-started-getting-started-example_1_adding_radlayoutcontrol_in_xaml-xaml -->
+
+        <!-- >> radlayoutcontrol-getting-started-getting-started-example_2_adding_items_in_the_radlayoutcontrol-xaml -->
+        <telerik:RadLayoutControl>
+            <Button Content="Button"/>
+            <Border Background="Bisque"/>
+            <telerik:LayoutControlGroup>
+                <TextBlock Text="TextBlock" Background="LightGray" TextAlignment="Center"/>
+            </telerik:LayoutControlGroup>
+        </telerik:RadLayoutControl>
+        <!-- << radlayoutcontrol-getting-started-getting-started-example_2_adding_items_in_the_radlayoutcontrol-xaml -->
+
+        <!-- >> radlayoutcontrol-getting-started-getting-started-example_3_nesting_layoutcontrolgroups-xaml -->
+        <telerik:RadLayoutControl>
+            <Button Content="Button"/>
+            <Border Background="Bisque"/>
+            <telerik:LayoutControlGroup Orientation="Vertical">
+                <TextBlock Text="TextBlock" Background="LightGray" TextAlignment="Center" VerticalAlignment="Center"/>
+                <telerik:LayoutControlGroup Orientation="Vertical" VerticalAlignment="Center" Margin="2">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="Text field:" Margin="5 0 5 0" />
+                        <TextBox MinWidth="100"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="Text field:" Margin="5 0 5 0" />
+                        <TextBox MinWidth="100"/>
+                    </StackPanel>
+                </telerik:LayoutControlGroup>
+            </telerik:LayoutControlGroup>
+        </telerik:RadLayoutControl>
+        <!-- << radlayoutcontrol-getting-started-getting-started-example_3_nesting_layoutcontrolgroups-xaml -->
+
+        <!-- >> radlayoutcontrol-getting-started-getting-started-example_4_enabling_the_edit_mode_of_the_control-xaml -->
+        <telerik:RadLayoutControl IsInEditMode="True" />
+        <!-- << radlayoutcontrol-getting-started-getting-started-example_4_enabling_the_edit_mode_of_the_control-xaml -->
+
+        <!-- >> radlayoutcontrol-getting-started-getting-started-example_5_complete_code_example-xaml -->
+        <telerik:RadLayoutControl IsInEditMode="True">
+            <telerik:LayoutControlGroup Orientation="Vertical">
+                <telerik:LayoutControlExpanderGroup Margin="2" Header="Layout Control Expander Group">
+                    <telerik:LayoutControlGroup Orientation="Vertical">
+                        <telerik:LayoutControlGroup>
+                            <RadioButton Content="RadioButton 1" Padding="5" VerticalAlignment="Center" Margin="2" />
+                            <RadioButton Content="RadioButton 2" IsChecked="True" Padding="5" VerticalAlignment="Center" Margin="2" />
+                            <RadioButton Content="RadioButton 3" Padding="5" VerticalAlignment="Center" Margin="2" />
+                        </telerik:LayoutControlGroup>
+
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="TextBlock:" Foreground="Black" VerticalAlignment="Center" Margin="5 0 5 0"/>
+                            <TextBox Grid.Column="1" Foreground="Black" VerticalAlignment="Center" Margin="5 0 5 0"/>
+                        </Grid>
+                    </telerik:LayoutControlGroup>
+
+                    <ListBox  Padding="8" Margin="2" >
+                        <ListBoxItem Content="ListBoxItem 1" />
+                        <ListBoxItem Content="ListBoxItem 2" />
+                        <ListBoxItem Content="ListBoxItem 3" />
+                        <ListBoxItem Content="ListBoxItem 4" />
+                        <ListBoxItem Content="ListBoxItem 5" />
+                        <ListBoxItem Content="ListBoxItem 6" />
+                    </ListBox>
+                </telerik:LayoutControlExpanderGroup>
+
+                <telerik:LayoutControlTabGroup Margin="2">
+                    <telerik:LayoutControlTabGroupItem Header="Tab 1">
+                        <telerik:LayoutControlGroup>
+                            <TextBlock Text="TextBlock" Padding="5" Margin="2" Foreground="Black" Background="LightGray" TextAlignment="Center" VerticalAlignment="Stretch" />
+                            <TextBlock Text="TextBlock" Padding="5" Margin="2" Foreground="Black" Background="LightGray" TextAlignment="Center" VerticalAlignment="Stretch" />
+                        </telerik:LayoutControlGroup>
+                    </telerik:LayoutControlTabGroupItem>
+                    <telerik:LayoutControlTabGroupItem Header="Tab 2" />
+                </telerik:LayoutControlTabGroup>
+            </telerik:LayoutControlGroup>
+
+            <telerik:LayoutControlGroup Orientation="Vertical" HorizontalAlignment="Right">
+                <Button Content="Button 1" Padding="10 20 10 20" Margin="2" VerticalAlignment="Top" />
+                <Button Content="Button 2" Padding="10 20 10 20" Margin="2" VerticalAlignment="Bottom" />
+            </telerik:LayoutControlGroup>
+
+            <ToggleButton Content="ToggleButton" Padding="5 0 5 0" HorizontalAlignment="Right" Margin="2" />
+        </telerik:RadLayoutControl>
+        <!-- << radlayoutcontrol-getting-started-getting-started-example_5_complete_code_example-xaml -->
+
+    </Grid>
+</Window>

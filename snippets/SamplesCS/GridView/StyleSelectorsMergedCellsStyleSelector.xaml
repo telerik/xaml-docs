@@ -1,0 +1,30 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StyleSelectorsMergedCellsStyleSelector"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.GridView"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StyleSelectorsMergedCellsStyleSelector" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-style-selectors-merged-cells-style-selector-example_2_setting_the_bigstadiumstyle_and_smallstadiumstyle-xaml -->
+        <Grid.Resources>
+               <my:StadiumCapacityStyleSelector x:Key="StadiumCapacityStyleSelector">
+                   <my:StadiumCapacityStyleSelector.BigStadiumStyle>
+                       <Style TargetType="telerik:GridViewMergedCell">
+                           <Setter Property="Background" Value="Red"/>
+                       </Style>
+                   </my:StadiumCapacityStyleSelector.BigStadiumStyle>
+                   <my:StadiumCapacityStyleSelector.SmallStadiumStyle>
+                       <Style TargetType="telerik:GridViewMergedCell">
+                           <Setter Property="Background" Value="Yellow" />
+                       </Style>
+                   </my:StadiumCapacityStyleSelector.SmallStadiumStyle>
+               </my:StadiumCapacityStyleSelector>
+        </Grid.Resources>
+        <!-- << radgridview-style-selectors-merged-cells-style-selector-example_2_setting_the_bigstadiumstyle_and_smallstadiumstyle-xaml -->
+
+        <!-- >> radgridview-style-selectors-merged-cells-style-selector-example_3_setting_the_mergedcellsstyleselector_property-xaml -->
+        <telerik:RadGridView MergedCellsDirection="Vertical" MergedCellsStyleSelector="{StaticResource StadiumCapacityStyleSelector}" />
+        <!-- << radgridview-style-selectors-merged-cells-style-selector-example_3_setting_the_mergedcellsstyleselector_property-xaml -->
+
+    </Grid>
+</Window>

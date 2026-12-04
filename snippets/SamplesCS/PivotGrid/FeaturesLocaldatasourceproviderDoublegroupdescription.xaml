@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesLocaldatasourceproviderDoublegroupdescription"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="FeaturesLocaldatasourceproviderDoublegroupdescription" Height="450" Width="800">
+    <Grid>
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <!-- >> radpivotgrid-features-localdatasourceprovider-doublegroupdescription-block_1-xaml -->
+                    <pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+                        <pivot:DoubleGroupDescription PropertyName="Quantity" />
+                        <pivot:DoubleGroupDescription PropertyName="Quantity" Step="200" />
+                    </pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+                    <!-- << radpivotgrid-features-localdatasourceprovider-doublegroupdescription-block_1-xaml -->
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+    </Grid>
+</Window>

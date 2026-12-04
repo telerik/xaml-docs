@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.CloudUpload.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.CloudUpload"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcloudupload-getting-started-example_1_defining_radcloudupload_and_radclouduploadlist-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition />
+            </Grid.RowDefinitions>
+            <telerik:RadCloudUpload x:Name="RadCloudUpload" />
+            <telerik:RadCloudUploadList Grid.Row="1" ItemsSource="{Binding Items, ElementName=RadCloudUpload}"/>
+        </Grid>
+        <!-- << radcloudupload-getting-started-example_1_defining_radcloudupload_and_radclouduploadlist-xaml -->
+
+        <!-- >> radcloudupload-getting-started-example_4_setting_the_provider-xaml -->
+        <telerik:RadCloudUpload>
+            <telerik:RadCloudUpload.Provider>
+                <local:DummyProvider />
+            </telerik:RadCloudUpload.Provider>
+        </telerik:RadCloudUpload>
+        <!-- << radcloudupload-getting-started-example_4_setting_the_provider-xaml -->
+
+    </Grid>
+</Window>

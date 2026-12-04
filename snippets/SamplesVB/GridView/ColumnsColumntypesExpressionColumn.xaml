@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsColumntypesExpressionColumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsColumntypesExpressionColumn" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-columntypes-expression-column-example_3_define_gridviewexpressioncolumn_in_xaml-xaml -->
+        <telerik:RadGridView x:Name="GridView" ItemsSource="{Binding Products}" AutoGenerateColumns="False" ColumnWidth="*">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn Header="Product ID" DataMemberBinding="{Binding ProductID}" />
+                <telerik:GridViewDataColumn Header="Product name" DataMemberBinding="{Binding ProductName}" />
+                <telerik:GridViewDataColumn Header="Unit price" DataMemberBinding="{Binding UnitPrice}" DataFormatString="{}{0:C}" />
+                <telerik:GridViewDataColumn Header="Units in stock" DataMemberBinding="{Binding UnitsInStock}" />
+                <telerik:GridViewExpressionColumn Header="Total value in stock" Expression="UnitPrice * UnitsInStock" DataFormatString="{}{0:C}" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-columntypes-expression-column-example_3_define_gridviewexpressioncolumn_in_xaml-xaml -->
+
+    </Grid>
+</Window>

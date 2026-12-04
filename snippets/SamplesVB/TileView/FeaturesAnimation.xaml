@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.TileView.FeaturesAnimation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesAnimation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtileview-features-animation-block_1-xaml -->
+        <telerik:RadTileView x:Name="tileView" IsItemsAnimationEnabled="False">
+            <telerik:RadTileViewItem Header="Item 1" />
+            <telerik:RadTileViewItem Header="Item 2" />
+            <telerik:RadTileViewItem Header="Item 3" />
+            <telerik:RadTileViewItem Header="Item 4" />
+            <telerik:RadTileViewItem Header="Item 5" />
+            <telerik:RadTileViewItem Header="Item 6" />
+        </telerik:RadTileView>
+        <!-- << radtileview-features-animation-block_1-xaml -->
+
+        <!-- >> radtileview-features-animation-block_2-xaml -->
+        <telerik:RadTileView ReorderingDuration="0:0:2"/>
+        <!-- << radtileview-features-animation-block_2-xaml -->
+
+        <!-- >> radtileview-features-animation-block_4-xaml -->
+        <telerik:RadTileView>
+            <telerik:RadTileView.ReorderingEasing>
+                <BackEase />
+            </telerik:RadTileView.ReorderingEasing>
+        </telerik:RadTileView>
+        <!-- << radtileview-features-animation-block_4-xaml -->
+
+    </Grid>
+</Window>

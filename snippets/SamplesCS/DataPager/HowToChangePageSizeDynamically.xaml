@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.DataPager.HowToChangePageSizeDynamically"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToChangePageSizeDynamically" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatapager-how-to-change-page-size-dynamically-example_3_define_the_raddatapager-xaml -->
+
+        <Grid x:Name="LayoutRoot" >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="\*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <telerik:RadGridView  x:Name="grid" ColumnWidth="\*" ItemsSource="{Binding Employees}" />
+            <telerik:RadDataPager Grid.Row="1" Source="{Binding Items, ElementName=grid}" PageSize="10"  
+                                     IsTotalItemCountFixed="True"  />
+        </Grid>
+        <!-- << raddatapager-how-to-change-page-size-dynamically-example_3_define_the_raddatapager-xaml -->
+
+    </Grid>
+</Window>

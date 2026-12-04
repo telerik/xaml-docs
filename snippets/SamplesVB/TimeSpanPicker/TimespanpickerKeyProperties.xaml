@@ -1,0 +1,18 @@
+<Window x:Class="WpfApplication.SamplesCS.TimeSpanPicker.TimespanpickerKeyProperties"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="TimespanpickerKeyProperties" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtimespanpicker-timespanpicker-key-properties-block_1-xaml -->
+        <telerik:RadTimeSpanPicker StringFormat="d' Days, 'h' hours and 'mm' minutes'">
+            <telerik:RadTimeSpanPicker.TimeSpanComponents>
+                <telerik:DayTimeSpanComponent/>
+                <telerik:HourTimeSpanComponent/>
+                <telerik:MinuteTimeSpanComponent/>
+            </telerik:RadTimeSpanPicker.TimeSpanComponents>
+        </telerik:RadTimeSpanPicker>
+        <!-- << radtimespanpicker-timespanpicker-key-properties-block_1-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesProvidersCustomVectorTileProvider"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Map"
+        Title="FeaturesProvidersCustomVectorTileProvider" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-providers-custom-vector-tile-provider-block_4-xaml -->
+        <telerik:RadMap>
+            <telerik:RadMap.Provider>
+                <local:ArcGisVectorProvider StyleFileSource="C:\MyWpfApplicationFolder\Styles\ESRI\topographic.json"/>
+            </telerik:RadMap.Provider>
+        </telerik:RadMap>
+        <!-- << radmap-features-providers-custom-vector-tile-provider-block_4-xaml -->
+
+    </Grid>
+</Window>

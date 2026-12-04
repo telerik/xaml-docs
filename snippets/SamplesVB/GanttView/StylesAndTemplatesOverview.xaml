@@ -1,0 +1,106 @@
+<Window x:Class="WpfApplication.SamplesCS.GanttView.StylesAndTemplatesOverview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:gantt="clr-namespace:Telerik.Windows.Controls.GanttView;assembly=Telerik.Windows.Controls.GanttView"
+        xmlns:scheduling="clr-namespace:Telerik.Windows.Controls.Scheduling;assembly=Telerik.Windows.Scheduling.Core"
+        Title="StylesAndTemplatesOverview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radganttview-styles-and-templates-overview-block_1-xaml -->
+        <telerik:RadGanttView x:Name="ganttView" TasksSource="{Binding Tasks}" >
+            <telerik:RadGanttView.TimeRulerLines>
+                <telerik:GroupTickLine>
+                    <telerik:TickInterval Interval="OneWeek" />
+                </telerik:GroupTickLine>
+                <telerik:MajorTickLine>
+                    <telerik:TickInterval Interval="OneDay" />
+                </telerik:MajorTickLine>
+                <telerik:MinorTickLine>
+                    <telerik:TickInterval Interval="ThreeHours" />
+                </telerik:MinorTickLine>
+            </telerik:RadGanttView.TimeRulerLines>
+            <telerik:RadGanttView.Columns>
+                <telerik:TreeColumnDefinition MemberBinding="{Binding Title}" Header="Title" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding Start}" Header="Start" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding End}" Header="End" Width="AutoHeaderAndContent"/>
+            </telerik:RadGanttView.Columns>
+        </telerik:RadGanttView>
+        <!-- << radganttview-styles-and-templates-overview-block_1-xaml -->
+
+        <!-- >> radganttview-styles-and-templates-overview-block_2-xaml -->
+        <telerik:RadGanttView x:Name="ganttView2" TasksSource="{Binding Tasks}" >
+            <!--...-->
+            <telerik:RadGanttView.Columns>
+                <telerik:TreeColumnDefinition Header="Title" MemberBinding="{Binding Title}" Width="AutoHeaderAndContent">
+                    <telerik:TreeColumnDefinition.CellTemplate >
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Title}" />
+                        </DataTemplate>
+                    </telerik:TreeColumnDefinition.CellTemplate>
+                    <telerik:TreeColumnDefinition.CellEditTemplate>
+                        <DataTemplate>
+                            <TextBox Text="{Binding Title,Mode=TwoWay}" />
+                        </DataTemplate>
+                    </telerik:TreeColumnDefinition.CellEditTemplate>
+                </telerik:TreeColumnDefinition>
+                <telerik:ColumnDefinition MemberBinding="{Binding Start}" Header="Start" Width="AutoHeaderAndContent">
+                    <telerik:ColumnDefinition.CellTemplate >
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Start}" />
+                        </DataTemplate>
+                    </telerik:ColumnDefinition.CellTemplate>
+                    <telerik:ColumnDefinition.CellEditTemplate>
+                        <DataTemplate>
+                            <telerik:RadDateTimePicker SelectedValue="{Binding Start,Mode=TwoWay}" />
+                        </DataTemplate>
+                    </telerik:ColumnDefinition.CellEditTemplate>
+                </telerik:ColumnDefinition>
+                <!--...-->
+            </telerik:RadGanttView.Columns>
+        </telerik:RadGanttView>
+        <!-- << radganttview-styles-and-templates-overview-block_2-xaml -->
+
+        <!-- >> radganttview-styles-and-templates-overview-block_3-xaml -->
+        <telerik:RadGanttView x:Name="ganttView1" TasksSource="{Binding Tasks}" >
+            <!--...-->
+            <telerik:RadGanttView.SpecialSlotsGenerator>
+                <telerik:WeekDaysGenerator FirstDay="Monday" DaysCount="5" />
+            </telerik:RadGanttView.SpecialSlotsGenerator>
+        </telerik:RadGanttView>
+        <!-- << radganttview-styles-and-templates-overview-block_3-xaml -->
+
+        <!-- >> radganttview-styles-and-templates-overview-block_4-xaml -->
+        <Style TargetType="telerik:EventContainer" BasedOn="{StaticResource EventContainerStyle}">
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="Background" Value="Navy" />
+        </Style>
+        <!-- << radganttview-styles-and-templates-overview-block_4-xaml -->
+
+        <!-- >> radganttview-styles-and-templates-overview-block_5-xaml -->
+        <Style TargetType="gantt:DragResizeSlotHighlightContainer">
+            <Setter Property="BorderBrush" Value="{x:Null}" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+            <Setter Property="VerticalContentAlignment" Value="Stretch" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="MinHeight" Value="17" />
+            <Setter Property="Padding" Value="5 0" />
+            <Setter Property="Background" Value="Orange" />
+            <Setter Property="Foreground" Value="{StaticResource MainBrush}" />
+            <Setter Property="scheduling:ZIndexManager.ZIndex" Value="35" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="gantt:DragResizeSlotHighlightContainer">
+                        <Grid>
+                            <Border Background="{TemplateBinding Background}" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Opacity="0.7"></Border>
+                            <Border Background="{StaticResource BasicBrush}" Opacity="0.3" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" />
+                            <TextBlock Text="{Binding Task.Title}" Foreground="{TemplateBinding Foreground}" Margin="{TemplateBinding Padding}" />
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <!-- << radganttview-styles-and-templates-overview-block_5-xaml -->
+
+    </Grid>
+</Window>

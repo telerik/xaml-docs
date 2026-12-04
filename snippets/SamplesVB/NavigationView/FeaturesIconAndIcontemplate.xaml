@@ -1,0 +1,77 @@
+<Window x:Class="WpfApplication.SamplesCS.NavigationView.FeaturesIconAndIcontemplate"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.NavigationView"
+        Title="FeaturesIconAndIcontemplate" Height="450" Width="800">
+    <Grid>
+        <!-- >> radnavigationview-features-icon-and-icontemplate-block_1-xaml -->
+        <telerik:RadNavigationViewItem Content="Bookmarks" Width="200" Height="50" >
+            <telerik:RadNavigationViewItem.Icon>
+                <telerik:RadGlyph Glyph="&#xe303;" FontSize="16"/>
+            </telerik:RadNavigationViewItem.Icon>
+        </telerik:RadNavigationViewItem>
+        <!-- << radnavigationview-features-icon-and-icontemplate-block_1-xaml -->
+
+        <!-- >> radnavigationview-features-icon-and-icontemplate-block_3-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <local:MainViewModel x:Key="ViewModel" />
+                <telerik:StringToGlyphConverter x:Key="StringToGlyphConverter" />
+
+                <!-- If you are using the NoXaml binaries, you will have to base the style on the default one for the theme like so:
+        <Style TargetType="telerik:RadNavigationViewItem" BasedOn="{StaticResource RadNavigationViewItemStyle}">-->
+
+                <Style TargetType="telerik:RadNavigationViewItem">
+                    <Setter Property="Content" Value="{Binding Title}" />
+                    <Setter Property="Icon" Value="{Binding IconGlyph}" />
+                    <Setter Property="IconTemplate">
+                        <Setter.Value>
+                            <DataTemplate>
+                                <telerik:RadGlyph Glyph="{Binding Converter={StaticResource StringToGlyphConverter}}" />
+                            </DataTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </Grid.Resources>
+
+            <telerik:RadNavigationView DataContext="{StaticResource ViewModel}" ItemsSource="{Binding Items}" PaneHeader="Header" />
+
+        </Grid>
+        <!-- << radnavigationview-features-icon-and-icontemplate-block_3-xaml -->
+
+        <!-- >> radnavigationview-features-icon-and-icontemplate-block_5-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <telerik:StringToGlyphConverter x:Key="StringToGlyphConverter" />
+                <Style TargetType="telerik:RadNavigationViewItem" BasedOn="{StaticResource RadNavigationViewItemStyle}">
+                    <Setter Property="Content" Value="{Binding Title}" />
+                    <Setter Property="Icon" Value="{Binding IconGlyph}" />
+                    <Setter Property="IconTemplateSelector">
+                        <Setter.Value>
+                            <local:IconTemplateSelector>
+                                <local:IconTemplateSelector.TelerikWebUITemplate>
+                                    <DataTemplate>
+                                        <telerik:RadGlyph Glyph="{Binding Converter={StaticResource StringToGlyphConverter}}" />
+                                    </DataTemplate>
+                                </local:IconTemplateSelector.TelerikWebUITemplate>
+                                <local:IconTemplateSelector.WingdingsTemplate>
+                                    <DataTemplate>
+                                        <telerik:RadGlyph Font="Wingdings" Width="16" Height="16" Glyph="{Binding}" />
+                                    </DataTemplate>
+                                </local:IconTemplateSelector.WingdingsTemplate>
+                            </local:IconTemplateSelector>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </Grid.Resources>
+        </Grid>
+
+        <!-- << radnavigationview-features-icon-and-icontemplate-block_5-xaml -->
+
+        <!-- >> radnavigationview-features-icon-and-icontemplate-block_6-xaml -->
+        <telerik:RadNavigationViewItem IconVisibility="Collapsed" />
+        <!-- << radnavigationview-features-icon-and-icontemplate-block_6-xaml -->
+
+    </Grid>
+</Window>

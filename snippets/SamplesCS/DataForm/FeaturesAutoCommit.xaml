@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.DataForm.FeaturesAutoCommit"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesAutoCommit" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddataform-features-auto-commit-block_1-xaml -->
+        <UserControl xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                     xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+            <Grid>
+                <telerik:RadDataForm x:Name="radDataForm" AutoCommit="True" />
+            </Grid>
+        </UserControl>
+        <!-- << raddataform-features-auto-commit-block_1-xaml -->
+
+        <!-- >> raddataform-features-auto-commit-block_3-xaml -->
+        <UserControl xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                     xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+            <Grid>
+                <telerik:RadDataForm x:Name="radDataForm2" AutoCommit="False" />
+            </Grid>
+        </UserControl>
+        <!-- << raddataform-features-auto-commit-block_3-xaml -->
+
+    </Grid>
+</Window>

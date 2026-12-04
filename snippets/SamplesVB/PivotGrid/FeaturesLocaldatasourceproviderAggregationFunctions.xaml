@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesLocaldatasourceproviderAggregationFunctions"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="FeaturesLocaldatasourceproviderAggregationFunctions" Height="450" Width="800">
+    <Grid>
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-aggregation-functions-block_1-xaml -->
+                        <pivot:PropertyAggregateDescription PropertyName="Price" AggregateFunction="StdDevP" />
+                        <!-- << radpivotgrid-features-localdatasourceprovider-aggregation-functions-block_1-xaml -->
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+    </Grid>
+</Window>

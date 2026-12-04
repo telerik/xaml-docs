@@ -1,0 +1,30 @@
+<Window x:Class="WpfApplication.SamplesCS.DragDropManagerCode.BehaviorsListboxandscheduleview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DragDropManagerCode"
+       xmlns:drag="clr-namespace:Telerik.Windows.DragDrop.Behaviors;assembly=Telerik.Windows.Controls"
+        Title="BehaviorsListboxandscheduleview" Height="450" Width="800">
+    <Grid>
+        <!-- >> dragdropmanager-behaviors-listboxandscheduleview-block_3-xaml -->
+        <telerik:RadScheduleView >
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:WeekViewDefinition />
+            </telerik:RadScheduleView.ViewDefinitions>
+            <telerik:RadScheduleView.DragDropBehavior>
+                <local:CustomScheduleViewDragDropBehavior />
+            </telerik:RadScheduleView.DragDropBehavior>
+        </telerik:RadScheduleView>
+
+        <ListBox>
+            <drag:ListBoxDragDrop.DataConverter>
+                <local:ScheduleViewToAppointmentConverter />
+            </drag:ListBoxDragDrop.DataConverter>
+            <drag:ListBoxDragDrop.Behavior>
+                <drag:ListBoxDragDropBehavior />
+            </drag:ListBoxDragDrop.Behavior>
+        </ListBox>
+        <!-- << dragdropmanager-behaviors-listboxandscheduleview-block_3-xaml -->
+
+    </Grid>
+</Window>

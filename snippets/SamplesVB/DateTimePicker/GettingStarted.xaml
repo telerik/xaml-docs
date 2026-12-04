@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatetimepicker-getting-started-example_1_adding_raddatetimepicker_in_xaml-xaml -->
+        <telerik:RadDateTimePicker />
+        <!-- << raddatetimepicker-getting-started-example_1_adding_raddatetimepicker_in_xaml-xaml -->
+
+        <!-- >> raddatetimepicker-getting-started-example_4_binding_selectedvalue-xaml -->
+        <telerik:RadDateTimePicker SelectedValue="{Binding Established}" />
+        <!-- << raddatetimepicker-getting-started-example_4_binding_selectedvalue-xaml -->
+
+    </Grid>
+</Window>

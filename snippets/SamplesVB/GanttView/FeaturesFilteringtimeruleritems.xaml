@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.GanttView.FeaturesFilteringtimeruleritems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:example="clr-namespace:WpfApplication.SamplesCS.GanttView.FeaturesFilteringtimeruleritemsNS"
+        Title="FeaturesFilteringtimeruleritems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radganttview-features-filteringtimeruleritems-block_1-xaml -->
+        <telerik:RadGanttView x:Name="ganttView" TasksSource="{Binding Tasks}">
+            <telerik:RadGanttView.TimeLineFilteringBehavior>
+                <telerik:SingleRangeGenerator />
+            </telerik:RadGanttView.TimeLineFilteringBehavior>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-filteringtimeruleritems-block_1-xaml -->
+
+        <!-- >> radganttview-features-filteringtimeruleritems-block_2-xaml -->
+        <telerik:RadGanttView x:Name="ganttView1" TasksSource="{Binding Tasks}">
+            <telerik:RadGanttView.TimeLineFilteringBehavior>
+                <telerik:WeekDaysGenerator FirstDay="Monday" DaysCount="5" />
+            </telerik:RadGanttView.TimeLineFilteringBehavior>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-filteringtimeruleritems-block_2-xaml -->
+
+        <!-- >> radganttview-features-filteringtimeruleritems-block_4-xaml -->
+        <telerik:RadGanttView x:Name="ganttView2" TasksSource="{Binding Tasks}">
+            <telerik:RadGanttView.TimeLineFilteringBehavior>
+                <example:CustomRangeGenerator />
+            </telerik:RadGanttView.TimeLineFilteringBehavior>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-filteringtimeruleritems-block_4-xaml -->
+
+    </Grid>
+</Window>

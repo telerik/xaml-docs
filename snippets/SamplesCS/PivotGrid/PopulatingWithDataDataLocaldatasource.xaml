@@ -1,0 +1,73 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.PopulatingWithDataDataLocaldatasource"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="PopulatingWithDataDataLocaldatasource" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpivotgrid-populating-with-data-data-localdatasource-block_1-xaml -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="250"/>
+            </Grid.ColumnDefinitions>
+            <Grid.Resources>
+                <pivot:LocalDataSourceProvider x:Key="LocalDataSourceProvider">
+                </pivot:LocalDataSourceProvider>
+            </Grid.Resources>
+
+            <pivot:RadPivotGrid Name="radPivotGrid1" DataProvider="{StaticResource LocalDataProvider}"/>
+            <pivot:RadPivotFieldList Name="radPivotFieldList1" Grid.Column="1"  DataProvider="{StaticResource LocalDataProvider}"/>
+        </Grid>
+        <!-- << radpivotgrid-populating-with-data-data-localdatasource-block_1-xaml -->
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+
+                    <!-- >> radpivotgrid-populating-with-data-data-localdatasource-block_4-xaml -->
+                    <pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                        <pivot:PropertyGroupDescription PropertyName="Name" />
+                        <pivot:DateTimeGroupDescription PropertyName="Date" Step="Month" />
+                    </pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-localdatasource-block_4-xaml -->
+
+                    <!-- >> radpivotgrid-populating-with-data-data-localdatasource-block_6-xaml -->
+                    <pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+                        <pivot:DoubleGroupDescription PropertyName="Price"/>
+                    </pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-localdatasource-block_6-xaml -->
+
+                    <!-- >> radpivotgrid-populating-with-data-data-localdatasource-block_8-xaml -->
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <pivot:PropertyAggregateDescription PropertyName="Price" StringFormat="C" AggregateFunction="Average"/>
+                        <pivot:PropertyAggregateDescription PropertyName="Quantity"/>
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-localdatasource-block_8-xaml -->
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+
+                    <!-- >> radpivotgrid-populating-with-data-data-localdatasource-block_10-xaml -->
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <pivot:PropertyAggregateDescription PropertyName="Price" StringFormat="C" AggregateFunction="Average" IgnoreNullValues="true"/>
+                        <pivot:PropertyAggregateDescription PropertyName="Quantity"/>
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-localdatasource-block_10-xaml -->
+
+                    <!-- >> radpivotgrid-populating-with-data-data-localdatasource-block_12-xaml -->
+                    <pivot:LocalDataSourceProvider.FilterDescriptions>
+                        <pivot:PropertyFilterDescription PropertyName="Name">
+                            <pivot:PropertyFilterDescription.Condition>
+                                <pivot:TextCondition Comparison="BeginsWith" Pattern="N" />
+                            </pivot:PropertyFilterDescription.Condition>
+                        </pivot:PropertyFilterDescription>
+                    </pivot:LocalDataSourceProvider.FilterDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-localdatasource-block_12-xaml -->
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+    </Grid>
+</Window>

@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.Buttons.FeaturesToggleButton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesToggleButton" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbuttons-features-toggle-button-example_1_defining_a_button_in_xaml-xaml -->
+        <telerik:RadToggleButton Content="Toggle Me!" />
+        <!-- << radbuttons-features-toggle-button-example_1_defining_a_button_in_xaml-xaml -->
+
+        <!-- >> radbuttons-features-toggle-button-example_5_enabling_the_three_state_mode-xaml -->
+        <telerik:RadToggleButton IsThreeState="True" />
+        <!-- << radbuttons-features-toggle-button-example_5_enabling_the_three_state_mode-xaml -->
+
+        <!-- >> radbuttons-features-toggle-button-example_3_subscribing_to_the_checked_event-xaml -->
+        <telerik:RadToggleButton Content="Toggle Me!" Checked="RadToggleButton_Checked" />
+        <!-- << radbuttons-features-toggle-button-example_3_subscribing_to_the_checked_event-xaml -->
+
+    </Grid>
+</Window>

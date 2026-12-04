@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesBusyIndicator"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesBusyIndicator" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-busy-indicator-example_1_setting_the_isbusy_property-xaml -->
+        <telerik:RadGridView IsBusy="True"/>
+        <!-- << radgridview-features-busy-indicator-example_1_setting_the_isbusy_property-xaml -->
+
+        <!-- >> radgridview-features-busy-indicator-example_2_defining_a_determined_indicator-xaml -->
+        <telerik:RadGridView BusyIndicatorIsIndeterminate="False" BusyIndicatorProgressValue="67" />
+        <!-- << radgridview-features-busy-indicator-example_2_defining_a_determined_indicator-xaml -->
+
+        <!-- >> radgridview-features-busy-indicator-example_3_setting_busyindicatorcontent-xaml -->
+        <telerik:RadGridView BusyIndicatorContent="Loading data..." />
+        <!-- << radgridview-features-busy-indicator-example_3_setting_busyindicatorcontent-xaml -->
+
+        <!-- >> radgridview-features-busy-indicator-example_4_setting_busyindicatorcontenttemplate-xaml -->
+        <telerik:RadGridView>
+               <telerik:RadGridView.BusyIndicatorContentTemplate>
+                   <DataTemplate>
+                       <StackPanel Orientation="Horizontal" DataContext="{Binding RelativeSource={RelativeSource AncestorType=telerik:RadGridView}}">
+                           <TextBlock Text="Loading... " FontWeight="Bold" />
+                           <TextBlock Text="{Binding BusyIndicatorProgressValue}" FontWeight="Bold" />
+                           <TextBlock Text="%" FontWeight="Bold" />
+                       </StackPanel>
+                   </DataTemplate>
+               </telerik:RadGridView.BusyIndicatorContentTemplate>
+        </telerik:RadGridView>
+        <!-- << radgridview-features-busy-indicator-example_4_setting_busyindicatorcontenttemplate-xaml -->
+
+    </Grid>
+</Window>

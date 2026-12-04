@@ -1,0 +1,51 @@
+<Window x:Class="WpfApplication.SamplesCS.Wizard.FeaturesCommands"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:wizard="clr-namespace:Telerik.Windows.Controls.Wizard;assembly=Telerik.Windows.Controls.Navigation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Wizard"
+        Title="FeaturesCommands" Height="450" Width="800">
+    <Grid>
+
+        <telerik:WizardPage>
+            <!-- >> radwizard-features-commands-block_2-xaml -->
+            <telerik:WizardPage.FooterTemplate>
+                <DataTemplate>
+                    <telerik:RadButton Content="Back" 
+								   Width="70" Height="25"
+								   Command="wizard:RadWizardCommands.MoveCurrentToPrevious"
+								   CommandParameter="{Binding}"/>
+                </DataTemplate>
+            </telerik:WizardPage.FooterTemplate>
+            <!-- << radwizard-features-commands-block_2-xaml -->
+        </telerik:WizardPage>
+
+        <!-- >> radwizard-features-commands-block_3-xaml -->
+        <telerik:RadButton Content="Back" 
+	                   Width="70" 
+                       Height="25"
+	                   Command="wizard:RadWizardCommands.MoveCurrentToPrevious"
+	                   CommandTarget="{Binding ElementName=myWizard}" />
+        <!-- << radwizard-features-commands-block_3-xaml -->
+
+        <!-- >> radwizard-features-commands-block_7-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <local:CustomCommandProvider x:Key="CommandProvider"/>
+            </Grid.Resources>
+            <telerik:RadWizard CommandProvider="{StaticResource CommandProvider}">
+                <telerik:RadWizard.WizardPages>
+                    <telerik:WizardPage ButtonsVisibilityMode="All" NextButtonContent="Continue" CancelButtonContent="Stop">
+                        <TextBox Text="Wizard Page 1" />
+
+                    </telerik:WizardPage>
+                    <telerik:WizardPage ButtonsVisibilityMode="Cancel,Finish" NextButtonContent="Finish" CancelButtonContent="Stop">
+                        <TextBlock Text="Wizard Page 2" />
+                    </telerik:WizardPage>
+                </telerik:RadWizard.WizardPages>
+            </telerik:RadWizard>
+        </Grid>
+        <!-- << radwizard-features-commands-block_7-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,44 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.HowToUseInGrid"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToUseInGrid" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatetimepicker-how-to-use-in-grid-block_2-xaml -->
+        <telerik:RadGridView Name="radGridView"
+                             AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn Header="Name"
+                                            DataMemberBinding="{Binding Name}" />
+                <telerik:GridViewDataColumn Header="Established"
+                                            DataMemberBinding="{Binding Established}" />
+                <telerik:GridViewDataColumn Header="Stadium"
+                                            DataMemberBinding="{Binding StadiumCapacity}"
+                                            DataFormatString="{}{0:N0}" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << raddatetimepicker-how-to-use-in-grid-block_2-xaml -->
+
+        <!-- >> raddatetimepicker-how-to-use-in-grid-block_4-xaml -->
+        <telerik:RadGridView Name="radGridView1"
+                             AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn Header="Name"
+                                            DataMemberBinding="{Binding Name}" />
+                <telerik:GridViewDataColumn Header="Established"
+                                            DataMemberBinding="{Binding Established}">
+                    <telerik:GridViewDataColumn.CellEditTemplate>
+                        <DataTemplate>
+                            <telerik:RadDateTimePicker SelectedValue="{Binding Established, Mode=TwoWay}"/>
+                        </DataTemplate>
+                    </telerik:GridViewDataColumn.CellEditTemplate>
+                </telerik:GridViewDataColumn>
+                <telerik:GridViewDataColumn Header="Stadium"
+                                            DataMemberBinding="{Binding StadiumCapacity}"
+                                            DataFormatString="{}{0:N0}" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << raddatetimepicker-how-to-use-in-grid-block_4-xaml -->
+
+    </Grid>
+</Window>

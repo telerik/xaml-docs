@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.RowDetailsProgramming"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="RowDetailsProgramming" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-row-details-programming-example_1_defining_the_rowdetailstemplate-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                        LoadingRowDetails="radGridView_LoadingRowDetails">
+            <telerik:RadGridView.RowDetailsTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="City: " />
+                        <TextBlock Text="{Binding City}" />
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadGridView.RowDetailsTemplate>
+            <!--...-->
+        </telerik:RadGridView>
+        <!-- << radgridview-row-details-programming-example_1_defining_the_rowdetailstemplate-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.Menu.HowToEnableDisableMenuItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToEnableDisableMenuItems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmenu-how-to-enable-disable-menu-items-block_1-xaml -->
+        <telerik:RadMenu VerticalAlignment="Top" IsEnabled="False">
+        </telerik:RadMenu>
+        <!-- << radmenu-how-to-enable-disable-menu-items-block_1-xaml -->
+
+        <!-- >> radmenu-how-to-enable-disable-menu-items-block_2-xaml -->
+        <telerik:RadMenuItem Header="Save as ..." IsEnabled="False" />
+        <!-- << radmenu-how-to-enable-disable-menu-items-block_2-xaml -->
+
+        <!-- >> radmenu-how-to-enable-disable-menu-items-block_3-xaml -->
+        <telerik:RadMenu>
+            <telerik:RadMenu.ItemContainerStyle>
+                <!-- if you use NoXaml dlls, set the following property on the Style object: BasedOn="{StaticResource RadMenuItemStyle}" -->
+                <Style TargetType="telerik:RadMenuItem">
+                    <Setter Property="IsEnabled" Value="{Binding CanClickItem}" />
+                </Style>
+            </telerik:RadMenu.ItemContainerStyle>
+        </telerik:RadMenu>
+        <!-- << radmenu-how-to-enable-disable-menu-items-block_3-xaml -->
+
+    </Grid>
+</Window>

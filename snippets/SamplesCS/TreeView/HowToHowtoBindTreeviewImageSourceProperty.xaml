@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToHowtoBindTreeviewImageSourceProperty"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoBindTreeviewImageSourceProperty" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-how-to-howto-bind-treeview-image-source-property-block_1-xaml -->
+        <Grid.Resources>
+            <Style x:Key="ItemContainerStyle" TargetType="telerik:RadTreeViewItem">
+                <Setter Property="DefaultImageSrc" Value="{Binding Path=ImagePath}"/>
+            </Style>
+        </Grid.Resources>
+        <telerik:RadTreeView x:Name="radTreeView" ItemContainerStyle="{StaticResource ItemContainerStyle}"/>
+        <!-- << radtreeview-how-to-howto-bind-treeview-image-source-property-block_1-xaml -->
+
+    </Grid>
+</Window>

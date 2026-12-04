@@ -1,0 +1,56 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.PerformanceTipsTricks"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PerformanceTipsTricks" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-performance-tips-tricks-disabling_the_thumbnail_auto_refresh-xaml -->
+        <telerik:RadDiagramThumbnail Diagram="{Binding ElementName=radDiagram}" IsAutoRefreshEnabled="False" />
+        <!-- << raddiagram-performance-tips-tricks-disabling_the_thumbnail_auto_refresh-xaml -->
+
+        <!-- >> raddiagram-performance-tips-tricks-suspend_connection_update-xaml -->
+        this.xDiagram.Connections.ForEach(x => RadDiagramConnection.SetIsAutoUpdateSuppressed((RadDiagramConnection)x, true)); 
+        this.xDiagram.Layout(LayoutType.Tree, settings);
+        this.xDiagram.Connections.ForEach(x => RadDiagramConnection.SetIsAutoUpdateSuppressed((RadDiagramConnection)x, false));
+        this.xDiagram.Connections.ForEach(x => x.Update());
+        <!-- << raddiagram-performance-tips-tricks-suspend_connection_update-xaml -->
+
+        <!-- >> raddiagram-performance-tips-tricks-simplify_shapes_template-xaml -->
+        <Style TargetType="{x:Type telerik:RadDiagramShape}">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="telerik:RadDiagramShape">
+                        <Grid Background="Orange">
+                            <ContentPresenter Margin="{TemplateBinding Padding}"
+        						  HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+        						  VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <!-- << raddiagram-performance-tips-tricks-simplify_shapes_template-xaml -->
+
+        <!-- >> raddiagram-performance-tips-tricks-suppress_selection_while_pasting-xaml -->
+        public class CustomDiagram : RadDiagram
+        {
+        	internal bool IsPasteInPrrogress { get; set; }
+        	public override void Paste()
+        	{
+        	   this.IsPasteInPrrogress = true;
+        	   base.Paste();
+        	   this.IsPasteInPrrogress = false;
+        	}
+        }
+        
+        private void diagram_PreviewSelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+           if (this.diagram.IsPasteInPrrogress == true)
+           {
+        	   e.Handled = true;
+           }
+        }
+        <!-- << raddiagram-performance-tips-tricks-suppress_selection_while_pasting-xaml -->
+
+    </Grid>
+</Window>

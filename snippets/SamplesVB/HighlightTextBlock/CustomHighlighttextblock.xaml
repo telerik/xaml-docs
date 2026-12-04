@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.HighlightTextBlock.CustomHighlighttextblock"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.HighlightTextBlock"
+        Title="CustomHighlighttextblock" Height="450" Width="800">
+    <Grid>
+        <!-- >> radhighlighttextblock-custom-highlighttextblock-using_the_custom_radhighlighttextblock_custom_styled_matches-xaml -->
+        <local:CustomHighlightTextBlockType Text="Thank you for choosing Telerik UI for WPF." HighlightText="Telerik UI for WPF"/>
+        <!-- << radhighlighttextblock-custom-highlighttextblock-using_the_custom_radhighlighttextblock_custom_styled_matches-xaml -->
+
+        <!-- >> radhighlighttextblock-custom-highlighttextblock-using_the_custom_radhighlighttextblock_where_the_last_item_is_removed-xaml -->
+        <local:CustomHighlightTextBlockType HighlightMode="AllMatches"
+                                        Text="Thank you for choosing Telerik UI for WPF. To learn mode please visit the Telerik UI for WPF product overview page." 
+                                        HighlightText="Telerik UI for WPF"/>
+        <!-- << radhighlighttextblock-custom-highlighttextblock-using_the_custom_radhighlighttextblock_where_the_last_item_is_removed-xaml -->
+
+    </Grid>
+</Window>

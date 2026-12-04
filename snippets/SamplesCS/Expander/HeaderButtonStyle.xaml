@@ -1,0 +1,39 @@
+<Window x:Class="WpfApplication.SamplesCS.Expander.HeaderButtonStyle"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HeaderButtonStyle" Height="450" Width="800">
+    <Grid>
+        <!-- >> radexpander-header-button-style-approach_when_applying_a_theme_via_implicit_styles-xaml -->
+        <telerik:RadExpander Header="My Expander">
+            <telerik:RadExpander.HeaderButtonStyle>
+                <Style TargetType="telerik:RadToggleButton" BasedOn="{StaticResource ExpanderHeaderButtonStyle}">
+                    <Setter Property="Foreground" Value="Red"/>
+                    <Setter Property="FontWeight" Value="SemiBold"/>
+                    <Setter Property="Margin" Value="5 5 0 0"/>
+                </Style>
+            </telerik:RadExpander.HeaderButtonStyle>
+        </telerik:RadExpander>
+        <!-- << radexpander-header-button-style-approach_when_applying_a_theme_via_implicit_styles-xaml -->
+
+        <!-- >> radexpander-header-button-style-approach_when_applying_a_theme_via_stylemanager-xaml -->
+        <telerik:RadExpander Header="My Expander">
+            <telerik:RadExpander.Resources>
+                <ResourceDictionary>
+                    <ResourceDictionary.MergedDictionaries>
+                        <ResourceDictionary Source="/Telerik.Windows.Controls;component/Themes/GenericFluent.xaml"/>
+                    </ResourceDictionary.MergedDictionaries>
+                </ResourceDictionary>
+            </telerik:RadExpander.Resources>
+            <telerik:RadExpander.HeaderButtonStyle>
+                <Style TargetType="telerik:RadToggleButton" BasedOn="{StaticResource ExpanderHeaderButtonStyle}">
+                    <Setter Property="Foreground" Value="Red"/>
+                    <Setter Property="FontWeight" Value="SemiBold"/>
+                    <Setter Property="Margin" Value="5 5 0 0"/>
+                </Style>
+            </telerik:RadExpander.HeaderButtonStyle>
+        </telerik:RadExpander>
+        <!-- << radexpander-header-button-style-approach_when_applying_a_theme_via_stylemanager-xaml -->
+
+    </Grid>
+</Window>

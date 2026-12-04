@@ -1,0 +1,97 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesLocaldatasourceproviderFiltering"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        Title="FeaturesLocaldatasourceproviderFiltering" Height="450" Width="800">
+    <Grid>
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-filtering-block_1-xaml -->
+                        <pivot:DateTimeGroupDescription PropertyName="Date" Step="Month">
+                            <pivot:DateTimeGroupDescription.GroupFilter>
+                                <pivot:LabelGroupFilter>
+                                    <pivot:LabelGroupFilter.Condition>
+                                        <pivot:TextCondition Comparison="BeginsWith" Pattern="Pe"/>
+                                    </pivot:LabelGroupFilter.Condition>
+                                </pivot:LabelGroupFilter>
+                            </pivot:DateTimeGroupDescription.GroupFilter>
+                        </pivot:DateTimeGroupDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-filtering-block_1-xaml -->
+                    </pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-filtering-block_3-xaml -->
+                        <pivot:PropertyGroupDescription PropertyName="Name" >
+                            <pivot:PropertyGroupDescription.GroupFilter>
+                                <pivot:LabelGroupFilter>
+                                    <pivot:LabelGroupFilter.Condition>
+                                        <pivot:ItemsFilterCondition>
+                                            <pivot:ItemsFilterCondition.DistinctCondition>
+                                                <pivot:SetCondition Comparison="Includes">
+                                                    <pivot:SetCondition.Items>
+                                                        <sys:String>Pencil</sys:String>
+                                                        <sys:String>Pen</sys:String>
+                                                    </pivot:SetCondition.Items>
+                                                </pivot:SetCondition>
+                                            </pivot:ItemsFilterCondition.DistinctCondition>
+                                            <pivot:ItemsFilterCondition.Condition>
+                                                <pivot:TextCondition Comparison="Contains" Pattern="c" />
+                                            </pivot:ItemsFilterCondition.Condition>
+                                        </pivot:ItemsFilterCondition>
+                                    </pivot:LabelGroupFilter.Condition>
+                                </pivot:LabelGroupFilter>
+                            </pivot:PropertyGroupDescription.GroupFilter>
+                        </pivot:PropertyGroupDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-filtering-block_3-xaml -->
+                    </pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-filtering-block_5-xaml -->
+                        <pivot:DateTimeGroupDescription PropertyName="Date" Step="Month">
+                            <pivot:DateTimeGroupDescription.GroupFilter>
+                                <pivot:ValueGroupFilter AggregateIndex="0">
+                                    <pivot:ValueGroupFilter.Condition>
+                                        <pivot:IntervalCondition Condition="IsBetween" From="13" To="15"/>
+                                    </pivot:ValueGroupFilter.Condition>
+                                </pivot:ValueGroupFilter>
+                            </pivot:DateTimeGroupDescription.GroupFilter>
+                        </pivot:DateTimeGroupDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-filtering-block_5-xaml -->
+                    </pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-filtering-block_7-xaml -->
+                        <pivot:DateTimeGroupDescription PropertyName="Date" Step="Month">
+                            <pivot:DateTimeGroupDescription.GroupFilter>
+                                <pivot:GroupsCountFilter AggregateIndex="0" Count="4" Selection="Top" />
+                            </pivot:DateTimeGroupDescription.GroupFilter>
+                        </pivot:DateTimeGroupDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-filtering-block_7-xaml -->
+                    </pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+    </Grid>
+</Window>

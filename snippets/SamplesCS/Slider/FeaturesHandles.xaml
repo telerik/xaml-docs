@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.Slider.FeaturesHandles"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesHandles" Height="450" Width="800">
+    <Grid>
+        <!-- >> radslider-features-handles-block_1-xaml -->
+        <telerik:RadSlider HandlesVisibility="Visible" />
+        <!-- << radslider-features-handles-block_1-xaml -->
+
+        <!-- >> radslider-features-handles-block_2-xaml -->
+        <telerik:RadSlider x:Name="slider" 
+	               HandlesVisibility="Visible"
+	               IsSelectionRangeEnabled="True"
+	               Maximum="15"
+	               Minimum="0"
+	               SelectionEnd="8"
+	               SelectionStart="5" />
+        <!-- << radslider-features-handles-block_2-xaml -->
+
+    </Grid>
+</Window>

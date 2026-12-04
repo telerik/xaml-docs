@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.Timeline.PopulatingWithDataMvvmSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataMvvmSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtimeline-populating-with-data-mvvm-support-block_5-xaml -->
+        <telerik:RadTimeline Height="250" x:Name="RadTimeline1"
+							VerticalAlignment="Top"
+							Margin="6"
+							PeriodStart="2011/01/01" PeriodEnd="2011/06/01"
+							StartPath="Date"
+							DurationPath="Duration"                
+							ItemsSource="{Binding Data}">
+            <telerik:RadTimeline.Intervals>
+                <telerik:YearInterval />
+                <telerik:MonthInterval />
+                <telerik:WeekInterval />
+                <telerik:DayInterval />
+            </telerik:RadTimeline.Intervals>
+        </telerik:RadTimeline>
+        <!-- << radtimeline-populating-with-data-mvvm-support-block_5-xaml -->
+
+    </Grid>
+</Window>

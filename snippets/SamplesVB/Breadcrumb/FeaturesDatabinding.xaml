@@ -1,0 +1,76 @@
+<Window x:Class="WpfApplication.SamplesCS.Breadcrumb.FeaturesDatabinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:vm="clr-namespace:WpfApplication.SamplesCS.Breadcrumb"
+        Title="FeaturesDatabinding" Height="450" Width="800">
+    <Grid>
+
+        <!-- >> radbreadcrumb-features-databinding-block_3-xaml -->
+        <Grid.DataContext>
+            <vm:MainViewModel />
+        </Grid.DataContext>
+        <Grid Background="White">
+            <telerik:RadBreadcrumb VerticalAlignment="Top" ItemsSource="{Binding Items}" Header="{Binding}" TextModePath="Path" ImagePath="IconPath" IsIconVisible="True">
+                <telerik:RadBreadcrumb.HeaderTemplate>
+                    <DataTemplate>
+                        <TextBlock FontWeight="Bold" Foreground="Orange" Text="{Binding Header}" />
+                    </DataTemplate>
+                </telerik:RadBreadcrumb.HeaderTemplate>
+                <telerik:RadBreadcrumb.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Foreground="Purple" Text="{Binding Header}" />
+                    </DataTemplate>
+                </telerik:RadBreadcrumb.ItemTemplate>
+            </telerik:RadBreadcrumb>
+        </Grid>
+        <!-- << radbreadcrumb-features-databinding-block_3-xaml -->
+        <Grid>
+
+
+            <!-- >> radbreadcrumb-features-databinding-block_6-xaml -->
+            <Grid.DataContext>
+                <vm:MainViewModel />
+            </Grid.DataContext>
+            <Grid Background="White">
+                <telerik:RadBreadcrumb VerticalAlignment="Top" 
+        			                            Header="{Binding Root}"
+        			                            ImagePath="IconPath"
+        			                            IsIconVisible="True"
+        			                            ItemsSource="{Binding Root.Children}"
+        			                            TextModePath="Path">
+                    <telerik:RadBreadcrumb.HeaderTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Header}" />
+                        </DataTemplate>
+                    </telerik:RadBreadcrumb.HeaderTemplate>
+                    <telerik:RadBreadcrumb.ItemTemplate>
+                        <HierarchicalDataTemplate ItemsSource="{Binding Children}">
+                            <HierarchicalDataTemplate.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding Header}" />
+                                </DataTemplate>
+                            </HierarchicalDataTemplate.ItemTemplate>
+                            <TextBlock Text="{Binding Header}" />
+                        </HierarchicalDataTemplate>
+                    </telerik:RadBreadcrumb.ItemTemplate>
+                </telerik:RadBreadcrumb>
+            </Grid>
+            <!-- << radbreadcrumb-features-databinding-block_6-xaml -->
+        </Grid>
+
+
+        <!-- >> radbreadcrumb-features-databinding-block_7-xaml -->
+        <telerik:RadBreadcrumb VerticalAlignment="Top"
+        									   Header="{Binding Root}"
+        									   HeaderMemberPath="Header"
+        									   HierarchicalItemsSource="Children"
+        									   HierarchicalMemberPath="Header"
+        									   ImagePath="IconPath"
+        									   IsIconVisible="True"
+        									   ItemsSource="{Binding Root.Children}"
+        									   TextModePath="Path" />
+        <!-- << radbreadcrumb-features-databinding-block_7-xaml -->
+
+    </Grid>
+</Window>

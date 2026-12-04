@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.PanelBar.HowtoObjectData"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoObjectData" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpanelbar-howto-object-data-block_3-xaml -->
+        <Grid.Resources>
+            <HierarchicalDataTemplate x:Key="headerTemplate" ItemsSource="{Binding Items}">
+                <TextBlock Text="{Binding Text}" />
+            </HierarchicalDataTemplate>
+        </Grid.Resources>
+        <telerik:RadPanelBar ItemsSource="{Binding}" 
+						 ItemTemplate="{StaticResource headerTemplate}"/>
+        <!-- << radpanelbar-howto-object-data-block_3-xaml -->
+
+        <!-- >> radpanelbar-howto-object-data-block_1-xaml -->
+        <telerik:RadPanelBar ItemsSource="{Binding}" />
+        <!-- << radpanelbar-howto-object-data-block_1-xaml -->
+
+    </Grid>
+</Window>

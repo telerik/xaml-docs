@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.FeaturesPanesPinnedUnpinnedPanes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesPanesPinnedUnpinnedPanes" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-features-panes-pinned-unpinned-panes-example_1_set_the_ispinned_property_on_a_pane-xaml -->
+        <telerik:RadPane x:Name="radPane" IsPinned="True"/>
+        <!-- << raddocking-features-panes-pinned-unpinned-panes-example_1_set_the_ispinned_property_on_a_pane-xaml -->
+
+        <!-- >> raddocking-features-panes-pinned-unpinned-panes-example_2_disable_pinning_of_panes_via_the_canuserpin_property-xaml -->
+        <telerik:RadPane x:Name="radPane1" CanUserPin="False"/>
+        <!-- << raddocking-features-panes-pinned-unpinned-panes-example_2_disable_pinning_of_panes_via_the_canuserpin_property-xaml -->
+
+    </Grid>
+</Window>

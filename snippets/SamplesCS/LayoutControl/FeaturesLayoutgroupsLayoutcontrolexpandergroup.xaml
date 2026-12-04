@@ -1,0 +1,42 @@
+<Window x:Class="WpfApplication.SamplesCS.LayoutControl.FeaturesLayoutgroupsLayoutcontrolexpandergroup"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesLayoutgroupsLayoutcontrolexpandergroup" Height="450" Width="800">
+    <Grid>
+        <!-- >> radlayoutcontrol-features-layoutgroups-layoutcontrolexpandergroup-example_1_setting_up_layoutcontrolexpandergroup-xaml -->
+        <telerik:RadLayoutControl >
+            <telerik:LayoutControlExpanderGroup Header="Layout Control Expander Group">
+                <Button Content="Item 1" />
+                <Button Content="Item 2" />
+            </telerik:LayoutControlExpanderGroup>
+        </telerik:RadLayoutControl>
+        <!-- << radlayoutcontrol-features-layoutgroups-layoutcontrolexpandergroup-example_1_setting_up_layoutcontrolexpandergroup-xaml -->
+
+        <!-- >> radlayoutcontrol-features-layoutgroups-layoutcontrolexpandergroup-example_2_setting_up_the_header_of_layoutcontrolexpandergroup-xaml -->
+        <telerik:RadLayoutControl>
+            <telerik:LayoutControlExpanderGroup>
+                <telerik:LayoutControlExpanderGroup.Header>
+                    <StackPanel Orientation="Horizontal">
+                        <Rectangle Width="10" Height="10" Fill="Orange" Margin="0 0 5 0" />
+                        <TextBlock Text="Layout Control Expander Group" FontWeight="Bold" />
+                    </StackPanel>
+                </telerik:LayoutControlExpanderGroup.Header>
+                <Button Content="Item 1" />
+                <Button Content="Item 2" />
+            </telerik:LayoutControlExpanderGroup>
+        </telerik:RadLayoutControl>
+        <!-- << radlayoutcontrol-features-layoutgroups-layoutcontrolexpandergroup-example_2_setting_up_the_header_of_layoutcontrolexpandergroup-xaml -->
+
+        <!-- >> radlayoutcontrol-features-layoutgroups-layoutcontrolexpandergroup-example_3_setting_the_state_of_layoutcontrolexpandergroup-xaml -->
+        <telerik:LayoutControlExpanderGroup IsExpanded="False">
+            <!-- << radlayoutcontrol-features-layoutgroups-layoutcontrolexpandergroup-example_3_setting_the_state_of_layoutcontrolexpandergroup-xaml -->
+        </telerik:LayoutControlExpanderGroup>
+
+        <!-- >> radlayoutcontrol-features-layoutgroups-layoutcontrolexpandergroup-example_4_setting_the_isexpandable_property_of_layoutcontrolexpandergroup-xaml -->
+        <telerik:LayoutControlExpanderGroup IsExpandable="False">
+            <!-- << radlayoutcontrol-features-layoutgroups-layoutcontrolexpandergroup-example_4_setting_the_isexpandable_property_of_layoutcontrolexpandergroup-xaml -->
+        </telerik:LayoutControlExpanderGroup>
+
+    </Grid>
+</Window>

@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.ColorPicker.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcolorpicker-getting-started-example_1-xaml -->
+        <telerik:RadColorPicker SelectedColor="Red" />
+        <!-- << radcolorpicker-getting-started-example_1-xaml -->
+
+        <!-- >> radcolorpicker-getting-started-example_4-xaml -->
+        <telerik:RadColorPicker MainPalette="Grayscale" />
+        <!-- << radcolorpicker-getting-started-example_4-xaml -->
+
+        <!-- >> radcolorpicker-getting-started-example_6-xaml -->
+        <telerik:RadColorPicker HeaderPalette="Office" />
+        <!-- << radcolorpicker-getting-started-example_6-xaml -->
+
+        <!-- >> radcolorpicker-getting-started-example_8-xaml -->
+        <telerik:RadColorPicker StandardPalette="Standard" />
+        <!-- << radcolorpicker-getting-started-example_8-xaml -->
+
+        <!-- >> radcolorpicker-getting-started-example_10-xaml -->
+        <telerik:RadColorPicker StandardPaletteItemsSource="{Binding Source={StaticResource ColorList}}" />
+        <!-- << radcolorpicker-getting-started-example_10-xaml -->
+
+        <!-- >> radcolorpicker-getting-started-example_12-xaml -->
+        <telerik:RadColorPicker HeaderPaletteItemsSource="{Binding Source={StaticResource ColorList}}" />
+        <!-- << radcolorpicker-getting-started-example_12-xaml -->
+
+        <!-- >> radcolorpicker-getting-started-example_14-xaml -->
+        <telerik:RadColorPicker MainPaletteItemsSource="{Binding Source={StaticResource ColorList}}" />
+        <!-- << radcolorpicker-getting-started-example_14-xaml -->
+
+    </Grid>
+</Window>

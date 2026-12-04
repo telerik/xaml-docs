@@ -1,0 +1,64 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesEmptyContent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesEmptyContent" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-empty-content-setting_up_chart_without_series-xaml -->
+        <telerik:RadCartesianChart Background="#F6F6F6">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-empty-content-setting_up_chart_without_series-xaml -->
+
+        <!-- >> radchartview-features-empty-content-setting_the_empty_content-xaml -->
+        <telerik:RadCartesianChart EmptyContent="This is a custom empty content." Background="#F6F6F6">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-empty-content-setting_the_empty_content-xaml -->
+
+        <!-- >> radchartview-features-empty-content-setting_the_empty_content_template-xaml -->
+        <telerik:RadCartesianChart EmptyContent="Missing part of the chart setup.&#13;&#10;Make sure to add axes, series and data points." 
+        						   Background="#F6F6F6">
+            <telerik:RadCartesianChart.EmptyContentTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <telerik:RadGlyph Glyph="&#xe403;" Foreground="Orange" FontSize="48"/>
+                        <TextBlock Text="{Binding}" VerticalAlignment="Center" Margin="10 0 0 0" />
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadCartesianChart.EmptyContentTemplate>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-empty-content-setting_the_empty_content_template-xaml -->
+
+        <!-- >> radchartview-features-empty-content-setting_the_showemptycontent_property-xaml -->
+        <telerik:RadCartesianChart ShowEmptyContent="False">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:LogarithmicAxis Minimum="1" Maximum="1000" />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis Minimum="0" Maximum="1" MajorStep="0.2"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Grid>
+                <telerik:CartesianChartGrid MajorLinesVisibility="XY" />
+            </telerik:RadCartesianChart.Grid>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-empty-content-setting_the_showemptycontent_property-xaml -->
+
+    </Grid>
+</Window>

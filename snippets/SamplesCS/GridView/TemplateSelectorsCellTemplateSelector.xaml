@@ -1,0 +1,42 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.TemplateSelectorsCellTemplateSelector"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.GridView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"        
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="TemplateSelectorsCellTemplateSelector" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-template-selectors-cell-template-selector-block_2-xaml -->
+            <my:MyCellTemplateSelector x:Key="myCellTemplateSelector">
+                <my:MyCellTemplateSelector.bigStadium>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding StadiumCapacity}" 
+                    TextDecorations="underline" 
+                    Foreground="Red"
+                    TextAlignment="Right" />
+                    </DataTemplate>
+                </my:MyCellTemplateSelector.bigStadium>
+                <my:MyCellTemplateSelector.smallStadium>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding StadiumCapacity}" 
+                    FontWeight="Bold" 
+                    Foreground="Green"
+                    TextAlignment="Left" />
+                    </DataTemplate>
+                </my:MyCellTemplateSelector.smallStadium>
+            </my:MyCellTemplateSelector>
+            <!-- << radgridview-template-selectors-cell-template-selector-block_2-xaml -->
+        </Grid.Resources>
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-template-selectors-cell-template-selector-block_3-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding StadiumCapacity}" 
+        Header="Stadium" 
+        CellTemplateSelector="{StaticResource myCellTemplateSelector}"
+        DataFormatString="{}{0:N0}"/>
+                <!-- << radgridview-template-selectors-cell-template-selector-block_3-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+    </Grid>
+</Window>

@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.FeaturesDragAndDrop"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:dock="clr-namespace:Telerik.Windows.Controls.Docking;assembly=Telerik.Windows.Controls.Docking"
+        Title="FeaturesDragAndDrop" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-features-drag-and-drop-enable_native_toolwindow_drag-xaml -->
+        <telerik:RadDocking x:Name="radDocking" UseNativeInitialToolWindowDrag="True">
+            <!-- ... -->
+        </telerik:RadDocking>
+        <!-- << raddocking-features-drag-and-drop-enable_native_toolwindow_drag-xaml -->
+
+        <!-- >> raddocking-features-drag-and-drop-enable_docking_between_separate_raddocking_instances-xaml -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <telerik:RadDocking dock:DragDropGroup.Name="mainDragDropGroup">
+                <!-- other XAML here -->
+            </telerik:RadDocking>
+
+            <telerik:RadDocking dock:DragDropGroup.Name="mainDragDropGroup" Grid.Column="1">
+                <!-- other XAML here -->
+            </telerik:RadDocking>
+        </Grid>
+        <!-- << raddocking-features-drag-and-drop-enable_docking_between_separate_raddocking_instances-xaml -->
+
+    </Grid>
+</Window>

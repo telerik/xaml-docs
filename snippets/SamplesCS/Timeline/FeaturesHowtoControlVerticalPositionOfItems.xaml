@@ -1,0 +1,60 @@
+<Window x:Class="WpfApplication.SamplesCS.Timeline.FeaturesHowtoControlVerticalPositionOfItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:example="clr-namespace:WpfApplication.SamplesCS.Timeline"
+        Title="FeaturesHowtoControlVerticalPositionOfItems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtimeline-features-howto-control-vertical-position-of-items-block_1-xaml -->
+        <telerik:RadTimeline PeriodStart="2011-01-01"
+	                        PeriodEnd="2012-01-01"
+	                        StartPath="Date"
+	                        DurationPath="Time"
+	                        ItemsSource="{Binding Items}"
+	                        MinimumItemGap="7:00:00:00">
+            <telerik:RadTimeline.Intervals>
+                <telerik:DayInterval />
+                <telerik:WeekInterval />
+                <telerik:MonthInterval />
+                <telerik:YearInterval />
+            </telerik:RadTimeline.Intervals>
+        </telerik:RadTimeline>
+
+        <!-- << radtimeline-features-howto-control-vertical-position-of-items-block_1-xaml -->
+
+        <!-- >> radtimeline-features-howto-control-vertical-position-of-items-block_2-xaml -->
+        <telerik:RadTimeline PeriodStart="2011-01-01"
+	                        PeriodEnd="2012-01-01"
+	                        AutoSort="False"
+	                        StartPath="Date"
+	                        DurationPath="Time"
+	                        ItemsSource="{Binding Items}">
+            <telerik:RadTimeline.Intervals>
+                <telerik:DayInterval />
+                <telerik:WeekInterval />
+                <telerik:MonthInterval />
+                <telerik:YearInterval />
+            </telerik:RadTimeline.Intervals>
+        </telerik:RadTimeline>
+        <!-- << radtimeline-features-howto-control-vertical-position-of-items-block_2-xaml -->
+
+        <!-- >> radtimeline-features-howto-control-vertical-position-of-items-block_3-xaml -->
+        <telerik:RadTimeline PeriodStart="2011-01-01"
+	                     PeriodEnd="2012-01-01"
+	                     StartPath="Date"
+	                     DurationPath="Time"
+	                     ItemsSource="{Binding Items}">
+            <telerik:RadTimeline.ItemRowIndexGenerator>
+                <example:NewLineRowIndexGenerator />
+            </telerik:RadTimeline.ItemRowIndexGenerator>
+            <telerik:RadTimeline.Intervals>
+                <telerik:DayInterval />
+                <telerik:WeekInterval />
+                <telerik:MonthInterval />
+                <telerik:YearInterval />
+            </telerik:RadTimeline.Intervals>
+        </telerik:RadTimeline>
+        <!-- << radtimeline-features-howto-control-vertical-position-of-items-block_3-xaml -->
+
+    </Grid>
+</Window>

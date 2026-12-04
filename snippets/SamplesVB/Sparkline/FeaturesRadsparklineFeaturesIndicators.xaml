@@ -1,0 +1,109 @@
+<Window x:Class="WpfApplication.SamplesCS.Sparkline.FeaturesRadsparklineFeaturesIndicators"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRadsparklineFeaturesIndicators" Height="450" Width="800">
+    <Grid>
+        <!-- >> radsparkline-features-radsparkline-features-indicators-block_1-xaml -->
+        <telerik:RadLinearSparkline x:Name="sparklineControl" ShowMarkers="True" />
+        <!-- << radsparkline-features-radsparkline-features-indicators-block_1-xaml -->
+        <telerik:RadLinearSparkline>
+            <!-- >> radsparkline-features-radsparkline-features-indicators-block_3-xaml -->
+            <telerik:RadLinearSparkline.MarkersStyle>
+                <Style TargetType="telerik:IndicatorItem">
+                    <Setter Property="telerik:RadToolTipService.ToolTipContent" Value="{Binding DataItem}" />
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="telerik:IndicatorItem">
+                                <Rectangle Fill="{TemplateBinding Fill}" Width="10" Height="10" />
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </telerik:RadLinearSparkline.MarkersStyle>
+            <!-- << radsparkline-features-radsparkline-features-indicators-block_3-xaml -->
+        </telerik:RadLinearSparkline>
+        <!-- >> radsparkline-features-radsparkline-features-indicators-block_4-xaml -->
+        <telerik:RadColumnSparkline ShowHighPointIndicators="True" />
+        <!-- << radsparkline-features-radsparkline-features-indicators-block_4-xaml -->
+        <telerik:RadColumnSparkline>
+            <!-- >> radsparkline-features-radsparkline-features-indicators-block_6-xaml -->
+            <telerik:RadColumnSparkline.HighPointStyle>
+                <Style TargetType="telerik:Column">
+                    <Setter Property="Opacity" Value="0.5" />
+                </Style>
+            </telerik:RadColumnSparkline.HighPointStyle>
+            <!-- << radsparkline-features-radsparkline-features-indicators-block_6-xaml -->
+        </telerik:RadColumnSparkline>
+        <!-- >> radsparkline-features-radsparkline-features-indicators-block_7-xaml -->
+        <telerik:RadColumnSparkline ShowLowPointIndicators="True" />
+        <!-- << radsparkline-features-radsparkline-features-indicators-block_7-xaml -->
+        <telerik:RadColumnSparkline>
+            <!-- >> radsparkline-features-radsparkline-features-indicators-block_9-xaml -->
+            <telerik:RadColumnSparkline.LowPointStyle>
+                <Style TargetType="telerik:Column">
+                    <Setter Property="Opacity" Value="0.5" />
+                </Style>
+            </telerik:RadColumnSparkline.LowPointStyle>
+            <!-- << radsparkline-features-radsparkline-features-indicators-block_9-xaml -->
+        </telerik:RadColumnSparkline>
+        <!-- >> radsparkline-features-radsparkline-features-indicators-block_10-xaml -->
+        <telerik:RadLinearSparkline ShowNegativePointIndicators="True" />
+        <!-- << radsparkline-features-radsparkline-features-indicators-block_10-xaml -->
+        <telerik:RadLinearSparkline>
+            <!-- >> radsparkline-features-radsparkline-features-indicators-block_12-xaml -->
+            <telerik:RadLinearSparkline.NegativePointStyle>
+                <Style TargetType="telerik:IndicatorItem">
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="telerik:IndicatorItem">
+                                <Ellipse Fill="{TemplateBinding Fill}" Width="10" Height="10" />
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </telerik:RadLinearSparkline.NegativePointStyle>
+            <!-- << radsparkline-features-radsparkline-features-indicators-block_12-xaml -->
+        </telerik:RadLinearSparkline>
+        <!-- >> radsparkline-features-radsparkline-features-indicators-block_13-xaml -->
+        <telerik:RadLinearSparkline ShowFirstPointIndicator="True" />
+        <!-- << radsparkline-features-radsparkline-features-indicators-block_13-xaml -->
+        <telerik:RadLinearSparkline>
+            <!-- >> radsparkline-features-radsparkline-features-indicators-block_15-xaml -->
+            <telerik:RadLinearSparkline.FirstPointStyle>
+                <Style TargetType="telerik:IndicatorItem">
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="telerik:IndicatorItem">
+                                <Ellipse Fill="{TemplateBinding Fill}" Width="10" Height="10" />
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </telerik:RadLinearSparkline.FirstPointStyle>
+            <!-- << radsparkline-features-radsparkline-features-indicators-block_15-xaml -->
+        </telerik:RadLinearSparkline>
+        <!-- >> radsparkline-features-radsparkline-features-indicators-block_16-xaml -->
+        <telerik:RadLinearSparkline ShowFirstPointIndicator="True" />
+        <!-- << radsparkline-features-radsparkline-features-indicators-block_16-xaml -->
+        <telerik:RadLinearSparkline>
+            <!-- >> radsparkline-features-radsparkline-features-indicators-block_18-xaml -->
+            <telerik:RadLinearSparkline.LastPointStyle>
+                <Style TargetType="telerik:IndicatorItem">
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="telerik:IndicatorItem">
+                                <Ellipse Fill="{TemplateBinding Fill}" Width="10" Height="10" />
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </telerik:RadLinearSparkline.LastPointStyle>
+            <!-- << radsparkline-features-radsparkline-features-indicators-block_18-xaml -->
+        </telerik:RadLinearSparkline>
+        <!-- >> radsparkline-features-radsparkline-features-indicators-block_19-xaml -->
+        <telerik:RadColumnSparkline EmptyPointBehavior="ShowAsZero" />
+        <!-- << radsparkline-features-radsparkline-features-indicators-block_19-xaml -->
+
+    </Grid>
+</Window>

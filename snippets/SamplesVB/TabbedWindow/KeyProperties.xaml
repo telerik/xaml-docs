@@ -1,0 +1,40 @@
+<Window x:Class="WpfApplication.SamplesCS.TabbedWindow.KeyProperties"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:telerikNavigationPrimitives="clr-namespace:Telerik.Windows.Controls.Primitives;assembly=Telerik.Windows.Controls.Navigation"
+        Title="KeyProperties" Height="450" Width="800">
+    <Grid>
+        <telerik:RadTabbedWindow>
+
+
+            <!-- >> radtabbedwindow-key-properties-block_1-xaml -->
+            <telerik:RadTabbedWindow.Header>
+                <TextBlock Text="RadTabbedWindow" Margin="0 0 10 0" />
+            </telerik:RadTabbedWindow.Header>
+            <!-- << radtabbedwindow-key-properties-block_1-xaml -->
+        </telerik:RadTabbedWindow>
+
+        <telerik:RadTabbedWindow>
+            <!-- >> radtabbedwindow-key-properties-block_2-xaml -->
+            <telerik:RadTabbedWindow.Icon>
+                <Image Source="/Icons/WindowIcon.png" Stretch="None" />
+            </telerik:RadTabbedWindow.Icon>
+            <!-- << radtabbedwindow-key-properties-block_2-xaml -->
+        </telerik:RadTabbedWindow>
+
+        <!-- >> radtabbedwindow-key-properties-block_3-xaml -->
+        <telerik:RadTabbedWindow  DisplayMemberPath="Header" />
+        <!-- << radtabbedwindow-key-properties-block_3-xaml -->
+
+        <telerik:RadTabbedWindow>
+            <!-- >> radtabbedwindow-key-properties-block_4-xaml -->
+            <telerik:RadTabbedWindow.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <telerikNavigationPrimitives:TabWrapPanel />
+                </ItemsPanelTemplate>
+            </telerik:RadTabbedWindow.ItemsPanel>
+            <!-- << radtabbedwindow-key-properties-block_4-xaml -->
+        </telerik:RadTabbedWindow>
+    </Grid>
+</Window>

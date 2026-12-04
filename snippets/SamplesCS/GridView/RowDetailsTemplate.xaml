@@ -1,0 +1,53 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.RowDetailsTemplate"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="RowDetailsTemplate" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-row-details-template-example_1_basic_rowdetails_template-xaml -->
+        <telerik:RadGridView Name="rowTemplateRadGridView"
+        					 AutoGenerateColumns="False"
+        					 GroupRenderMode="Flat"
+        					 RowDetailsVisibilityMode="VisibleWhenSelected">
+        	<telerik:RadGridView.Columns>
+        		<telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"/>
+        	</telerik:RadGridView.Columns>
+        
+        	<telerik:RadGridView.RowDetailsTemplate>
+        		<DataTemplate>
+        			<StackPanel Orientation="Horizontal" Margin="10">
+        				<TextBlock Text="ID: " />
+        				<TextBlock Text="{Binding Id}" />
+        			</StackPanel>
+        		</DataTemplate>
+        	</telerik:RadGridView.RowDetailsTemplate>
+        </telerik:RadGridView>
+        <!-- << radgridview-row-details-template-example_1_basic_rowdetails_template-xaml -->
+
+        <!-- >> radgridview-row-details-template-example_2_definition_of_complex_rowdetails_template-xaml -->
+        <telerik:RadGridView AutoGenerateColumns="False"
+        					 GroupRenderMode="Flat"
+        					 RowDetailsVisibilityMode="VisibleWhenSelected">
+        	<telerik:RadGridView.Columns>
+        		<telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"/>
+        	</telerik:RadGridView.Columns>
+        
+        	<telerik:RadGridView.RowDetailsTemplate>
+        		<DataTemplate>
+        			<telerik:RadGridView Name="playersGrid" 
+        								 ItemsSource="{Binding Teams}" 
+        								 AutoGenerateColumns="False"
+        								 MaxHeight="200">
+        				<telerik:RadGridView.Columns>
+        					<telerik:GridViewDataColumn DataMemberBinding="{Binding Id}"/>
+        					<telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"/>
+        					<telerik:GridViewDataColumn DataMemberBinding="{Binding Place}"/>
+        				</telerik:RadGridView.Columns>
+        			</telerik:RadGridView>
+        		</DataTemplate>
+        	</telerik:RadGridView.RowDetailsTemplate>
+        </telerik:RadGridView>
+        <!-- << radgridview-row-details-template-example_2_definition_of_complex_rowdetails_template-xaml -->
+
+    </Grid>
+</Window>

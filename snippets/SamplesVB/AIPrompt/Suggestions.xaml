@@ -1,0 +1,60 @@
+<Window x:Class="WpfApplication.SamplesCS.AIPrompt.Suggestions"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:SamplesCS.AIPrompt"
+        Title="Suggestions" Height="450" Width="800">
+    <Grid>
+        <!-- >> radaiprompt-suggestions-defining_the_radaiprompt_and_its_properties-xaml -->
+        <Grid>
+            <Grid.DataContext>
+                <local:SuggestionsViewModel/>
+            </Grid.DataContext>
+            <telerik:RadAIPrompt x:Name="aiPrompt" 
+                                     Suggestions="{Binding SuggestionItems}" 
+                                     SuggestionsHeaderContent="Choose a suggestion" 
+                                     AreSuggestionsVisible="True">
+                <telerik:RadAIPromptInputItem />
+                <telerik:RadAIPrompt.SuggestionItemTemplate>
+                    <DataTemplate>
+                        <telerik:RadButton Content="{Binding SuggestionItemName}"
+                                               Command="{Binding SuggestionClickedCommand, RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=telerik:RadAIPrompt}}"
+                                               CommandParameter="{Binding SuggestionItemName}"
+                                               FontWeight="Thin"
+                                               Background="White"
+                                               Foreground="Red"/>
+                    </DataTemplate>
+                </telerik:RadAIPrompt.SuggestionItemTemplate>
+                <telerik:RadAIPrompt.SuggestionsHeaderContentTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding}" FontWeight="Thin" FontStyle="Italic" Foreground="White"/>
+                    </DataTemplate>
+                </telerik:RadAIPrompt.SuggestionsHeaderContentTemplate>
+                <telerik:RadAIPrompt.SuggestionsExpanderStyle>
+                    <!-- If you use NoXaml dlls set the BasedOn property of the Style: BasedOn="{StaticResource SuggestionsExpanderStyle}" -->
+                    <Style TargetType="telerik:RadExpander">
+                        <Setter Property="Background" Value="Orange"/>
+                    </Style>
+                </telerik:RadAIPrompt.SuggestionsExpanderStyle>
+            </telerik:RadAIPrompt>
+        </Grid>
+        <!-- << radaiprompt-suggestions-defining_the_radaiprompt_and_its_properties-xaml -->
+
+        <!-- >> radaiprompt-suggestions-showing_suggestions_in_the_radaiprompt-cs -->
+        <telerik:RadAIPrompt x:Name="aiPrompt1" AreSuggestionsVisible="True">
+            <telerik:RadAIPromptInputItem />
+            <telerik:RadAIPrompt.Suggestions>
+                <x:Array Type="sys:String"
+                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                     xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                    <sys:String>What is the weather in New York?</sys:String>
+                    <sys:String>What is the weather in Tokyo?</sys:String>
+                    <sys:String>What is the weather in Seoul?</sys:String>
+                    <sys:String>What is the weather in London?</sys:String>
+                </x:Array>
+            </telerik:RadAIPrompt.Suggestions>
+        </telerik:RadAIPrompt>
+
+        <!-- << radaiprompt-suggestions-showing_suggestions_in_the_radaiprompt-cs -->
+    </Grid>
+</Window>

@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.RichTextBox.DocumentElementsFeaturesFloatingimage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="DocumentElementsFeaturesFloatingimage" Height="450" Width="800">
+    <Grid>
+<!-- >> radrichtextbox-document-elements-features-floatingimage-block_1-xaml -->
+
+    <telerik:RadRichTextBox x:Name="radRichTextBox" Height="500">
+        <telerik:RadDocument>
+            <telerik:Section>
+                <telerik:Paragraph>
+                    <telerik:FloatingImageBlock AllowOverlap="False" AnnotationID="0" Margin="10,0,10,0" TextWrap="BothSides" WrappingStyle="Square">
+                        <telerik:FloatingImageBlock.HorizontalPosition>
+                            <telerik:FloatingBlockHorizontalPosition Alignment="Left" Offset="0" RelativeFrom="Paragraph" ValueType="Offset" />
+                        </telerik:FloatingImageBlock.HorizontalPosition>
+                        <telerik:FloatingImageBlock.VerticalPosition>
+                            <telerik:FloatingBlockVerticalPosition Alignment="Top" Offset="0" RelativeFrom="Paragraph" ValueType="Offset" />
+                        </telerik:FloatingImageBlock.VerticalPosition>
+                        <telerik:ImageInline Extension="png" Height="159" Width="318" UriSource="/Help.RadRichTextBoxSamples;component/Demos/Images/RadRichTextBox.png" />
+                    </telerik:FloatingImageBlock>
+                </telerik:Paragraph>
+            </telerik:Section>
+        </telerik:RadDocument>
+    </telerik:RadRichTextBox>
+<!-- << radrichtextbox-document-elements-features-floatingimage-block_1-xaml -->
+
+    </Grid>
+</Window>

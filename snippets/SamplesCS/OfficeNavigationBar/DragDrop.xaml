@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.OfficeNavigationBar.DragDrop"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="DragDrop" Height="450" Width="800">
+    <Grid>
+        <!-- >> radofficenavigationbar-drag-drop-block_1-xaml -->
+        <telerik:RadOfficeNavigationBar x:Name="radOfficeNavigationBar" IsDragReorderEnabled="True">
+            <telerik:RadOfficeNavigationBar.ItemContainerStyle>
+                <!--Set BasedOn property if NoXaml assemblies are used: BasedOn="{StaticResource RadOfficeNavigationBarItemStyle}"-->
+                <Style TargetType="telerik:RadOfficeNavigationBarItem">
+                    <Setter Property="telerik:DragDropManager.AllowCapturedDrag" Value="True"/>
+                </Style>
+            </telerik:RadOfficeNavigationBar.ItemContainerStyle>
+            <telerik:RadOfficeNavigationBar.Items>
+                <telerik:RadOfficeNavigationBarItem Content="Mail"/>
+                <telerik:RadOfficeNavigationBarItem Content="Calendar"/>
+                <telerik:RadOfficeNavigationBarItem Content="People"/>
+            </telerik:RadOfficeNavigationBar.Items>
+        </telerik:RadOfficeNavigationBar>
+        <!-- << radofficenavigationbar-drag-drop-block_1-xaml -->
+
+    </Grid>
+</Window>

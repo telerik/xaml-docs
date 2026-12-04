@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.SpellChecker.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <Grid.Tag>
+            <!-- >> radspellchecker-getting-started-block_2-xaml -->
+            xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+            <!-- << radspellchecker-getting-started-block_2-xaml -->
+        </Grid.Tag>
+
+        <!-- >> radspellchecker-getting-started-block_3-xaml -->
+        <telerik:RadGridView x:Name="radGridView" telerik:RadGridViewSpellCheckHelper.IsSpellCheckingEnabled="True">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn telerik:RadGridViewSpellCheckHelper.IsSpellCheckingEnabled="True">
+
+                </telerik:GridViewDataColumn>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radspellchecker-getting-started-block_3-xaml -->
+
+        <!-- >> radspellchecker-getting-started-block_4-xaml -->
+        <DataGrid x:Name="dataGrid" telerik:DataGridSpellCheckHelper.IsSpellCheckingEnabled="True">
+            <DataGrid.Columns>
+                <DataGridTemplateColumn telerik:DataGridSpellCheckHelper.IsSpellCheckingEnabled="True">
+
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+        <!-- << radspellchecker-getting-started-block_4-xaml -->
+
+    </Grid>
+</Window>

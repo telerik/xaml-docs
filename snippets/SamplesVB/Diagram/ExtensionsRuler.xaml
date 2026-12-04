@@ -1,0 +1,62 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.ExtensionsRuler"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ExtensionsRuler" Height="450" Width="800">
+    <Window.Resources>
+        <!-- >> raddiagram-extensions-ruler-block_3-xaml -->
+        <Style TargetType="telerik:XSmallTickContainer">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="telerik:XSmallTickContainer">
+                        <Rectangle Fill="Black"
+       							Width="1"
+       							Height="3" />
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <!-- << raddiagram-extensions-ruler-block_3-xaml -->
+    </Window.Resources>
+    <Grid>
+        <!-- >> raddiagram-extensions-ruler-block_1-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="20" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <telerik:RadDiagramRuler Diagram="{Binding ElementName=xDiagram}" />
+            <telerik:RadDiagram x:Name="xDiagram" Grid.Row="1" />
+        </Grid>
+        <!-- << raddiagram-extensions-ruler-block_1-xaml -->
+
+        <!-- >> raddiagram-extensions-ruler-block_2-xaml -->
+        <telerik:RadDiagramRuler Diagram="{Binding ElementName=xDiagram}">
+            <telerik:RadDiagramRuler.ScaleDefinitions>
+                <telerik:DiagramScaleDefinitionCollection>
+                    <telerik:DiagramScaleDefinition MaxZoom="0.99">
+                        <telerik:DiagramScaleItemDefinition Interval="10" Type="SmallTick" />
+                        <telerik:DiagramScaleItemDefinition Interval="50" Type="MediumTick" />
+                        <telerik:DiagramScaleItemDefinition Interval="100" Type="LargeTick" />
+                        <telerik:DiagramScaleItemDefinition Interval="100" Type="Label" />
+                    </telerik:DiagramScaleDefinition>
+                    <telerik:DiagramScaleDefinition MaxZoom="1.99">
+                        <telerik:DiagramScaleItemDefinition Interval="5" Type="XSmallTick" />
+                        <telerik:DiagramScaleItemDefinition Interval="10" Type="SmallTick" />
+                        <telerik:DiagramScaleItemDefinition Interval="50" Type="MediumTick" />
+                        <telerik:DiagramScaleItemDefinition Interval="100" Type="LargeTick" />
+                        <telerik:DiagramScaleItemDefinition Interval="100" Type="Label" />
+                    </telerik:DiagramScaleDefinition>
+                    <telerik:DiagramScaleDefinition>
+                        <telerik:DiagramScaleItemDefinition Interval="100" Type="LargeTick" />
+                        <telerik:DiagramScaleItemDefinition Interval="100" Type="Label" />
+                    </telerik:DiagramScaleDefinition>
+                </telerik:DiagramScaleDefinitionCollection>
+            </telerik:RadDiagramRuler.ScaleDefinitions>
+        </telerik:RadDiagramRuler>
+        <!-- << raddiagram-extensions-ruler-block_2-xaml -->
+
+
+
+    </Grid>
+</Window>

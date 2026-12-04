@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.StylesAndTemplatesStylingAppearance"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:primitives="clr-namespace:Telerik.Windows.Controls.Diagrams.Primitives;assembly=Telerik.Windows.Controls.Diagrams"
+        Title="StylesAndTemplatesStylingAppearance" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-styles-and-templates-styling-appearance-block_1-xaml -->
+        <telerik:RadDiagram primitives:BackgroundGrid.IsGridVisible="True" />
+        <!-- << raddiagram-styles-and-templates-styling-appearance-block_1-xaml -->
+
+        <!-- >> raddiagram-styles-and-templates-styling-appearance-block_2-xaml -->
+        <telerik:RadDiagram primitives:BackgroundGrid.IsDynamic="True" />
+        <!-- << raddiagram-styles-and-templates-styling-appearance-block_2-xaml -->
+
+        <!-- >> raddiagram-styles-and-templates-styling-appearance-block_3-xaml -->
+        <telerik:RadDiagram primitives:BackgroundGrid.CellSize="40,40" />
+        <!-- << raddiagram-styles-and-templates-styling-appearance-block_3-xaml -->
+
+        <!-- >> raddiagram-styles-and-templates-styling-appearance-block_4-xaml -->
+        <telerik:RadDiagram primitives:BackgroundGrid.LineStroke="Red" />
+        <!-- << raddiagram-styles-and-templates-styling-appearance-block_4-xaml -->
+
+        <!-- >> raddiagram-styles-and-templates-styling-appearance-block_5-xaml -->
+        <telerik:RadDiagram primitives:BackgroundGrid.LineStrokeThickness="5" />
+        <!-- << raddiagram-styles-and-templates-styling-appearance-block_5-xaml -->
+
+    </Grid>
+</Window>

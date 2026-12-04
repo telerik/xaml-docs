@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.LayoutControl.HowToAddCustomElementInToolbox"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToAddCustomElementInToolbox" Height="450" Width="800">
+    <Grid>
+        <telerik:RadLayoutControl x:Name="layoutControl"/>
+        <!-- >> radlayoutcontrol-how-to-add-custom-element-in-toolbox-example_1_example_layoutcontroltoolboxview_definition-xaml -->
+        <telerik:LayoutControlToolBoxView x:Name="toolBoxView" LayoutControl="{Binding ElementName=layoutControl}">
+            <!-- << radlayoutcontrol-how-to-add-custom-element-in-toolbox-example_1_example_layoutcontroltoolboxview_definition-xaml -->
+        </telerik:LayoutControlToolBoxView>
+
+    </Grid>
+</Window>

@@ -1,0 +1,56 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.StylesAndTemplatesAppointmentTemplate"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ScheduleView"
+        Title="StylesAndTemplatesAppointmentTemplate" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radscheduleview-styles-and-templates-appointment-template-block_2-xaml -->
+            <telerik:BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter" />
+            <DataTemplate x:Key="AppointmentTemplate">
+                <StackPanel>
+                    <TextBlock Text="{Binding Subject}" TextWrapping="Wrap" TextTrimming="WordEllipsis"/>
+                    <TextBlock Text="{Binding Body}" FontStyle="Italic" TextWrapping="Wrap" TextTrimming="WordEllipsis"/>
+                    <TextBlock Text="Finished" Foreground="Red" Visibility="{Binding Appointment.IsDone, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                </StackPanel>
+            </DataTemplate>
+            <!-- << radscheduleview-styles-and-templates-appointment-template-block_2-xaml -->
+        </Grid.Resources>
+
+        <!-- >> radscheduleview-styles-and-templates-appointment-template-block_3-xaml -->
+        <telerik:RadScheduleView 
+			AppointmentsSource="{Binding Appointments}"						
+			AppointmentItemContentTemplate="{StaticResource AppointmentTemplate}"/>
+        <!-- << radscheduleview-styles-and-templates-appointment-template-block_3-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <!-- >> radscheduleview-styles-and-templates-appointment-template-block_5-xaml -->
+                <local:CustomAppointmentTemplateSelector x:Key="CustomAppointmentTemplateSelector">
+                    <local:CustomAppointmentTemplateSelector.DayAppointmentTemplate>
+                        <DataTemplate>
+                            <StackPanel>
+                                <TextBlock Text="{Binding Subject}" TextWrapping="Wrap" TextTrimming="WordEllipsis"/>
+                                <TextBlock Text="{Binding Body}" TextWrapping="Wrap" TextTrimming="WordEllipsis"/>
+                                <TextBlock Text="Finished" Foreground="Red" Visibility="{Binding Appointment.IsDone, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </local:CustomAppointmentTemplateSelector.DayAppointmentTemplate>
+                    <local:CustomAppointmentTemplateSelector.DefaultAppointmentTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Subject}" TextWrapping="Wrap" TextTrimming="WordEllipsis"/>
+                        </DataTemplate>
+                    </local:CustomAppointmentTemplateSelector.DefaultAppointmentTemplate>
+                </local:CustomAppointmentTemplateSelector>
+                <!-- << radscheduleview-styles-and-templates-appointment-template-block_5-xaml -->
+            </Grid.Resources>
+        </Grid>
+
+        <!-- >> radscheduleview-styles-and-templates-appointment-template-block_6-xaml -->
+        <telerik:RadScheduleView 
+			AppointmentsSource="{Binding Appointments}"						
+			AppointmentItemContentTemplateSelector="{StaticResource CustomAppointmentTemplateSelector}"/>
+        <!-- << radscheduleview-styles-and-templates-appointment-template-block_6-xaml -->
+
+    </Grid>
+</Window>

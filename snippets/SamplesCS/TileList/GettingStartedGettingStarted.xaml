@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.TileList.GettingStartedGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtilelist-getting-started-getting-started-block_1-xaml -->
+        <telerik:RadTileList x:Name="TileList1">
+            <telerik:Tile/>
+        </telerik:RadTileList>
+        <!-- << radtilelist-getting-started-getting-started-block_1-xaml -->
+
+        <!-- >> radtilelist-getting-started-getting-started-block_2-xaml -->
+        <telerik:RadTileList>
+            <telerik:Tile/>
+        </telerik:RadTileList>
+        <!-- << radtilelist-getting-started-getting-started-block_2-xaml -->
+
+        <!-- >> radtilelist-getting-started-getting-started-block_3-xaml -->
+        <!--xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"-->
+        <!-- << radtilelist-getting-started-getting-started-block_3-xaml -->
+
+        <!-- >> radtilelist-getting-started-getting-started-block_4-xaml -->
+        <Grid Background="White">
+            <telerik:RadTileList >
+                <telerik:Tile/>
+            </telerik:RadTileList>
+        </Grid>
+        <!-- << radtilelist-getting-started-getting-started-block_4-xaml -->
+    </Grid>
+</Window>

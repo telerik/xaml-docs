@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.BusyIndicator.FeaturesProgressDetermination"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesProgressDetermination" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbusyindicator-features-progress-determination-setting_isindeterminate-xaml -->
+        <telerik:RadBusyIndicator IsIndeterminate="False" />
+        <!-- << radbusyindicator-features-progress-determination-setting_isindeterminate-xaml -->
+
+    </Grid>
+</Window>

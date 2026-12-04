@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.EventsColumnResizeEvent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="EventsColumnResizeEvent" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-events-column-resize-event-example_1_subscribing_to_column_events-xaml -->
+        <telerik:RadGridView Name="gridView" AutoGeneratingColumn="gridView_AutoGeneratingColumn"/>
+        <!-- << radgridview-events-column-resize-event-example_1_subscribing_to_column_events-xaml -->
+
+    </Grid>
+</Window>

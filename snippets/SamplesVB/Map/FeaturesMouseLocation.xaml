@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesMouseLocation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesMouseLocation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-mouse-location-block_1-xaml -->
+        <StackPanel>
+            <telerik:MapMouseLocationIndicator MapControl="{Binding ElementName=radMap}"
+	                                        LocationFormat="Number"
+	                                        Margin="10"
+	                                        HorizontalAlignment="Center"
+	                                        Width="250"
+	                                        IndicatorLabelBackground="White"
+	                                        IndicatorLabelBorderBrush="Black"
+	                                        Foreground="Black" />
+            <telerik:RadMap x:Name="radMap"
+	                    Width="600"
+	                    Height="480"
+	                    MouseLocationIndicatorVisibility="Collapsed" />
+        </StackPanel>
+        <!-- << radmap-features-mouse-location-block_1-xaml -->
+
+    </Grid>
+</Window>

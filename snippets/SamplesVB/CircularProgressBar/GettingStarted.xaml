@@ -1,0 +1,13 @@
+<Window x:Class="WpfApplication.SamplesCS.CircularProgressBar.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.CircularProgressBar"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcircularprogressbar-getting-started-defining_radcircularprogressbar_in_xaml-xaml -->
+        <telerik:RadCircularProgressBar Name="radCircularProgressBar" Value="0.75" />
+        <!-- << radcircularprogressbar-getting-started-defining_radcircularprogressbar_in_xaml-xaml -->
+
+    </Grid>
+</Window>

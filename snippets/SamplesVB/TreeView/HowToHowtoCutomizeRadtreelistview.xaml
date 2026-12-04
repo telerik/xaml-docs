@@ -1,0 +1,40 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToHowtoCutomizeRadtreelistview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoCutomizeRadtreelistview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-how-to-howto-cutomize-radtreelistview-block_1-xaml -->
+        <Style TargetType="telerik:RadTreeListView" BasedOn="{StaticResource RadTreeListViewStyle}">
+            <Setter Property="VerticalGridLinesBrush" Value="{x:Null}"/>
+            <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+            <Setter Property="RowIndicatorVisibility" Value="Collapsed"/>
+            <Setter Property="IsFilteringAllowed" Value="False"/>
+            <Setter Property="CanUserFreezeColumns" Value="False"/>
+            <Setter Property="CanUserDeleteRows" Value="False"/>
+            <Setter Property="AutoGenerateColumns" Value="False"/>
+            <Setter Property="ShowGroupPanel" Value="False"/>
+            <Setter Property="ShowColumnHeaders" Value="False"/>
+            <Setter Property="AutoExpandGroups" Value="True"/>
+            <Setter Property="GridLinesVisibility" Value="None"/>
+            <Setter Property="RowHeight" Value="24" />
+            <Setter Property="TreeLinesVisibility" Value="Visible"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="BorderBrush" Value="{x:Null}"/>
+            <Setter Property="IsSynchronizedWithCurrentItem" Value="False" />
+        </Style>
+        <!-- << radtreeview-how-to-howto-cutomize-radtreelistview-block_1-xaml -->
+
+        <!-- >> radtreeview-how-to-howto-cutomize-radtreelistview-block_4-xaml -->
+        <telerik:RadTreeListView ItemsSource="{Binding Data}" AutoGenerateColumns="False">
+            <telerik:RadTreeListView.ChildTableDefinitions>
+                <telerik:TreeListViewTableDefinition ItemsSource="{Binding Items}"/>
+            </telerik:RadTreeListView.ChildTableDefinitions>
+            <telerik:RadTreeListView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" Header="Name" />
+            </telerik:RadTreeListView.Columns>
+        </telerik:RadTreeListView>
+        <!-- << radtreeview-how-to-howto-cutomize-radtreelistview-block_4-xaml -->
+
+    </Grid>
+</Window>

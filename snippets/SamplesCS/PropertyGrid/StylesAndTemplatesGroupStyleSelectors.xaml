@@ -1,0 +1,52 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.StylesAndTemplatesGroupStyleSelectors"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.PropertyGrid"
+        Title="StylesAndTemplatesGroupStyleSelectors" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radpropertygrid-styles-and-templates-group-style-selectors-block_2-xaml -->
+            <my:GroupStyleSelector x:Key="groupStyleSelector">
+                <my:GroupStyleSelector.NameGroupStyle>
+                    <Style TargetType="telerik:RadToggleButton">
+                        <Setter Property="Foreground" Value="Red"/>
+                    </Style>
+                </my:GroupStyleSelector.NameGroupStyle>
+                <my:GroupStyleSelector.PhoneGroupStyle>
+                    <Style TargetType="telerik:RadToggleButton">
+                        <Setter Property="Foreground" Value="Orange"/>
+                    </Style>
+                </my:GroupStyleSelector.PhoneGroupStyle>
+                <my:GroupStyleSelector.TitleGroupStyle>
+                    <Style TargetType="telerik:RadToggleButton">
+                        <Setter Property="Foreground" Value="Green"/>
+                    </Style>
+                </my:GroupStyleSelector.TitleGroupStyle>
+            </my:GroupStyleSelector>
+            <!-- << radpropertygrid-styles-and-templates-group-style-selectors-block_2-xaml -->
+
+            <!-- >> radpropertygrid-styles-and-templates-group-style-selectors-block_3-xaml -->
+            <Style TargetType="telerik:RadToggleButton" BasedOn="{StaticResource RadToggleButtonStyle}">
+                <Setter Property="Foreground" Value="Green"/>
+            </Style>
+            <!-- << radpropertygrid-styles-and-templates-group-style-selectors-block_3-xaml -->
+        </Grid.Resources>
+
+        <!-- >> radpropertygrid-styles-and-templates-group-style-selectors-block_4-xaml -->
+        <telerik:RadPropertyGrid x:Name="PropertyGrid" 
+	                     RenderMode="Flat"   
+	                     IsGrouped="True"
+	                     GroupStyleSelector="{StaticResource groupStyleSelector}"
+	                     AutoGeneratePropertyDefinitions="False">
+            <telerik:RadPropertyGrid.PropertyDefinitions>
+                <telerik:PropertyDefinition Binding="{Binding FirstName}" GroupName="Group Name" DisplayName="First Name" />
+                <telerik:PropertyDefinition Binding="{Binding LastName}" GroupName="Group Name" DisplayName="Last Name"/>
+                <telerik:PropertyDefinition Binding="{Binding Title}" GroupName="Group Title" DisplayName="Title"/>
+                <telerik:PropertyDefinition Binding="{Binding HomePhone}" GroupName="Group Phone" DisplayName="HomePhone"/>
+            </telerik:RadPropertyGrid.PropertyDefinitions>
+        </telerik:RadPropertyGrid>
+        <!-- << radpropertygrid-styles-and-templates-group-style-selectors-block_4-xaml -->
+
+    </Grid>
+</Window>

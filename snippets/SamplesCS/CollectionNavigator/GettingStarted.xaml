@@ -1,0 +1,30 @@
+<Window x:Class="WpfApplication.SamplesCS.CollectionNavigator.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.CollectionNavigator"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcollectionnavigator-getting-started-example_1_radcollectionnavigator_bound_to_a_listbox-xaml -->
+        <Grid x:Name="LayoutRoot"
+        	  Background="White">
+            <Grid.DataContext>
+                <my:MyViewModel />
+            </Grid.DataContext>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <ListBox
+        		DisplayMemberPath="Name"
+        		SelectedItem="{Binding ElementName=collectionNavigator, Path=CurrentItem, Mode=TwoWay}"
+        		ItemsSource="{Binding ElementName=collectionNavigator, Path=CollectionView}" />
+            <telerik:RadCollectionNavigator
+        		Source="{Binding Clubs}"
+        		Grid.Row="1"
+        		x:Name="collectionNavigator"/>
+        </Grid>
+        <!-- << radcollectionnavigator-getting-started-example_1_radcollectionnavigator_bound_to_a_listbox-xaml -->
+
+    </Grid>
+</Window>

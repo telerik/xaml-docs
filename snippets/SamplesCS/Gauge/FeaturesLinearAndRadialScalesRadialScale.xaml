@@ -1,0 +1,72 @@
+<Window x:Class="WpfApplication.SamplesCS.Gauge.FeaturesLinearAndRadialScalesRadialScale"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesLinearAndRadialScalesRadialScale" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgauge-features-linear-and-radial-scales-radial-scale-block_1-xaml -->
+        <telerik:RadRadialGauge telerik:StyleManager.Theme="Windows8">
+            <telerik:RadialScale Min="0" Max="50" Multiplier="100">
+                <telerik:RadialScale.Indicators>
+                    <telerik:Needle x:Name="needle" Value="20"/>
+                    <telerik:Pinpoint/>
+                </telerik:RadialScale.Indicators>
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-radial-scale-block_1-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-radial-scale-block_2-xaml -->
+        <telerik:RadRadialGauge OuterBackground="#EEEEEE" telerik:StyleManager.Theme="Windows8">
+            <telerik:RadialScale Min="0"
+                                 Max="12"
+                                 Center="0.3,0.3">
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-radial-scale-block_2-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-radial-scale-block_3-xaml -->
+        <telerik:RadRadialGauge OuterBackground="#EEEEEE" telerik:StyleManager.Theme="Windows8">
+            <telerik:RadialScale Min="0"
+                                 Max="12"
+                                 Center="0.3,0.3"
+                                 LabelRotationMode="SurroundOut">
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-radial-scale-block_3-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-radial-scale-block_4-xaml -->
+        <telerik:RadRadialGauge Width="200" Height="200" telerik:StyleManager.Theme="Windows8">
+            <telerik:RadialScale Min="0"
+                                 Max="12"
+                                 Radius="1">
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+
+        <telerik:RadRadialGauge Width="200" Height="200" Grid.Column="2" telerik:StyleManager.Theme="Windows8">
+            <telerik:RadialScale Min="0"
+                                 Max="12"
+                                 Radius="1.2">
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-radial-scale-block_4-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-radial-scale-block_5-xaml -->
+        <telerik:RadRadialGauge telerik:StyleManager.Theme="Windows8">
+            <telerik:RadialScale Min="0"
+                                 Max="12"
+                                 StartAngle="0">
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-radial-scale-block_5-xaml -->
+
+        <!-- >> radgauge-features-linear-and-radial-scales-radial-scale-block_6-xaml -->
+        <telerik:RadRadialGauge telerik:StyleManager.Theme="Windows8">
+            <telerik:RadialScale Min="0"
+                                 Max="12"
+                                 SweepAngle="360">
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-features-linear-and-radial-scales-radial-scale-block_6-xaml -->
+
+    </Grid>
+</Window>

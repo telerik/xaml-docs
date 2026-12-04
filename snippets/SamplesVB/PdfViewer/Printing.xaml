@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.PdfViewer.Printing"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Printing" Height="450" Width="800">
+    <Grid>
+<!-- >> radpdfviewer-printing-block_1-xaml -->
+	      <telerik:RadButton Command="{Binding PrintCommandDescriptor.Command}" Visibility="{Binding PrintCommandDescriptor.IsEnabled, Converter={StaticResource BoolToVisibilityConverter}}" HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2" Padding="0" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" IsBackgroundVisible="False">
+	        <ToolTipService.ToolTip>
+	          <TextBlock Text="Print" />
+	        </ToolTipService.ToolTip>
+	        <Image Source="/Telerik.Windows.Controls.FixedDocumentViewers;component/Images/printer.png" Stretch="None" />
+	      </telerik:RadButton>
+<!-- << radpdfviewer-printing-block_1-xaml -->
+
+    </Grid>
+</Window>

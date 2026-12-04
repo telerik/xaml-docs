@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.AutoCompleteBox.FeaturesAutocomplete"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesAutocomplete" Height="450" Width="800">
+    <Grid>
+        <!-- >> radautocompletebox-features-autocomplete-example_1_declaring_radautocompletebox_with_suggest_autocompletemode-xaml -->
+        <telerik:RadAutoCompleteBox x:Name="autoComleteBox"  Width="200"
+        	                            ItemsSource="{Binding Countries}"
+        	                            DisplayMemberPath="Name" 
+        	                            AutoCompleteMode="Suggest"/>
+        <!-- << radautocompletebox-features-autocomplete-example_1_declaring_radautocompletebox_with_suggest_autocompletemode-xaml -->
+
+        <!-- >> radautocompletebox-features-autocomplete-example_2_declaring_radautocompletebox_with_append_autocompletemode-xaml -->
+        <telerik:RadAutoCompleteBox x:Name="autoComleteBox1"  Width="200"
+        	                            ItemsSource="{Binding Countries}"
+        	                            DisplayMemberPath="Name" 
+        	                            AutoCompleteMode="Append"/>
+        <!-- << radautocompletebox-features-autocomplete-example_2_declaring_radautocompletebox_with_append_autocompletemode-xaml -->
+
+        <!-- >> radautocompletebox-features-autocomplete-example_3_declaring_radautocompletebox_with_suggestappend_autocompletemode-xaml -->
+        <telerik:RadAutoCompleteBox x:Name="autoComleteBox2"  Width="200"
+        	                            ItemsSource="{Binding Countries}"
+        	                            DisplayMemberPath="Name"
+        	                            AutoCompleteMode="SuggestAppend"/>
+        <!-- << radautocompletebox-features-autocomplete-example_3_declaring_radautocompletebox_with_suggestappend_autocompletemode-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.NumericUpDown.StylesAndTemplatesRequiredParts"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesRequiredParts" Height="450" Width="800">
+    <Grid>
+        <!-- >> radnumericupdown-styles-and-templates-required-parts-block_1-xaml -->
+        <!--1. Textbox control for text input-->
+        <TextBox x:Name="textbox" />
+        <!--2. Button control for increasing the value-->
+        <RepeatButton x:Name="increase" />
+        <!--3. Button control for decreasing the value-->
+        <RepeatButton x:Name="decrease" />
+        <!-- << radnumericupdown-styles-and-templates-required-parts-block_1-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,53 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesQueryabledataproviderQueryableCalcItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.PivotGrid"
+        Title="FeaturesQueryabledataproviderQueryableCalcItems" Height="450" Width="800">
+    <Grid>
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:QueryableDataProvider>
+                    <!-- >> radpivotgrid-features-queryabledataprovider-queryable-calc-items-block_2-xaml -->
+                    <pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                        <pivot:QueryablePropertyGroupDescription PropertyName="Salesperson">
+                            <pivot:QueryablePropertyGroupDescription.CalculatedItems>
+                                <local:MenAverageSales GroupName="Average Sales (Men)" />
+                            </pivot:QueryablePropertyGroupDescription.CalculatedItems>
+                        </pivot:QueryablePropertyGroupDescription>
+                    </pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                    <!-- << radpivotgrid-features-queryabledataprovider-queryable-calc-items-block_2-xaml -->
+                </pivot:QueryableDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:QueryableDataProvider>
+                    <!-- >> radpivotgrid-features-queryabledataprovider-queryable-calc-items-block_5-xaml -->
+                    <pivot:QueryableDataProvider.RowGroupDescriptions>
+                        <pivot:QueryablePropertyGroupDescription PropertyName="Country">
+                            <pivot:QueryablePropertyGroupDescription.CalculatedItems>
+                                <local:CA GroupName="CA" SolveOrder="1" />
+                            </pivot:QueryablePropertyGroupDescription.CalculatedItems>
+                        </pivot:QueryablePropertyGroupDescription>
+                    </pivot:QueryableDataProvider.RowGroupDescriptions>
+                </pivot:QueryableDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:QueryableDataProvider>
+                    <pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                        <pivot:QueryablePropertyGroupDescription PropertyName="Salesperson">
+                            <pivot:QueryablePropertyGroupDescription.CalculatedItems>
+                                <local:MenAverageSales GroupName="Average Sales (Men)" SolveOrder="2" />
+                            </pivot:QueryablePropertyGroupDescription.CalculatedItems>
+                        </pivot:QueryablePropertyGroupDescription>
+                    </pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                    <!-- << radpivotgrid-features-queryabledataprovider-queryable-calc-items-block_5-xaml -->
+                </pivot:QueryableDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+    </Grid>
+</Window>

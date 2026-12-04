@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.Breadcrumb.History"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="History" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbreadcrumb-history-disabling_the_history_feature-xaml -->
+        <telerik:RadBreadcrumb IsHistoryEnabled="False"/>
+        <!-- << radbreadcrumb-history-disabling_the_history_feature-xaml -->
+
+        <!-- >> radbreadcrumb-history-changing_the_history_size-xaml -->
+        <telerik:RadBreadcrumb HistorySize="20"/>
+        <!-- << radbreadcrumb-history-changing_the_history_size-xaml -->
+
+    </Grid>
+</Window>

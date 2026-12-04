@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesLabelsSmartLabels"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesLabelsSmartLabels" Height="450" Width="800">
+    <Grid>
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-features-labels-smart-labels-block_1-xaml -->
+            <telerik:RadCartesianChart.SmartLabelsStrategy>
+                <telerik:ChartSmartLabelsStrategy />
+            </telerik:RadCartesianChart.SmartLabelsStrategy>
+            <!-- << radchartview-features-labels-smart-labels-block_1-xaml -->
+        </telerik:RadCartesianChart>
+
+        <telerik:RadPieChart>
+            <!-- >> radchartview-features-labels-smart-labels-block_2-xaml -->
+            <telerik:RadPieChart.SmartLabelsStrategy>
+                <telerik:PieChartSmartLabelsStrategy/>
+            </telerik:RadPieChart.SmartLabelsStrategy>
+            <!-- << radchartview-features-labels-smart-labels-block_2-xaml -->
+        </telerik:RadPieChart>
+    </Grid>
+</Window>

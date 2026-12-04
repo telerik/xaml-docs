@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsDefiningColumns"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsDefiningColumns" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-defining-columns-example_3_defining_a_gridviewdatacolumn_declaratively-xaml -->
+                <telerik:GridViewDataColumn/>
+                <!-- << radgridview-columns-defining-columns-example_3_defining_a_gridviewdatacolumn_declaratively-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+        <!-- >> radgridview-columns-defining-columns-example_5_defining_a_column_declaratively_with_datamemberbinding_property_set-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                         AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding FirstName}" Header="First Name" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-defining-columns-example_5_defining_a_column_declaratively_with_datamemberbinding_property_set-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,69 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.HowToAddButtonsToThePaneHeaders"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToAddButtonsToThePaneHeaders" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> raddocking-how-to-add-buttons-to-the-pane-headers-block_2-xaml -->
+            <DataTemplate x:Key="TitleTemplate">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition />
+                    </Grid.ColumnDefinitions>
+                    <ContentPresenter Content="{Binding}"
+                          Margin="0,0,75,0" />
+                    <telerik:RadButton Grid.Column="1"
+                           Content="Float!" />
+                </Grid>
+            </DataTemplate>
+            <!-- << raddocking-how-to-add-buttons-to-the-pane-headers-block_2-xaml -->
+
+            <!-- >> raddocking-how-to-add-buttons-to-the-pane-headers-block_4-xaml -->
+            <DataTemplate x:Key="TitleTemplateCommand">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition />
+                    </Grid.ColumnDefinitions>
+                    <ContentPresenter Content="{Binding}"
+                          Margin="0,0,75,0" />
+                    <telerik:RadButton Grid.Column="1"
+                           Command="telerik:RadDockingCommands.Floating"
+                           Content="Float!" />
+                </Grid>
+            </DataTemplate>
+            <!-- << raddocking-how-to-add-buttons-to-the-pane-headers-block_4-xaml -->
+        </Grid.Resources>
+
+        <!-- >> raddocking-how-to-add-buttons-to-the-pane-headers-block_1-xaml -->
+        <telerik:RadDocking x:Name="radDocking">
+            <telerik:RadDocking.DocumentHost>
+                <telerik:RadSplitContainer>
+                    <telerik:RadPaneGroup x:Name="radPaneGroup">
+                        <telerik:RadPane Title="Pane 1">
+                            <TextBlock Text="Some simple text here"/>
+                        </telerik:RadPane>
+                    </telerik:RadPaneGroup>
+                </telerik:RadSplitContainer>
+            </telerik:RadDocking.DocumentHost>
+        </telerik:RadDocking>
+        <!-- << raddocking-how-to-add-buttons-to-the-pane-headers-block_1-xaml -->
+
+        <telerik:RadDocking>
+            <!-- >> raddocking-how-to-add-buttons-to-the-pane-headers-block_3-xaml -->
+            <telerik:RadDocking.DocumentHost>
+                <telerik:RadSplitContainer>
+                    <telerik:RadPaneGroup x:Name="radPaneGroup1">
+                        <telerik:RadPane TitleTemplate="{StaticResource TitleTemplate}" Title="Pane 1">
+                            <TextBlock Text="Some simple text here"/>
+                        </telerik:RadPane>
+                    </telerik:RadPaneGroup>
+                </telerik:RadSplitContainer>
+            </telerik:RadDocking.DocumentHost>
+            <!-- << raddocking-how-to-add-buttons-to-the-pane-headers-block_3-xaml -->
+        </telerik:RadDocking>
+
+    </Grid>
+</Window>

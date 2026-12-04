@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.MaskedInput.FeaturesUpdateValue"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesUpdateValue" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmaskedinput-features-update-value-block_1-xaml -->
+        <!--  Setting UpdateValueEvent to LostFocus  -->
+        <telerik:RadMaskedNumericInput x:Name="radMaskedNumericInput" 
+							Mask="c3"
+							UpdateValueEvent="LostFocus" />
+        <!--  Setting UpdateValueEvent to PropertyChanged  -->
+        <telerik:RadMaskedNumericInput x:Name="radMaskedNumericInput2" 
+							Mask="c3"
+							UpdateValueEvent="PropertyChanged" />
+        <!-- << radmaskedinput-features-update-value-block_1-xaml -->
+
+    </Grid>
+</Window>

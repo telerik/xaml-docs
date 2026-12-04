@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.FeaturesCustomizingDialogWindows"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ScheduleView"
+        Title="FeaturesCustomizingDialogWindows" Height="450" Width="800">
+    <Grid>
+        <!-- >> radscheduleview-features-customizing-dialog-windows-block_2-xaml -->
+        <telerik:RadScheduleView>
+            <telerik:RadScheduleView.SchedulerDialogHostFactory>
+                <local:CustomScheduleViewDialogHostFactory />
+            </telerik:RadScheduleView.SchedulerDialogHostFactory>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-customizing-dialog-windows-block_2-xaml -->
+
+        <!-- >> radscheduleview-features-customizing-dialog-windows-block_7-xaml -->
+        <telerik:RadScheduleView >
+            <telerik:RadScheduleView.SchedulerDialogHostFactory>
+                <local:CustomScheduleViewDialogHostFactory />
+            </telerik:RadScheduleView.SchedulerDialogHostFactory>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-customizing-dialog-windows-block_7-xaml -->
+
+    </Grid>
+</Window>

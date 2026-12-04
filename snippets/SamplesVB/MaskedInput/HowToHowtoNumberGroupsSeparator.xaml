@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.MaskedInput.HowToHowtoNumberGroupsSeparator"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoNumberGroupsSeparator" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmaskedinput-how-to-howto-number-groups-separator-block_1-xaml -->
+        <telerik:RadMaskedNumericInput HorizontalAlignment="Center"
+								   Culture="en-US"
+								   EmptyContent="Enter digits"
+								   Mask="#9.0"
+								   SelectionOnFocus="SelectAll"
+								   SpinMode="PositionAndValue"
+								   TextMode="PlainText"
+								   UpdateValueEvent="LostFocus"
+								   Value="12345" />
+        <!-- << radmaskedinput-how-to-howto-number-groups-separator-block_1-xaml -->
+
+        <!-- >> radmaskedinput-how-to-howto-number-groups-separator-block_2-xaml -->
+        <telerik:RadMaskedNumericInput HorizontalAlignment="Center"
+								   AutoFillNumberGroupSeparators="False"
+								   Culture="en-US"
+								   EmptyContent="Enter digits"
+								   Mask="#9.0"
+								   SelectionOnFocus="SelectAll"
+								   SpinMode="PositionAndValue"
+								   TextMode="PlainText"
+								   UpdateValueEvent="LostFocus"
+								   Value="12345" />
+        <!-- << radmaskedinput-how-to-howto-number-groups-separator-block_2-xaml -->
+
+    </Grid>
+</Window>

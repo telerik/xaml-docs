@@ -1,0 +1,102 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.PopulatingWithDataDataAdomd"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot" xmlns:sys="clr-namespace:System;assembly=netstandard"
+        Title="PopulatingWithDataDataAdomd" Height="450" Width="800">
+    <Window.Resources>
+        <!-- >> radpivotgrid-populating-with-data-data-adomd-block_3-xaml -->
+        <pivot:AdomdDataProvider x:Key="ADOMDDataProvider" >
+            <pivot:AdomdDataProvider.ConnectionSettings>
+                <pivot:AdomdConnectionSettings
+Cube="Adventure Works"
+Database="Adventure Works DW 2008R2"
+ConnectionString="Provider=MSOLAP.5;Data Source=ServerName;Initial Catalog=Adventure Works DW 2008R2;User Id=domain\user;Password=myPassword;">
+                </pivot:AdomdConnectionSettings>
+            </pivot:AdomdDataProvider.ConnectionSettings>
+        </pivot:AdomdDataProvider>
+        <!-- << radpivotgrid-populating-with-data-data-adomd-block_3-xaml -->
+    </Window.Resources>
+    <Grid>
+        <!-- >> radpivotgrid-populating-with-data-data-adomd-block_1-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <pivot:AdomdDataProvider x:Key="ADOMDDataProvider"/>
+            </Grid.Resources>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <pivot:RadPivotGrid x:Name="radPivotGrid" DataProvider="{StaticResource ADOMDDataProvider}"/>
+            <pivot:RadPivotFieldList x:Name="radPivotFieldList" Grid.Column="1" DataProvider="{StaticResource ADOMDDataProvider}"/>
+        </Grid>
+        <!-- << radpivotgrid-populating-with-data-data-adomd-block_1-xaml -->
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:AdomdDataProvider>
+                    <!-- >> radpivotgrid-populating-with-data-data-adomd-block_5-xaml -->
+                    <pivot:AdomdDataProvider.RowGroupDescriptions>
+                        <pivot:AdomdGroupDescription MemberName="[Date].[Calendar Year]"/>
+                    </pivot:AdomdDataProvider.RowGroupDescriptions>
+
+                    <pivot:AdomdDataProvider.ColumnGroupDescriptions>
+                        <pivot:AdomdGroupDescription MemberName="[Promotion].[Promotion Category]"/>
+                    </pivot:AdomdDataProvider.ColumnGroupDescriptions>
+
+                    <pivot:AdomdDataProvider.AggregateDescriptions>
+                        <pivot:AdomdAggregateDescription MemberName="[Measures].[Internet Order Quantity]" />
+                    </pivot:AdomdDataProvider.AggregateDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-adomd-block_5-xaml -->
+
+                    <!-- >> radpivotgrid-populating-with-data-data-adomd-block_7-xaml -->
+                    <pivot:AdomdDataProvider.FilterDescriptions>
+                        <pivot:AdomdFilterDescription MemberName="[Date].[Calendar Year]">
+                            <pivot:AdomdFilterDescription.Condition>
+                                <pivot:OlapSetCondition Comparison="Includes">
+                                    <pivot:OlapSetCondition.Items>
+                                        <sys:String>[Date].[Calendar Year].&amp;[2005]</sys:String>
+                                    </pivot:OlapSetCondition.Items>
+                                </pivot:OlapSetCondition>
+                            </pivot:AdomdFilterDescription.Condition>
+                        </pivot:AdomdFilterDescription>
+                    </pivot:AdomdDataProvider.FilterDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-adomd-block_7-xaml -->
+                </pivot:AdomdDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:AdomdDataProvider>
+                    <!-- >> radpivotgrid-populating-with-data-data-adomd-block_9-xaml -->
+                    <pivot:AdomdDataProvider.FilterDescriptions>
+                        <pivot:AdomdFilterDescription MemberName="[Date].[Calendar]">
+                            <pivot:AdomdFilterDescription.Levels>
+                                <pivot:AdomdLevelFilterDescription MemberName="[Date].[Calendar].[Calendar Year]">
+                                    <pivot:AdomdLevelFilterDescription.Condition>
+                                        <pivot:OlapSetCondition Comparison="Includes">
+                                            <pivot:OlapSetCondition.Items>
+                                                <sys:String>[Date].[Calendar].[Calendar Year].&amp;[2007]</sys:String>
+                                            </pivot:OlapSetCondition.Items>
+                                        </pivot:OlapSetCondition>
+                                    </pivot:AdomdLevelFilterDescription.Condition>
+                                </pivot:AdomdLevelFilterDescription>
+                                <pivot:AdomdLevelFilterDescription MemberName="[Date].[Calendar].[Calendar Semester]">
+                                    <pivot:AdomdLevelFilterDescription.Condition>
+                                        <pivot:OlapSetCondition Comparison="Includes">
+                                            <pivot:OlapSetCondition.Items>
+                                                <sys:String>[Date].[Calendar].[Calendar Semester].&amp;[2007]&amp;[2]</sys:String>
+                                            </pivot:OlapSetCondition.Items>
+                                        </pivot:OlapSetCondition>
+                                    </pivot:AdomdLevelFilterDescription.Condition>
+                                </pivot:AdomdLevelFilterDescription>
+                            </pivot:AdomdFilterDescription.Levels>
+                        </pivot:AdomdFilterDescription>
+                    </pivot:AdomdDataProvider.FilterDescriptions>
+                    <!-- << radpivotgrid-populating-with-data-data-adomd-block_9-xaml -->
+                </pivot:AdomdDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+    </Grid>
+</Window>

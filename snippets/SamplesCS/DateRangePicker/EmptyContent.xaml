@@ -1,0 +1,30 @@
+<Window x:Class="WpfApplication.SamplesCS.DateRangePicker.EmptyContent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="EmptyContent" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddaterangepicker-empty-content-setting_the_empty_content-xaml -->
+        <telerik:RadDateRangePicker EmptyContent="Select dates range" />
+        <!-- << raddaterangepicker-empty-content-setting_the_empty_content-xaml -->
+
+        <!-- >> raddaterangepicker-empty-content-setting_visual_element_in_the_empty_content-xaml -->
+        <telerik:RadDateRangePicker>
+            <telerik:RadDateRangePicker.EmptyContent>
+                <TextBlock Text="Select dates range" Foreground="#F5CC84" FontStyle="Normal"/>
+            </telerik:RadDateRangePicker.EmptyContent>
+        </telerik:RadDateRangePicker>
+        <!-- << raddaterangepicker-empty-content-setting_visual_element_in_the_empty_content-xaml -->
+
+        <!-- >> raddaterangepicker-empty-content-setting_the_empty_content_template-xaml -->
+        <telerik:RadDateRangePicker>
+            <telerik:RadDateRangePicker.EmptyContentTemplate>
+                <DataTemplate>
+                    <TextBlock Text="Select dates range" Foreground="#F5CC84" FontStyle="Normal"/>
+                </DataTemplate>
+            </telerik:RadDateRangePicker.EmptyContentTemplate>
+        </telerik:RadDateRangePicker>
+        <!-- << raddaterangepicker-empty-content-setting_the_empty_content_template-xaml -->
+
+    </Grid>
+</Window>

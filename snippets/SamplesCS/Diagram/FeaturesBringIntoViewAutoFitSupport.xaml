@@ -1,0 +1,15 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.FeaturesBringIntoViewAutoFitSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesBringIntoViewAutoFitSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-features-bring-into-view-auto-fit-support-block_1-xaml -->
+        <telerik:RadDiagram x:Name="diagram" Width="600" Height="600">
+            <telerik:RadDiagramShape x:Name="diagramShape" Position="200 160" />
+            <telerik:RadDiagramShape Position="400 860" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-features-bring-into-view-auto-fit-support-block_1-xaml -->
+
+    </Grid>
+</Window>

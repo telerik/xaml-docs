@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.RowsAlternatingRows"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="RowsAlternatingRows" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-rows-alternating-rows-example_1_setting_the_alternationcount_property-xaml -->
+        <telerik:RadGridView AlternationCount="2" />
+        <!-- << radgridview-rows-alternating-rows-example_1_setting_the_alternationcount_property-xaml -->
+
+        <!-- >> radgridview-rows-alternating-rows-example_2_setting_the_alternaterowbackground_property-xaml -->
+        <telerik:RadGridView AlternationCount="2"
+                           AlternateRowBackground="Coral" />
+        <!-- << radgridview-rows-alternating-rows-example_2_setting_the_alternaterowbackground_property-xaml -->
+
+    </Grid>
+</Window>

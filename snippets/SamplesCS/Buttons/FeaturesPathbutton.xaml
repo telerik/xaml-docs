@@ -1,0 +1,56 @@
+<Window x:Class="WpfApplication.SamplesCS.Buttons.FeaturesPathbutton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesPathbutton" Height="450" Width="800">
+    <Grid>
+        <!-- >> radbuttons-features-pathbutton-example_1_defining_a_button_in_xaml-xaml -->
+
+        <telerik:RadPathButton>
+            <telerik:RadPathButton.PathGeometry>
+                <EllipseGeometry RadiusX="10" RadiusY="10"></EllipseGeometry>
+            </telerik:RadPathButton.PathGeometry>
+        </telerik:RadPathButton>
+        <!-- << radbuttons-features-pathbutton-example_1_defining_a_button_in_xaml-xaml -->
+
+        <!-- >> radbuttons-features-pathbutton-example_3_setting_the_path_geometry_in_xaml-xaml -->
+        <telerik:RadPathButton PathGeometry="M3,7L9,7L9,4L13,8L9,12L9,9L3,9z" />
+        <!-- << radbuttons-features-pathbutton-example_3_setting_the_path_geometry_in_xaml-xaml -->
+
+        <!-- >> radbuttons-features-pathbutton-example_4_setting_the_content_position_in_xaml-xaml -->
+        <telerik:RadPathButton Content="Path Button" ContentPlacement="Right" />
+        <!-- << radbuttons-features-pathbutton-example_4_setting_the_content_position_in_xaml-xaml -->
+        <telerik:RadPathButton>
+
+
+            <!-- >> radbuttons-features-pathbutton-example_5_setting_the_content_position_in_xaml-xaml -->
+            <telerik:RadPathButton.PathStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Red" />
+                    <Setter Property="Stretch" Value="Fill" />
+                </Style>
+            </telerik:RadPathButton.PathStyle>
+            <!-- << radbuttons-features-pathbutton-example_5_setting_the_content_position_in_xaml-xaml -->
+        </telerik:RadPathButton>
+
+        <telerik:RadPathButton>
+
+
+            <!-- >> radbuttons-features-pathbutton-example_6_setting_the_path_alignment_in_xaml-xaml -->
+            <telerik:RadPathButton.PathStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Stretch" Value="None" />
+                    <Setter Property="HorizontalAlignment" Value="Right" />
+                    <Setter Property="VerticalAlignment" Value="Bottom" />
+                </Style>
+            </telerik:RadPathButton.PathStyle>
+            <!-- << radbuttons-features-pathbutton-example_6_setting_the_path_alignment_in_xaml-xaml -->
+        </telerik:RadPathButton>
+
+        <!-- >> radbuttons-features-pathbutton-example_7_set_radglyph_as_pathgeometry-xaml -->
+        <telerik:RadPathButton Width="50" Height="50" Padding="10"
+        							PathGeometry="{telerik:RadGlyph Glyph={StaticResource GlyphGlobe}}" />
+        <!-- << radbuttons-features-pathbutton-example_7_set_radglyph_as_pathgeometry-xaml -->
+
+    </Grid>
+</Window>

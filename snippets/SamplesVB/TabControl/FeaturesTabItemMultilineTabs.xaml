@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.TabControl.FeaturesTabItemMultilineTabs"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesTabItemMultilineTabs" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtabcontrol-features-tab-item-multiline-tabs-block_1-xaml -->
+        <telerik:RadTabControl x:Name="radTabControl" SelectedIndex="0">
+            <telerik:RadTabItem Header="Calendar"/>
+            <telerik:RadTabItem Header="Colors" IsBreak="True"/>
+            <telerik:RadTabItem Header="Quote"/>
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-features-tab-item-multiline-tabs-block_1-xaml -->
+
+        <!-- >> radtabcontrol-features-tab-item-multiline-tabs-block_2-xaml -->
+        <telerik:RadTabControl SelectedIndex="0" OverflowMode="Wrap">
+            <!-- ... -->
+        </telerik:RadTabControl>
+        <!-- << radtabcontrol-features-tab-item-multiline-tabs-block_2-xaml -->
+
+    </Grid>
+</Window>

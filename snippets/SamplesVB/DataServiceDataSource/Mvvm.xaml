@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.DataServiceDataSource.Mvvm"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DataServiceDataSource.MvvmNS"
+        Title="Mvvm" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddataservicedatasource-mvvm-example_2_binding_the_data_controls-xaml -->
+
+        <UserControl>
+            <UserControl.DataContext>
+                <local:MainViewModel />
+            </UserControl.DataContext>
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <telerik:RadGridView Grid.Row="0" ItemsSource="{Binding OrdersView}" IsReadOnly="True" IsBusy="{Binding OrdersView.IsBusy}" ShowGroupPanel="False"/>
+                <telerik:RadDataPager Grid.Row="1" Source="{Binding OrdersView}" PageSize="20" />
+            </Grid>
+        </UserControl>
+        <!-- << raddataservicedatasource-mvvm-example_2_binding_the_data_controls-xaml -->
+
+    </Grid>
+</Window>

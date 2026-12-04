@@ -1,0 +1,61 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesRadchartviewIntegration"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="FeaturesRadchartviewIntegration" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpivotgrid-features-radchartview-integration-block_1-xaml -->
+        <Grid.DataContext>
+            <pivot:PivotChartViewModel DataProvider="{StaticResource DataProvider}"/>
+        </Grid.DataContext>
+        <!-- << radpivotgrid-features-radchartview-integration-block_1-xaml -->
+
+        <!-- >> radpivotgrid-features-radchartview-integration-block_3-xaml -->
+        <telerik:RadCartesianChart x:Name="chart"  Grid.Row="1" Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis LabelFitMode="Rotate" />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis HorizontalAlignment="Right" />
+            </telerik:RadCartesianChart.VerticalAxis>
+
+            <telerik:RadCartesianChart.SeriesProvider>
+                <telerik:ChartSeriesProvider Source="{Binding SeriesSource}" >
+                    <telerik:ChartSeriesProvider.SeriesDescriptors >
+                        <telerik:CategoricalSeriesDescriptor  x:Name="seriesDescriptor"  ItemsSourcePath="Items" ValuePath="Value" CategoryPath="NameX"/>
+                    </telerik:ChartSeriesProvider.SeriesDescriptors>
+                </telerik:ChartSeriesProvider>
+            </telerik:RadCartesianChart.SeriesProvider>
+        </telerik:RadCartesianChart>
+        <!-- << radpivotgrid-features-radchartview-integration-block_3-xaml -->
+        <telerik:RadCartesianChart x:Name="chart1"  Grid.Row="1" Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis LabelFitMode="Rotate" />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis HorizontalAlignment="Right" />
+            </telerik:RadCartesianChart.VerticalAxis>
+
+            <telerik:RadCartesianChart.SeriesProvider>
+                <telerik:ChartSeriesProvider Source="{Binding SeriesSource}" >
+                    <telerik:ChartSeriesProvider.SeriesDescriptors >
+                        <!-- >> radpivotgrid-features-radchartview-integration-block_4-xaml -->
+                        <telerik:CategoricalSeriesDescriptor ItemsSourcePath="Items" ValuePath="Value" CategoryPath="NameX">
+                            <telerik:CategoricalSeriesDescriptor.Style>
+                                <Style TargetType="telerik:BarSeries">
+                                    <Setter Property="CombineMode" Value="Stack"/>
+                                    <Setter Property="LegendSettings" Value="{Binding Name, Converter={StaticResource SeriesSourceNameToSeriesLegendSettigsConverter}}"/>
+                                </Style>
+                            </telerik:CategoricalSeriesDescriptor.Style>
+                        </telerik:CategoricalSeriesDescriptor>
+                        <!-- << radpivotgrid-features-radchartview-integration-block_4-xaml -->
+                    </telerik:ChartSeriesProvider.SeriesDescriptors>
+                </telerik:ChartSeriesProvider>
+            </telerik:RadCartesianChart.SeriesProvider>
+        </telerik:RadCartesianChart>
+        <!-- >> radpivotgrid-features-radchartview-integration-block_6-xaml -->
+        <telerik:RadLegend x:Name="legend" Grid.Row="1" Grid.Column="1" Margin="10 10 0 0" Items="{Binding ElementName=chart, Path=LegendItems, Mode=OneWay}"/>
+        <!-- << radpivotgrid-features-radchartview-integration-block_6-xaml -->
+
+    </Grid>
+</Window>

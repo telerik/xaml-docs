@@ -1,0 +1,26 @@
+<Window x:Class="TabbedWindowGettingStartedWindow.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+
+        <!-- >> radtabbedwindow-getting-started-block_7-xaml -->
+        <telerik:RadTabbedWindow
+                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+            <telerik:RadTabItem Header="Microsoft">
+                <TextBlock Text="Microsoft Content" />
+            </telerik:RadTabItem>
+            <telerik:RadTabItem Header="Google">
+                <TextBlock Text="Google Content" />
+            </telerik:RadTabItem>
+            <telerik:RadTabItem Header="Progress">
+                <TextBlock Text="Progress Content" />
+            </telerik:RadTabItem>
+        </telerik:RadTabbedWindow>
+        <!-- << radtabbedwindow-getting-started-block_7-xaml -->
+
+    </Grid>
+</Window>

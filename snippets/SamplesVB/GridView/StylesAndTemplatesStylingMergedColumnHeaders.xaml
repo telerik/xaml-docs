@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingMergedColumnHeaders"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingMergedColumnHeaders" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-styles-and-templates-styling-merged-column-headers-example_1_styling_the_commonheaderpresenter_and_commoncolumnheader-xaml -->
+        <FrameworkElement.Resources>
+        	<!-- If you use NoXaml dlls and the implicit styles theming you will need to set also the BasedOn property to the Style object-->
+        
+        	<!-- BasedOn="{StaticResource CommonHeaderPresenterStyle}" -->
+        	<Style TargetType="telerik:CommonHeaderPresenter">
+        	    <Setter Property="Background" Value="Red"/>
+        	</Style>
+        
+        	<!-- BasedOn="{StaticResource CommonColumnHeaderStyle}" -->
+        	<Style TargetType="telerik:CommonColumnHeader">
+        	    <Setter Property="Background" Value="Red"/>
+        	</Style>
+        </FrameworkElement.Resources>
+        <!-- << radgridview-styles-and-templates-styling-merged-column-headers-example_1_styling_the_commonheaderpresenter_and_commoncolumnheader-xaml -->
+
+    </Grid>
+</Window>

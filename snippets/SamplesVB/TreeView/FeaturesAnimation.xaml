@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesAnimation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesAnimation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-animation-block_1-xaml -->
+        <telerik:RadTreeView xmlns:animationNavigation="clr-namespace:Telerik.Windows.Controls.Animation;assembly=Telerik.Windows.Controls.Navigation" >
+            <telerik:AnimationManager.AnimationSelector>
+                <telerik:AnimationSelector>
+                    <animationNavigation:TreeViewExpandCollapseAnimation AnimationName="Expand"
+							Direction="In" SpeedRatio="0.25" />
+                    <animationNavigation:TreeViewExpandCollapseAnimation AnimationName="Collapse"
+							Direction="Out" SpeedRatio="0.25" />
+                </telerik:AnimationSelector>
+            </telerik:AnimationManager.AnimationSelector>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-animation-block_1-xaml -->
+
+        <!-- >> radtreeview-features-animation-block_2-xaml -->
+        <telerik:RadTreeView telerik:AnimationManager.IsAnimationEnabled="False"/>
+        <!-- << radtreeview-features-animation-block_2-xaml -->
+
+    </Grid>
+</Window>

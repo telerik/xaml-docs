@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.HowToRemoveTheDocumenthost"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToRemoveTheDocumenthost" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-how-to-remove-the-documenthost-block_1-xaml -->
+        <telerik:RadDocking x:Name="radDocking" HasDocumentHost="False">
+            ....
+        </telerik:RadDocking>
+        <!-- << raddocking-how-to-remove-the-documenthost-block_1-xaml -->
+
+    </Grid>
+</Window>

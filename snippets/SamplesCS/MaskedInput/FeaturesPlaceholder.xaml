@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.MaskedInput.FeaturesPlaceholder"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesPlaceholder" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmaskedinput-features-placeholder-block_1-xaml -->
+        <telerik:RadMaskedTextInput Mask="####" />
+        <!-- << radmaskedinput-features-placeholder-block_1-xaml -->
+
+        <!-- >> radmaskedinput-features-placeholder-block_2-xaml -->
+        <telerik:RadMaskedTextInput Mask="####" Placeholder="$" />
+        <!-- << radmaskedinput-features-placeholder-block_2-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,38 @@
+<Window x:Class="WpfApplication.SamplesCS.LayoutControl.FeaturesLayoutgroupsLayoutcontrolgroup"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesLayoutgroupsLayoutcontrolgroup" Height="450" Width="800">
+    <Grid>
+        <!-- >> radlayoutcontrol-features-layoutgroups-layoutcontrolgroup-example_1_setting_up_layoutcontrolgroup-xaml -->
+        <telerik:RadLayoutControl>
+            <telerik:LayoutControlGroup >
+                <Button Content="Item 1" />
+                <Button Content="Item 2" />
+                <Button Content="Item 3" />
+                <Button Content="Item 4" />
+            </telerik:LayoutControlGroup>
+        </telerik:RadLayoutControl>
+        <!-- << radlayoutcontrol-features-layoutgroups-layoutcontrolgroup-example_1_setting_up_layoutcontrolgroup-xaml -->
+
+        <!-- >> radlayoutcontrol-features-layoutgroups-layoutcontrolgroup-example_2_nesting_layoutcontrolgroups-xaml -->
+        <telerik:RadLayoutControl>
+            <telerik:LayoutControlGroup>
+                <telerik:LayoutControlGroup Orientation="Vertical">
+                    <Button Content="Item 1" />
+                    <Button Content="Item 2" />
+                    <telerik:LayoutControlGroup>
+                        <Button Content="Item 1" />
+                        <Button Content="Item 2" />
+                    </telerik:LayoutControlGroup>
+                    <Button Content="Item 3" />
+                </telerik:LayoutControlGroup>
+                <Button Content="Item 4" />
+                <Button Content="Item 5" />
+                <Button Content="Item 6" />
+            </telerik:LayoutControlGroup>
+        </telerik:RadLayoutControl>
+        <!-- << radlayoutcontrol-features-layoutgroups-layoutcontrolgroup-example_2_nesting_layoutcontrolgroups-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.Wizard.FeaturesButtons"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesButtons" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <DataTemplate x:Key="Block1Template">
+                <!-- >> radwizard-features-buttons-block_1-xaml -->
+                <telerik:RadWizard x:Name="radWizard" >
+                    <telerik:RadWizard.WizardPages>
+                        <telerik:WizardPage ButtonsVisibilityMode="Help,Next,Cancel"/>
+                    </telerik:RadWizard.WizardPages>
+                </telerik:RadWizard>
+                <!-- << radwizard-features-buttons-block_1-xaml -->
+            </DataTemplate>
+            <DataTemplate x:Key="Block2Template">
+                <!-- >> radwizard-features-buttons-block_2-xaml -->
+                <telerik:RadWizard x:Name="radWizard" >
+                    <telerik:RadWizard.WizardPages>
+                        <telerik:WizardPage AllowHelp="True" />
+                    </telerik:RadWizard.WizardPages>
+                </telerik:RadWizard>
+                <!-- << radwizard-features-buttons-block_2-xaml -->
+            </DataTemplate>
+        </Grid.Resources>
+
+    </Grid>
+</Window>

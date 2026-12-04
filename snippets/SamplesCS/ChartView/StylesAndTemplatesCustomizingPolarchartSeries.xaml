@@ -1,0 +1,89 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.StylesAndTemplatesCustomizingPolarchartSeries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesCustomizingPolarchartSeries" Height="450" Width="800">
+    <Grid>
+        <telerik:PolarLineSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-polarchart-series-block_1-xaml -->
+
+            <telerik:PolarLineSeries.ShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:PolarLineSeries.ShapeStyle>
+
+            <!-- << radchartview-styles-and-templates-customizing-polarchart-series-block_1-xaml -->
+        </telerik:PolarLineSeries>
+
+        <telerik:RadarLineSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-polarchart-series-block_2-xaml -->
+
+            <telerik:RadarLineSeries.ShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:RadarLineSeries.ShapeStyle>
+
+            <!-- << radchartview-styles-and-templates-customizing-polarchart-series-block_2-xaml -->
+        </telerik:RadarLineSeries>
+
+        <telerik:PolarAreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-polarchart-series-block_3-xaml -->
+
+            <telerik:PolarAreaSeries.ShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="Bisque"/>
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:PolarAreaSeries.ShapeStyle>
+
+            <!-- << radchartview-styles-and-templates-customizing-polarchart-series-block_3-xaml -->
+        </telerik:PolarAreaSeries>
+
+        <telerik:RadarAreaSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-polarchart-series-block_4-xaml -->
+
+            <telerik:RadarAreaSeries.ShapeStyle>
+                <Style TargetType="Path">
+                    <Setter Property="StrokeDashArray" Value="10 5"/>
+                    <Setter Property="Stroke" Value="Red"/>
+                    <Setter Property="StrokeThickness" Value="3"/>
+                </Style>
+            </telerik:RadarAreaSeries.ShapeStyle>
+
+            <!-- << radchartview-styles-and-templates-customizing-polarchart-series-block_4-xaml -->
+        </telerik:RadarAreaSeries>
+
+        <telerik:PolarPointSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-polarchart-series-block_5-xaml -->
+
+            <telerik:PolarPointSeries.DefaultVisualStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="YellowGreen"/>
+                </Style>
+            </telerik:PolarPointSeries.DefaultVisualStyle>
+
+            <!-- << radchartview-styles-and-templates-customizing-polarchart-series-block_5-xaml -->
+        </telerik:PolarPointSeries>
+
+        <telerik:RadarPointSeries>
+            <!-- >> radchartview-styles-and-templates-customizing-polarchart-series-block_6-xaml -->
+
+            <telerik:RadarPointSeries.DefaultVisualStyle>
+                <Style TargetType="Path">
+                    <Setter Property="Fill" Value="YellowGreen"/>
+                </Style>
+            </telerik:RadarPointSeries.DefaultVisualStyle>
+
+            <!-- << radchartview-styles-and-templates-customizing-polarchart-series-block_6-xaml -->
+        </telerik:RadarPointSeries>
+
+    </Grid>
+</Window>

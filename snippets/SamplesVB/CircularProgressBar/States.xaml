@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.CircularProgressBar.States"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.CircularProgressBar"
+        Title="States" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcircularprogressbar-states-setting_the_determinate_state-xaml -->
+        <telerik:RadCircularProgressBar Name="radCircularProgressBar" Value="0.75" IsIndeterminate="False"/>
+        <!-- << radcircularprogressbar-states-setting_the_determinate_state-xaml -->
+
+        <!-- >> radcircularprogressbar-states-setting_the_indeterminate_state-xaml -->
+        <telerik:RadCircularProgressBar IsIndeterminate="True"/>
+        <!-- << radcircularprogressbar-states-setting_the_indeterminate_state-xaml -->
+
+        <!-- >> radcircularprogressbar-states-setting_the_indeterminateindicatorratio-xaml -->
+        <telerik:RadCircularProgressBar Name="circularProgressBar" IsIndeterminate="True" IndeterminateIndicatorRatio="0.75"/>
+        <!-- << radcircularprogressbar-states-setting_the_indeterminateindicatorratio-xaml -->
+
+    </Grid>
+</Window>

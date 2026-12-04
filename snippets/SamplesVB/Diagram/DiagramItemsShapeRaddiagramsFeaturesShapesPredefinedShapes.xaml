@@ -1,0 +1,296 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.DiagramItemsShapeRaddiagramsFeaturesShapesPredefinedShapes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="DiagramItemsShapeRaddiagramsFeaturesShapesPredefinedShapes" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow1-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=Arrow1}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow1-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow2-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=Arrow2}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow2-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow3-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=Arrow3}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow3-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow4-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=Arrow4}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow4-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow5-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=Arrow5}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow5-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow6-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=Arrow6}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow6-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow7-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=Arrow7}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow7-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow8-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=Arrow8}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-arrow8-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-doublearrow1-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=DoubleArrow1}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-doublearrow1-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-doublearrow2-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=DoubleArrow2}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-doublearrow2-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-doublearrow3-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=DoubleArrow3}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-doublearrow3-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-doublearrow4-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=DoubleArrow4}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-doublearrow4-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-doublearrow5-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:ArrowShape ShapeType=DoubleArrow5}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-doublearrow5-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-cloudshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=CloudShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-cloudshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-cross2shape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=Cross2Shape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-cross2shape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-crossshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=CrossShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-crossshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-ellipseshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=EllipseShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-ellipseshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-hexagonshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=HexagonShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-hexagonshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-octagonshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=OctagonShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-octagonshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-pentagonshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=PentagonShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-pentagonshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-rectangleshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=RectangleShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-rectangleshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-righttriangleshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=RightTriangleShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-righttriangleshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-roundedrectangleshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=RoundedRectangleShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-roundedrectangleshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-star5shape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=Star5Shape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-star5shape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-star6shape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=Star6Shape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-star6shape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-star7shape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=Star7Shape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-star7shape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-triangleshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:CommonShape ShapeType=TriangleShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-triangleshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-beginloopshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=BeginLoopShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-beginloopshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-cardshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=CardShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-cardshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-collateshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=CollateShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-collateshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-createrequestshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=CreateRequestShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-createrequestshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-database1shape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=Database1Shape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-database1shape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-database2shape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=Database2Shape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-database2shape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-database3shape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=Database3Shape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-database3shape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-datashape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=DataShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-datashape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-datastoreshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=DataStoreShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-datastoreshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-decisionshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=DecisionShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-decisionshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-delayshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=DelayShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-delayshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-devidedprocessshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=DevidedProcessShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-devidedprocessshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-directdatashape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=DirectDataShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-directdatashape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-displayshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=DisplayShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-displayshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-documentshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=DocumentShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-documentshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-duplicatingshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=DuplicatingShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-duplicatingshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-externaldatashape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=ExternalDataShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-externaldatashape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-feedbackshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=FeedbackShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-feedbackshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-framedrectangleshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=FramedRectangleShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-framedrectangleshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-internalstorageshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=InternalStorageShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-internalstorageshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-lineddocumentshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=LinedDocumentShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-lineddocumentshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-looplimitshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=LoopLimitShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-looplimitshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-manualinputshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=ManualInputShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-manualinputshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-manualoperationshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=ManualOperationShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-manualoperationshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-messagefromusershape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=MessageFromUserShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-messagefromusershape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-messagetousershape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=MessageToUserShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-messagetousershape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-microformprocessingshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=MicroformProcessingShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-microformprocessingshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-microformrecordingshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=MicroformRecordingShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-microformrecordingshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-multipledocumentshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=MultipleDocumentShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-multipledocumentshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-offpageconnectionshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=OffPageConnectionShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-offpageconnectionshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-offpagelinkshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=OffPageLinkShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-offpagelinkshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-offpagereflectionshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=OffPageReflectionShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-offpagereflectionshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-orshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=OrShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-orshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-papertapeshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=PaperTapeShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-papertapeshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-predefinedshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=PredefinedShape}"  />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-predefinedshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-preparationshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=PreparationShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-preparationshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-primitivefromcallshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=PrimitiveFromCallShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-primitivefromcallshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-primitivetocallshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=PrimitiveToCallShape}"  />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-primitivetocallshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-sequentialdatashape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=SequentialDataShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-sequentialdatashape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-sortshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=SortShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-sortshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-startshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=StartShape}"  />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-startshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-storeddatashape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=StoredDataShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-storeddatashape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-summingjunctionshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=SummingJunctionShape}"/>
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-summingjunctionshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-terminatorshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=TerminatorShape}"  />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-terminatorshape-xaml -->
+
+        <!-- >> raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-transmittaltapeshape-xaml -->
+        <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=TransmittalTapeShape}" />
+        <!-- << raddiagram-diagram-items-shape-raddiagrams-features-shapes-predefined-shapes-transmittaltapeshape-xaml -->
+
+    </Grid>
+</Window>

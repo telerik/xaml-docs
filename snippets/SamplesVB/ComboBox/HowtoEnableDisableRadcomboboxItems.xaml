@@ -1,0 +1,86 @@
+<Window x:Class="WpfApplication.SamplesCS.ComboBox.HowtoEnableDisableRadcomboboxItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ComboBox"
+        Title="HowtoEnableDisableRadcomboboxItems" Height="450" Width="800">
+    <Window.Resources>
+        <DataTemplate x:Key="CustomItemTemplate"></DataTemplate>
+    </Window.Resources>
+    <Grid>
+        <!-- >> radcombobox-howto-enable-disable-radcombobox-items-example_1_populate_with_static_data-xaml -->
+        <telerik:RadComboBox x:Name="radComboBox" Width="200">
+            <telerik:RadComboBoxItem Content="Alapattah"/>
+            <telerik:RadComboBoxItem Content="Brickell Avenue" />
+            <telerik:RadComboBoxItem Content="Downtown Miami" />
+        </telerik:RadComboBox>
+        <!-- << radcombobox-howto-enable-disable-radcombobox-items-example_1_populate_with_static_data-xaml -->
+
+        <!-- >> radcombobox-howto-enable-disable-radcombobox-items-example_2_disabling_specific_radcomboboxitems_using_the_isenabled_property-xaml -->
+        <telerik:RadComboBox Width="200">
+            <telerik:RadComboBoxItem Content="Alapattah" IsEnabled="False"/>
+            <telerik:RadComboBoxItem Content="Brickell Avenue" />
+            <telerik:RadComboBoxItem Content="Downtown Miami" IsEnabled="False"/>
+        </telerik:RadComboBox>
+        <!-- << radcombobox-howto-enable-disable-radcombobox-items-example_2_disabling_specific_radcomboboxitems_using_the_isenabled_property-xaml -->
+
+        <Grid>
+
+
+            <!-- >> radcombobox-howto-enable-disable-radcombobox-items-example_5_set_the_itemcontainerstyle_of_a_radcombobox-xaml -->
+            <Grid.DataContext>
+                <local:MainViewModel/>
+            </Grid.DataContext>
+            <Grid.Resources>
+                <Style x:Key="ItemContainerStyle" TargetType="telerik:RadComboBoxItem">
+                    <Setter Property="IsEnabled" Value="False"/>
+                </Style>
+            </Grid.Resources>
+
+            <telerik:RadComboBox
+        	Width="200"
+            ItemsSource="{Binding Items}"
+            DisplayMemberPath="Text"
+            ItemContainerStyle="{StaticResource ItemContainerStyle}"/>
+            <!-- << radcombobox-howto-enable-disable-radcombobox-items-example_5_set_the_itemcontainerstyle_of_a_radcombobox-xaml -->
+        </Grid>
+
+        <Grid>
+            <!-- >> radcombobox-howto-enable-disable-radcombobox-items-example_7_apply_styles_based_on_custom_logic-xaml -->
+            <Grid.Resources>
+                <Style x:Key="EnableStyle" TargetType="telerik:RadComboBoxItem">
+                    <Setter Property="IsEnabled" Value="True"/>
+                </Style>
+
+                <Style x:Key="DisableStyle" TargetType="telerik:RadComboBoxItem">
+                    <Setter Property="IsEnabled" Value="False"/>
+                </Style>
+
+                <local:EnableDisableSelector x:Key="StyleSelector" EnableStyle="{StaticResource EnableStyle}"
+                DisableStyle="{StaticResource DisableStyle}"/>
+            </Grid.Resources>
+
+            <telerik:RadComboBox
+        	Width="200"
+            ItemsSource="{Binding Items}"
+            DisplayMemberPath="Text"
+            ItemContainerStyleSelector="{StaticResource StyleSelector}"/>
+            <!-- << radcombobox-howto-enable-disable-radcombobox-items-example_7_apply_styles_based_on_custom_logic-xaml -->
+        </Grid>
+        <Grid>
+            <!-- >> radcombobox-howto-enable-disable-radcombobox-items-example_8_use_of_style_binding-xaml -->
+            <Grid.Resources>
+                <Style x:Key="ItemContainerStyle" TargetType="{x:Type telerik:RadComboBoxItem}">
+                    <Setter Property="IsEnabled" Value="{Binding IsEnabled}"/>
+                </Style>
+            </Grid.Resources>
+
+            <telerik:RadComboBox
+        	Width="200"
+            ItemsSource="{Binding Items}"
+            ItemTemplate="{StaticResource CustomItemTemplate}"
+            ItemContainerStyle="{StaticResource ItemContainerStyle}"/>
+            <!-- << radcombobox-howto-enable-disable-radcombobox-items-example_8_use_of_style_binding-xaml -->
+        </Grid>
+    </Grid>
+</Window>

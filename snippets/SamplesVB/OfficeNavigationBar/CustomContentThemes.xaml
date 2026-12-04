@@ -1,0 +1,34 @@
+<Application xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+                    xmlns:local="clr-namespace:WpfApplication.SamplesCS.OfficeNavigationBar.CustomContentModels">
+
+    <!-- >> radofficenavigationbar-custom-content-block_6-xaml -->
+    <Application.Resources>
+        <telerik:StringToGlyphConverter x:Key="StringToGlyphConverter"/>
+
+        <local:GlyphContentTemplateSelector x:Key="GlyphContentTemplateSelector">
+            <local:GlyphContentTemplateSelector.DefaultDataTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <telerik:RadGlyph Glyph="{StaticResource GlyphCalendar}" Margin="0 0 3 0"/>
+                        <TextBlock Text="{Binding Name}"/>
+                    </StackPanel>
+                </DataTemplate>
+            </local:GlyphContentTemplateSelector.DefaultDataTemplate>
+            <local:GlyphContentTemplateSelector.GlyphDataTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <telerik:RadGlyph Glyph="{Binding GlyphString, Converter={StaticResource StringToGlyphConverter}}" Margin="0 0 3 0"/>
+                        <TextBlock Text="{Binding Name}"/>
+                    </StackPanel>
+                </DataTemplate>
+            </local:GlyphContentTemplateSelector.GlyphDataTemplate>
+        </local:GlyphContentTemplateSelector>
+
+        <Style x:Key="OfficeNavigationBarItemStyle" TargetType="telerik:RadOfficeNavigationBarItem" BasedOn="{StaticResource RadOfficeNavigationBarItemStyle}">
+            <Setter Property="ContentTemplateSelector" Value="{StaticResource GlyphContentTemplateSelector}"/>
+        </Style>
+    </Application.Resources>
+    <!-- << radofficenavigationbar-custom-content-block_6-xaml -->
+</Application>

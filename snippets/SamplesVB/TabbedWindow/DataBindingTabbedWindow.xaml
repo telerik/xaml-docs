@@ -1,0 +1,18 @@
+<!-- >> radtabbedwindow-data-binding-block_3-xaml -->
+<telerik:RadTabbedWindow x:Class="DataBinding.TabbedWindow"
+                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:local="clr-namespace:DataBinding"
+                xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" 
+                DisplayMemberPath="Header"    
+                ItemsSource="{Binding Tabs}">
+    <telerik:RadTabbedWindow.DataContext>
+        <local:TabbedWindowViewModel />
+    </telerik:RadTabbedWindow.DataContext>
+    <telerik:RadTabbedWindow.ContentTemplate>
+        <DataTemplate>
+            <TextBlock Text="{Binding Content}" />
+        </DataTemplate>
+    </telerik:RadTabbedWindow.ContentTemplate>
+</telerik:RadTabbedWindow>
+<!-- << radtabbedwindow-data-binding-block_3-xaml -->

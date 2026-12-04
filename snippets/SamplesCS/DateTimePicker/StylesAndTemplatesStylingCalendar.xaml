@@ -1,0 +1,39 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.StylesAndTemplatesStylingCalendar"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:calendar="clr-namespace:Telerik.Windows.Controls.Calendar;assembly=Telerik.Windows.Controls.Input"
+        Title="StylesAndTemplatesStylingCalendar" Height="450" Width="800">
+    <Grid>
+        <Window>
+            <!-- >> raddatetimepicker-styles-and-templates-styling-calendar-example_1_hiding_the_week_names_from_the_calendar_using_the_calendarstyle_property-xaml -->
+            <Window.Resources>
+                <!-- If you are using the Xaml binaries, you do not have to set the BasedOn attribute-->
+                <Style x:Key="CalendarStyle" TargetType="telerik:RadCalendar" BasedOn="{StaticResource RadCalendarStyle}">
+                    <Setter Property="AreWeekNamesVisible" Value="False" />
+                </Style>
+            </Window.Resources>
+            <Grid>
+                <telerik:RadDateTimePicker VerticalAlignment="Center" HorizontalAlignment="Center" CalendarStyle="{StaticResource CalendarStyle}" />
+            </Grid>
+            <!-- << raddatetimepicker-styles-and-templates-styling-calendar-example_1_hiding_the_week_names_from_the_calendar_using_the_calendarstyle_property-xaml -->
+        </Window>
+
+        <!-- >> raddatetimepicker-styles-and-templates-styling-calendar-example_2_setting_a_tooltip_for_the_days_in_the_calendar-xaml -->
+        <telerik:RadDatePicker>
+            <telerik:RadDatePicker.CalendarStyle>
+                <Style TargetType="telerik:RadCalendar">
+                    <Setter Property="DayButtonStyle">
+                        <Setter.Value>
+                            <Style TargetType="calendar:CalendarButton">
+                                <Setter Property="telerik:RadToolTipService.ToolTipContent" Value="{Binding Date}"/>
+                            </Style>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </telerik:RadDatePicker.CalendarStyle>
+        </telerik:RadDatePicker>
+        <!-- << raddatetimepicker-styles-and-templates-styling-calendar-example_2_setting_a_tooltip_for_the_days_in_the_calendar-xaml -->
+
+    </Grid>
+</Window>

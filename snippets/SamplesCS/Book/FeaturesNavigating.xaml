@@ -1,0 +1,13 @@
+<Window x:Class="WpfApplication.SamplesCS.Book.FeaturesNavigating"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesNavigating" Height="450" Width="800">
+    <Grid>
+        <telerik:RadBook x:Name="radBook1"/>
+        <!-- >> radbook-features-navigating-block_1-xaml -->
+        <Button Content="Next >>" Click="NextButton_Click"/>
+        <!-- << radbook-features-navigating-block_1-xaml -->
+
+    </Grid>
+</Window>

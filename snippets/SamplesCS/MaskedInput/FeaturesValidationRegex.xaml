@@ -1,0 +1,69 @@
+<Window x:Class="WpfApplication.SamplesCS.MaskedInput.FeaturesValidationRegex"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesValidationRegex" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmaskedinput-features-validation-regex-block_2-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <telerik:RadMaskedNumericInput Grid.Row="0" Width="200" AllowInvalidValues="True"
+				Margin="10, 10, 10, 0" ErrorMessage="{Binding Path=Text, ElementName=customErrorMessage}"
+				InputBehavior="Insert"
+				Value="{Binding Path=DoubleValue, Mode=TwoWay, ValidatesOnExceptions=True}" />
+            <telerik:RadMaskedCurrencyInput  Grid.Row="1" Width="200" AllowInvalidValues="True"
+				Margin="10, 10, 10, 0" ErrorMessage="{Binding Path=Text, ElementName=customErrorMessage}"
+				InputBehavior="Insert"
+				Value="{Binding Path=DecimalValue, Mode=TwoWay, ValidatesOnExceptions=True}" />
+            <telerik:RadMaskedDateTimeInput  Grid.Row="2" Width="200" AllowInvalidValues="True"
+				Margin="10, 10, 10, 0" ErrorMessage="{Binding Path=Text, ElementName=customErrorMessage}"
+				Value="{Binding Path=DateTimeValue, Mode=TwoWay, ValidatesOnExceptions=True}" />
+            <telerik:RadMaskedTextInput  Grid.Row="3" Width="200" Margin="10"
+				ErrorMessage="{Binding Path=Text, ElementName=customErrorMessage}" AllowInvalidValues="True"
+				Value="{Binding Path=StringValue, Mode=TwoWay,ValidatesOnExceptions=True}" />
+        </Grid>
+        <!-- << radmaskedinput-features-validation-regex-block_2-xaml -->
+
+        <!-- >> radmaskedinput-features-validation-regex-block_5-xaml -->
+        <telerik:RadMaskedTextInput AllowInvalidValues="True" Value="{Binding Path=Email, Mode=TwoWay, ValidatesOnExceptions=True}"/>
+        <telerik:RadMaskedTextInput AllowInvalidValues="True" Value="{Binding Path=WebAddress, Mode=TwoWay, ValidatesOnExceptions=True}" Mask="a30" />
+        <!-- << radmaskedinput-features-validation-regex-block_5-xaml -->
+
+        <!-- >> radmaskedinput-features-validation-regex-block_6-xaml -->
+        <UserControl  
+		 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+		 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		 xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		 xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		 xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+		 xmlns:vm="clr-namespace:MaskedInputValidation"
+		 d:DesignHeight="300"
+		 d:DesignWidth="400"
+		 mc:Ignorable="d">
+            <UserControl.DataContext>
+                <vm:MaskedInputViewModel />
+            </UserControl.DataContext>
+            <Grid x:Name="LayoutRoot" Background="White">
+                <StackPanel>
+                    <StackPanel Margin="5" Orientation="Horizontal">
+                        <TextBlock VerticalAlignment="Center" Text="Enter Email Address: " />
+                        <telerik:RadMaskedTextInput VerticalAlignment="Center" AllowInvalidValues="True" Value="{Binding Path=Email, Mode=TwoWay, ValidatesOnExceptions=True}" />
+                    </StackPanel>
+                    <StackPanel Margin="5" Orientation="Horizontal">
+                        <TextBlock VerticalAlignment="Center" Text="Enter Web Address: " />
+                        <telerik:RadMaskedTextInput VerticalAlignment="Center" AllowInvalidValues="True"
+										Mask="a30"
+										Value="{Binding Path=WebAddress, Mode=TwoWay, ValidatesOnExceptions=True}" />
+                    </StackPanel>
+                </StackPanel>
+            </Grid>
+        </UserControl>
+        <!-- << radmaskedinput-features-validation-regex-block_6-xaml -->
+
+    </Grid>
+</Window>

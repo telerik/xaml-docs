@@ -1,0 +1,46 @@
+<Window x:Class="WpfApplication.SamplesCS.DragDropManagerCode.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoDraganddropWithinRadgridview" Height="450" Width="800">
+    <Grid>
+        <!-- >> dragdropmanager-how-to-howto-draganddrop-within-radgridview-block_2-xaml -->
+        <telerik:RadGridView   AutoGenerateColumns="True"
+        	                        Margin="5"
+        	                        Name="radGridView"
+        	                        AllowDrop="True"
+        	                        GroupRenderMode="Flat">
+            <telerik:RadGridView.Resources>
+                <DataTemplate x:Key="DraggedItemTemplate">
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="Dragging:" />
+                            <TextBlock Text="{Binding CurrentDraggedItem}"
+        								   FontWeight="Bold" />
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="{Binding CurrentDropPosition}"
+        								   FontWeight="Bold"
+        								   MinWidth="45" />
+                            <TextBlock Text=", ("
+        								   Foreground="Gray" />
+                            <TextBlock Text="{Binding CurrentDraggedOverItem}" />
+                            <TextBlock Text=")"
+        								   Foreground="Gray" />
+                        </StackPanel>
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadGridView.Resources>
+            <telerik:RadGridView.RowStyle>
+                <Style TargetType="telerik:GridViewRow">
+                    <Setter Property="telerik:DragDropManager.AllowDrag"
+        						Value="True" />
+                    <Setter Property="telerik:TouchManager.DragStartTrigger"
+        						Value="TapAndHold"/>
+                </Style>
+            </telerik:RadGridView.RowStyle>
+        </telerik:RadGridView>
+        <!-- << dragdropmanager-how-to-howto-draganddrop-within-radgridview-block_2-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,59 @@
+<Window x:Class="WpfApplication.SamplesCS.TileView.GettingStartedGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtileview-getting-started-getting-started-block_1-xaml -->
+        <UserControl 
+	    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" 
+	    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	    xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+            <Grid x:Name="LayoutRoot">
+                <telerik:RadTileView>
+                    <telerik:RadTileViewItem Header="Item1">
+                        <TextBlock Text="Item1 Content"/>
+                    </telerik:RadTileViewItem>
+                    <telerik:RadTileViewItem Header="Item2">
+                        <TextBlock Text="Item2 Content"/>
+                    </telerik:RadTileViewItem>
+                    <telerik:RadTileViewItem Header="Item3" >
+                        <TextBlock Text="Item3 Content"/>
+                    </telerik:RadTileViewItem>
+                </telerik:RadTileView>
+            </Grid>
+        </UserControl>
+        <!-- << radtileview-getting-started-getting-started-block_1-xaml -->
+
+        <!-- >> radtileview-getting-started-getting-started-block_2-xaml -->
+        <telerik:RadTileView>
+            <telerik:RadTileViewItem TileState="Maximized" Header="Item1">
+                <TextBlock Text="Item1 Content"/>
+            </telerik:RadTileViewItem>
+            <telerik:RadTileViewItem Header="Item2">
+                <TextBlock Text="Item2 Content"/>
+            </telerik:RadTileViewItem>
+            <telerik:RadTileViewItem Header="Item3" >
+                <TextBlock Text="Item3 Content"/>
+            </telerik:RadTileViewItem>
+        </telerik:RadTileView>
+        <!-- << radtileview-getting-started-getting-started-block_2-xaml -->
+
+        <!-- >> radtileview-getting-started-getting-started-block_3-xaml -->
+        <telerik:RadTileView MinimizedItemsPosition="Bottom">
+            <telerik:RadTileViewItem TileState="Maximized" Header="Item1">
+                <TextBlock Text="Item1 Content"/>
+            </telerik:RadTileViewItem>
+            <telerik:RadTileViewItem Header="Item2">
+                <TextBlock Text="Item2 Content"/>
+            </telerik:RadTileViewItem>
+            <telerik:RadTileViewItem Header="Item3" >
+                <TextBlock Text="Item3 Content"/>
+            </telerik:RadTileViewItem>
+        </telerik:RadTileView>
+        <!-- << radtileview-getting-started-getting-started-block_3-xaml -->
+
+
+
+    </Grid>
+</Window>

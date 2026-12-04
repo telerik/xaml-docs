@@ -1,0 +1,58 @@
+<Window x:Class="WpfApplication.SamplesCS.GanttView.FeaturesDragAndDropDragdropRadlistbox"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.GanttView.FeaturesDragAndDropDragdropRadlistboxNS"
+        Title="FeaturesDragAndDropDragdropRadlistbox" Height="450" Width="800">
+    <Grid>
+        <!-- >> radganttview-features-drag-and-drop-dragdrop-radlistbox-block_1-xaml -->
+        <telerik:RadListBox ItemsSource="{Binding Projects}" DisplayMemberPath="Name"/>
+        <!-- << radganttview-features-drag-and-drop-dragdrop-radlistbox-block_1-xaml -->
+
+        <!-- >> radganttview-features-drag-and-drop-dragdrop-radlistbox-block_3-xaml -->
+        <telerik:RadGanttView x:Name="radGanttView" 
+        TasksSource="{Binding GanttTasks}" 
+        VisibleRange="{Binding VisibleRange}">
+            <telerik:RadGanttView.Columns>
+                <telerik:TreeColumnDefinition MemberBinding="{Binding Title}" Header="Title" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding Start}" Header="Start" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding End}" Header="End" Width="AutoHeaderAndContent"/>
+            </telerik:RadGanttView.Columns>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-drag-and-drop-dragdrop-radlistbox-block_3-xaml -->
+
+        <!-- >> radganttview-features-drag-and-drop-dragdrop-radlistbox-block_8-xaml -->
+        <telerik:RadListBox ItemsSource="{Binding Projects}" 
+        AllowDrop="True"
+        ItemContainerStyle="{StaticResource DraggableListBoxItem}" 
+        DisplayMemberPath="Name" Width="200" Margin="20">
+            <telerik:RadListBox.DragDropBehavior>
+                <telerik:ListBoxDragDropBehavior/>
+            </telerik:RadListBox.DragDropBehavior>
+            <telerik:RadListBox.DragVisualProvider>
+                <telerik:ScreenshotDragVisualProvider/>
+            </telerik:RadListBox.DragVisualProvider>
+            <telerik:RadListBox.DataConverter>
+                <local:CustomListBoxConverter/>
+            </telerik:RadListBox.DataConverter>
+        </telerik:RadListBox>
+        <telerik:RadGanttView x:Name="radGanttView1" 
+        TasksSource="{Binding GanttTasks}" 
+        VisibleRange="{Binding VisibleRange}" 
+        Grid.Column="1">
+            <telerik:RadGanttView.Columns>
+                <telerik:TreeColumnDefinition MemberBinding="{Binding Title}" Header="Title" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding Start}" Header="Start" Width="AutoHeaderAndContent"/>
+                <telerik:ColumnDefinition MemberBinding="{Binding End}" Header="End" Width="AutoHeaderAndContent"/>
+            </telerik:RadGanttView.Columns>
+            <telerik:RadGanttView.DataConverter>
+                <local:CustomGanttConverter/>
+            </telerik:RadGanttView.DataConverter>
+            <telerik:RadGanttView.DragDropBehavior>
+                <local:CustomGanttDragDropBehavior/>
+            </telerik:RadGanttView.DragDropBehavior>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-drag-and-drop-dragdrop-radlistbox-block_8-xaml -->
+
+    </Grid>
+</Window>

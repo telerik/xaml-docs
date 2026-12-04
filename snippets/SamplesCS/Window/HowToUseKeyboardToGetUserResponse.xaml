@@ -1,0 +1,9 @@
+<Window x:Class="WpfApplication.SamplesCS.RadWindowCode.HowToUseKeyboardToGetUserResponse"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToUseKeyboardToGetUserResponse" Height="450" Width="800">
+    <Grid>
+
+    </Grid>
+</Window>

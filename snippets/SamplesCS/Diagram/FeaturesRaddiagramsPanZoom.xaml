@@ -1,0 +1,64 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.FeaturesRaddiagramsPanZoom"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRaddiagramsPanZoom" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-features-raddiagrams-pan-zoom-block_1-xaml -->
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        ...
+        <telerik:RadDiagram telerik:DiagramAnimations.IsPanAnimationEnabled="True" />
+        <!-- << raddiagram-features-raddiagrams-pan-zoom-block_1-xaml -->
+
+        <!-- >> raddiagram-features-raddiagrams-pan-zoom-block_6-xaml -->
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+           ...
+        <telerik:RadDiagram telerik:DiagramAnimations.IsZoomAnimationEnabled="True" />
+        <!-- << raddiagram-features-raddiagrams-pan-zoom-block_6-xaml -->
+
+        <!-- >> raddiagram-features-raddiagrams-pan-zoom-block_7-xaml -->
+        <telerik:RadDiagram x:Name="xDiagram" Grid.Row="1" PreviewZoom="xDiagram_PreviewZoom">
+            <telerik:RadDiagramShape Width="40" 
+        							 Height="40"
+        							 Geometry="{telerik:CommonShape ShapeType=Star5Shape}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-features-raddiagrams-pan-zoom-block_7-xaml -->
+
+        <!-- >> raddiagram-features-raddiagrams-pan-zoom-block_9-xaml -->
+        <telerik:RadDiagram x:Name="xDiagram2" Grid.Row="1" PreviewZoom="xDiagram_PreviewZoom2">
+            <telerik:RadDiagramShape Width="40" 
+        							 Height="40"
+        							 Geometry="{telerik:CommonShape ShapeType=Star5Shape}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-features-raddiagrams-pan-zoom-block_9-xaml -->
+
+        <!-- >> raddiagram-features-raddiagrams-pan-zoom-block_11-xaml -->
+        <Grid x:Name="LayoutRoot">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock FontWeight="Bold" 
+                               Foreground="Blue"
+                               Text="Use the RadSlider to ZoomIn/ZoomOut: " />
+                <telerik:RadSlider x:Name="slider" 
+                                       Width="200"
+                                       Maximum="5"
+                                       Minimum="0.5"
+                                       Value="{Binding ElementName=xDiagram3, Path=Zoom}"/>
+                <TextBlock 
+                               FontWeight="Bold" Foreground="Blue"
+                               Margin="10 0 0 0"
+                               Text="{Binding ElementName=slider, Path=Value}" />
+            </StackPanel>
+            <telerik:RadDiagram x:Name="xDiagram3" Grid.Row="1">
+                <telerik:RadDiagramShape Width="40" 
+                                             Height="40"
+                                             Geometry="{telerik:CommonShape ShapeType=Star5Shape}" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-features-raddiagrams-pan-zoom-block_11-xaml -->
+
+    </Grid>
+</Window>

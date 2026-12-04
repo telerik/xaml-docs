@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.HowtoUpdateResources"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:scheduleView="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls.ScheduleView"
+        Title="HowtoUpdateResources" Height="450" Width="800">
+    <Grid>
+        <!-- >> radscheduleview-howto-update-resources-block_1-xaml -->
+        <telerik:RadScheduleView ResourceTypesSource="{Binding ResourceTypes}" >
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:DayViewDefinition GroupFilter="{Binding GroupFilter}" />
+            </telerik:RadScheduleView.ViewDefinitions>
+            <telerik:RadScheduleView.GroupDescriptionsSource>
+                <telerik:GroupDescriptionCollection>
+                    <scheduleView:ResourceGroupDescription ResourceType="Location" />
+                </telerik:GroupDescriptionCollection>
+            </telerik:RadScheduleView.GroupDescriptionsSource>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-howto-update-resources-block_1-xaml -->
+
+        <!-- >> radscheduleview-howto-update-resources-block_2-xaml -->
+        <StackPanel>
+            <CheckBox Content="Show Room1" IsChecked="{Binding ShowRoom1, Mode=TwoWay}" />
+            <CheckBox Content="Show Room2" IsChecked="{Binding ShowRoom2, Mode=TwoWay}" />
+            <CheckBox Content="Show Room3" IsChecked="{Binding ShowRoom3, Mode=TwoWay}" />
+        </StackPanel>
+        <!-- << radscheduleview-howto-update-resources-block_2-xaml -->
+
+        <!-- >> radscheduleview-howto-update-resources-block_6-xaml -->
+        <telerik:RadScheduleView ResourceTypesSource="{Binding ResourceTypes}"/>
+        <!-- << radscheduleview-howto-update-resources-block_6-xaml -->
+
+    </Grid>
+</Window>

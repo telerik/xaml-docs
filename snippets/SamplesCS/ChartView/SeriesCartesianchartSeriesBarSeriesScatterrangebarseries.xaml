@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesCartesianchartSeriesBarSeriesScatterrangebarseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SeriesCartesianchartSeriesBarSeriesScatterrangebarseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-cartesianchart-series-bar-series-scatterrangebarseries-declaring_a_rangebarseries_in_xaml-xaml -->
+        <telerik:RadCartesianChart Palette="Fluent">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Grid>
+                <telerik:CartesianChartGrid MajorLinesVisibility="Y" />
+            </telerik:RadCartesianChart.Grid>
+            <telerik:ScatterRangeBarSeries>
+                <telerik:ScatterRangeBarSeries.DataPoints>
+                    <telerik:ScatterRangeDataPoint HorizontalLow="10" HorizontalHigh="30" VerticalLow="0" VerticalHigh="5"/>
+                    <telerik:ScatterRangeDataPoint HorizontalLow="30" HorizontalHigh="40" VerticalLow="0" VerticalHigh="6"/>
+                    <telerik:ScatterRangeDataPoint HorizontalLow="40" HorizontalHigh="60" VerticalLow="0" VerticalHigh="5.5"/>
+                    <telerik:ScatterRangeDataPoint HorizontalLow="60" HorizontalHigh="65" VerticalLow="0" VerticalHigh="6"/>
+                    <telerik:ScatterRangeDataPoint HorizontalLow="65" HorizontalHigh="70" VerticalLow="0" VerticalHigh="7"/>
+                    <telerik:ScatterRangeDataPoint HorizontalLow="70" HorizontalHigh="110" VerticalLow="0" VerticalHigh="6.5"/>
+                </telerik:ScatterRangeBarSeries.DataPoints>
+            </telerik:ScatterRangeBarSeries>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-series-cartesianchart-series-bar-series-scatterrangebarseries-declaring_a_rangebarseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-bar-series-scatterrangebarseries-specifying_scatterrangebarseries_in_xaml_and_setting_its_binding_properties-xaml -->
+        <telerik:ScatterRangeBarSeries x:Name="scatterRangeBarSeries" 
+        			   HorizontalLowBinding="HorizontalLow" 
+                                          HorizontalHighBinding="HorizontalHigh"
+                                          VerticalLowBinding="VerticalLow"
+                                          VerticalHighBinding="VerticalHigh"
+        			   ItemsSource="{Binding}" />
+        <!-- << radchartview-series-cartesianchart-series-bar-series-scatterrangebarseries-specifying_scatterrangebarseries_in_xaml_and_setting_its_binding_properties-xaml -->
+
+    </Grid>
+</Window>

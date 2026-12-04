@@ -1,0 +1,90 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesMinorTicksAndStripes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesMinorTicksAndStripes" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-minor-ticks-and-stripes-cartesian_chart_with_customized_minor_ticks-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:LinearAxis Maximum="100"
+                                    DesiredTickCount="10" 
+                                    MinorTicksPerMajor="3"
+                                    MinorTickLength="10">
+                    <telerik:LinearAxis.MinorTickStyle>
+                        <Style TargetType="Rectangle">
+                            <Setter Property="Fill" Value="Blue" />
+                        </Style>
+                    </telerik:LinearAxis.MinorTickStyle>
+                </telerik:LinearAxis>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis Maximum="100" />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:ScatterPointSeries>
+                    <telerik:ScatterPointSeries.DataPoints>
+                        <!-- ... -->
+                    </telerik:ScatterPointSeries.DataPoints>
+                </telerik:ScatterPointSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-minor-ticks-and-stripes-cartesian_chart_with_customized_minor_ticks-xaml -->
+
+        <!-- >> radchartview-features-minor-ticks-and-stripes-cartesian_chart_with_customized_cartesianchartgrid-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.Grid>
+                <telerik:CartesianChartGrid MajorLinesVisibility="None"
+                                    MinorLinesVisibility="X"
+                                    StripLinesVisibility="None"
+                                    MinorStripLinesVisibility="X"
+                                    MinorXLineDashArray="6 3">
+                    <telerik:CartesianChartGrid.MinorXLineStyle>
+                        <Style TargetType="Line">
+                            <Setter Property="Stroke" Value="Blue" />
+                        </Style>
+                    </telerik:CartesianChartGrid.MinorXLineStyle>
+                </telerik:CartesianChartGrid>
+            </telerik:RadCartesianChart.Grid>
+            <!-- Axes defined in previous example -->
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-minor-ticks-and-stripes-cartesian_chart_with_customized_cartesianchartgrid-xaml -->
+
+        <!-- >> radchartview-features-minor-ticks-and-stripes-polar_chart_with_customized_polarchartgrid-xaml -->
+        <telerik:RadPolarChart Palette="Windows8">
+            <telerik:RadPolarChart.PolarAxis>
+                <telerik:PolarAxis MinorTicksPerMajor="1" />
+            </telerik:RadPolarChart.PolarAxis>
+            <telerik:RadPolarChart.RadialAxis>
+                <telerik:NumericRadialAxis MinorTicksPerMajor="2" />
+            </telerik:RadPolarChart.RadialAxis>
+            <telerik:RadPolarChart.Series>
+                <telerik:PolarLineSeries>
+                    <telerik:PolarLineSeries.DataPoints>
+                        <!-- ... -->
+                    </telerik:PolarLineSeries.DataPoints>
+                </telerik:PolarLineSeries>
+            </telerik:RadPolarChart.Series>
+            <telerik:RadPolarChart.Grid>
+                <telerik:PolarChartGrid GridLineVisibility="Both"
+                                        MinorGridLineVisibility="Both"
+                                        MinorStripesVisibility="Radial"
+                                        MinorRadialDashArray="2 1"
+                                        MinorPolarLineDashArray="6 3">
+                    <telerik:PolarChartGrid.MinorPolarLineStyle>
+                        <Style TargetType="Line">
+                            <Setter Property="Stroke" Value="Blue" />
+                        </Style>
+                    </telerik:PolarChartGrid.MinorPolarLineStyle>
+                    <telerik:PolarChartGrid.MinorRadialLineStyle>
+                        <Style TargetType="Ellipse">
+                            <Setter Property="Stroke" Value="Red" />
+                        </Style>
+                    </telerik:PolarChartGrid.MinorRadialLineStyle>
+                </telerik:PolarChartGrid>
+            </telerik:RadPolarChart.Grid>
+        </telerik:RadPolarChart>
+        <!-- << radchartview-features-minor-ticks-and-stripes-polar_chart_with_customized_polarchartgrid-xaml -->
+
+    </Grid>
+</Window>

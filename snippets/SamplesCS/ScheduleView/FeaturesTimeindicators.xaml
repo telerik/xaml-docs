@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.FeaturesTimeindicators"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ScheduleView"
+        Title="FeaturesTimeindicators" Height="450" Width="800">
+    <Grid>
+        <!-- >> radscheduleview-features-timeindicators-block_1-xaml -->
+        <telerik:RadScheduleView AppointmentsSource="{Binding Appointments}">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:DayViewDefinition />
+            </telerik:RadScheduleView.ViewDefinitions>
+            <telerik:RadScheduleView.TimeIndicatorsCollection>
+                <telerik:TimeIndicatorsCollection>
+                    <telerik:TimeIndicator Location="WholeArea" />
+                    <telerik:TimeIndicator Offset="-02:15" Location="WholeArea" />
+                </telerik:TimeIndicatorsCollection>
+            </telerik:RadScheduleView.TimeIndicatorsCollection>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-timeindicators-block_1-xaml -->
+
+        <telerik:RadScheduleView>
+            <!-- >> radscheduleview-features-timeindicators-block_4-xaml -->
+            <telerik:RadScheduleView.TimeIndicatorsCollection>
+                <telerik:TimeIndicatorsCollection>
+                    <local:CustomTimeIndicator DateTime="5/7/2020 16:15" />
+                </telerik:TimeIndicatorsCollection>
+            </telerik:RadScheduleView.TimeIndicatorsCollection>
+            <!-- << radscheduleview-features-timeindicators-block_4-xaml -->
+        </telerik:RadScheduleView>
+
+    </Grid>
+</Window>

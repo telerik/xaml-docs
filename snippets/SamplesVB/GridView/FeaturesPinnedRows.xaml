@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesPinnedRows"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesPinnedRows" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-pinned-rows-example_1_setting_the_pinnedrowsposition_property-xaml -->
+        <telerik:RadGridView PinnedRowsPosition="Top" />
+        <!-- << radgridview-features-pinned-rows-example_1_setting_the_pinnedrowsposition_property-xaml -->
+
+        <telerik:RadGridView>
+            <!-- >> radgridview-features-pinned-rows-example_2_defining_a_gridviewpinrowcolumn-xaml -->
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewPinRowColumn />
+            </telerik:RadGridView.Columns>
+            <!-- << radgridview-features-pinned-rows-example_2_defining_a_gridviewpinrowcolumn-xaml -->
+        </telerik:RadGridView>
+    </Grid>
+</Window>

@@ -1,0 +1,39 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesVisualizationLayerAsyncSqlGeospatialData"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesVisualizationLayerAsyncSqlGeospatialData" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-visualization-layer-async-sql-geospatial-data-block_2-xaml -->
+        <telerik:RadMap Center="33.7861647934865,-84.371616833534"
+					ZoomLevel="10">
+            <telerik:RadMap.Provider>
+                <telerik:OpenStreetMapProvider />
+            </telerik:RadMap.Provider>
+            <telerik:VisualizationLayer>
+                <telerik:VisualizationLayer.ItemTemplate>
+                    <DataTemplate>
+                        <Ellipse Width="10" Height="10" Fill="Red">
+                            <telerik:MapLayer.HotSpot>
+                                <telerik:HotSpot X="0.5" Y="0.5" />
+                            </telerik:MapLayer.HotSpot>
+                        </Ellipse>
+                    </DataTemplate>
+                </telerik:VisualizationLayer.ItemTemplate>
+                <telerik:VisualizationLayer.Reader>
+                    <telerik:AsyncSqlGeospatialDataReader x:Name="asyncSqlGeospatialDataReader"                                                           
+													  GeospatialPropertyName="Geometry"
+													  ToolTipFormat="Name" />
+                </telerik:VisualizationLayer.Reader>
+                <telerik:VisualizationLayer.ShapeFill>
+                    <telerik:MapShapeFill Fill="#7FFFFFFF" Stroke="#5A636B" StrokeThickness="3" />
+                </telerik:VisualizationLayer.ShapeFill>
+                <telerik:VisualizationLayer.HighlightFill>
+                    <telerik:MapShapeFill Fill="#B2FFFFFF" Stroke="#5A636B" StrokeThickness="3" />
+                </telerik:VisualizationLayer.HighlightFill>
+            </telerik:VisualizationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-visualization-layer-async-sql-geospatial-data-block_2-xaml -->
+
+    </Grid>
+</Window>

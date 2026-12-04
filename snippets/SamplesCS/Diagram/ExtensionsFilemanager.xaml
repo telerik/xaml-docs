@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.ExtensionsFilemanager"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ExtensionsFilemanager" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-extensions-filemanager-example_1_specify_your_raddiagram_in_xaml-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <telerik:RadDiagram x:Name="diagram">
+                <telerik:RadDiagramShape x:Name="Shape1" Content="Shape1" Position="200,300"/>
+                <telerik:RadDiagramShape x:Name="Shape2" Content="Shape2" Position="200,100"/>
+                <telerik:RadDiagramConnection Source="{Binding ElementName=Shape1}" Target="{Binding ElementName=Shape2}" />
+            </telerik:RadDiagram>
+
+            <Grid Grid.Row="1">
+                <telerik:RadButton Content="Load" Width="200"  HorizontalAlignment="Left" Click="Load_Click"/>
+                <telerik:RadButton Content="Save"  Width="200" HorizontalAlignment="Right" Click="Save_Click"/>
+            </Grid>
+        </Grid>
+        <!-- << raddiagram-extensions-filemanager-example_1_specify_your_raddiagram_in_xaml-xaml -->
+
+    </Grid>
+</Window>

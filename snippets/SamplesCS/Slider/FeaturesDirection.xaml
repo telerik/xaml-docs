@@ -1,0 +1,68 @@
+<Window x:Class="WpfApplication.SamplesCS.Slider.FeaturesDirection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDirection" Height="450" Width="800">
+    <Grid>
+        <!-- >> radslider-features-direction-block_1-xaml -->
+        <telerik:RadSlider Maximum="10" TickFrequency="1" TickPlacement="TopLeft" IsDirectionReversed="False">
+            <telerik:RadSlider.TickTemplate>
+                <DataTemplate>
+                    <Grid>
+                        <TextBlock Text="{Binding}" FontSize="11" />
+                    </Grid>
+                </DataTemplate>
+            </telerik:RadSlider.TickTemplate>
+        </telerik:RadSlider>
+        <!-- << radslider-features-direction-block_1-xaml -->
+
+        <!-- >> radslider-features-direction-block_2-xaml -->
+        <telerik:RadSlider Maximum="10" TickFrequency="1" TickPlacement="TopLeft" IsDirectionReversed="True">
+            <telerik:RadSlider.TickTemplate>
+                <DataTemplate>
+                    <Grid>
+                        <TextBlock Text="{Binding}" FontSize="11" />
+                    </Grid>
+                </DataTemplate>
+            </telerik:RadSlider.TickTemplate>
+        </telerik:RadSlider>
+        <!-- << radslider-features-direction-block_2-xaml -->
+
+        <!-- >> radslider-features-direction-block_3-xaml -->
+        <telerik:RadSlider Height="250" 
+	           Margin="10"
+	           IsDirectionReversed="False"
+	           Maximum="10"
+	           Orientation="Vertical"
+	           TickFrequency="1"
+	           TickPlacement="TopLeft">
+            <telerik:RadSlider.TickTemplate>
+                <DataTemplate>
+                    <Grid>
+                        <TextBlock FontSize="11" Text="{Binding}" />
+                    </Grid>
+                </DataTemplate>
+            </telerik:RadSlider.TickTemplate>
+        </telerik:RadSlider>
+        <!-- << radslider-features-direction-block_3-xaml -->
+
+        <!-- >> radslider-features-direction-block_4-xaml -->
+        <telerik:RadSlider Height="250" 
+	           Margin="10"
+	           IsDirectionReversed="True"
+	           Maximum="10"
+	           Orientation="Vertical"
+	           TickFrequency="1"
+	           TickPlacement="TopLeft">
+            <telerik:RadSlider.TickTemplate>
+                <DataTemplate>
+                    <Grid>
+                        <TextBlock FontSize="11" Text="{Binding}" />
+                    </Grid>
+                </DataTemplate>
+            </telerik:RadSlider.TickTemplate>
+        </telerik:RadSlider>
+        <!-- << radslider-features-direction-block_4-xaml -->
+
+    </Grid>
+</Window>

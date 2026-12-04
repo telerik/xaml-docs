@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.FeaturesEditorAttribute"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesEditorAttribute" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpropertygrid-features-editor-attribute-block_1-xaml -->
+        <telerik:RadPropertyGrid x:Name="propertyGrid" Item="{Binding Captain}" />
+        <!-- << radpropertygrid-features-editor-attribute-block_1-xaml -->
+
+        <!-- >> radpropertygrid-features-editor-attribute-block_11-xaml -->
+        <UserControl xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+	      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+	      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+	      mc:Ignorable="d" >
+            <UserControl.Resources>
+                <Style TargetType="TextBox">
+                    <Setter Property="BorderBrush" Value="Transparent" />
+                </Style>
+            </UserControl.Resources>
+
+            <StackPanel Orientation="Horizontal" Height="20">
+                <TextBlock Text="+" />
+                <TextBox Text="{Binding CountryCode, Mode=TwoWay}" />
+                <TextBlock Text=" (" />
+                <TextBox Text="{Binding RegionCode, Mode=TwoWay}" />
+                <TextBlock Text=") " />
+                <TextBox Text="{Binding Number, Mode=TwoWay}" />
+            </StackPanel>
+
+        </UserControl>
+        <!-- << radpropertygrid-features-editor-attribute-block_11-xaml -->
+
+    </Grid>
+</Window>

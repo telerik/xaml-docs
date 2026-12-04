@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StyleSelectorsGroupfootercellStyleselector"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+         xmlns:my="clr-namespace:WpfApplication.SamplesCS.GridView"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StyleSelectorsGroupfootercellStyleselector" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-style-selectors-groupfootercell-styleselector-example_2_setting_the_biggroupstyle_and_smallgroupstyle-xaml -->
+        <Grid.Resources>
+               <my:GroupFooterCellStyleSelector x:Key="GroupFooterCellStyleSelector">
+                   <my:GroupFooterCellStyleSelector.BigGroupStyle>
+                       <Style TargetType="telerik:GridViewGroupFooterCell">
+                           <Setter Property="Background" Value="Red"/>
+                       </Style>
+                   </my:GroupFooterCellStyleSelector.BigGroupStyle>
+                   <my:GroupFooterCellStyleSelector.SmallGroupStyle>
+                       <Style TargetType="telerik:GridViewGroupFooterCell">
+                           <Setter Property="Background" Value="Yellow" />
+                       </Style>
+                   </my:GroupFooterCellStyleSelector.SmallGroupStyle>
+               </my:GroupFooterCellStyleSelector>
+        </Grid.Resources>
+        <!-- << radgridview-style-selectors-groupfootercell-styleselector-example_2_setting_the_biggroupstyle_and_smallgroupstyle-xaml -->
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-style-selectors-groupfootercell-styleselector-example_3_setting_the_groupfootercellstyleselector_property-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" GroupFooterCellStyleSelector="{StaticResource GroupFooterCellStyleSelector}" />
+                <!-- << radgridview-style-selectors-groupfootercell-styleselector-example_3_setting_the_groupfootercellstyleselector_property-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+    </Grid>
+</Window>

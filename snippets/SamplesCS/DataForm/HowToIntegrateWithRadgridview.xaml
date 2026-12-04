@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.DataForm.HowToIntegrateWithRadgridview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToIntegrateWithRadgridview" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddataform-how-to-integrate-with-radgridview-example_2_defining_the_radgridview-xaml -->
+        <telerik:RadGridView x:Name="RadGridView1" IsReadOnly="True" ItemsSource="{Binding Employees}" 
+                             CanUserFreezeColumns="False" RowIndicatorVisibility="Collapsed" 
+                             Height="500"  Width="700"
+                             RowDetailsVisibilityMode="VisibleWhenSelected">
+            <telerik:RadGridView.RowDetailsTemplate>
+                <DataTemplate>
+                    <telerik:RadDataForm x:Name="myRadDataForm" CurrentItem="{Binding}" Header="Edit Employee:" />
+                </DataTemplate>
+            </telerik:RadGridView.RowDetailsTemplate>
+        </telerik:RadGridView>
+        <!-- << raddataform-how-to-integrate-with-radgridview-example_2_defining_the_radgridview-xaml -->
+
+    </Grid>
+</Window>

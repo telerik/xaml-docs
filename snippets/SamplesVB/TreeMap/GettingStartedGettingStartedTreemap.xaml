@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeMap.GettingStartedGettingStartedTreemap"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedGettingStartedTreemap" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreemap-getting-started-getting-started-treemap-block_3-xaml -->
+        <telerik:RadTreeMap x:Name="radTreeMap">
+            <telerik:RadTreeMap.TypeDefinitions>
+                <telerik:TypeDefinition TargetTypeName="Team" ValuePath="ManagersCount" ChildrenPath="Managers" LabelPath="Name" />
+                <telerik:TypeDefinition TargetTypeName="Manager" ValuePath="EmployeesCount" ChildrenPath="Employees" LabelPath="Name" />
+                <telerik:TypeDefinition TargetTypeName="Employee" ValuePath="Salary" LabelPath="Name">
+                    <telerik:TypeDefinition.Mappings>
+                        <telerik:ValueGradientColorizer RangeMinimum="3000" RangeMaximum="10000">
+                            <GradientStop Offset="0" Color="Red" />
+                            <GradientStop Offset="0.50" Color="Yellow" />
+                            <GradientStop Offset="1" Color="Green" />
+                        </telerik:ValueGradientColorizer>
+                    </telerik:TypeDefinition.Mappings>
+                </telerik:TypeDefinition>
+            </telerik:RadTreeMap.TypeDefinitions>
+        </telerik:RadTreeMap>
+        <!-- << radtreemap-getting-started-getting-started-treemap-block_3-xaml -->
+
+        <!-- >> radtreemap-getting-started-getting-started-treemap-block_4-xaml -->
+        <telerik:RadTreeMap ItemsSource="{Binding MyDataSourceProperty}" />
+        <!-- << radtreemap-getting-started-getting-started-treemap-block_4-xaml -->
+
+        <!-- >> radtreemap-getting-started-getting-started-treemap-block_5-xaml -->
+        this.radTreeMap.ItemsSource = GetData();
+        <!-- << radtreemap-getting-started-getting-started-treemap-block_5-xaml -->
+
+    </Grid>
+</Window>

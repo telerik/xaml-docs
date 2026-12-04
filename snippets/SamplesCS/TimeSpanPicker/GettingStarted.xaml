@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.TimeSpanPicker.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtimespanpicker-getting-started-block_1-xaml -->
+        <telerik:RadTimeSpanPicker GenerateDefaultComponents="True"/>
+        <!-- << radtimespanpicker-getting-started-block_1-xaml -->
+
+        <!-- >> radtimespanpicker-getting-started-block_4-xaml -->
+        <telerik:RadTimeSpanPicker>
+            <telerik:RadTimeSpanPicker.TimeSpanComponents>
+                <telerik:DayTimeSpanComponent/>
+                <telerik:HourTimeSpanComponent/>
+                <telerik:MinuteTimeSpanComponent/>
+                <telerik:SecondTimeSpanComponent/>
+                <telerik:MillisecondTimeSpanComponent/>
+            </telerik:RadTimeSpanPicker.TimeSpanComponents>
+        </telerik:RadTimeSpanPicker>
+        <!-- << radtimespanpicker-getting-started-block_4-xaml -->
+
+
+
+    </Grid>
+</Window>

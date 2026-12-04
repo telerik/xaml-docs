@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.Sparkline.FeaturesRadsparklineFeaturesAxis"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRadsparklineFeaturesAxis" Height="450" Width="800">
+    <Grid>
+        <!-- >> radsparkline-features-radsparkline-features-axis-block_1-xaml -->
+        <telerik:RadLinearSparkline ShowAxis="True" />
+        <!-- << radsparkline-features-radsparkline-features-axis-block_1-xaml -->
+
+        <!-- >> radsparkline-features-radsparkline-features-axis-block_2-xaml -->
+        <telerik:RadLinearSparkline ShowAxis="True"
+								AxisStroke="Red"                             
+								AxisOriginValue="150"/>
+        <!-- << radsparkline-features-radsparkline-features-axis-block_2-xaml -->
+
+        <!-- >> radsparkline-features-radsparkline-features-axis-block_3-xaml -->
+        <telerik:RadColumnSparkline AutoRange="False"
+								MinXValue="100"
+								MaxXValue="300"
+								MinYValue="10"
+								MaxYValue="80"/>
+        <!-- << radsparkline-features-radsparkline-features-axis-block_3-xaml -->
+
+        <!-- >> radsparkline-features-radsparkline-features-axis-block_4-xaml -->
+        <telerik:RadColumnSparkline AutoRange="False"
+								MinXValue="{Binding StartXDateTime.Ticks}"
+								MaxXValue="{Binding EndXDateTime.Ticks}"
+								MinYValue="{Binding StartYDateTime.Ticks}"
+								MaxYValue="{Binding StartYDateTime.Ticks}"/>
+        <!-- << radsparkline-features-radsparkline-features-axis-block_4-xaml -->
+
+    </Grid>
+</Window>

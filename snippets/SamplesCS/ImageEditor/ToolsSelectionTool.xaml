@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.ImageEditor.ToolsSelectionTool"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:tools="clr-namespace:Telerik.Windows.Media.Imaging.Tools;assembly=Telerik.Windows.Controls.ImageEditor"
+        xmlns:shapes="clr-namespace:Telerik.Windows.Media.Imaging.Shapes;assembly=Telerik.Windows.Controls.ImageEditor"
+        Title="ToolsSelectionTool" Height="450" Width="800">
+    <Grid>
+        <!-- >> radimageeditor-tools-selection-tool-example_1_define_selection_tool_item-xaml -->
+        <telerik:ImageToolItem ImageKey="Selection" 
+        					   telerik:LocalizationManager.ResourceKey="ImageEditor_Selection" 
+        					   Command="commands:ImageEditorRoutedCommands.ExecuteTool">
+            <telerik:ImageToolItem.CommandParameter>
+                <tools:SelectionTool >
+                    <tools:SelectionTool.SelectionShapes>
+                        <shapes:RectangleShape />
+                        <shapes:EllipseShape />
+                        <shapes:FreeformShape />
+                    </tools:SelectionTool.SelectionShapes>
+                </tools:SelectionTool>
+            </telerik:ImageToolItem.CommandParameter>
+        </telerik:ImageToolItem>
+        <!-- << radimageeditor-tools-selection-tool-example_1_define_selection_tool_item-xaml -->
+
+    </Grid>
+</Window>

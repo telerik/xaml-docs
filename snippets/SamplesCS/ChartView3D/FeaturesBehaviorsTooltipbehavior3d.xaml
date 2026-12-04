@@ -1,0 +1,42 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.FeaturesBehaviorsTooltipbehavior3d"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="FeaturesBehaviorsTooltipbehavior3d" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview3d-features-behaviors-tooltipbehavior3d-example_1_defining_tooltip_behavior-xaml -->
+        <telerik:RadCartesianChart3D>
+            <telerik:RadCartesianChart3D.Behaviors>
+                <telerik:Chart3DTooltipBehavior/>
+            </telerik:RadCartesianChart3D.Behaviors>
+        </telerik:RadCartesianChart3D>
+        <!-- << radchartview3d-features-behaviors-tooltipbehavior3d-example_1_defining_tooltip_behavior-xaml -->
+
+        <!-- >> radchartview3d-features-behaviors-tooltipbehavior3d-example_2_defining_tooltip_template-xaml -->
+        <telerik:PointSeries3D>
+            <telerik:PointSeries3D.TooltipTemplate>
+                <DataTemplate>
+                    <Border Background="#5A000000" Padding="5" TextElement.Foreground="White">
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="X - " FontWeight="Bold" />
+                                <TextBlock Text="{Binding XValue}"  />
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="Y - " FontWeight="Bold" />
+                                <TextBlock Text="{Binding YValue}"  />
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="Z - " FontWeight="Bold" />
+                                <TextBlock Text="{Binding ZValue}"  />
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+                </DataTemplate>
+            </telerik:PointSeries3D.TooltipTemplate>
+        </telerik:PointSeries3D>
+        <!-- << radchartview3d-features-behaviors-tooltipbehavior3d-example_2_defining_tooltip_template-xaml -->
+
+    </Grid>
+</Window>

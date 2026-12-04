@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.SyntaxEditor.Commands"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Commands" Height="450" Width="800">
+    <Grid>
+        <!-- >> radsyntaxeditor-commands-block_2-xaml -->
+        <telerik:RadSyntaxEditor x:Name="syntaxEditor" />
+        <telerik:RadButton Content="Select Next Match" Command="{Binding Commands.NavigateNextMatchCommand, ElementName=syntaxEditor}" CommandParameter="Telerik" />
+        <telerik:RadButton Content="Delete" Command="{Binding Commands.DeleteCommand, ElementName=syntaxEditor}" />
+        <!-- << radsyntaxeditor-commands-block_2-xaml -->
+
+    </Grid>
+</Window>

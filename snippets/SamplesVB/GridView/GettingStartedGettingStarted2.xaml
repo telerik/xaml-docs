@@ -1,0 +1,63 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.GettingStartedGettingStarted2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" 
+        xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        Title="GettingStartedGettingStarted2" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <sys:String x:Key="sampleString">
+                <!-- >> radgridview-getting-started-getting-started2-example_1_adding_radgridview_in_xaml-xaml -->
+                xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+                <!-- << radgridview-getting-started-getting-started2-example_1_adding_radgridview_in_xaml-xaml -->
+            </sys:String>
+        </Grid.Resources>
+        
+        <!-- >> radgridview-getting-started-getting-started2-example_1_adding_radgridview_in_xaml-xaml -->
+        <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        		xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        		mc:Ignorable="d"
+        		Title="Window1" Height="450" Width="800">
+        	<Grid>
+        		<telerik:RadGridView/>
+        	</Grid>
+        </Window>
+        <!-- << radgridview-getting-started-getting-started2-example_1_adding_radgridview_in_xaml-xaml -->
+
+       
+
+        <!-- >> radgridview-getting-started-getting-started2-example_5_bind_radgridview-xaml -->
+        <Window
+        		xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        		xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        		mc:Ignorable="d"
+        		xmlns:local="clr-namespace:WpfApp1"
+        		Title="Window1" Height="450" Width="800">
+        	<Grid>
+        		<Grid.Resources>
+        			<local:MyViewModel x:Key="MyViewModel" />
+        		</Grid.Resources>
+        		<telerik:RadGridView x:Name="gridView" DataContext="{StaticResource MyViewModel}" ItemsSource="{Binding Clubs}"/>
+        	</Grid>
+        </Window>
+        <!-- << radgridview-getting-started-getting-started2-example_5_bind_radgridview-xaml -->
+
+        <!-- >> radgridview-getting-started-getting-started2-example_7_manually_defined_columns-xaml -->
+        <telerik:RadGridView x:Name="manualGridView" DataContext="{StaticResource MyViewModel}" 
+                             ItemsSource="{Binding Clubs}" 
+                             AutoGenerateColumns="False" >
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" Header="Club Name"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Established}" Header="Established"/>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-getting-started-getting-started2-example_7_manually_defined_columns-xaml -->
+
+    </Grid>
+</Window>

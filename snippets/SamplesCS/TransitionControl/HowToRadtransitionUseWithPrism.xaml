@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.TransitionControl.HowToRadtransitionUseWithPrism"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:telerikTransitions="clr-namespace:Telerik.Windows.Controls.TransitionEffects;assembly=Telerik.Windows.Controls"
+        Title="HowToRadtransitionUseWithPrism" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtransitioncontrol-how-to-radtransition-use-with-prism-block_1-xaml -->
+        <Grid xmlns:prism="http://prismlibrary.com/"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+            <telerik:RadTransitionControl prism:RegionManager.RegionName="ContentRegion">
+                <telerik:RadTransitionControl.Transition>
+                    <telerikTransitions:MotionBlurredZoomTransition />
+                </telerik:RadTransitionControl.Transition>
+            </telerik:RadTransitionControl>
+        </Grid>
+        <!-- << radtransitioncontrol-how-to-radtransition-use-with-prism-block_1-xaml -->
+
+    </Grid>
+</Window>

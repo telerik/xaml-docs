@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesCartesianchartSeriesFinancialSeriesCandlestickseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SeriesCartesianchartSeriesFinancialSeriesCandlestickseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-cartesianchart-series-financial-series-candlestickseries-example_1_declaring_a_candlestickseries_in_xaml-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:CandlestickSeries>
+                    <telerik:CandlestickSeries.DataPoints>
+                        <telerik:OhlcDataPoint Category="Monday" Open="5" Close="4" Low="2" High="10" />
+                        <telerik:OhlcDataPoint Category="Tuseday" Open="10" Close="8" Low="7" High="12"/>
+                        <telerik:OhlcDataPoint Category="Wednesday" Open="6" Close="8" Low="5" High="9"/>
+                        <telerik:OhlcDataPoint Category="Thursday" Open="3" Close="7" Low="3" High="8"/>
+                        <telerik:OhlcDataPoint Category="Friday" Open="5" Close="6" Low="4" High="7"/>
+                    </telerik:CandlestickSeries.DataPoints>
+                </telerik:CandlestickSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-series-cartesianchart-series-financial-series-candlestickseries-example_1_declaring_a_candlestickseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-financial-series-candlestickseries-example_3_specify_a_candlestickseries_in_xaml-xaml -->
+        <telerik:CandlestickSeries ItemsSource="{Binding}" CategoryBinding="Category" OpenBinding="Open" CloseBinding="Close" LowBinding="Low" HighBinding="High" />
+        <!-- << radchartview-series-cartesianchart-series-financial-series-candlestickseries-example_3_specify_a_candlestickseries_in_xaml-xaml -->
+
+    </Grid>
+</Window>

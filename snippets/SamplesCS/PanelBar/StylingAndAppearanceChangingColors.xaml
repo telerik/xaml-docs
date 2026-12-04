@@ -1,0 +1,47 @@
+<Window x:Class="WpfApplication.SamplesCS.PanelBar.StylingAndAppearanceChangingColors"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylingAndAppearanceChangingColors" Height="450" Width="800">
+    <Window.Resources>
+        <!-- >> radpanelbar-styling-and-appearance-changing-colors-block_7-xaml -->
+        <SolidColorBrush x:Key="RadPanelBar_MouseOverBorder" Color="#FFdbdbdb" />
+        <LinearGradientBrush x:Key="RadPanelBar_SubMouseOver" EndPoint="0,1">
+            <GradientStop Color="#FFf8f6f9" Offset="0" />
+            <GradientStop Color="#FFf0f0f0" Offset="1" />
+        </LinearGradientBrush>
+        <!-- << radpanelbar-styling-and-appearance-changing-colors-block_7-xaml -->
+
+        <!-- >> radpanelbar-styling-and-appearance-changing-colors-block_8-xaml -->
+        <!-- Selection -->
+        <SolidColorBrush x:Key="RadPanelBar_MouseOverBorder1" Color="#FFdbdbdb" />
+        <LinearGradientBrush x:Key="RadPanelBar_SubMouseOver1" EndPoint="0,1">
+            <GradientStop Color="#FFf8f6f9" Offset="0" />
+            <GradientStop Color="#FFf0f0f0" Offset="1" />
+        </LinearGradientBrush>
+        <!-- << radpanelbar-styling-and-appearance-changing-colors-block_8-xaml -->
+
+        <!-- >> radpanelbar-styling-and-appearance-changing-colors-block_9-xaml -->
+        <!-- Disabled -->
+        <SolidColorBrush x:Key="DisabledBrush" Color="#99FFFFFF"></SolidColorBrush>
+        <!-- << radpanelbar-styling-and-appearance-changing-colors-block_9-xaml -->
+    </Window.Resources>
+    <Grid>
+        <!-- >> radpanelbar-styling-and-appearance-changing-colors-block_1-xaml -->
+        <telerik:RadPanelBar Background="#BADD27" />
+        <!-- << radpanelbar-styling-and-appearance-changing-colors-block_1-xaml -->
+
+        <!-- >> radpanelbar-styling-and-appearance-changing-colors-block_3-xaml -->
+        <telerik:RadPanelBar Foreground="Red" />
+        <!-- << radpanelbar-styling-and-appearance-changing-colors-block_3-xaml -->
+
+        <!-- >> radpanelbar-styling-and-appearance-changing-colors-block_5-xaml -->
+        <telerik:RadPanelBar BorderBrush="Red" BorderThickness="2" />
+        <!-- << radpanelbar-styling-and-appearance-changing-colors-block_5-xaml -->
+
+        <!-- >> radpanelbar-styling-and-appearance-changing-colors-block_10-xaml -->
+        <Grid x:Name="HeaderRow" Background="Transparent"/>
+        <!-- << radpanelbar-styling-and-appearance-changing-colors-block_10-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,38 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingColumnFooters"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingColumnFooters" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-column-footers-example_1_styling_all_footer_rows_of_an_application-xaml -->
+            <Style TargetType="telerik:GridViewFooterRow">
+                <Setter Property="Foreground" Value="White"/>
+                <Setter Property="Background" Value="LightBlue"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-column-footers-example_1_styling_all_footer_rows_of_an_application-xaml -->
+
+            <!-- >> radgridview-styles-and-templates-styling-column-footers-example_3_styling_all_footer_cells_of_an_application-xaml -->
+            <Style TargetType="telerik:GridViewFooterCell">
+                <Setter Property="BorderBrush" Value="Red"/>
+                <Setter Property="Background" Value="Blue"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-column-footers-example_3_styling_all_footer_cells_of_an_application-xaml -->
+        </Grid.Resources>
+
+        <!-- >> radgridview-styles-and-templates-styling-column-footers-example_2_setting_radgridview_s_footerrowstyle-xaml -->
+        <telerik:RadGridView FooterRowStyle="{StaticResource GridViewFooterRowStyle}" />
+        <!-- << radgridview-styles-and-templates-styling-column-footers-example_2_setting_radgridview_s_footerrowstyle-xaml -->
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-styles-and-templates-styling-column-footers-example_4_setting_a_column_s_cellstyle-xaml -->
+                <telerik:GridViewDataColumn Header="ID"
+                        DataMemberBinding="{Binding EmployeeID}"
+                        Footer="ID"
+                        FooterCellStyle="{StaticResource GridViewFooterCellStyle}" />
+                <!-- << radgridview-styles-and-templates-styling-column-footers-example_4_setting_a_column_s_cellstyle-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+    </Grid>
+</Window>

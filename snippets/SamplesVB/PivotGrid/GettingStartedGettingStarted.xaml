@@ -1,0 +1,95 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.GettingStartedGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="GettingStartedGettingStarted" Height="450" Width="800">
+    <Window.Resources>
+        <!-- >> radpivotgrid-getting-started-getting-started-block_4-xaml -->
+        <pivot:LocalDataSourceProvider x:Key="LocalDataProvider" AggregatesPosition="Rows">
+            <pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                <pivot:PropertyGroupDescription PropertyName="Name" />
+            </pivot:LocalDataSourceProvider.RowGroupDescriptions>
+            <pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+                <pivot:DateTimeGroupDescription PropertyName="Date" Step="Month" />
+            </pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+            <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                <pivot:PropertyAggregateDescription PropertyName="Price" StringFormat="C" AggregateFunction="Average" />
+                <pivot:PropertyAggregateDescription PropertyName="Quantity"/>
+            </pivot:LocalDataSourceProvider.AggregateDescriptions>
+        </pivot:LocalDataSourceProvider>
+        <!-- << radpivotgrid-getting-started-getting-started-block_4-xaml -->
+
+
+    </Window.Resources>
+    <Grid>
+        <!-- >> radpivotgrid-getting-started-getting-started-block_1-xaml -->
+        <pivot:RadPivotGrid />
+        <!-- << radpivotgrid-getting-started-getting-started-block_1-xaml -->
+
+
+
+        <!-- >> radpivotgrid-getting-started-getting-started-block_5-xaml -->
+        <pivot:RadPivotGrid Name="radPivotGrid1" DataProvider="{StaticResource LocalDataProvider}"/>
+
+        <!-- << radpivotgrid-getting-started-getting-started-block_5-xaml -->
+
+        <!-- >> radpivotgrid-getting-started-getting-started-block_7-xaml -->
+        <Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+					xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+					xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+	                xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+					Height="350" Width="525" >
+            <Grid.Resources>
+                <pivot:LocalDataSourceProvider x:Key="LocalDataProvider" AggregatesPosition="Rows">
+                    <pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                        <pivot:PropertyGroupDescription PropertyName="Name" />
+                    </pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                    <pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+                        <pivot:DateTimeGroupDescription PropertyName="Date" Step="Month" />
+                    </pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <pivot:PropertyAggregateDescription PropertyName="Price" StringFormat="C" AggregateFunction="Average" />
+                        <pivot:PropertyAggregateDescription PropertyName="Quantity"/>
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </Grid.Resources>
+            <Grid>
+                <pivot:RadPivotGrid DataProvider="{StaticResource LocalDataProvider}" >
+                </pivot:RadPivotGrid>
+            </Grid>
+        </Grid>
+        <!-- << radpivotgrid-getting-started-getting-started-block_7-xaml -->
+
+        <!-- >> radpivotgrid-getting-started-getting-started-block_9-xaml -->
+        <UserControl 
+			xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" 
+			xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+			xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+			xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+	        xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+			mc:Ignorable="d" d:DesignWidth="640" d:DesignHeight="480">
+            <UserControl.Resources>
+                <pivot:LocalDataSourceProvider x:Key="LocalDataProvider" AggregatesPosition="Rows">
+                    <pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                        <pivot:PropertyGroupDescription PropertyName="Name" />
+                    </pivot:LocalDataSourceProvider.RowGroupDescriptions>
+                    <pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+                        <pivot:DateTimeGroupDescription PropertyName="Date" Step="Month" />
+                    </pivot:LocalDataSourceProvider.ColumnGroupDescriptions>
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <pivot:PropertyAggregateDescription PropertyName="Price" StringFormat="C" AggregateFunction="Average" />
+                        <pivot:PropertyAggregateDescription PropertyName="Quantity"/>
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </UserControl.Resources>
+            <Grid x:Name="LayoutRoot">
+                <pivot:RadPivotGrid  DataProvider="{StaticResource LocalDataProvider}" />
+            </Grid>
+        </UserControl>
+        <!-- << radpivotgrid-getting-started-getting-started-block_9-xaml -->
+
+
+
+    </Grid>
+</Window>

@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.ImageEditor.FeaturesCommands"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCommands" Height="450" Width="800">
+    <Grid>
+        <!-- >> radimageeditor-features-commands-example_1_using_an_image_editor_command_in_xaml-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <telerik:RadImageEditor x:Name="radImageEditor"/>
+            <telerik:RadButton Content="Open image" Command="{Binding ElementName=radImageEditor, Path=Commands.Open}" Grid.Row="1"/>
+        </Grid>
+        <!-- << radimageeditor-features-commands-example_1_using_an_image_editor_command_in_xaml-xaml -->
+
+        <!-- >> radimageeditor-features-commands-example_29_using_the_imageeditorroutedcommands-xaml -->
+        <Grid>
+            <telerik:RadImageEditor x:Name="radImageEditor1" />
+            <telerik:RadButton Content="Invert Colors" 
+        					   Command="commands:ImageEditorRoutedCommands.InvertColors"
+                                  CommandTarget="{Binding ElementName=radImageEditor1}"/>
+        </Grid>
+        <!-- << radimageeditor-features-commands-example_29_using_the_imageeditorroutedcommands-xaml -->
+
+    </Grid>
+</Window>

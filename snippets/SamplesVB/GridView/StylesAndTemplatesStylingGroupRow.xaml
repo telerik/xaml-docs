@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingGroupRow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingGroupRow" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-group-row-example_1_targetting_gridviewgrouprow-xaml -->
+            <Style TargetType="{x:Type telerik:GridViewGroupRow}">
+                <Setter Property="MinHeight" Value="60" />
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-group-row-example_1_targetting_gridviewgrouprow-xaml -->
+
+            <!-- >> radgridview-styles-and-templates-styling-group-row-example_2_targetting_groupheaderrow-xaml -->
+            <Style TargetType="{x:Type telerik:GroupHeaderRow}">
+                <Setter Property="MinHeight" Value="60" />
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-group-row-example_2_targetting_groupheaderrow-xaml -->
+        </Grid.Resources>
+        <!-- >> radgridview-styles-and-templates-styling-group-row-example_2_setting_radgridview_s_grouprowstyle-xaml -->
+        <telerik:RadGridView GroupRowStyle="{StaticResource GroupRowStyle}" />
+        <!-- << radgridview-styles-and-templates-styling-group-row-example_2_setting_radgridview_s_grouprowstyle-xaml -->
+
+    </Grid>
+</Window>

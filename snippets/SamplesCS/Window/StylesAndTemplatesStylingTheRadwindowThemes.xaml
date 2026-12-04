@@ -1,0 +1,24 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+
+    <!-- >> radwindow-styles-and-templates-styling-the-radwindow-block_1-xaml -->
+    <!-- If you use NoXaml dlls and implicit styles theming, please set the following property on the Style object: BasedOn="{StaticResource RadWindowStyle}" -->
+    <Style x:Key="CustomRadWindowStyle" TargetType="telerik:RadWindow">
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="telerik:RadWindow">
+                    <!-- customized template here -->
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <!-- << radwindow-styles-and-templates-styling-the-radwindow-block_1-xaml -->
+
+    <!-- >> radwindow-styles-and-templates-styling-the-radwindow-block_3-xaml -->
+    <ControlTemplate x:Key="CustomRadWindowTemplate" TargetType="telerik:RadWindow">
+        <!-- customized template here -->
+    </ControlTemplate>
+    <!-- << radwindow-styles-and-templates-styling-the-radwindow-block_3-xaml -->
+
+</ResourceDictionary>

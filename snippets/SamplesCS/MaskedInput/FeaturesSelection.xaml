@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.MaskedInput.FeaturesSelection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSelection" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmaskedinput-features-selection-block_1-xaml -->
+        <telerik:RadMaskedTextInput Mask="###-###-###" SelectionOnFocus="SelectAll" />
+        <!-- << radmaskedinput-features-selection-block_1-xaml -->
+
+        <!-- >> radmaskedinput-features-selection-block_2-xaml -->
+        <telerik:RadMaskedTextInput Mask="###-###-###" SelectionOnFocus="CaretToBeginning" />
+        <!-- << radmaskedinput-features-selection-block_2-xaml -->
+
+        <!-- >> radmaskedinput-features-selection-block_3-xaml -->
+        <telerik:RadMaskedTextInput Mask="###-###-###" SelectionOnFocus="CaretToEnd" />
+        <!-- << radmaskedinput-features-selection-block_3-xaml -->
+
+        <!-- >> radmaskedinput-features-selection-block_4-xaml -->
+        <telerik:RadMaskedTextInput Mask="###-###-###" x:Name="radMaskedTextInput" GotFocus="radMaskedTextInput_GotFocus"/>
+        <!-- << radmaskedinput-features-selection-block_4-xaml -->
+
+    </Grid>
+</Window>

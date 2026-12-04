@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingFilterrow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:Editors="clr-namespace:Telerik.Windows.Controls.Filtering.Editors;assembly=Telerik.Windows.Controls"
+        Title="StylesAndTemplatesStylingFilterrow" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-filterrow-example_1_styling_the_stringfiltereditor-xaml -->
+            <Style TargetType="Editors:StringFilterEditor">
+                <Setter Property="Template" Value="{StaticResource StringFilterEditorTemplate}"/>
+                <Setter Property="IsTabStop" Value="False"/>
+                <Setter Property="SnapsToDevicePixels" Value="True"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-filterrow-example_1_styling_the_stringfiltereditor-xaml -->
+
+            <!-- >> radgridview-styles-and-templates-styling-filterrow-example_2_styling_the_fieldfiltercontrol-xaml -->
+            <Style TargetType="telerik:FieldFilterControl">
+                <Setter Property="Template" Value="{StaticResource FieldFilterControlTemplate}"/>
+                <Setter Property="Padding" Value="5"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-filterrow-example_2_styling_the_fieldfiltercontrol-xaml -->
+        </Grid.Resources>
+    </Grid>
+</Window>

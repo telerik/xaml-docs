@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesCrossThreadCollectionChangedInterval"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCrossThreadCollectionChangedInterval" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-cross-thread-collection-changed-interval-example_1_setting_crossthreadcollectionchangedinterval_to_3_seconds_in_xaml-xaml -->
+        <telerik:RadGridView CrossThreadCollectionChangedInterval="00:00:03.000" />
+        <!-- << radgridview-features-cross-thread-collection-changed-interval-example_1_setting_crossthreadcollectionchangedinterval_to_3_seconds_in_xaml-xaml -->
+
+    </Grid>
+</Window>

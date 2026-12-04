@@ -1,0 +1,25 @@
+<Application xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- >> radgridview-hierarchical-gridview-basic-hierarchies-example_7_adding_the_style_selector_as_a_resource-xaml -->
+    <Application.Resources>
+    	<local:MyHierarchyExpandButtonStyleSelector x:Key="StadiumCapacityStyleSelector">
+    		<local:MyHierarchyExpandButtonStyleSelector.BigStadiumStyle>
+                      <!-- If you're using the NoXaml binaries you need to add the following attribute to the style:
+                      BasedOn="{StaticResource GridViewToggleButtonStyle}" -->
+                      <Style TargetType="telerik:GridViewToggleButton">
+    				<Setter Property="Background" Value="Red"/>
+    			</Style>
+    		</local:MyHierarchyExpandButtonStyleSelector.BigStadiumStyle>
+    		<local:MyHierarchyExpandButtonStyleSelector.SmallStadiumStyle>
+                      <!-- If you're using the NoXaml binaries you need to add the following attribute to the style:
+                      BasedOn="{StaticResource GridViewToggleButtonStyle}" -->
+    			<Style TargetType="telerik:GridViewToggleButton">
+    				<Setter Property="Background" Value="Yellow" />
+    			</Style>
+    		</local:MyHierarchyExpandButtonStyleSelector.SmallStadiumStyle>
+    	</local:MyHierarchyExpandButtonStyleSelector>
+    </Application.Resources>
+    <!-- << radgridview-hierarchical-gridview-basic-hierarchies-example_7_adding_the_style_selector_as_a_resource-xaml -->
+
+</Application>

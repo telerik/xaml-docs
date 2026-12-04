@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.HowToRemoveTheHeaderOfTheRadpane"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToRemoveTheHeaderOfTheRadpane" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-how-to-remove-the-header-of-the-radpane-block_1-xaml -->
+        <telerik:RadDocking Grid.Row="1">
+            <telerik:RadSplitContainer InitialPosition="DockedBottom">
+                <telerik:RadPaneGroup>
+                    <telerik:RadPane Header="Pane with header"/>
+                    <telerik:RadPane PaneHeaderVisibility="Collapsed"/>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+        </telerik:RadDocking>
+        <!-- << raddocking-how-to-remove-the-header-of-the-radpane-block_1-xaml -->
+
+        <!-- >> raddocking-how-to-remove-the-header-of-the-radpane-block_2-xaml -->
+        <telerik:RadDocking>
+            <telerik:RadDocking.DocumentHost>
+                <telerik:RadSplitContainer>
+                    <telerik:RadPaneGroup x:Name="docHostSplitContainer">
+                        <telerik:RadDocumentPane Header="DocPane" Visibility="Collapsed"/>
+                    </telerik:RadPaneGroup>
+                </telerik:RadSplitContainer>
+            </telerik:RadDocking.DocumentHost>
+            <telerik:RadSplitContainer InitialPosition="DockedRight">
+                <telerik:RadPaneGroup>
+                    <telerik:RadPane Header="Pane 1"/>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+        </telerik:RadDocking>
+        <!-- << raddocking-how-to-remove-the-header-of-the-radpane-block_2-xaml -->
+
+    </Grid>
+</Window>

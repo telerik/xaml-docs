@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.MultiColumnComboBox.DropdownProperties"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="DropdownProperties" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmulticolumncombobox-dropdown-properties-block_1-xaml -->
+        <telerik:RadMultiColumnComboBox DisplayMemberPath="Name" DropDownHeight="200">
+            <telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+                <telerik:GridViewItemsSourceProvider ItemsSource="{Binding Orders}" />
+            </telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+        </telerik:RadMultiColumnComboBox>
+        <!-- << radmulticolumncombobox-dropdown-properties-block_1-xaml -->
+
+        <!-- >> radmulticolumncombobox-dropdown-properties-block_2-xaml -->
+        <telerik:RadMultiColumnComboBox CloseDropDownAfterSelectionInput="True"
+                                        DisplayMemberPath="Name" SelectionMode="Multiple">
+            <telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+                <telerik:GridViewItemsSourceProvider ItemsSource="{Binding Clubs}" />
+            </telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+        </telerik:RadMultiColumnComboBox>
+        <!-- << radmulticolumncombobox-dropdown-properties-block_2-xaml -->
+
+    </Grid>
+</Window>

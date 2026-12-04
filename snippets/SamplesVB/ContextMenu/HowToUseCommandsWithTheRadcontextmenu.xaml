@@ -1,0 +1,59 @@
+<Window x:Class="WpfApplication.SamplesCS.ContextMenu.HowToUseCommandsWithTheRadcontextmenu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToUseCommandsWithTheRadcontextmenu" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcontextmenu-how-to-use-commands-with-the-radcontextmenu-block_1-xaml -->
+        <ListBox x:Name="listBox">
+            <telerik:RadContextMenu.ContextMenu>
+                <telerik:RadContextMenu x:Name="radContextMenu">
+                </telerik:RadContextMenu>
+            </telerik:RadContextMenu.ContextMenu>
+        </ListBox>
+        <!-- << radcontextmenu-how-to-use-commands-with-the-radcontextmenu-block_1-xaml -->
+
+        <!-- >> radcontextmenu-how-to-use-commands-with-the-radcontextmenu-block_4-xaml -->
+        <ListBox x:Name="listBox1"
+                 DisplayMemberPath="Value"
+                 ItemsSource="{Binding Items}"
+                 SelectedItem="{Binding SelectedItem, Mode=TwoWay}">
+            <telerik:RadContextMenu.ContextMenu>
+                <telerik:RadContextMenu x:Name="radContextMenu1">
+                </telerik:RadContextMenu>
+            </telerik:RadContextMenu.ContextMenu>
+        </ListBox>
+        <!-- << radcontextmenu-how-to-use-commands-with-the-radcontextmenu-block_4-xaml -->
+
+        <!-- >> radcontextmenu-how-to-use-commands-with-the-radcontextmenu-block_5-xaml -->
+        <ListBox x:Name="listBox2"
+                 DisplayMemberPath="Value"
+                 ItemsSource="{Binding Items}"
+                 SelectedItem="{Binding SelectedItem, Mode=TwoWay}">
+            <telerik:RadContextMenu.ContextMenu>
+                <telerik:RadContextMenu x:Name="radContextMenu2"
+                                          Opened="RadContextMenu_Opened">
+                </telerik:RadContextMenu>
+            </telerik:RadContextMenu.ContextMenu>
+        </ListBox>
+        <!-- << radcontextmenu-how-to-use-commands-with-the-radcontextmenu-block_5-xaml -->
+
+        <!-- >> radcontextmenu-how-to-use-commands-with-the-radcontextmenu-block_9-xaml -->
+        <ListBox x:Name="listBox3"
+                 DisplayMemberPath="Value"
+                 ItemsSource="{Binding Items}"
+                 SelectedItem="{Binding SelectedItem, Mode=TwoWay}">
+            <telerik:RadContextMenu.ContextMenu>
+                <telerik:RadContextMenu x:Name="radContextMenu3"
+                                        Opened="RadContextMenu_Opened">
+                    <telerik:RadMenuItem Header="{Binding MoveUpCommand.Text}"
+                                         Command="{Binding MoveUpCommand}" />
+                    <telerik:RadMenuItem Header="{Binding MoveDownCommand.Text}"
+                                         Command="{Binding MoveDownCommand}" />
+                </telerik:RadContextMenu>
+            </telerik:RadContextMenu.ContextMenu>
+        </ListBox>
+        <!-- << radcontextmenu-how-to-use-commands-with-the-radcontextmenu-block_9-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,277 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-getting-started-example_1_adding_raddiagram_in_xaml-xaml -->
+        <telerik:RadDiagram />
+        <!-- << raddiagram-getting-started-example_1_adding_raddiagram_in_xaml-xaml -->
+
+        <!-- >> raddiagram-getting-started-example_2_adding_raddiagramshape_in_xaml-xaml -->
+        <telerik:RadDiagram>
+            <telerik:RadDiagramShape Geometry="{telerik:FlowChartShape ShapeType=DecisionShape}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-getting-started-example_2_adding_raddiagramshape_in_xaml-xaml -->
+
+        <!-- >> raddiagram-getting-started-example_3_customize_decisionshape_in_xaml-xaml -->
+        <telerik:RadDiagram>
+            <telerik:RadDiagramShape x:Name="ConditionShape_ex3"
+        							 Width="80"
+        							 Height="80"
+        							 Content="condition"
+        							 FontWeight="Bold"
+        							 Geometry="{telerik:FlowChartShape ShapeType=DecisionShape}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-getting-started-example_3_customize_decisionshape_in_xaml-xaml -->
+
+        <!-- >> raddiagram-getting-started-example_4_setting_default_geometry_of_the_raddiagramshape_in_xaml-xaml -->
+        <telerik:RadDiagram>
+            <telerik:RadDiagramShape x:Name="ConditionShape_ex4"
+        							 Width="80"
+        							 Height="80"
+        							 Content="condition"
+        							 FontWeight="Bold"
+        							 Geometry="{telerik:FlowChartShape ShapeType=DecisionShape}" />
+            <telerik:RadDiagramShape x:Name="StatementShape1_ex4"
+        							 Width="100"
+        							 Content="statement(s)"
+        							 FontWeight="Bold" />
+            <telerik:RadDiagramShape x:Name="StatementShape2_ex4"
+        							 Width="100"
+        							 Content="statement(s)"
+        							 FontWeight="Bold" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-getting-started-example_4_setting_default_geometry_of_the_raddiagramshape_in_xaml-xaml -->
+
+        <!-- >> raddiagram-getting-started-example_5_set_the_position_property_in_xaml-xaml -->
+        <telerik:RadDiagram>
+            <telerik:RadDiagramShape x:Name="ConditionShape_ex5"
+        							 Width="80"
+        							 Height="80"
+        							 Content="condition"
+        							 FontWeight="Bold"
+        							 Geometry="{telerik:FlowChartShape ShapeType=DecisionShape}"
+        							 Position="160,80" />
+            <telerik:RadDiagramShape x:Name="StatementShape1_ex5"
+        							 Width="100"
+        							 Content="statement(s)"
+        							 FontWeight="Bold"
+        							 Position="60,280" />
+            <telerik:RadDiagramShape x:Name="StatementShape2_ex5"
+        							 Width="100"
+        							 Content="statement(s)"
+        							 FontWeight="Bold"
+        							 Position="240,280" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-getting-started-example_5_set_the_position_property_in_xaml-xaml -->
+
+        <!-- >> raddiagram-getting-started-example_6_declaring_ellipseshape_in_xaml-xaml -->
+        <telerik:RadDiagram>
+            <telerik:RadDiagramShape x:Name="EndShape_ex6"
+        							 Width="50"
+        							 Height="50"
+        							 Content="End"
+        							 FontWeight="Bold"
+        							 Geometry="{telerik:CommonShape ShapeType=EllipseShape}" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-getting-started-example_6_declaring_ellipseshape_in_xaml-xaml -->
+
+        <!-- >> raddiagram-getting-started-example_7_customize_ellipseshape_in_xaml-xaml -->
+        <telerik:RadDiagram>
+            <telerik:RadDiagramShape x:Name="ConditionShape"
+        							 Width="80"
+        							 Height="80"
+        							 Content="condition"
+        							 FontWeight="Bold"
+        							 Geometry="{telerik:FlowChartShape ShapeType=DecisionShape}"
+        							 Position="160,80" />
+            <telerik:RadDiagramShape x:Name="StatementShape1"
+        							 Width="100"
+        							 Content="statement(s)"
+        							 FontWeight="Bold"
+        							 Position="60,280" />
+            <telerik:RadDiagramShape x:Name="StatementShape2"
+        							 Width="100"
+        							 Content="statement(s)"
+        							 FontWeight="Bold"
+        							 Position="240,280" />
+            <telerik:RadDiagramShape x:Name="EndShape"
+        							 Width="50"
+        							 Height="50"
+        							 FontWeight="Bold"
+        							 Geometry="{telerik:CommonShape ShapeType=EllipseShape}"
+        							 Position="185,450">
+                <telerik:RadDiagramShape.ContentTemplate>
+                    <DataTemplate>
+                        <Ellipse Width="25"
+        						 Height="25"
+        						 Fill="#FF333333" />
+                    </DataTemplate>
+                </telerik:RadDiagramShape.ContentTemplate>
+            </telerik:RadDiagramShape>
+        </telerik:RadDiagram>
+        <!-- << raddiagram-getting-started-example_7_customize_ellipseshape_in_xaml-xaml -->
+
+        <!-- >> raddiagram-getting-started-example_8_adding_raddiagramconnection_in_xaml-xaml -->
+        <telerik:RadDiagramConnection Content="if condition is false"
+        							  FontWeight="Bold"
+        							  Source="{Binding ElementName=ConditionShape}"
+        							  SourceConnectorPosition="Bottom"
+        							  StrokeThickness="2"
+        							  Target="{Binding ElementName=StatementShape1}"
+        							  TargetCapType="Arrow1Filled">
+            <telerik:RadDiagramConnection.ContentTemplate>
+                <DataTemplate>
+                    <TextBlock Width="70"
+        					   TextAlignment="Center"
+        					   Text="{Binding}"
+        					   TextWrapping="Wrap" />
+                </DataTemplate>
+            </telerik:RadDiagramConnection.ContentTemplate>
+        </telerik:RadDiagramConnection>
+        <telerik:RadDiagramConnection Content="if condition is true"
+        							  FontWeight="Bold"
+        							  Source="{Binding ElementName=ConditionShape}"
+        							  SourceConnectorPosition="Bottom"
+        							  StrokeThickness="2"
+        							  Target="{Binding ElementName=StatementShape2}"
+        							  TargetCapType="Arrow1Filled">
+            <telerik:RadDiagramConnection.ContentTemplate>
+                <DataTemplate>
+                    <TextBlock Width="70"
+        					   TextAlignment="Center"
+        					   Text="{Binding}"
+        					   TextWrapping="Wrap" />
+                </DataTemplate>
+            </telerik:RadDiagramConnection.ContentTemplate>
+        </telerik:RadDiagramConnection>
+        <!-- << raddiagram-getting-started-example_8_adding_raddiagramconnection_in_xaml-xaml -->
+
+        <!-- >> raddiagram-getting-started-example_9_add_connection_between_shapes-xaml -->
+        <telerik:RadDiagramConnection Source="{Binding ElementName=StatementShape1}"
+        							  SourceConnectorPosition="Bottom"
+        							  StrokeThickness="2"
+        							  Target="{Binding ElementName=EndShape}"
+        							  TargetCapType="Arrow1Filled" />
+        <telerik:RadDiagramConnection Source="{Binding ElementName=StatementShape2}"
+        							  SourceConnectorPosition="Bottom"
+        							  StrokeThickness="2"
+        							  Target="{Binding ElementName=EndShape}"
+        							  TargetCapType="Arrow1Filled" />
+        <!-- << raddiagram-getting-started-example_9_add_connection_between_shapes-xaml -->
+
+        <!-- >> raddiagram-getting-started-example_10_setting_custom_datatemplate_to_raddiagramconnection-xaml -->
+        <telerik:RadDiagramConnection HorizontalContentAlignment="Center"
+        							  VerticalContentAlignment="Top"
+        							  Content="Start"
+        							  FontWeight="Bold"
+        							  SourceCapType="Arrow6Filled"
+        							  StrokeThickness="2"
+        							  Target="{Binding ElementName=ConditionShape}"
+        							  TargetCapType="Arrow1Filled"
+        							  StartPoint="200,20">
+            <telerik:RadDiagramConnection.ContentTemplate>
+                <DataTemplate>
+                    <TextBlock Margin="-18"
+        					   Text="{Binding}" />
+                </DataTemplate>
+            </telerik:RadDiagramConnection.ContentTemplate>
+        </telerik:RadDiagramConnection>
+        <!-- << raddiagram-getting-started-example_10_setting_custom_datatemplate_to_raddiagramconnection-xaml -->
+
+        <!-- >> raddiagram-getting-started-example_11_final_if_else_flow_diagram_xaml-xaml -->
+        <telerik:RadDiagram>
+            <telerik:RadDiagramShape x:Name="ConditionShape_ex11"
+        							 Width="80"
+        							 Height="80"
+        							 Content="condition"
+        							 FontWeight="Bold"
+        							 Geometry="{telerik:FlowChartShape ShapeType=DecisionShape}"
+        							 Position="160,80" />
+            <telerik:RadDiagramConnection HorizontalContentAlignment="Center"
+        								  VerticalContentAlignment="Top"
+        								  Content="Start"
+        								  FontWeight="Bold"
+        								  SourceCapType="Arrow6Filled"
+        								  StrokeThickness="2"
+        								  Target="{Binding ElementName=ConditionShape_ex11}"
+        								  TargetCapType="Arrow1Filled"
+        								  StartPoint="200,20">
+                <telerik:RadDiagramConnection.ContentTemplate>
+                    <DataTemplate>
+                        <TextBlock Margin="-18" Text="{Binding}" />
+                    </DataTemplate>
+                </telerik:RadDiagramConnection.ContentTemplate>
+            </telerik:RadDiagramConnection>
+            <telerik:RadDiagramShape x:Name="StatementShape1_ex11"
+        							 Width="100"
+        							 Content="statement(s)"
+        							 FontWeight="Bold"
+        							 Position="60,280" />
+            <telerik:RadDiagramConnection Content="if condition is false"
+        								  FontWeight="Bold"
+        								  Source="{Binding ElementName=ConditionShape_ex11}"
+        								  SourceConnectorPosition="Bottom"
+        								  StrokeThickness="2"
+        								  Target="{Binding ElementName=StatementShape1_ex11}"
+        								  TargetCapType="Arrow1Filled">
+                <telerik:RadDiagramConnection.ContentTemplate>
+                    <DataTemplate>
+                        <TextBlock Width="70"
+        						   Text="{Binding}"
+        						   TextAlignment="Center"
+        						   TextWrapping="Wrap" />
+                    </DataTemplate>
+                </telerik:RadDiagramConnection.ContentTemplate>
+            </telerik:RadDiagramConnection>
+            <telerik:RadDiagramShape x:Name="StatementShape2_ex11"
+        							 Width="100"
+        							 Content="statement(s)"
+        							 FontWeight="Bold"
+        							 Position="240,280" />
+            <telerik:RadDiagramConnection Content="if condition is true"
+        								  FontWeight="Bold"
+        								  Source="{Binding ElementName=ConditionShape_ex11}"
+        								  SourceConnectorPosition="Bottom"
+        								  StrokeThickness="2"
+        								  Target="{Binding ElementName=StatementShape2_ex11}"
+        								  TargetCapType="Arrow1Filled">
+                <telerik:RadDiagramConnection.ContentTemplate>
+                    <DataTemplate>
+                        <TextBlock Width="70"
+        						   Text="{Binding}"
+        						   TextAlignment="Center"
+        						   TextWrapping="Wrap" />
+                    </DataTemplate>
+                </telerik:RadDiagramConnection.ContentTemplate>
+            </telerik:RadDiagramConnection>
+            <telerik:RadDiagramShape x:Name="EndShape_ex11"
+        							 Width="50"
+        							 Height="50"
+        							 FontWeight="Bold"
+        							 Geometry="{telerik:CommonShape ShapeType=EllipseShape}"
+        							 Position="185,450">
+                <telerik:RadDiagramShape.ContentTemplate>
+                    <DataTemplate>
+                        <Ellipse Width="25"
+        						 Height="25"
+        						 Fill="#FF333333" />
+                    </DataTemplate>
+                </telerik:RadDiagramShape.ContentTemplate>
+            </telerik:RadDiagramShape>
+            <telerik:RadDiagramConnection Source="{Binding ElementName=StatementShape1_ex11}"
+        								  SourceConnectorPosition="Bottom"
+        								  StrokeThickness="2"
+        								  Target="{Binding ElementName=EndShape_ex11}"
+        								  TargetCapType="Arrow1Filled" />
+            <telerik:RadDiagramConnection Source="{Binding ElementName=StatementShape2_ex11}"
+        								  SourceConnectorPosition="Bottom"
+        								  StrokeThickness="2"
+        								  Target="{Binding ElementName=EndShape_ex11}"
+        								  TargetCapType="Arrow1Filled" />
+        </telerik:RadDiagram>
+        <!-- << raddiagram-getting-started-example_11_final_if_else_flow_diagram_xaml-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.Lights"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="Lights" Height="450" Width="800">
+    <Grid>
+        <telerik:RadCartesianChart3D>
+            <!-- >> radchartview3d-lights-example_1_adding_lights_in_the_chart_using_xaml-xaml -->
+            <telerik:RadCartesianChart3D.Lights>
+                <DirectionalLight />
+            </telerik:RadCartesianChart3D.Lights>
+            <!-- << radchartview3d-lights-example_1_adding_lights_in_the_chart_using_xaml-xaml -->
+        </telerik:RadCartesianChart3D>
+    </Grid>
+</Window>

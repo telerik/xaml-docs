@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.PopulatingWithDataBindingToADatatable"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.GridView"
+        Title="PopulatingWithDataBindingToADatatable" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-populating-with-data-binding-to-a-datatable-example_2_setting_up_the_radgridview-xaml -->
+        <Grid>
+               <Grid.DataContext>
+                   <!-- The namespace "my" refers to the namespace where the MyViewModel class is defined-->
+                   <my:MyViewModel />
+               </Grid.DataContext>
+               <telerik:RadGridView ItemsSource="{Binding DataTable.DefaultView}"
+                                    AutoGenerateColumns="False"
+                                    GroupRenderMode="Flat"
+                                    Margin="5">
+                   <telerik:RadGridView.Columns>
+                       <telerik:GridViewDataColumn DataMemberBinding="{Binding FirstName}"/>
+        			<telerik:GridViewDataColumn DataMemberBinding="{Binding LastName}"/>
+        			<telerik:GridViewDataColumn DataMemberBinding="{Binding City}" />
+        		</telerik:RadGridView.Columns>
+        	</telerik:RadGridView>
+        	
+        </Grid>
+        <!-- << radgridview-populating-with-data-binding-to-a-datatable-example_2_setting_up_the_radgridview-xaml -->
+
+    </Grid>
+</Window>

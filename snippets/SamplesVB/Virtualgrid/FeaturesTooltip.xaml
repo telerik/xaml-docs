@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.Virtualgrid.FeaturesTooltip"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesTooltip" Height="450" Width="800">
+    <!-- >> radvirtualgrid-features-tooltip-block_6-cs -->
+    <Window.Resources>
+        <DataTemplate x:Key="CustomToolTipTemplate">
+            <TextBlock Text="{Binding }" Foreground="Red"/>
+        </DataTemplate>
+    </Window.Resources>
+    <Grid>
+        <Grid>
+            <telerik:RadVirtualGrid x:Name="VirtualGrid2" InitialColumnCount="5" InitialRowCount="5"
+					CellValueNeeded="virtualGrid_CellValueNeeded" 		
+					CellToolTipNeeded="virtualGrid_CellToolTipNeeded" 
+					CellToolTipTemplate="{StaticResource CustomToolTipTemplate}" 
+					ShowCellToolTip="True" />
+        </Grid>
+        <!-- << radvirtualgrid-features-tooltip-block_6-cs -->
+        <Grid>
+            <!-- >> radvirtualgrid-features-tooltip-block_1-xaml -->
+            <telerik:RadVirtualGrid ShowCellToolTip="True"/>
+            <!-- << radvirtualgrid-features-tooltip-block_1-xaml -->
+
+            <!-- >> radvirtualgrid-features-tooltip-block_3-xaml -->
+            <telerik:RadVirtualGrid x:Name="VirtualGrid"  
+							InitialColumnCount="5"  
+							InitialRowCount="5"/>
+            <!-- << radvirtualgrid-features-tooltip-block_3-xaml -->
+
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,57 @@
+<Window x:Class="WpfApplication.SamplesCS.ListBox.PopulatingWithDataBindingSupportOverview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ListBox"
+        Title="PopulatingWithDataBindingSupportOverview" Height="450" Width="800">
+    <Grid>
+        <Window>
+            <!-- >> radlistbox-populating-with-data-binding-support-overview-block_3-xaml -->
+            <Window.DataContext>
+                <local:MyViewModel/>
+            </Window.DataContext>
+            <Grid>
+                <telerik:RadListBox x:Name="listBox"
+                            Width="200" Height="100"
+                            ItemsSource="{Binding Countries}"/>
+            </Grid>
+            <!-- << radlistbox-populating-with-data-binding-support-overview-block_3-xaml -->
+        </Window>
+
+        <Window>
+            <!-- >> radlistbox-populating-with-data-binding-support-overview-block_4-xaml -->
+            <Window.DataContext>
+                <local:MyViewModel/>
+            </Window.DataContext>
+            <Grid>
+                <Grid.Resources>
+                    <DataTemplate x:Key="ListBoxCustomItemTemplate">
+                        <Grid>
+                            <TextBlock Text="{Binding Name}"/>
+                        </Grid>
+                    </DataTemplate>
+                </Grid.Resources>
+                <telerik:RadListBox x:Name="listBox2"
+                            Width="200" Height="100"
+                            ItemsSource="{Binding Countries}"
+                            ItemTemplate="{StaticResource ListBoxCustomItemTemplate}"/>
+            </Grid>
+            <!-- << radlistbox-populating-with-data-binding-support-overview-block_4-xaml -->
+        </Window>
+
+        <Window>
+            <!-- >> radlistbox-populating-with-data-binding-support-overview-block_5-xaml -->
+            <Window.DataContext>
+                <local:MyViewModel/>
+            </Window.DataContext>
+            <Grid>
+                <telerik:RadListBox x:Name="listBox3"
+                            Width="200" Height="100"
+                            ItemsSource="{Binding Countries}"
+                            DisplayMemberPath="Capital"/>
+            </Grid>
+            <!-- << radlistbox-populating-with-data-binding-support-overview-block_5-xaml -->
+        </Window>
+
+    </Grid>
+</Window>

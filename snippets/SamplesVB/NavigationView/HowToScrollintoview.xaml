@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.NavigationView.HowToScrollintoview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToScrollintoview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radnavigationview-how-to-scrollintoview-block_2-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <!-- If you are using the NoXaml binaries, you will have to base the style on the default one for the theme like so:
+            <Style TargetType="telerik:RadNavigationViewItem" BasedOn="{StaticResource RadNavigationViewItemStyle}">-->
+
+                <Style TargetType="telerik:RadNavigationViewItem" >
+                    <Setter Property="Content" Value="{Binding Title}" />
+                </Style>
+            </Grid.Resources>
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition />
+            </Grid.RowDefinitions>
+
+            <telerik:RadNavigationView x:Name="navigationView" DataContext="{StaticResource ViewModel}" ItemsSource="{Binding Items}" PaneHeader="Header" />
+
+            <Button Click="ScrollItemIntoView" Content="Scroll Into View" Grid.Row="1" />
+        </Grid>
+        <!-- << radnavigationview-how-to-scrollintoview-block_2-xaml -->
+
+    </Grid>
+</Window>

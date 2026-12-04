@@ -1,0 +1,27 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.HowtoDisplayScroll"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoDisplayScroll" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-howto-display-scroll-block_1-xaml -->
+        <Grid Height="350" Width="525">
+            <telerik:RadDiagram x:Name="xDiagram">
+                <telerik:RadDiagramShape x:Name="shape1" Position="20,20" Content="Shape 1" />
+                <telerik:RadDiagramShape x:Name="shape2" Position="520,520" Content="Shape 2" />
+                <telerik:RadDiagramConnection Source="{Binding ElementName=shape1}"
+                        Target="{Binding ElementName=shape2}" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-howto-display-scroll-block_1-xaml -->
+
+        <!-- >> raddiagram-howto-display-scroll-block_2-xaml -->
+        <telerik:RadDiagram Grid.Row="1" x:Name="xDiagram2" 
+                            ScrollViewer.HorizontalScrollBarVisibility="Visible" 
+                            ScrollViewer.VerticalScrollBarVisibility="Visible">
+            ...
+        </telerik:RadDiagram>
+        <!-- << raddiagram-howto-display-scroll-block_2-xaml -->
+
+    </Grid>
+</Window>

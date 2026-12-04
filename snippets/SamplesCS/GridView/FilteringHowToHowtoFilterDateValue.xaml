@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FilteringHowToHowtoFilterDateValue"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FilteringHowToHowtoFilterDateValue" Height="450" Width="800">
+    <Grid>
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-filtering-how-to-howto-filter-date-value-example_2_bind_the_column_to_the_date_portion_of_the_property-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding HireDate.Date}" />
+                <!-- << radgridview-filtering-how-to-howto-filter-date-value-example_2_bind_the_column_to_the_date_portion_of_the_property-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-filtering-how-to-howto-filter-date-value-example_3_filter_only_on_the_date_portion_of_the_property_with_filtermemberpath-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding HireDate}" FilterMemberPath="HireDate.Date" />
+                <!-- << radgridview-filtering-how-to-howto-filter-date-value-example_3_filter_only_on_the_date_portion_of_the_property_with_filtermemberpath-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+    </Grid>
+</Window>

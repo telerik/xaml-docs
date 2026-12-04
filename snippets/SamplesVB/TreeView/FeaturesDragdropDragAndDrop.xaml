@@ -1,0 +1,75 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesDragdropDragAndDrop"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDragdropDragAndDrop" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-dragdrop-drag-and-drop-block_1-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView" IsDragDropEnabled="True">
+            <telerik:RadTreeViewItem Header="Sport Categories">
+                <telerik:RadTreeViewItem Header="Football">
+                    <telerik:RadTreeViewItem Header="Futsal"/>
+                    <telerik:RadTreeViewItem Header="Soccer"/>
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Tennis">
+                    <telerik:RadTreeViewItem Header="Table Tennis"/>
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Cycling">
+                    <telerik:RadTreeViewItem Header="Road Cycling"/>
+                    <telerik:RadTreeViewItem Header="Indoor Cycling"/>
+                    <telerik:RadTreeViewItem Header="Mountain Bike"/>
+                </telerik:RadTreeViewItem>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-dragdrop-drag-and-drop-block_1-xaml -->
+
+        <!-- >> radtreeview-features-dragdrop-drag-and-drop-block_4-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView2" 
+						 IsDragDropEnabled="True" 
+						 SelectionMode="Multiple">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-dragdrop-drag-and-drop-block_4-xaml -->
+
+        <!-- >> radtreeview-features-dragdrop-drag-and-drop-block_7-xaml -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <telerik:RadTreeView x:Name="radTreeView1" IsDragDropEnabled="True">
+                <telerik:RadTreeViewItem Header="Sport Categories">
+                    <telerik:RadTreeViewItem Header="Football">
+                        <telerik:RadTreeViewItem Header="Futsal"/>
+                        <telerik:RadTreeViewItem Header="Soccer"/>
+                    </telerik:RadTreeViewItem>
+                    <telerik:RadTreeViewItem Header="Tennis">
+                        <telerik:RadTreeViewItem Header="Table Tennis"/>
+                    </telerik:RadTreeViewItem>
+                    <telerik:RadTreeViewItem Header="Cycling">
+                        <telerik:RadTreeViewItem Header="Road Cycling"/>
+                        <telerik:RadTreeViewItem Header="Indoor Cycling"/>
+                        <telerik:RadTreeViewItem Header="Mountain Bike"/>
+                    </telerik:RadTreeViewItem>
+                </telerik:RadTreeViewItem>
+            </telerik:RadTreeView>
+            <telerik:RadTreeView x:Name="radTreeView2b" Grid.Column="1" IsDragDropEnabled="True">
+                <telerik:RadTreeViewItem Header="Sport Categories">
+                    <telerik:RadTreeViewItem Header="Football">
+                        <telerik:RadTreeViewItem Header="Futsal"/>
+                        <telerik:RadTreeViewItem Header="Soccer"/>
+                    </telerik:RadTreeViewItem>
+                    <telerik:RadTreeViewItem Header="Tennis">
+                        <telerik:RadTreeViewItem Header="Table Tennis"/>
+                    </telerik:RadTreeViewItem>
+                    <telerik:RadTreeViewItem Header="Cycling">
+                        <telerik:RadTreeViewItem Header="Road Cycling"/>
+                        <telerik:RadTreeViewItem Header="Indoor Cycling"/>
+                        <telerik:RadTreeViewItem Header="Mountain Bike"/>
+                    </telerik:RadTreeViewItem>
+                </telerik:RadTreeViewItem>
+            </telerik:RadTreeView>
+        </Grid>
+        <!-- << radtreeview-features-dragdrop-drag-and-drop-block_7-xaml -->
+
+    </Grid>
+</Window>

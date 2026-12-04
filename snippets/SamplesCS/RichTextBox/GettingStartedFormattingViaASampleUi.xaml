@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.RichTextBox.GettingStartedFormattingViaASampleUi"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedFormattingViaASampleUi" Height="450" Width="800">
+    <Grid>
+<!-- >> radrichtextbox-getting-started-formatting-via-a-sample-ui-block_1-xaml -->
+    <StackPanel Orientation="Horizontal">
+        <ToggleButton Content="B"
+        x:Name="BoldButton"
+        Click="BoldButton_Click" />
+        <ToggleButton Content="I"
+        x:Name="ItalicButton"
+        Click="ItalicButton_Click" />
+        <ToggleButton Content="U"
+        x:Name="UnderlineButton"
+        Click="UnderlineButton_Click" />
+    </StackPanel>
+<!-- << radrichtextbox-getting-started-formatting-via-a-sample-ui-block_1-xaml -->
+
+    </Grid>
+</Window>

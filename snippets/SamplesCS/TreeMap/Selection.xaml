@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeMap.Selection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Selection" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreemap-selection-block_1-xaml -->
+        <telerik:RadTreeMap IsSelectionEnabled="True"/>
+        <!-- << radtreemap-selection-block_1-xaml -->
+
+        <!-- >> radtreemap-selection-block_4-xaml -->
+        <telerik:RadTreeMap SelectionMode="Extended" />
+        <!-- << radtreemap-selection-block_4-xaml -->
+
+    </Grid>
+</Window>

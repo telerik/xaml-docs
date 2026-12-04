@@ -1,0 +1,38 @@
+<Window x:Class="WpfApplication.SamplesCS.GanttView.FeaturesColumnsCellTemplate"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesColumnsCellTemplate" Height="450" Width="800">
+    <Grid>
+        <!-- >> radganttview-features-columns-cell-template-block_1-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}"
+        VerticalAlignment="Top"
+        VisibleRange="{Binding VisibleTime}">
+            <telerik:RadGanttView.Columns>
+                <telerik:TreeColumnDefinition Header="Title" MemberBinding="{Binding Title}" Width="AutoHeaderAndContent">
+                    <telerik:ColumnDefinition.CellTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding FormattedValue}" FontWeight="Bold" Foreground="Red" VerticalAlignment="Center"/>
+                        </DataTemplate>
+                    </telerik:ColumnDefinition.CellTemplate>
+                </telerik:TreeColumnDefinition>
+                <telerik:ColumnDefinition MemberBinding="{Binding Start}" Header="Start" Width="AutoHeaderAndContent">
+                    <telerik:ColumnDefinition.CellTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding FormattedValue}" FontWeight="Bold" Foreground="Green" VerticalAlignment="Center"/>
+                        </DataTemplate>
+                    </telerik:ColumnDefinition.CellTemplate>
+                </telerik:ColumnDefinition>
+                <telerik:ColumnDefinition MemberBinding="{Binding End}" Header="End" Width="AutoHeaderAndContent">
+                    <telerik:ColumnDefinition.CellTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding FormattedValue}" FontWeight="Bold" Foreground="Blue" VerticalAlignment="Center"/>
+                        </DataTemplate>
+                    </telerik:ColumnDefinition.CellTemplate>
+                </telerik:ColumnDefinition>
+            </telerik:RadGanttView.Columns>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-columns-cell-template-block_1-xaml -->
+
+    </Grid>
+</Window>

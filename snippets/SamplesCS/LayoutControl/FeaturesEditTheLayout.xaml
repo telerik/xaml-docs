@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.LayoutControl.FeaturesEditTheLayout"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesEditTheLayout" Height="450" Width="800">
+    <Grid>
+        <!-- >> radlayoutcontrol-features-edit-the-layout-example_1_setting_isineditmode_in_xaml-xaml -->
+        <telerik:RadLayoutControl x:Name="layoutControl" IsInEditMode="True" />
+        <!-- << radlayoutcontrol-features-edit-the-layout-example_1_setting_isineditmode_in_xaml-xaml -->
+
+    </Grid>
+</Window>

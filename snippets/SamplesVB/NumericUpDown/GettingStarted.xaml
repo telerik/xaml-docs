@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.NumericUpDown.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radnumericupdown-getting-started-block_1-xaml -->
+        <telerik:RadNumericUpDown />
+        <!-- << radnumericupdown-getting-started-block_1-xaml -->
+
+        <!-- >> radnumericupdown-getting-started-block_2-xaml -->
+        <telerik:RadNumericUpDown Value="{Binding Clubs[0].StadiumCapacity}" Minimum="10000" Maximum="100000" SmallChange="1000" />
+        <!-- << radnumericupdown-getting-started-block_2-xaml -->
+
+    </Grid>
+</Window>

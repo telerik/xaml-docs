@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.Menu.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmenu-getting-started-block_1-xaml -->
+        <Grid>
+            <telerik:RadMenu/>
+        </Grid>
+        <!-- << radmenu-getting-started-block_1-xaml -->
+
+        <!-- >> radmenu-getting-started-block_2-xaml -->
+        <telerik:RadMenu>
+            <telerik:RadMenuItem Header="Item 1">
+                <telerik:RadMenuItem Header="SubItem 1" />
+                <telerik:RadMenuItem Header="SubItem 2" />
+            </telerik:RadMenuItem>
+        </telerik:RadMenu>
+        <!-- << radmenu-getting-started-block_2-xaml -->
+
+    </Grid>
+</Window>

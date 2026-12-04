@@ -1,0 +1,43 @@
+<Window x:Class="WpfApplication.SamplesCS.TileView.FeaturesPositioning"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.TileView"
+        Title="FeaturesPositioning" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtileview-features-positioning-block_3-xaml -->
+        <Grid.Resources>
+            <local:BankViewModel x:Key="ViewModel" />
+        </Grid.Resources>
+
+        <Grid DataContext="{StaticResource ViewModel}">
+            <Grid.Resources>
+                <DataTemplate x:Key="ItemTemplate">
+                    <TextBlock Text="{Binding Name}" />
+                </DataTemplate>
+
+                <DataTemplate x:Key="ContentTemplate">
+                    <StackPanel >
+                        <TextBlock Text="{Binding City,StringFormat='City: {0}'}"/>
+                        <TextBlock Text="{Binding Balance,StringFormat='Balance: {0:C0}'}"/>
+                        <TextBlock Text="{Binding Description,StringFormat='Decription: {0}'}" TextWrapping="Wrap"/>
+                    </StackPanel>
+                </DataTemplate>
+
+                <!-- If you are using the NoXaml binaries, you have to base your style on the default one like so-->
+                <!--<Style TargetType="telerik:RadTileViewItem" BasedOn="{StaticResource RadTileViewItemStyle}">-->
+
+                <Style TargetType="telerik:RadTileViewItem">
+                    <Setter Property="Position" Value="{Binding Position, Mode=TwoWay}" />
+                </Style>
+            </Grid.Resources>
+            <telerik:RadTileView x:Name="xTileView" 
+                             ItemTemplate="{StaticResource ItemTemplate}"
+                             ContentTemplate="{StaticResource ContentTemplate}"
+                             ItemsSource="{Binding Customers}"
+                             MinimizedColumnWidth="200"/>
+        </Grid>
+        <!-- << radtileview-features-positioning-block_3-xaml -->
+
+    </Grid>
+</Window>

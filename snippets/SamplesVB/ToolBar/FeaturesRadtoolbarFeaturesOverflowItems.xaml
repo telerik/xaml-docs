@@ -1,0 +1,40 @@
+<Window x:Class="WpfApplication.SamplesCS.ToolBar.FeaturesRadtoolbarFeaturesOverflowItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRadtoolbarFeaturesOverflowItems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtoolbar-features-radtoolbar-features-overflow-items-block_1-xaml -->
+        <telerik:RadToolBar Width="80">
+            <telerik:RadButton Content="B1" />
+            <telerik:RadButton Content="B2 " />
+            <telerik:RadButton Content="B3" />
+        </telerik:RadToolBar>
+        <!-- << radtoolbar-features-radtoolbar-features-overflow-items-block_1-xaml -->
+
+        <!-- >> radtoolbar-features-radtoolbar-features-overflow-items-block_2-xaml -->
+        <telerik:RadToolBar AutoHideOverflowButton="True">
+            <telerik:RadButton Content="B1" />
+            <telerik:RadButton Content="B2 " />
+            <telerik:RadButton Content="B3" />
+        </telerik:RadToolBar>
+        <!-- << radtoolbar-features-radtoolbar-features-overflow-items-block_2-xaml -->
+
+        <!-- >> radtoolbar-features-radtoolbar-features-overflow-items-block_3-xaml -->
+        <telerik:RadToolBar OverflowButtonVisibility="Collapsed">
+            <telerik:RadButton Content="B1" />
+            <telerik:RadButton Content="B2 " />
+            <telerik:RadButton Content="B3" />
+        </telerik:RadToolBar>
+        <!-- << radtoolbar-features-radtoolbar-features-overflow-items-block_3-xaml -->
+
+        <!-- >> radtoolbar-features-radtoolbar-features-overflow-items-block_6-xaml -->
+        <telerik:RadToolBar>
+            <telerik:RadButton Content="B1" telerik:RadToolBar.OverflowMode="Always"/>
+            <telerik:RadButton Content="B2 " />
+            <telerik:RadButton Content="B3" />
+        </telerik:RadToolBar>
+        <!-- << radtoolbar-features-radtoolbar-features-overflow-items-block_6-xaml -->
+
+    </Grid>
+</Window>

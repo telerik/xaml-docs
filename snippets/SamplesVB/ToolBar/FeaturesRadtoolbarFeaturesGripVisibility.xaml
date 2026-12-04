@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.ToolBar.FeaturesRadtoolbarFeaturesGripVisibility"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRadtoolbarFeaturesGripVisibility" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtoolbar-features-radtoolbar-features-grip-visibility-block_1-xaml -->
+        <telerik:RadToolBar GripVisibility="Collapsed">
+            <telerik:RadButton Content="B1" />
+            <telerik:RadButton Content="B2 " />
+            <telerik:RadButton Content="B3" />
+        </telerik:RadToolBar>
+        <!-- << radtoolbar-features-radtoolbar-features-grip-visibility-block_1-xaml -->
+
+    </Grid>
+</Window>

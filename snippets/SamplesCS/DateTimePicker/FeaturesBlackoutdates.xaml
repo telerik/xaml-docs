@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.FeaturesBlackoutdates"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesBlackoutdates" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatetimepicker-features-blackoutdates-example_1_defining_raddatetimepicker-xaml -->
+        <telerik:RadDateTimePicker x:Name="radDateTimePicker" />
+        <!-- << raddatetimepicker-features-blackoutdates-example_1_defining_raddatetimepicker-xaml -->
+
+        <!-- >> raddatetimepicker-features-blackoutdates-example_5_data_binding_the_blackoutdates_property-xaml -->
+        <telerik:RadDateTimePicker BlackoutDates="{Binding BlackoutDates}" />
+        <!-- << raddatetimepicker-features-blackoutdates-example_5_data_binding_the_blackoutdates_property-xaml -->
+
+    </Grid>
+</Window>

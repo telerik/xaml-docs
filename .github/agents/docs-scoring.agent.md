@@ -81,9 +81,9 @@ references of either of these forms:
 
 If the article contains one or more placeholder snippets, invoke the
 `docs-code-reader` agent to resolve the snippet IDs and exact source-region
-references before finalizing the scoring rationale. The reader uses
-`DOCS_CODE_ROOT_URL` when it is available to the agent runtime, or an explicit
-`--snippets-root` local override.
+references before finalizing the scoring rationale. The reader uses an
+explicit `--snippets-root` first, this repository's local `snippets/` folder
+for its articles, or `DOCS_CODE_ROOT_URL` for other repositories.
 
 - Use `docs-code-reader` only for placeholder-backed code references.
 - Do not invoke it for ordinary fenced code blocks.
@@ -91,11 +91,15 @@ references before finalizing the scoring rationale. The reader uses
   the exact path and region from the placeholder.
 - If `--snippets-root` is provided, pass it to `docs-code-reader` as an
   explicit local override. Do not infer this override from `docs-builder.yml`.
-- If no source root is available, a remote fetch fails, or an exact placeholder
+- If no source root is available, the selected source cannot be read, or an exact placeholder
   cannot be found, mark that reference `unresolved` with the reason and continue
   scoring content that can be assessed without the snippet.
-- Do not guess filenames or search outside the configured source root or an
-  explicit local override.
+- Do not guess filenames, search outside the selected source root, or silently
+  fall back to another revision when a reference is missing.
+- Evaluate each verified marked region alongside its article. Do not treat
+  surrounding build scaffolding as recommended application code or infer
+  runtime behavior from compilation. Load
+  `.github/skills/documentation-snippets/SKILL.md` for local lookup conventions.
 - Do not make code-accuracy or code-behavior findings from unresolved snippets.
   Mark affected code-dependent checks `N/A` or `unverified`, and include the
   unresolved ID or `source`/`region`, reason, and affected checks in the report.

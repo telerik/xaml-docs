@@ -1,0 +1,39 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.HowToAddContextMenu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToAddContextMenu" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-how-to-add-context-menu-block_3-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <Style TargetType="telerik:RadTreeViewItem">
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                </Style>
+
+                <telerik:RadContextMenu x:Key="TreeViewContextMenu" >
+                    <telerik:RadMenuItem Header="New Child" Command="{Binding NewChildCommand}"/>
+                    <telerik:RadMenuItem Header="New Sibling" Command="{Binding NewSiblingCommand}" />
+                    <telerik:RadMenuItem Header="Delete" Command="{Binding DeleteCommand}"/>
+                </telerik:RadContextMenu>
+
+                <DataTemplate x:Key="DivisionTemplate">
+                    <TextBlock Text="{Binding Name}"  telerik:RadContextMenu.ContextMenu="{StaticResource TreeViewContextMenu}"/>
+                </DataTemplate>
+
+                <HierarchicalDataTemplate x:Key="LeagueTemplate"
+                                          ItemTemplate="{StaticResource DivisionTemplate}"
+                                          ItemsSource="{Binding Divisions}">
+                    <TextBlock Text="{Binding Name}" telerik:RadContextMenu.ContextMenu="{StaticResource TreeViewContextMenu}" />
+                </HierarchicalDataTemplate>
+            </Grid.Resources>
+
+            <telerik:RadTreeView x:Name="radTreeView"
+                             ItemTemplate="{StaticResource LeagueTemplate}"
+                             ItemsSource="{Binding Path=Leagues}" />
+
+        </Grid>
+        <!-- << radtreeview-how-to-add-context-menu-block_3-xaml -->
+
+    </Grid>
+</Window>

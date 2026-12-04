@@ -1,0 +1,52 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesGridviewNewRow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.GridView"
+        Title="FeaturesGridviewNewRow" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-gridview-new-row-defining_the_radgridview_to_show_the_new_row-xaml -->
+        <Grid>
+            <Grid.DataContext>
+                <local:MainViewModel/>
+            </Grid.DataContext>
+            <telerik:RadGridView x:Name="radGridView"
+                                 ItemsSource="{Binding People}"
+                                 NewRowPosition="Top"/>
+        </Grid>
+        <!-- << radgridview-features-gridview-new-row-defining_the_radgridview_to_show_the_new_row-xaml -->
+
+        <!-- >> radgridview-features-gridview-new-row-setting_the_new_row_position_to_be_on_the_bottom-xaml -->
+        <Grid>
+            <Grid.DataContext>
+                <local:MainViewModel/>
+            </Grid.DataContext>
+            <telerik:RadGridView ItemsSource="{Binding People}"
+                                 GroupRenderMode="Flat"
+                                 NewRowPosition="Bottom"/>
+        </Grid>
+        <!-- << radgridview-features-gridview-new-row-setting_the_new_row_position_to_be_on_the_bottom-xaml -->
+
+        <!-- >> radgridview-features-gridview-new-row-using_the_gridviewnewrowcontent_and_gridviewnewrowcontenttemplate-xaml -->
+        <Grid>
+            <Grid.DataContext>
+                <local:MainViewModel/>
+            </Grid.DataContext>
+            <telerik:RadGridView ItemsSource="{Binding People}"
+                                 GroupRenderMode="Flat"
+                                 GridViewNewRowContent="Add new user"
+                                 NewRowPosition="Top">
+                <telerik:RadGridView.GridViewNewRowContentTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal">
+                            <telerik:RadGlyph Glyph="{StaticResource GlyphUser}" Margin="0 0 10 0" Foreground="Red"/>
+                            <TextBlock Text="{Binding}" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </telerik:RadGridView.GridViewNewRowContentTemplate>
+            </telerik:RadGridView>
+        </Grid>
+        <!-- << radgridview-features-gridview-new-row-using_the_gridviewnewrowcontent_and_gridviewnewrowcontenttemplate-xaml -->
+
+    </Grid>
+</Window>

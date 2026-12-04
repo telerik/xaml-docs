@@ -1,0 +1,27 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.RowDetailsExternalRowDetails"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="RowDetailsExternalRowDetails" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-row-details-external-row-details-example_1_setting_the_rowdetailsvisibilitymode_to_collapsed-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                         RowDetailsVisibilityMode="Collapsed">
+            <telerik:RadGridView.RowDetailsTemplate>
+                <DataTemplate x:Name="RowDetailsProvider">
+                    <StackPanel Orientation="Horizontal"
+                        Margin="10,10,10,10">
+                        <TextBlock Text="City: " />
+                        <TextBlock Text="{Binding City}" />
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadGridView.RowDetailsTemplate>
+            <!--...-->
+        </telerik:RadGridView>
+        
+        <telerik:DetailsPresenter x:Name="ExternalPresenter"
+                                          DetailsProvider="{Binding RowDetailsProvider, ElementName=radGridView}" />
+        <!-- << radgridview-row-details-external-row-details-example_1_setting_the_rowdetailsvisibilitymode_to_collapsed-xaml -->
+
+    </Grid>
+</Window>

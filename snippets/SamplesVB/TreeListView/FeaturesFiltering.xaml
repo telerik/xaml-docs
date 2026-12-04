@@ -1,0 +1,13 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeListView.FeaturesFiltering"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesFiltering" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreelistview-features-filtering-block_2-xaml -->
+        <telerik:RadTreeListView AutoExpandItemsAfterFilter="False" >
+            <!-- << radtreelistview-features-filtering-block_2-xaml -->
+        </telerik:RadTreeListView>
+
+    </Grid>
+</Window>

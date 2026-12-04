@@ -1,0 +1,67 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesPiechartSeriesPieseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SeriesPiechartSeriesPieseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-piechart-series-pieseries-example_1_declaring_an_pieseries_in_xaml-xaml -->
+        <telerik:RadPieChart Palette="Windows8">
+            <telerik:RadPieChart.Series>
+                <telerik:PieSeries>
+                    <telerik:PieSeries.DataPoints>
+                        <telerik:PieDataPoint Label="43.46%" Value="43.46"/>
+                        <telerik:PieDataPoint Label="27.53%" Value="27.53"/>
+                        <telerik:PieDataPoint Label="15.11%" Value="15.11"/>
+                        <telerik:PieDataPoint Label="10.35%" Value="10.35"/>
+                        <telerik:PieDataPoint Label="3.55%" Value="3.55"/>
+                    </telerik:PieSeries.DataPoints>
+                </telerik:PieSeries>
+            </telerik:RadPieChart.Series>
+        </telerik:RadPieChart>
+        <!-- << radchartview-series-piechart-series-pieseries-example_1_declaring_an_pieseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-piechart-series-pieseries-example_3_specify_a_pieseries_in_xaml-xaml -->
+        <telerik:PieSeries ItemsSource="{Binding}" ValueBinding="PieValue" />
+        <!-- << radchartview-series-piechart-series-pieseries-example_3_specify_a_pieseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-piechart-series-pieseries-example_4_setting_radiusfactor-xaml -->
+        <telerik:PieSeries RadiusFactor="0.4" />
+        <!-- << radchartview-series-piechart-series-pieseries-example_4_setting_radiusfactor-xaml -->
+
+        <!-- >> radchartview-series-piechart-series-pieseries-example_5_offsetting_pie_slices-xaml -->
+        <telerik:RadPieChart Palette="Windows8">
+            <telerik:RadPieChart.Series>
+                <telerik:PieSeries>
+                    <telerik:PieSeries.DataPoints>
+                        <telerik:PieDataPoint Label="43.46%" Value="43.46"/>
+                        <telerik:PieDataPoint Label="27.53%" Value="27.53"/>
+                        <telerik:PieDataPoint Label="15.11%" Value="15.11" OffsetFromCenter="0.2"/>
+                        <telerik:PieDataPoint Label="10.35%" Value="10.35" OffsetFromCenter="0.2"/>
+                        <telerik:PieDataPoint Label="3.55%" Value="3.55"/>
+                    </telerik:PieSeries.DataPoints>
+                </telerik:PieSeries>
+            </telerik:RadPieChart.Series>
+        </telerik:RadPieChart>
+        <!-- << radchartview-series-piechart-series-pieseries-example_5_offsetting_pie_slices-xaml -->
+
+        <!-- >> radchartview-series-piechart-series-pieseries-example_6_setting_selectedpointoffset-xaml -->
+        <telerik:RadPieChart Palette="Windows8">
+            <telerik:RadPieChart.Series>
+                <telerik:PieSeries SelectedPointOffset="0.32" RadiusFactor="0.7">
+                    <telerik:PieSeries.DataPoints>
+                        <telerik:PieDataPoint Label="43.46%" Value="43.46"/>
+                        <telerik:PieDataPoint Label="27.53%" Value="27.53"/>
+                        <telerik:PieDataPoint Label="15.11%" Value="15.11" />
+                        <telerik:PieDataPoint Label="10.35%" Value="10.35" />
+                        <telerik:PieDataPoint Label="3.55%" Value="3.55" />
+                    </telerik:PieSeries.DataPoints>
+                </telerik:PieSeries>
+            </telerik:RadPieChart.Series>
+            <telerik:RadPieChart.Behaviors>
+                <telerik:ChartSelectionBehavior />
+            </telerik:RadPieChart.Behaviors>
+        </telerik:RadPieChart>
+        <!-- << radchartview-series-piechart-series-pieseries-example_6_setting_selectedpointoffset-xaml -->
+
+    </Grid>
+</Window>

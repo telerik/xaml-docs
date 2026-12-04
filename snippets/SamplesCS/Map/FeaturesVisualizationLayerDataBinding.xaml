@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesVisualizationLayerDataBinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesVisualizationLayerDataBinding" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-visualization-layer-data-binding-block_2-xaml -->
+        <telerik:RadMap x:Name="radMap"
+	                ZoomLevel="8"
+	                Center="42.6957539183824, 23.3327663758679">
+            <telerik:RadMap.Provider>
+                <telerik:OpenStreetMapProvider />
+            </telerik:RadMap.Provider>
+            <telerik:VisualizationLayer x:Name="visualizationLayer">
+                <telerik:VisualizationLayer.ItemTemplate>
+                    <DataTemplate>
+                        <Grid telerik:MapLayer.Location="{Binding Location}"
+	                      telerik:MapLayer.BaseZoomLevel="{Binding BaseZoomLevel}"
+	                      telerik:MapLayer.ZoomRange="{Binding ZoomRange}"
+	                      telerik:MapLayer.MaxScale="8"
+	                      HorizontalAlignment="Center"
+	                      VerticalAlignment="Center">
+                            <Ellipse x:Name="PART_Ellipse"
+	                             Width="20"
+	                             Height="20"
+	                             Stroke="Red"
+	                             StrokeThickness="3"
+	                             Fill="Transparent">
+                                <ToolTipService.ToolTip>
+                                    <ToolTip Content="{Binding Caption}" />
+                                </ToolTipService.ToolTip>
+                            </Ellipse>
+                        </Grid>
+                    </DataTemplate>
+                </telerik:VisualizationLayer.ItemTemplate>
+            </telerik:VisualizationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-visualization-layer-data-binding-block_2-xaml -->
+
+    </Grid>
+</Window>

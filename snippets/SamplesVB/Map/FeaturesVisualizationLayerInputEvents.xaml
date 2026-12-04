@@ -1,0 +1,38 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesVisualizationLayerInputEvents"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesVisualizationLayerInputEvents" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-visualization-layer-input-events-block_1-xaml -->
+        <telerik:RadMap x:Name="radMap"
+	                ZoomLevel="8"
+	                Center="42.6957539183824, 23.3327663758679">
+            <telerik:RadMap.Provider>
+                <telerik:OpenStreetMapProvider />
+            </telerik:RadMap.Provider>
+            <telerik:VisualizationLayer x:Name="visualizationLayer"
+	                                MapShapeVisualizationCreated="MapShapeVisualizationCreated"
+	                                MapShapeVisualizationRemoved="MapShapeVisualizationRemoved">
+                <telerik:RectangleData Location="42.9457539183824,23.0827663758679"
+	                               Height="0.5"
+	                               Width="0.5"
+	                               RadiusX="0.05"
+	                               RadiusY="0.05">
+                    <telerik:RectangleData.ShapeFill>
+                        <telerik:MapShapeFill Fill="#6FDFEFFF"
+	                                      Stroke="Blue"
+	                                      StrokeThickness="2" />
+                    </telerik:RectangleData.ShapeFill>
+                    <telerik:RectangleData.HighlightFill>
+                        <telerik:MapShapeFill Fill="#6F00EFFF"
+	                                      Stroke="Red"
+	                                      StrokeThickness="2" />
+                    </telerik:RectangleData.HighlightFill>
+                </telerik:RectangleData>
+            </telerik:VisualizationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-visualization-layer-input-events-block_1-xaml -->
+
+    </Grid>
+</Window>

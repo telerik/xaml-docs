@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.GanttView.FeaturesExportingsupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesExportingsupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radganttview-features-exportingsupport-block_3-xaml -->
+        <Grid DataContext="{StaticResource ViewModel}">
+
+            <!--...-->
+
+            <telerik:RadButton x:Name="PrintButton" Click="PrintButtonClick" Content="Print" />
+
+            <telerik:RadGanttView x:Name="GanttView">
+                <!--...-->
+            </telerik:RadGanttView>
+        </Grid>
+        <!-- << radganttview-features-exportingsupport-block_3-xaml -->
+
+    </Grid>
+</Window>

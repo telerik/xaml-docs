@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.SyntaxEditor.FeaturesCaret"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCaret" Height="450" Width="800">
+    <Grid>
+        <!-- >> radsyntaxeditor-features-caret-block_1-xaml -->
+        <telerik:RadSyntaxEditor CaretDisplayMode="QuarterBlock" />
+        <!-- << radsyntaxeditor-features-caret-block_1-xaml -->
+
+        <!-- >> radsyntaxeditor-features-caret-block_2-xaml -->
+        <telerik:RadSyntaxEditor IsReadOnly="True" IsCaretVisible="False" />
+        <!-- << radsyntaxeditor-features-caret-block_2-xaml -->
+
+        <!-- >> radsyntaxeditor-features-caret-block_3-xaml -->
+        <telerik:RadSyntaxEditor CaretBrush="Red" />
+        <!-- << radsyntaxeditor-features-caret-block_3-xaml -->
+
+        <!-- >> radsyntaxeditor-features-caret-block_4-xaml -->
+        <telerik:RadSyntaxEditor AutoScrollToCaretOnTextChange="False" />
+        <!-- << radsyntaxeditor-features-caret-block_4-xaml -->
+
+    </Grid>
+</Window>

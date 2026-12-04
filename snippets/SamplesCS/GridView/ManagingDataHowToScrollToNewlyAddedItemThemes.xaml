@@ -1,0 +1,12 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- >> radgridview-managing-data-how-to-scroll-to-newly-added-item-example_3_set_the_attached_property_in_an_implicit_style-xaml -->
+    <Application.Resources>
+        <Style TargetType="telerik:RadGridView">
+            <Setter Property="local:GridViewAttachedProperties.ScrollToNewItem" Value="True" />
+        </Style>
+    </Application.Resources>
+    <!-- << radgridview-managing-data-how-to-scroll-to-newly-added-item-example_3_set_the_attached_property_in_an_implicit_style-xaml -->
+
+</ResourceDictionary>

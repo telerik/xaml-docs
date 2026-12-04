@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.AutoSuggestBox.AppearanceCustomizeButtons"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AppearanceCustomizeButtons" Height="450" Width="800">
+    <Grid>
+        <!-- >> radautosuggestbox-appearance-customize-buttons-example_1_changing_the_default_glyphs-xaml -->
+        <telerik:RadAutoSuggestBox QueryButtonContent="&#xe019;" ClearButtonContent="&#xe10c;" />
+        <!-- << radautosuggestbox-appearance-customize-buttons-example_1_changing_the_default_glyphs-xaml -->
+
+        <!-- >> radautosuggestbox-appearance-customize-buttons-example_2_changing_the_default_content_template-xaml -->
+        <telerik:RadAutoSuggestBox QueryButtonContent="Search" ClearButtonContent="X">
+            <telerik:RadAutoSuggestBox.QueryButtonContentTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding}" Foreground="White" Background="#2D2D30" Padding="3" Opacity="0.8"/>
+                </DataTemplate>
+            </telerik:RadAutoSuggestBox.QueryButtonContentTemplate>
+            <telerik:RadAutoSuggestBox.ClearButtonContentTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding}" Foreground="Red" FontWeight="Bold"/>
+                </DataTemplate>
+            </telerik:RadAutoSuggestBox.ClearButtonContentTemplate>
+        </telerik:RadAutoSuggestBox>
+        <!-- << radautosuggestbox-appearance-customize-buttons-example_2_changing_the_default_content_template-xaml -->
+
+        <!-- >> radautosuggestbox-appearance-customize-buttons-example_3_hiding_the_query_button-xaml -->
+        <telerik:RadAutoSuggestBox QueryButtonVisibility="Collapsed" />
+        <!-- << radautosuggestbox-appearance-customize-buttons-example_3_hiding_the_query_button-xaml -->
+
+    </Grid>
+</Window>

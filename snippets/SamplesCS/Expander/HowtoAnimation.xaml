@@ -1,0 +1,70 @@
+<Window x:Class="WpfApplication.SamplesCS.Expander.HowtoAnimation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoAnimation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radexpander-howto-animation-example_1_disabling_animation_in_xaml-xaml -->
+        <telerik:RadExpander telerik:AnimationManager.IsAnimationEnabled="False" />
+        <!-- << radexpander-howto-animation-example_1_disabling_animation_in_xaml-xaml -->
+
+        <!-- >> radexpander-howto-animation-example_3_modify_the_animations_when_expanddirection_is_up_or_down-xaml -->
+        <telerik:RadExpander>
+            <telerik:RadExpander.Content>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="20"/>
+                        <RowDefinition Height="20"/>
+                        <RowDefinition Height="20"/>
+                    </Grid.RowDefinitions>
+                    <TextBox Grid.Row="0">My content</TextBox>
+                    <TextBox Grid.Row="1">My content</TextBox>
+                    <TextBox Grid.Row="2">My content</TextBox>
+                </Grid>
+            </telerik:RadExpander.Content>
+            <telerik:AnimationManager.AnimationSelector>
+                <telerik:AnimationSelector>
+                    <telerik:ExpanderExpandCollapseAnimation AnimationName="Expand" 
+        													 Direction="In"
+        													 SpeedRatio="0.2"
+        													 TargetElementName="Content" />
+                    <telerik:ExpanderExpandCollapseAnimation AnimationName="Collapse" 
+        													 Direction="Out"
+        													 SpeedRatio="0.2"
+        													 TargetElementName="Content" />
+                </telerik:AnimationSelector>
+            </telerik:AnimationManager.AnimationSelector>
+        </telerik:RadExpander>
+        <!-- << radexpander-howto-animation-example_3_modify_the_animations_when_expanddirection_is_up_or_down-xaml -->
+
+        <!-- >> radexpander-howto-animation-example_4_modify_the_animations_when_expanddirection_is_right_or_left-xaml -->
+        <telerik:RadExpander ExpandDirection="Left">
+            <telerik:RadExpander.Content >
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="20"/>
+                        <RowDefinition Height="20"/>
+                        <RowDefinition Height="20"/>
+                    </Grid.RowDefinitions>
+                    <TextBox Grid.Row="0">My content</TextBox>
+                    <TextBox Grid.Row="1">My content</TextBox>
+                    <TextBox Grid.Row="2">My content</TextBox>
+                </Grid>
+            </telerik:RadExpander.Content>
+            <telerik:AnimationManager.AnimationSelector>
+                <telerik:AnimationSelector>
+                    <telerik:ExpanderExpandCollapseAnimation AnimationName="ExpandHorizontal" 
+        													 Direction="In"
+        													 SpeedRatio="0.2"
+        													 TargetElementName="Content" />
+                    <telerik:ExpanderExpandCollapseAnimation AnimationName="CollapseHorizontal" 
+        													 Direction="Out"
+        													 SpeedRatio="0.2"
+        													 TargetElementName="Content" />
+                </telerik:AnimationSelector>
+            </telerik:AnimationManager.AnimationSelector>
+        </telerik:RadExpander>
+        <!-- << radexpander-howto-animation-example_4_modify_the_animations_when_expanddirection_is_right_or_left-xaml -->
+
+    </Grid>
+</Window>

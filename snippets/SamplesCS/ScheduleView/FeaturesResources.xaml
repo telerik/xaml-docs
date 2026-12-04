@@ -1,0 +1,73 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.FeaturesResources"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesResources" Height="450" Width="800">
+    <Grid>
+
+        <!-- >> radscheduleview-features-resources-block_1-xaml -->
+        <telerik:RadScheduleView>
+            <telerik:RadScheduleView.ResourceTypesSource>
+                <telerik:ResourceTypeCollection/>
+            </telerik:RadScheduleView.ResourceTypesSource>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-resources-block_1-xaml -->
+
+        <!-- >> radscheduleview-features-resources-block_2-xaml -->
+        <telerik:RadScheduleView>
+            <telerik:RadScheduleView.ResourceTypesSource>
+                <telerik:ResourceTypeCollection>
+                </telerik:ResourceTypeCollection>
+            </telerik:RadScheduleView.ResourceTypesSource>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-resources-block_2-xaml -->
+
+        <!-- >> radscheduleview-features-resources-block_3-xaml -->
+        <telerik:RadScheduleView>
+            <telerik:RadScheduleView.ResourceTypesSource>
+                <telerik:ResourceTypeCollection>
+                    <telerik:ResourceType x:Name="Location">
+
+                    </telerik:ResourceType>
+                </telerik:ResourceTypeCollection>
+            </telerik:RadScheduleView.ResourceTypesSource>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-resources-block_3-xaml -->
+
+        <!-- >> radscheduleview-features-resources-block_4-xaml -->
+        <telerik:RadScheduleView xmlns:scheduleView="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls.ScheduleView">
+            <telerik:RadScheduleView.ResourceTypesSource>
+                <telerik:ResourceTypeCollection>
+                    <scheduleView:ResourceType x:Name="Location1">
+                        <scheduleView:Resource ResourceName="Room 1" />
+                        <scheduleView:Resource ResourceName="Room 2" />
+                        <scheduleView:Resource ResourceName="Room 3" />
+                    </scheduleView:ResourceType>
+                </telerik:ResourceTypeCollection>
+            </telerik:RadScheduleView.ResourceTypesSource>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-resources-block_4-xaml -->
+
+        <!-- >> radscheduleview-features-resources-block_5-xaml -->
+        <telerik:RadScheduleView xmlns:scheduleView="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls.ScheduleView">
+            <telerik:RadScheduleView.GroupDescriptionsSource>
+                <scheduleView:GroupDescriptionCollection>
+                    <scheduleView:ResourceGroupDescription ResourceType="Location" />
+                </scheduleView:GroupDescriptionCollection>
+            </telerik:RadScheduleView.GroupDescriptionsSource>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-resources-block_5-xaml -->
+
+        <!-- >> radscheduleview-features-resources-block_6-xaml -->
+        <telerik:RadScheduleView xmlns:scheduleView="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls.ScheduleView">
+            <telerik:RadScheduleView.GroupDescriptionsSource>
+                <scheduleView:GroupDescriptionCollection>
+                    <scheduleView:DateGroupDescription />
+                    <scheduleView:ResourceGroupDescription ResourceType="Location" />
+                </scheduleView:GroupDescriptionCollection>
+            </telerik:RadScheduleView.GroupDescriptionsSource>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-resources-block_6-xaml -->
+
+    </Grid>
+</Window>

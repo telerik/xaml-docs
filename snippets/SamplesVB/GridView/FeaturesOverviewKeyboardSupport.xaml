@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesOverviewKeyboardSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesOverviewKeyboardSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-features-overview-keyboard-support-subscribe_to_keydown_and_keyup_events-xaml -->
+        <telerik:RadGridView x:Name="radGridView" KeyDown="radGridView_KeyDown" KeyUp="radGridView_KeyUp"/>
+        <!-- << radgridview-features-overview-keyboard-support-subscribe_to_keydown_and_keyup_events-xaml -->
+
+    </Grid>
+</Window>

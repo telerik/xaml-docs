@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.EntityFrameworkCoreDataSource.EntityframeworkcoreGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+		xmlns:local="clr-namespace:WpfApplication.SamplesCS.EntityFrameworkCoreDataSource"
+		xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        Title="EntityframeworkcoreGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radentityframeworkcoredatasource-entityframeworkcore-getting-started-example_1_defining_radentityframeworkcoredatasource_in_xaml-xaml -->
+        
+        <telerik:RadEntityFrameworkCoreDataSource Name="EntityFrameworkCoreDataSource" QueryName="Customers"> 
+            <telerik:RadEntityFrameworkCoreDataSource.DbContext> 
+                <local:MyEntityModel/> 
+            </telerik:RadEntityFrameworkCoreDataSource.DbContext> 
+        </telerik:RadEntityFrameworkCoreDataSource> 
+        <telerik:RadGridView ItemsSource="{Binding DataView, ElementName=EntityFrameworkCoreDataSource}"/>
+        <!-- << radentityframeworkcoredatasource-entityframeworkcore-getting-started-example_1_defining_radentityframeworkcoredatasource_in_xaml-xaml -->
+
+        <!-- >> radentityframeworkcoredatasource-entityframeworkcore-getting-started-example_2_using_the_relatedobjects-xaml -->
+        
+        <telerik:RadEntityFrameworkCoreDataSource x:Name="coreDataSource" QueryName="Customers">
+            <telerik:RadEntityFrameworkCoreDataSource.RelatedObjects>
+                <sys:String>Orders/OrderDetails</sys:String>
+            </telerik:RadEntityFrameworkCoreDataSource.RelatedObjects>
+            <telerik:RadEntityFrameworkCoreDataSource.DbContext>
+                <local:NorthwindContext />
+            </telerik:RadEntityFrameworkCoreDataSource.DbContext>
+        </telerik:RadEntityFrameworkCoreDataSource>
+        <!-- << radentityframeworkcoredatasource-entityframeworkcore-getting-started-example_2_using_the_relatedobjects-xaml -->
+
+    </Grid>
+</Window>

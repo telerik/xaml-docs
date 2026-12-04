@@ -1,0 +1,47 @@
+<Window x:Class="WpfApplication.SamplesCS.Gauge.GettingStartedCreatingRadialGauge"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedCreatingRadialGauge" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgauge-getting-started-creating-radial-gauge-example_1_creating_radradialgauge_with_a_radialscale-xaml -->
+        <telerik:RadRadialGauge x:Name="radialGauge"
+                                Width="300"
+                                Height="300">
+            <telerik:RadialScale Min="1"
+                                 Max="12">
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-getting-started-creating-radial-gauge-example_1_creating_radradialgauge_with_a_radialscale-xaml -->
+
+        <!-- >> radgauge-getting-started-creating-radial-gauge-example_2_adding_indicators-xaml -->
+        <telerik:RadRadialGauge x:Name="radialGauge2"
+                                Width="300"
+                                Height="300">
+            <telerik:RadialScale Min="1"
+                                 Max="12">
+                <telerik:RadialScale.Indicators>
+                    <telerik:Needle />
+                    <telerik:Pinpoint/>
+                </telerik:RadialScale.Indicators>
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-getting-started-creating-radial-gauge-example_2_adding_indicators-xaml -->
+
+        <!-- >> radgauge-getting-started-creating-radial-gauge-example_3_setting_indicator_s_position-xaml -->
+        <telerik:RadRadialGauge Name="radialGauge3"
+                            Width="300"
+                            Height="300">
+            <telerik:RadialScale Name="scale"
+                            Min="1"
+                            Max="11">
+                <telerik:RadialScale.Indicators>
+                    <telerik:Needle Name="needle" Value="6" />
+                    <telerik:Pinpoint />
+                </telerik:RadialScale.Indicators>
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-getting-started-creating-radial-gauge-example_3_setting_indicator_s_position-xaml -->
+
+    </Grid>
+</Window>

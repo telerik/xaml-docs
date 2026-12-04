@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.DataForm.FeaturesEditModes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesEditModes" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddataform-features-edit-modes-example_1_raddataform_with_default_editmode-xaml -->
+        <telerik:RadDataForm EditMode="Default"/>
+        <!-- << raddataform-features-edit-modes-example_1_raddataform_with_default_editmode-xaml -->
+
+        <!-- >> raddataform-features-edit-modes-example_2_raddataform_with_editmode_set_to_single-xaml -->
+        <telerik:RadDataForm EditMode="Single"/>
+        <!-- << raddataform-features-edit-modes-example_2_raddataform_with_editmode_set_to_single-xaml -->
+
+    </Grid>
+</Window>

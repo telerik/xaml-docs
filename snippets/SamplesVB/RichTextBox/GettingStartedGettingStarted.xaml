@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.RichTextBox.GettingStartedGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedGettingStarted" Height="450" Width="800"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.RichTextBox">    
+    <Grid>
+<!-- >> radrichtextbox-getting-started-getting-started-block_1-xaml -->
+    <telerik:RadRichTextBox />
+<!-- << radrichtextbox-getting-started-getting-started-block_1-xaml -->
+
+<!-- >> radrichtextbox-getting-started-getting-started-block_4-xaml -->
+    <Grid>
+        <Grid.Resources>
+            <local:ExampleDataContext x:Key="ExampleDataContext"/>
+        </Grid.Resources>
+        <telerik:XamlDataProvider RichTextBox="{Binding ElementName=radRichTextBox}" 
+								  DataContext="{StaticResource ExampleDataContext}" 
+								  Xaml="{Binding Path=XamlData, Mode=TwoWay}" />
+        <telerik:RadRichTextBox x:Name="radRichTextBox" />
+    </Grid>
+<!-- << radrichtextbox-getting-started-getting-started-block_4-xaml -->
+
+    </Grid>
+</Window>

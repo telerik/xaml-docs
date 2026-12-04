@@ -1,0 +1,13 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesDragdropDragDropLegacy"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:treeView="clr-namespace:Telerik.Windows.Controls.TreeView;assembly=Telerik.Windows.Controls.Navigation"
+        Title="FeaturesDragdropDragDropLegacy" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-dragdrop-drag-drop-legacy-block_1-xaml -->
+        <telerik:RadTreeView treeView:TreeViewSettings.DragDropExecutionMode="Legacy" />
+        <!-- << radtreeview-features-dragdrop-drag-drop-legacy-block_1-xaml -->
+
+    </Grid>
+</Window>

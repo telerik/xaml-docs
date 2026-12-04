@@ -1,0 +1,64 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.FeaturesRaddiagramsSnap"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+                xmlns:primitives="clr-namespace:Telerik.Windows.Controls.Diagrams.Primitives;assembly=Telerik.Windows.Controls.Diagrams"
+
+        Title="FeaturesRaddiagramsSnap" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-features-raddiagrams-snap-block_1-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <StackPanel>
+                <telerik:RadButton Width="125" Command="telerik:DiagramCommands.Snap" CommandTarget="{Binding ElementName=diagram}" Content="Snap" />
+                <telerik:RadButton Width="125" Command="telerik:DiagramCommands.Align" CommandTarget="{Binding ElementName=diagram}" Content="Align" />
+            </StackPanel>
+
+            <telerik:RadDiagram Grid.Row="1" x:Name="diagram">
+                <telerik:RadDiagramShape Width="45" Height="45" Geometry="{telerik:CommonShape ShapeType=RectangleShape}" Position="123 50" />
+                <telerik:RadDiagramShape Width="45" Height="45" Geometry="{telerik:CommonShape ShapeType=RectangleShape}" Position="183 100" />
+                <telerik:RadDiagramShape Width="45" Height="45" Geometry="{telerik:CommonShape ShapeType=RectangleShape}" Position="243 150" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-features-raddiagrams-snap-block_1-xaml -->
+
+        <!-- >> raddiagram-features-raddiagrams-snap-block_2-xaml -->
+        <StackPanel>
+            <telerik:RadButton Width="125" Command="telerik:DiagramCommands.Align" CommandParameter="Right" CommandTarget="{Binding ElementName=diagram}" Content="Align" />
+        </StackPanel>
+        <!-- << raddiagram-features-raddiagrams-snap-block_2-xaml -->
+
+        <!-- >> raddiagram-features-raddiagrams-snap-block_3-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <StackPanel>
+                <telerik:RadButton Width="125" Command="telerik:DiagramCommands.Snap" CommandTarget="{Binding ElementName=diagram}" Content="Snap" />
+                <telerik:RadButton Width="125" Command="telerik:DiagramCommands.Align" CommandTarget="{Binding ElementName=diagram}" Content="Align" />
+            </StackPanel>
+
+            <!--<telerik:RadDiagram Grid.Row="1" GridCellWidth="20" GridCellHeight="20" x:Name="diagram">
+        		<telerik:RadDiagramShape Width="45" Height="45" Geometry="{telerik:CommonShape ShapeType=RectangleShape}" Position="125 55" />
+        	</telerik:RadDiagram>-->
+        </Grid>
+        <!-- << raddiagram-features-raddiagrams-snap-block_3-xaml -->
+
+        <!-- >> raddiagram-features-raddiagrams-snap-block_4-xaml -->
+        <telerik:RadDiagram x:Name="xDiagram"
+        					primitives:AlignmentAdorner.HorizontalLineStroke="Green"
+        					primitives:AlignmentAdorner.HorizontalLineStrokeDashArray="2 1"
+        					primitives:AlignmentAdorner.HorizontalLineStrokeThickness="2"
+        					primitives:AlignmentAdorner.VerticalLineStroke="Green"
+        					primitives:AlignmentAdorner.VerticalLineStrokeDashArray="1 2"
+        					primitives:AlignmentAdorner.VerticalLineStrokeThickness="2" />
+        <!-- << raddiagram-features-raddiagrams-snap-block_4-xaml -->
+
+    </Grid>
+</Window>

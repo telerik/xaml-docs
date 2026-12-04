@@ -1,0 +1,54 @@
+<Window x:Class="WpfApplication.SamplesCS.CircularProgressBar.CustomContent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.CircularProgressBar"
+        Title="CustomContent" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcircularprogressbar-custom-content-setting_the_content_and_contenttemplate_properties-xaml -->
+        <telerik:RadCircularProgressBar Name="circularProgressBar" 
+                                        Value="75"
+                                        Maximum="100"
+                                        Content="{Binding ElementName=circularProgressBar, Path=Value}">
+            <telerik:RadCircularProgressBar.ContentTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Vertical">
+                        <TextBlock Text="{Binding Path=., StringFormat={}{0}%}"
+                           TextAlignment="Center"
+                           FontSize="16"
+                           FontWeight="SemiBold" 
+                           Foreground="{Binding ElementName=circularProgressBar, Path=IndicatorFill}"/>
+                        <TextBlock Text="Completed" 
+                           FontSize="16"
+                           FontWeight="SemiBold" 
+                           Foreground="{Binding ElementName=circularProgressBar, Path=IndicatorFill}"/>
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadCircularProgressBar.ContentTemplate>
+        </telerik:RadCircularProgressBar>
+        <!-- << radcircularprogressbar-custom-content-setting_the_content_and_contenttemplate_properties-xaml -->
+
+        <!-- >> radcircularprogressbar-custom-content-custom_content_with_indeterminate_state-xaml -->
+        <telerik:RadCircularProgressBar Value="75"
+                                        Maximum="100"
+                                        IsIndeterminate="True"
+                                        Content="In Progress">
+            <telerik:RadCircularProgressBar.ContentTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding}"
+                               FontSize="16" 
+                               FontWeight="SemiBold"
+                               Foreground="{Binding ElementName=circularProgressBar, Path=IndicatorFill}"/>
+                </DataTemplate>
+            </telerik:RadCircularProgressBar.ContentTemplate>
+        </telerik:RadCircularProgressBar>
+        <!-- << radcircularprogressbar-custom-content-custom_content_with_indeterminate_state-xaml -->
+
+        <!-- >> radcircularprogressbar-custom-content-custom_contentstringformat-xaml -->
+        <telerik:RadCircularProgressBar Value="0.75"
+                                        Content="{Binding ElementName=circularProgressBar, Path=Value}" 
+                                        ContentStringFormat="p2"/>
+        <!-- << radcircularprogressbar-custom-content-custom_contentstringformat-xaml -->
+
+    </Grid>
+</Window>

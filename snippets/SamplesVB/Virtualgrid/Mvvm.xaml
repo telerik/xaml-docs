@@ -1,0 +1,18 @@
+<Window x:Class="WpfApplication.SamplesCS.Virtualgrid.Mvvm"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Virtualgrid"
+        Title="Mvvm" Height="450" Width="800">
+    <!-- >> radvirtualgrid-mvvm-block_4-xaml -->
+    <Window.Resources>
+        <local:MyViewModel x:Key="MyViewModel"/>
+    </Window.Resources>
+    <Grid DataContext="{StaticResource MyViewModel}">
+        <telerik:RadVirtualGrid DataProvider="{Binding DataProvider}" 
+                                Margin="5" >
+        </telerik:RadVirtualGrid>
+    </Grid>
+    <!-- << radvirtualgrid-mvvm-block_4-xaml -->
+
+</Window>

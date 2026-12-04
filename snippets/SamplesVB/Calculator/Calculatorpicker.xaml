@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.Calculator.Calculatorpicker"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Calculatorpicker" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcalculator-calculatorpicker-defining_radcalculatorpicker-xaml -->
+        <telerik:RadCalculatorPicker x:Name="calculatorPicker" Height="30" Width="200" />
+        <!-- << radcalculator-calculatorpicker-defining_radcalculatorpicker-xaml -->
+
+        <!-- >> radcalculator-calculatorpicker-defining_the_radgridview_and_setting_up_the_radcalculatorpicker_as_the_cell_edit_element-xaml -->
+        <telerik:RadGridView GroupRenderMode="Flat"
+        						 ItemsSource="{Binding}"						 
+        						 AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Value}">
+                    <telerik:GridViewDataColumn.CellEditTemplate>
+                        <DataTemplate>
+                            <telerik:RadCalculatorPicker Value="{Binding Value, Mode=TwoWay}" />
+                        </DataTemplate>
+                    </telerik:GridViewDataColumn.CellEditTemplate>
+                </telerik:GridViewDataColumn>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radcalculator-calculatorpicker-defining_the_radgridview_and_setting_up_the_radcalculatorpicker_as_the_cell_edit_element-xaml -->
+
+    </Grid>
+</Window>

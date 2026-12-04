@@ -1,0 +1,52 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.FeaturesModalEditor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesModalEditor" Height="450" Width="800">
+    <Grid>
+        <telerik:RadPropertyGrid>
+            <!-- >> radpropertygrid-features-modal-editor-block_2-xaml -->
+            <telerik:RadPropertyGrid.PropertyDefinitions>
+                <telerik:PropertyDefinition DisplayName="Protagonist Name" Binding="{Binding ProtagonistName}">
+                    <telerik:PropertyDefinition.EditorTemplate>
+                        <DataTemplate>
+                            <telerik:ModalEditor SourceProperty="{Binding ProtagonistName}">
+                                <telerik:ModalEditor.Editor>
+                                    <TextBox Text="{Binding ProtagonistName}" telerik:StyleManager.Theme="Windows11"/>
+                                </telerik:ModalEditor.Editor>
+                            </telerik:ModalEditor>
+                        </DataTemplate>
+                    </telerik:PropertyDefinition.EditorTemplate>
+                </telerik:PropertyDefinition>
+            </telerik:RadPropertyGrid.PropertyDefinitions>
+            <!-- << radpropertygrid-features-modal-editor-block_2-xaml -->
+        </telerik:RadPropertyGrid>
+
+        <Grid.Resources>
+            <ResourceDictionary>
+                <ResourceDictionary.MergedDictionaries>
+                    <ResourceDictionary>
+                        <!-- >> radpropertygrid-features-modal-editor-block_4-xaml -->
+                        <!--If you are using NoXaml assemblies: BasedOn="{StaticResource ModalEditorStyle}"-->
+                        <Style TargetType="telerik:ModalEditor">
+                            <Setter Property="Foreground" Value="White"/>
+                            <Setter Property="Background" Value="Orange"/>
+                        </Style>
+                        <!-- << radpropertygrid-features-modal-editor-block_4-xaml -->
+                    </ResourceDictionary>
+                    <ResourceDictionary>
+                        <!-- >> radpropertygrid-features-modal-editor-block_6-xaml -->
+                        <!--If you are using NoXaml assemblies: BasedOn="{StaticResource ModalEditorStyle}"-->
+                        <Style TargetType="telerik:ModalEditor">
+                            <Setter Property="WindowStartupLocation" Value="Manual"/>
+                            <Setter Property="WindowTop" Value="500"/>
+                            <Setter Property="WindowLeft" Value="250"/>
+                        </Style>
+                        <!-- << radpropertygrid-features-modal-editor-block_6-xaml -->
+                    </ResourceDictionary>
+                </ResourceDictionary.MergedDictionaries>
+            </ResourceDictionary>
+        </Grid.Resources>
+
+    </Grid>
+</Window>

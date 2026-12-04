@@ -1,0 +1,18 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesLinesSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesLinesSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-lines-support-block_1-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView" IsLineEnabled="True">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-lines-support-block_1-xaml -->
+
+        <!-- >> radtreeview-features-lines-support-block_2-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView2" IsLineEnabled="True" IsRootLinesEnabled="False">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-lines-support-block_2-xaml -->
+
+    </Grid>
+</Window>

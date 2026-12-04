@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.HowToImplementConditionalDocking"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToImplementConditionalDocking" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-how-to-implement-conditional-docking-block_1-xaml -->
+        <telerik:RadDocking x:Name="radDocking">
+            <telerik:RadSplitContainer>
+                <telerik:RadPaneGroup>
+                    <telerik:RadPane x:Name="radPane" Header="Pane 1">
+                        <TextBlock Text="Some simple text here"/>
+                    </telerik:RadPane>
+                    <telerik:RadPane x:Name="radPane2" Header="Pane 2">
+                        <TextBlock Text="Some simple text here"/>
+                    </telerik:RadPane>
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+        </telerik:RadDocking>
+        <!-- << raddocking-how-to-implement-conditional-docking-block_1-xaml -->
+
+        <!-- >> raddocking-how-to-implement-conditional-docking-block_2-xaml -->
+        <telerik:RadDocking x:Name="radDocking1" PreviewShowCompass="radDocking_PreviewShowCompass">
+            <!-- << raddocking-how-to-implement-conditional-docking-block_2-xaml -->
+        </telerik:RadDocking>
+
+    </Grid>
+</Window>

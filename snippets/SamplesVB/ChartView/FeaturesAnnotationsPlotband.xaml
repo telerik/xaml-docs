@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesAnnotationsPlotband"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesAnnotationsPlotband" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-annotations-plotband-block_1-xaml -->
+        <telerik:CartesianPlotBandAnnotation From="4.3" To="5.5" Axis="{Binding ElementName=verticalAxis}"/>
+        <telerik:CartesianPlotBandAnnotation From="0.5" To="1.5" Axis="{Binding ElementName=horizontalAxis}"/>
+        <!-- << radchartview-features-annotations-plotband-block_1-xaml -->
+
+        <!-- >> radchartview-features-annotations-plotband-block_2-xaml -->
+        <telerik:PolarAxisPlotBandAnnotation From="6" To="9"/>
+        <!-- << radchartview-features-annotations-plotband-block_2-xaml -->
+
+        <!-- >> radchartview-features-annotations-plotband-block_3-xaml -->
+        <telerik:RadialAxisPlotBandAnnotation From="270" To="180" />
+        <!-- << radchartview-features-annotations-plotband-block_3-xaml -->
+
+        <!-- >> radchartview-features-annotations-plotband-block_4-xaml -->
+        <telerik:RadialAxisPlotBandAnnotation From="270" To="180" />
+        <!-- << radchartview-features-annotations-plotband-block_4-xaml -->
+
+    </Grid>
+</Window>

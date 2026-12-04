@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsColumntypesColumnTypesDataColumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsColumntypesColumnTypesDataColumn" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-columntypes-column-types-data-column-example_1_define_gridviewdatacolumn_in_xaml-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                     AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Id}" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-columntypes-column-types-data-column-example_1_define_gridviewdatacolumn_in_xaml-xaml -->
+
+    </Grid>
+</Window>

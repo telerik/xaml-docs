@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.AutoSuggestBox.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radautosuggestbox-getting-started-example_2_defining_radautosuggestbox_and_subscribing_to_textchanged-xaml -->
+        <telerik:RadAutoSuggestBox x:Name="radAutoSuggestBox"
+        							   TextChanged="RadAutoSuggestBox_TextChanged"
+        							   DisplayMemberPath="Name" 
+        							   TextMemberPath="Name" 							   
+        							   WatermarkContent="Type here" 
+        							   NoResultsContent="No results found" />
+        <!-- << radautosuggestbox-getting-started-example_2_defining_radautosuggestbox_and_subscribing_to_textchanged-xaml -->
+
+        <!-- >> radautosuggestbox-getting-started-example_2_setting_isdropdownopen-xaml -->
+        <telerik:RadAutoSuggestBox IsDropDownOpen="True" />
+        <!-- << radautosuggestbox-getting-started-example_2_setting_isdropdownopen-xaml -->
+
+    </Grid>
+</Window>

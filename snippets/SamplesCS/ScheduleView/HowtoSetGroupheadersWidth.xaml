@@ -1,0 +1,40 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.HowtoSetGroupheadersWidth"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowtoSetGroupheadersWidth" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radscheduleview-howto-set-groupheaders-width-block_1-xaml -->
+            <telerik:GroupHeaderTemplateSelector x:Key="GroupHeaderContentTemplateSelector">
+                <telerik:GroupHeaderTemplateSelector.HorizontalTemplate>
+                    <DataTemplate>
+                        <ContentPresenter Content="{Binding FormattedName}" Height="16" Margin="2" Width="30" />
+                    </DataTemplate>
+                </telerik:GroupHeaderTemplateSelector.HorizontalTemplate>
+                <telerik:GroupHeaderTemplateSelector.VerticalTemplate>
+                    <DataTemplate>
+                        <telerik:LayoutTransformControl VerticalAlignment="Top">
+                            <telerik:LayoutTransformControl.LayoutTransform>
+                                <RotateTransform Angle="-90" />
+                            </telerik:LayoutTransformControl.LayoutTransform>
+                            <ContentPresenter Content="{Binding FormattedName}" Margin="2" Width="30" Height="16"  />
+                        </telerik:LayoutTransformControl>
+                    </DataTemplate>
+                </telerik:GroupHeaderTemplateSelector.VerticalTemplate>
+            </telerik:GroupHeaderTemplateSelector>
+            <!-- << radscheduleview-howto-set-groupheaders-width-block_1-xaml -->
+        </Grid.Resources>
+
+        <!-- >> radscheduleview-howto-set-groupheaders-width-block_2-xaml -->
+        <telerik:RadScheduleView AppointmentsSource="{Binding Appointments}" 
+            GroupHeaderContentTemplateSelector="{StaticResource GroupHeaderContentTemplateSelector}"
+			MinAppointmentWidth="10">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:WeekViewDefinition  GroupHeaderDateStringFormat="{}{0:MM/dd}" />
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-howto-set-groupheaders-width-block_2-xaml -->
+
+    </Grid>
+</Window>

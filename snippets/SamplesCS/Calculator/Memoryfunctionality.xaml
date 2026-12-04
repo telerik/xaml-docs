@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.Calculator.Memoryfunctionality"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Memoryfunctionality" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcalculator-memoryfunctionality-setting_the_memory_value_manually-xaml -->
+        <telerik:RadCalculator MemoryValue="2"/>
+        <!-- << radcalculator-memoryfunctionality-setting_the_memory_value_manually-xaml -->
+
+        <!-- >> radcalculator-memoryfunctionality-hiding_the_memory_buttons-xaml -->
+        <telerik:RadCalculator MemoryButtonsVisibility="Collapsed"/>
+        <!-- << radcalculator-memoryfunctionality-hiding_the_memory_buttons-xaml -->
+
+    </Grid>
+</Window>

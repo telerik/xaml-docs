@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsHowToReadOnlyRowsCells"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsHowToReadOnlyRowsCells" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-how-to-read-only-rows-cells-example_1_binding_isreadonlybinding_at_radgridview_level-xaml -->
+        <telerik:RadGridView x:Name="radGridView" IsReadOnlyBinding="{Binding IsActive}" />
+        <!-- << radgridview-columns-how-to-read-only-rows-cells-example_1_binding_isreadonlybinding_at_radgridview_level-xaml -->
+
+        <!-- >> radgridview-columns-how-to-read-only-rows-cells-example_2_binding_isreadonlybinding_at_column_level-xaml -->
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Age}" 
+                            IsReadOnlyBinding="{Binding IsActive}" />
+                <!--...-->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-how-to-read-only-rows-cells-example_2_binding_isreadonlybinding_at_column_level-xaml -->
+
+    </Grid>
+</Window>

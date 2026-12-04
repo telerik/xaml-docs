@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesBehaviorsCrosshair"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesBehaviorsCrosshair" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-behaviors-crosshair-block_1-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+
+            <telerik:RadCartesianChart.Behaviors>
+                <telerik:ChartCrosshairBehavior />
+            </telerik:RadCartesianChart.Behaviors>
+
+            <telerik:LineSeries>
+                <telerik:LineSeries.DataPoints>
+                    <telerik:CategoricalDataPoint Category="Jan" Value="140" />
+                    <telerik:CategoricalDataPoint Category="Feb" Value="180" />
+                    <telerik:CategoricalDataPoint Category="Mar" Value="80" />
+                    <telerik:CategoricalDataPoint Category="Apr" Value="230" />
+                </telerik:LineSeries.DataPoints>
+            </telerik:LineSeries>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-behaviors-crosshair-block_1-xaml -->
+
+    </Grid>
+</Window>

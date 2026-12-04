@@ -1,0 +1,69 @@
+<Window x:Class="WpfApplication.SamplesCS.FluidContentControl.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radfluidcontentcontrol-getting-started-example_1_radfluidcontentcontrol_definition_in_xaml-xaml -->
+        <telerik:RadFluidContentControl>
+            <telerik:RadFluidContentControl.SmallContent>
+                <Border Background="Bisque">
+                    <TextBlock Text="small content" VerticalAlignment="Center" TextAlignment="Center" />
+                </Border>
+            </telerik:RadFluidContentControl.SmallContent>
+            <telerik:RadFluidContentControl.Content>
+                <Border Background="Olive">
+                    <TextBlock Text="Normal content" VerticalAlignment="Center" TextAlignment="Center" />
+                </Border>
+            </telerik:RadFluidContentControl.Content>
+            <telerik:RadFluidContentControl.LargeContent>
+                <Border Background="LightGoldenrodYellow">
+                    <TextBlock Text="LARGE CONTENT" VerticalAlignment="Center" TextAlignment="Center" />
+                </Border>
+            </telerik:RadFluidContentControl.LargeContent>
+        </telerik:RadFluidContentControl>
+        <!-- << radfluidcontentcontrol-getting-started-example_1_radfluidcontentcontrol_definition_in_xaml-xaml -->
+
+        <!-- >> radfluidcontentcontrol-getting-started-example_2_setting_thresholds-xaml -->
+        <telerik:RadFluidContentControl NormalToSmallThreshold="100,100" 
+        							 NormalToLargeThreshold="300,300">
+            <telerik:RadFluidContentControl.SmallContent>
+                <Border Background="Bisque">
+                    <TextBlock Text="small content" VerticalAlignment="Center" TextAlignment="Center" />
+                </Border>
+            </telerik:RadFluidContentControl.SmallContent>
+            <telerik:RadFluidContentControl.Content>
+                <Border Background="Olive">
+                    <TextBlock Text="Normal content" VerticalAlignment="Center" TextAlignment="Center" />
+                </Border>
+            </telerik:RadFluidContentControl.Content>
+            <telerik:RadFluidContentControl.LargeContent>
+                <Border Background="LightGoldenrodYellow">
+                    <TextBlock Text="LARGE CONTENT" VerticalAlignment="Center" TextAlignment="Center" />
+                </Border>
+            </telerik:RadFluidContentControl.LargeContent>
+        </telerik:RadFluidContentControl>
+        <!-- << radfluidcontentcontrol-getting-started-example_2_setting_thresholds-xaml -->
+
+        <!-- >> radfluidcontentcontrol-getting-started-example_2_setting_the_content_state_manually-xaml -->
+        <telerik:RadFluidContentControl ContentChangeMode="Manual" State="Large">
+            <telerik:RadFluidContentControl.SmallContent>
+                <Border Background="Bisque">
+                    <TextBlock Text="small content" VerticalAlignment="Center" TextAlignment="Center" />
+                </Border>
+            </telerik:RadFluidContentControl.SmallContent>
+            <telerik:RadFluidContentControl.Content>
+                <Border Background="Olive">
+                    <TextBlock Text="Normal content" VerticalAlignment="Center" TextAlignment="Center" />
+                </Border>
+            </telerik:RadFluidContentControl.Content>
+            <telerik:RadFluidContentControl.LargeContent>
+                <Border Background="LightGoldenrodYellow">
+                    <TextBlock Text="LARGE CONTENT" VerticalAlignment="Center" TextAlignment="Center" />
+                </Border>
+            </telerik:RadFluidContentControl.LargeContent>
+        </telerik:RadFluidContentControl>
+        <!-- << radfluidcontentcontrol-getting-started-example_2_setting_the_content_state_manually-xaml -->
+
+    </Grid>
+</Window>

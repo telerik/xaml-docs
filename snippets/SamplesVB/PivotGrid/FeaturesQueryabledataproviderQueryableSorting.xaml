@@ -1,0 +1,47 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesQueryabledataproviderQueryableSorting"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="FeaturesQueryabledataproviderQueryableSorting" Height="450" Width="800">
+    <Grid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:QueryableDataProvider>
+                    <pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                        <!-- >> radpivotgrid-features-queryabledataprovider-queryable-sorting-block_1-xaml -->
+                        <pivot:QueryablePropertyGroupDescription PropertyName="ShipCountry" SortOrder="Ascending"/>
+                        <pivot:QueryableDoubleGroupDescription PropertyName="Freight" SortOrder="Descending"/>
+                        <pivot:QueryableDateTimeGroupDescription PropertyName="OrderDate" SortOrder="Ascending"/>
+                        <!-- << radpivotgrid-features-queryabledataprovider-queryable-sorting-block_1-xaml -->
+
+                        <!-- >> radpivotgrid-features-queryabledataprovider-queryable-sorting-block_3-xaml -->
+                        <pivot:QueryablePropertyGroupDescription PropertyName="ShipCountry" SortOrder="None"/>
+                        <pivot:QueryableDoubleGroupDescription PropertyName="Freight" SortOrder="None"/>
+                        <pivot:QueryableDateTimeGroupDescription PropertyName="OrderDate" SortOrder="None"/>
+                        <!-- << radpivotgrid-features-queryabledataprovider-queryable-sorting-block_3-xaml -->
+
+                        <!-- >> radpivotgrid-features-queryabledataprovider-queryable-sorting-block_5-xaml -->
+
+                        <pivot:QueryablePropertyGroupDescription PropertyName="ShipCountry" SortOrder="Ascending">
+                            <pivot:QueryablePropertyGroupDescription.GroupComparer>
+                                <pivot:GrandTotalComparer AggregateIndex="0"/>
+                            </pivot:QueryablePropertyGroupDescription.GroupComparer>
+                        </pivot:QueryablePropertyGroupDescription>
+                        <pivot:QueryableDoubleGroupDescription PropertyName="Freight" SortOrder="Descending">
+                            <pivot:QueryableDoubleGroupDescription.GroupComparer>
+                                <pivot:GrandTotalComparer AggregateIndex="1"/>
+                            </pivot:QueryableDoubleGroupDescription.GroupComparer>
+                        </pivot:QueryableDoubleGroupDescription>
+                        <pivot:QueryableDateTimeGroupDescription PropertyName="OrderDate" SortOrder="Ascending">
+                            <pivot:QueryableDateTimeGroupDescription.GroupComparer>
+                                <pivot:GrandTotalComparer AggregateIndex="0"/>
+                            </pivot:QueryableDateTimeGroupDescription.GroupComparer>
+                        </pivot:QueryableDateTimeGroupDescription>
+                        <!-- << radpivotgrid-features-queryabledataprovider-queryable-sorting-block_5-xaml -->
+                    </pivot:QueryableDataProvider.ColumnGroupDescriptions>
+                </pivot:QueryableDataProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+    </Grid>
+</Window>

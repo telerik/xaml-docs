@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.DataForm.ValidationValidation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ValidationValidation" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddataform-validation-validation-example_3_defining_the_dataformdatafield-xaml -->
+        <telerik:DataFormDateField Label="Starting date" DataMemberBinding="{Binding StartingDate, Mode=TwoWay, ValidatesOnExceptions=True, NotifyOnValidationError=True}"/>
+        <!-- << raddataform-validation-validation-example_3_defining_the_dataformdatafield-xaml -->
+
+    </Grid>
+</Window>

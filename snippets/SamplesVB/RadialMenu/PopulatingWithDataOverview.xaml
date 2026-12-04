@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.RadialMenu.PopulatingWithDataOverview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataOverview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radradialmenu-populating-with-data-overview-block_1-xaml -->
+        <telerik:RadRadialMenu>
+            <telerik:RadRadialMenuItem Header="File" />
+            <telerik:RadRadialMenuItem Header="Upload" />
+            <telerik:RadRadialMenuItem Header="Mail" />
+            <telerik:RadRadialMenuItem Header="Favorites" />
+        </telerik:RadRadialMenu>
+        <!-- << radradialmenu-populating-with-data-overview-block_1-xaml -->
+
+        <!-- >> radradialmenu-populating-with-data-overview-block_2-xaml -->
+        <telerik:RadRadialMenu Margin="50">
+            <telerik:RadRadialMenuItem Header="File" />
+            <telerik:RadRadialMenuItem Header="Upload" />
+            <telerik:RadRadialMenuItem Header="Mail">
+                <telerik:RadRadialMenuItem Header="Inbox" />
+                <telerik:RadRadialMenuItem Header="Drafts" />
+                <telerik:RadRadialMenuItem Header="Sent" />
+                <telerik:RadRadialMenuItem Header="Deleted" />
+            </telerik:RadRadialMenuItem>
+            <telerik:RadRadialMenuItem Header="Favorites" />
+        </telerik:RadRadialMenu>
+        <!-- << radradialmenu-populating-with-data-overview-block_2-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.Rating.FeaturesRatingPrecision"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRatingPrecision" Height="450" Width="800">
+    <Grid>
+        <!-- >> radrating-features-rating-precision-block_1-xaml -->
+        <telerik:RadRating Precision="Item"
+	                   ToolTipService.ToolTip="{Binding RelativeSource={RelativeSource Self}, Path=Value}" />
+        <!-- << radrating-features-rating-precision-block_1-xaml -->
+
+        <!-- >> radrating-features-rating-precision-block_2-xaml -->
+        <telerik:RadRating Precision="Half"
+	                   ToolTipService.ToolTip="{Binding RelativeSource={RelativeSource Self}, Path=Value}" />
+        <!-- << radrating-features-rating-precision-block_2-xaml -->
+
+        <!-- >> radrating-features-rating-precision-block_3-xaml -->
+        <telerik:RadRating Precision="Exact"
+	                   ToolTipService.ToolTip="{Binding RelativeSource={RelativeSource Self}, Path=Value}" />
+        <!-- << radrating-features-rating-precision-block_3-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,41 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingTheGroupPanel"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingTheGroupPanel" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-styles-and-templates-styling-the-group-panel-example_1_styling_all_group_panels_of_an_application-xaml -->
+            <Style TargetType="{x:Type telerik:GridViewGroupPanel}">
+                <Setter Property="MinHeight" Value="50"/>
+                <Setter Property="BorderThickness" Value="3"/>
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-the-group-panel-example_1_styling_all_group_panels_of_an_application-xaml -->
+
+            <!-- >> radgridview-styles-and-templates-styling-the-group-panel-example_2_styling_all_group_panel_items_of_an_application-xaml -->
+            <Style TargetType="{x:Type telerik:GridViewGroupPanelItem}">
+                <Setter Property="Padding" Value="10"/>
+                <Setter Property="FontSize" Value="20" />
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-the-group-panel-example_2_styling_all_group_panel_items_of_an_application-xaml -->
+
+            <!-- >> radgridview-styles-and-templates-styling-the-group-panel-example_3_styling_the_gridviewgrouppanelcell_element-xaml -->
+            <Style TargetType="{x:Type telerik:GridViewGroupPanelCell}">
+                <Setter Property="Background" Value="Red" />
+                <Setter Property="BorderBrush" Value="Yellow" />
+                <Setter Property="BorderThickness" Value="2" />
+            </Style>
+            <!-- << radgridview-styles-and-templates-styling-the-group-panel-example_3_styling_the_gridviewgrouppanelcell_element-xaml -->
+        </Grid.Resources>
+
+        <!-- >> radgridview-styles-and-templates-styling-the-group-panel-example_4_setting_radgridview_s_grouppanelstyle_and_grouppanelitemstyle-xaml -->
+        <telerik:RadGridView GroupPanelStyle="{StaticResource GroupPanelStyle}"        
+                             GroupPanelItemStyle="{StaticResource GroupPanelItemStyle}" />
+        <!-- << radgridview-styles-and-templates-styling-the-group-panel-example_4_setting_radgridview_s_grouppanelstyle_and_grouppanelitemstyle-xaml -->
+
+        <!-- >> radgridview-styles-and-templates-styling-the-group-panel-example_5_setting_radgridview_s_grouppanelforeground_and_grouppanelbackground-xaml -->
+        <telerik:RadGridView GroupPanelForeground="White" GroupPanelBackground="Blue" />
+        <!-- << radgridview-styles-and-templates-styling-the-group-panel-example_5_setting_radgridview_s_grouppanelforeground_and_grouppanelbackground-xaml -->
+
+    </Grid>
+</Window>

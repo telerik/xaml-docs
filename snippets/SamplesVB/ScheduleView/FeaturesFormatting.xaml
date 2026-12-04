@@ -1,0 +1,63 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.FeaturesFormatting"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesFormatting" Height="450" Width="800">
+    <Grid>
+        <!-- >> radscheduleview-features-formatting-block_1-xaml -->
+        <telerik:RadScheduleView  AppointmentsSource="{Binding Appointments}">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:DayViewDefinition
+	            TimerulerMajorTickStringFormat="{}{0:%H}:{0:%m} "
+	            TimerulerMinorTickStringFormat=":{0:mm} "
+	            GroupHeaderDateStringFormat="{}{0:dddd(MM/dd/yy)}" />
+                ...
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-formatting-block_1-xaml -->
+
+        <!-- >> radscheduleview-features-formatting-block_2-xaml -->
+        <telerik:RadScheduleView  AppointmentsSource="{Binding Appointments}">
+            <telerik:RadScheduleView.ViewDefinitions>
+                ...
+                <telerik:WeekViewDefinition
+	            TimerulerMajorTickStringFormat="{}{0:h tt}:{0:mm} "
+	            TimerulerMinorTickStringFormat=":{0:mm}"
+	            GroupHeaderDateStringFormat="{}{0:dddd(MM/dd)}"  />
+                ...
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-formatting-block_2-xaml -->
+
+        <!-- >> radscheduleview-features-formatting-block_3-xaml -->
+        <telerik:RadScheduleView  AppointmentsSource="{Binding Appointments}">
+            <telerik:RadScheduleView.ViewDefinitions>
+                ...
+                <telerik:MonthViewDefinition
+	            TimerulerGroupStringFormat="&lt; {0:dddd} &gt;"
+	            TimerulerMajorTickStringFormat="{}{0:%M}.{0:%d}"             
+	            GroupHeaderDateStringFormat="{}{0:MM/dd}"/>
+                ...
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-formatting-block_3-xaml -->
+
+        <!-- >> radscheduleview-features-formatting-block_4-xaml -->
+        <telerik:RadScheduleView  AppointmentsSource="{Binding Appointments}">
+            <telerik:RadScheduleView.ViewDefinitions>
+                ...
+                <telerik:TimelineViewDefinition
+	            TimerulerGroupStringFormat="{}{0:yyyy/MM/dd}"
+	            TimerulerMajorTickStringFormat="{}{0:%H}"
+	            TimerulerMinorTickStringFormat=":{0:%m}"
+	            MajorTickLength="1h"
+	            MinorTickLength="10min"
+	            MinTimeRulerExtent="30400"
+	            MaxTimeRulerExtent="30400" />
+                ...
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-formatting-block_4-xaml -->
+
+    </Grid>
+</Window>

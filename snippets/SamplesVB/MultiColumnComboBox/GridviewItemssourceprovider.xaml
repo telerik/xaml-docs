@@ -1,0 +1,42 @@
+<Window x:Class="WpfApplication.SamplesCS.MultiColumnComboBox.GridviewItemssourceprovider"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.MultiColumnComboBox"
+        Title="GridviewItemssourceprovider" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmulticolumncombobox-gridview-itemssourceprovider-block_1-xaml -->
+        <Grid.Resources>
+            <local:MyModel x:Key="MyModel"/>
+            <ContextMenu x:Key="contextMenu">
+                <MenuItem Header="Menu item 1" />
+                <MenuItem Header="Menu item 2" />
+                <Separator />
+                <MenuItem Header="Menu item 3" />
+            </ContextMenu>
+        </Grid.Resources>
+        <Grid DataContext="{StaticResource MyModel}">
+            <telerik:RadMultiColumnComboBox VerticalAlignment="Top" OpenDropDownOnFocus="True">
+                <telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+                    <telerik:GridViewItemsSourceProvider ContextMenu="{StaticResource contextMenu}" ItemsSource="{Binding MyObjects}"/>
+                </telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+            </telerik:RadMultiColumnComboBox>
+        </Grid>
+        <!-- << radmulticolumncombobox-gridview-itemssourceprovider-block_1-xaml -->
+
+        <!-- >> radmulticolumncombobox-gridview-itemssourceprovider-block_2-xaml -->
+        <telerik:RadMultiColumnComboBox>
+            <telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+                <telerik:GridViewItemsSourceProvider ItemsSource="{Binding MyObjects}" AutoGenerateColumns="false">
+                    <telerik:GridViewItemsSourceProvider.Columns>
+                        <telerik:GridViewDataColumn DataMemberBinding="{Binding ID}" />
+                        <telerik:GridViewDataColumn DataMemberBinding="{Binding FirstName}" IsSearchable="False"  />
+                        <telerik:GridViewDataColumn DataMemberBinding="{Binding LastName}" />
+                    </telerik:GridViewItemsSourceProvider.Columns>
+                </telerik:GridViewItemsSourceProvider>
+            </telerik:RadMultiColumnComboBox.ItemsSourceProvider>
+        </telerik:RadMultiColumnComboBox>
+        <!-- << radmulticolumncombobox-gridview-itemssourceprovider-block_2-xaml -->
+
+    </Grid>
+</Window>

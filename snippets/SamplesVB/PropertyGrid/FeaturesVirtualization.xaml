@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.FeaturesVirtualization"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesVirtualization" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpropertygrid-features-virtualization-block_1-xaml -->
+        <telerik:RadPropertyGrid x:Name="propertyGrid1" />
+        <!-- << radpropertygrid-features-virtualization-block_1-xaml -->
+
+        <!-- >> radpropertygrid-features-virtualization-block_3-xaml -->
+        <telerik:RadPropertyGrid IsVirtualizing="True" />
+        <!-- << radpropertygrid-features-virtualization-block_3-xaml -->
+
+    </Grid>
+</Window>

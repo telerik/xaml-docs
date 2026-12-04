@@ -1,0 +1,62 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesChartseriesprovider"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesChartseriesprovider" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-chartseriesprovider-example_1_a_chartseriesdescriptor_that_describes_a_rangeseries-xaml -->
+        <telerik:ChartSeriesDescriptor ItemsSourcePath="MyDataPointsCollection">
+            <telerik:ChartSeriesDescriptor.Style>
+                <Style TargetType="telerik:RangeSeries">
+                    <Setter Property="CategoryBinding" Value="MyCategory"/>
+                    <Setter Property="HighBinding" Value="MyHighValue"/>
+                    <Setter Property="LowBinding" Value="MyLowValue"/>
+                </Style>
+            </telerik:ChartSeriesDescriptor.Style>
+        </telerik:ChartSeriesDescriptor>
+        <!-- << radchartview-features-chartseriesprovider-example_1_a_chartseriesdescriptor_that_describes_a_rangeseries-xaml -->
+
+        <!-- >> radchartview-features-chartseriesprovider-example_2_setting_the_chartdatasourcestyle_property-xaml -->
+
+        <telerik:CategoricalSeriesDescriptor>
+            <telerik:CategoricalSeriesDescriptor.ChartDataSourceStyle>
+                <Style TargetType="telerik:ChartDataSource">
+                    <Setter Property="SamplingThreshold" Value="1" />
+                </Style>
+            </telerik:CategoricalSeriesDescriptor.ChartDataSourceStyle>
+        </telerik:CategoricalSeriesDescriptor>
+        <!-- << radchartview-features-chartseriesprovider-example_2_setting_the_chartdatasourcestyle_property-xaml -->
+
+        <!-- >> radchartview-features-chartseriesprovider-example_3_a_sample_chart_definition_with_its_seriesprovider_set-xaml -->
+        <telerik:RadCartesianChart Palette="Flower">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis />
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+
+            <telerik:RadCartesianChart.SeriesProvider>
+                <telerik:ChartSeriesProvider Source="{Binding Data}">
+                    <telerik:ChartSeriesProvider.SeriesDescriptors>
+                        <telerik:CategoricalSeriesDescriptor CategoryPath="Category" 
+        														ValuePath="Value" 
+        														ItemsSourcePath="Items" />
+                        <telerik:CategoricalSeriesDescriptor CategoryPath="Category"
+        														ValuePath="Value"
+        														ItemsSourcePath="Items" 
+        														CollectionIndex="2">
+                            <telerik:CategoricalSeriesDescriptor.Style>
+                                <Style TargetType="telerik:LineSeries">
+                                    <Setter Property="StrokeThickness" Value="4" />
+                                </Style>
+                            </telerik:CategoricalSeriesDescriptor.Style>
+                        </telerik:CategoricalSeriesDescriptor>
+                    </telerik:ChartSeriesProvider.SeriesDescriptors>
+                </telerik:ChartSeriesProvider>
+            </telerik:RadCartesianChart.SeriesProvider>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-chartseriesprovider-example_3_a_sample_chart_definition_with_its_seriesprovider_set-xaml -->
+
+    </Grid>
+</Window>

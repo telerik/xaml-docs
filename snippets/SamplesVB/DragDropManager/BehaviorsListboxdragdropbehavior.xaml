@@ -1,0 +1,54 @@
+<Window x:Class="WpfApplication.SamplesCS.DragDropManagerCode.BehaviorsListboxdragdropbehavior"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:drag="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DragDropManagerCode"
+        Title="BehaviorsListboxdragdropbehavior" Height="450" Width="800">
+    <Grid x:Name="LayoutRoot">
+        <!-- >> dragdropmanager-behaviors-listboxdragdropbehavior-setting_up_the_listbox_and_the_drag_drop_behavior-xaml -->
+        <ListBox ItemsSource="{Binding MyItemsCollection}" DisplayMemberPath="Name">
+            <ListBox.ItemContainerStyle>
+                <Style TargetType="ListBoxItem">
+                    <Setter Property="telerik:DragDropManager.AllowCapturedDrag" Value="True" />
+                </Style>
+            </ListBox.ItemContainerStyle>
+            <telerik:ListBoxDragDrop.Behavior>
+                <telerik:ListBoxDragDropBehavior />
+            </telerik:ListBoxDragDrop.Behavior>
+        </ListBox>
+        <!-- << dragdropmanager-behaviors-listboxdragdropbehavior-setting_up_the_listbox_and_the_drag_drop_behavior-xaml -->
+
+        <ContentControl>
+            <!-- >> dragdropmanager-behaviors-listboxdragdropbehavior-disabling_reordering-xaml -->
+            <telerik:ListBoxDragDropBehavior AllowReorder="False" />
+            <!-- << dragdropmanager-behaviors-listboxdragdropbehavior-disabling_reordering-xaml -->
+        </ContentControl>
+
+        <ContentControl>
+            <!-- >> dragdropmanager-behaviors-listboxdragdropbehavior-setting_the_itemtype-xaml -->
+            <drag:ListBoxDragDropBehavior ItemType="{x:Type local:MyItemClass}" />
+            <!-- << dragdropmanager-behaviors-listboxdragdropbehavior-setting_the_itemtype-xaml -->
+        </ContentControl>
+
+
+        <!-- >> dragdropmanager-behaviors-listboxdragdropbehavior-using_the_custom_behavior-cs -->
+        <ListBox>
+            <telerik:ListBoxDragDrop.Behavior>
+                <local:CustomListBoxDragDropBehavior />
+            </telerik:ListBoxDragDrop.Behavior>
+        </ListBox>
+        <!-- << dragdropmanager-behaviors-listboxdragdropbehavior-using_the_custom_behavior-cs -->
+
+        <!-- >> dragdropmanager-behaviors-listboxdragdropbehavior-using_the_custom_dataconverter-cs -->
+        <ListBox>
+            <telerik:ListBoxDragDrop.DataConverter>
+                <local:CustomerToAppointmentConverter />
+            </telerik:ListBoxDragDrop.DataConverter>
+            <telerik:ListBoxDragDrop.Behavior>
+                <telerik:ListBoxDragDropBehavior />
+            </telerik:ListBoxDragDrop.Behavior>
+        </ListBox>
+        <!-- << dragdropmanager-behaviors-listboxdragdropbehavior-using_the_custom_dataconverter-cs -->
+    </Grid>
+</Window>

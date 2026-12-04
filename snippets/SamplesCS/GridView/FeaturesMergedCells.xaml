@@ -1,0 +1,63 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesMergedCells"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesMergedCells" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-features-merged-cells-example_4_define_rowdetailstemplate-xaml -->
+            <DataTemplate x:Key="RowDetailsTemplate">
+                <StackPanel>
+                    <TextBlock Text="First Name: " FontWeight="Bold"/>
+                    <TextBlock Text="{Binding FirstName}" />
+                    <TextBlock Text="Last Name: " FontWeight="Bold"/>
+                    <TextBlock Text="{Binding LastName}" />
+                </StackPanel>
+            </DataTemplate>
+            <!-- << radgridview-features-merged-cells-example_4_define_rowdetailstemplate-xaml -->
+        </Grid.Resources>
+        
+        <!-- >> radgridview-features-merged-cells-example_1_configure_radgridview_to_merge_cells_vertically-xaml -->
+        <telerik:RadGridView ColumnWidth="*"
+                            MergedCellsDirection="Vertical"
+                            CanUserFreezeColumns="False"
+                            GroupRenderMode="Flat"/>
+        <!-- << radgridview-features-merged-cells-example_1_configure_radgridview_to_merge_cells_vertically-xaml -->
+
+        <!-- >> radgridview-features-merged-cells-example_2_configure_radgridview_to_merge_cells_horizontally-xaml -->
+        <telerik:RadGridView ColumnWidth="*"
+                            MergedCellsDirection="Horizontal"
+                            CanUserFreezeColumns="False"
+                            GroupRenderMode="Flat"/>
+        <!-- << radgridview-features-merged-cells-example_2_configure_radgridview_to_merge_cells_horizontally-xaml -->
+
+        <!-- >> radgridview-features-merged-cells-example_3_configure_cell_merging_per_column-xaml -->
+        <telerik:RadGridView ColumnWidth="*"
+                              MergedCellsDirection="Vertical"
+                              CanUserFreezeColumns="False"
+                              GroupRenderMode="Flat">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn IsCellMergingEnabled="False"/>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-features-merged-cells-example_3_configure_cell_merging_per_column-xaml -->
+
+       
+
+        <!-- >> radgridview-features-merged-cells-example_5_specify_rowdetailstemplate_for_radgridview-xaml -->
+        
+        <telerik:RadGridView
+          Name="radGridView"
+          ColumnWidth="100"
+          MergedCellsDirection="Vertical"
+          GroupRenderMode="Flat"
+          CanUserFreezeColumns="False"
+          RowDetailsTemplate="{StaticResource RowDetailsTemplate}">
+          <telerik:RadGridView.Columns>
+            <telerik:GridViewToggleRowDetailsColumn/>
+          </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-features-merged-cells-example_5_specify_rowdetailstemplate_for_radgridview-xaml -->
+
+    </Grid>
+</Window>

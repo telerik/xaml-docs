@@ -1,0 +1,34 @@
+<Window x:Class="WpfApplication.SamplesCS.PanelBar.FeaturesAnimation"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesAnimation" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpanelbar-features-animation-block_1-xaml -->
+        <telerik:RadPanelBar telerik:AnimationManager.IsAnimationEnabled="True"/>
+        <!-- << radpanelbar-features-animation-block_1-xaml -->
+
+        <!-- >> radpanelbar-features-animation-block_2-xaml -->
+        <telerik:RadPanelBar xmlns:animationNavigation="clr-namespace:Telerik.Windows.Controls.Animation;assembly=Telerik.Windows.Controls.Navigation">
+            <telerik:AnimationManager.AnimationSelector>
+                <telerik:AnimationSelector>
+                    <animationNavigation:PanelBarExpandCollapseAnimation AnimationName="Expand" Direction="In"/>
+                    <animationNavigation:PanelBarExpandCollapseAnimation AnimationName="Collapse" Direction="Out"/>
+                </telerik:AnimationSelector>
+            </telerik:AnimationManager.AnimationSelector>
+        </telerik:RadPanelBar>
+        <!-- << radpanelbar-features-animation-block_2-xaml -->
+
+        <!-- >> radpanelbar-features-animation-block_3-xaml -->
+        <telerik:RadPanelBar xmlns:animationNavigation="clr-namespace:Telerik.Windows.Controls.Animation;assembly=Telerik.Windows.Controls.Navigation">
+            <telerik:AnimationManager.AnimationSelector>
+                <telerik:AnimationSelector>
+                    <animationNavigation:PanelBarExpandCollapseAnimation AnimationName="Expand" Direction="In" SpeedRatio="0.25"/>
+                    <animationNavigation:PanelBarExpandCollapseAnimation AnimationName="Collapse" Direction="Out" SpeedRatio="0.25"/>
+                </telerik:AnimationSelector>
+            </telerik:AnimationManager.AnimationSelector>
+        </telerik:RadPanelBar>
+        <!-- << radpanelbar-features-animation-block_3-xaml -->
+
+    </Grid>
+</Window>

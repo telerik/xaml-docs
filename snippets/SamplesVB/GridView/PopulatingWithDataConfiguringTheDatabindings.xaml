@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.PopulatingWithDataConfiguringTheDatabindings"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PopulatingWithDataConfiguringTheDatabindings" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-populating-with-data-configuring-the-databindings-example_3_bind_the_itemssource_property-xaml -->
+        <telerik:RadGridView ItemsSource="{Binding Players}" />
+        <!-- << radgridview-populating-with-data-configuring-the-databindings-example_3_bind_the_itemssource_property-xaml -->
+
+        <!-- >> radgridview-populating-with-data-configuring-the-databindings-example_3_define_a_column_in_xaml-xaml -->
+        <telerik:RadGridView x:Name="playersGrid" ItemsSource="{Binding Players}" AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" Header="Name" />
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Number}" Header="Number" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-populating-with-data-configuring-the-databindings-example_3_define_a_column_in_xaml-xaml -->
+
+    </Grid>
+</Window>

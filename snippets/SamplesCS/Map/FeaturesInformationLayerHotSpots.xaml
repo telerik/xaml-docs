@@ -1,0 +1,84 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesInformationLayerHotSpots"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesInformationLayerHotSpots" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-information-layer-hot-spots-block_1-xaml -->
+        <telerik:RadMap x:Name="radMap"
+	                Width="600"
+	                Height="480">
+            <telerik:InformationLayer>
+                <Ellipse x:Name="Ellipse"
+	                    telerik:MapLayer.Location="42.6957539183824, 23.3327663758679"
+	                    Width="20"
+	                    Height="20"
+	                    Stroke="Red"
+	                    StrokeThickness="3">
+                    <telerik:MapLayer.HotSpot>
+                        <telerik:HotSpot />
+                    </telerik:MapLayer.HotSpot>
+                </Ellipse>
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-information-layer-hot-spots-block_1-xaml -->
+
+        <!-- >> radmap-features-information-layer-hot-spots-block_2-xaml -->
+        <telerik:RadMap x:Name="radMap1"
+	                Width="600"
+	                Height="480">
+            <telerik:InformationLayer>
+                <Ellipse x:Name="PART_Ellipse"
+	                    telerik:MapLayer.Location="42.6957539183824, 23.3327663758679"
+	                    Width="20"
+	                    Height="20"
+	                    Stroke="Red"
+	                    StrokeThickness="3">
+                    <telerik:MapLayer.HotSpot>
+                        <telerik:HotSpot X="0.5"
+	                                    Y="0.5"
+	                                    XUnits="Fraction"
+	                                    YUnits="Fraction" />
+                    </telerik:MapLayer.HotSpot>
+                </Ellipse>
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-information-layer-hot-spots-block_2-xaml -->
+
+        <!-- >> radmap-features-information-layer-hot-spots-block_3-xaml -->
+        <telerik:RadMap x:Name="radMap2"
+	                Width="600"
+	                Height="480">
+            <telerik:InformationLayer>
+                <Grid telerik:MapLayer.Location="42.6957539183824, 23.3327663758679"
+	                ShowGridLines="True"
+	                Background="#80808080">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="20" />
+                        <RowDefinition Height="20" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="20" />
+                        <ColumnDefinition Width="20" />
+                    </Grid.ColumnDefinitions>
+                    <telerik:MapLayer.HotSpot>
+                        <telerik:HotSpot X="0.5"
+	                                    Y="0.5"
+	                                    XUnits="Fraction"
+	                                    YUnits="Fraction"
+	                                    ElementName="PART_Ellipse" />
+                    </telerik:MapLayer.HotSpot>
+                    <Ellipse x:Name="PART_Ellipse3"
+	                        Grid.Row="1"
+	                        Grid.Column="1"
+	                        Width="20"
+	                        Height="20"
+	                        Stroke="Red"
+	                        StrokeThickness="3" />
+                </Grid>
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-information-layer-hot-spots-block_3-xaml -->
+
+    </Grid>
+</Window>

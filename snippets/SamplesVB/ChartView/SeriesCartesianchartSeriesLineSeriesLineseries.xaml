@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesCartesianchartSeriesLineSeriesLineseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SeriesCartesianchartSeriesLineSeriesLineseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-cartesianchart-series-line-series-lineseries-example_1_declaring_a_lineseries_in_xaml-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:LineSeries>
+                    <telerik:LineSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="2" />
+                        <telerik:CategoricalDataPoint Category="February" Value="5" />
+                        <telerik:CategoricalDataPoint Category="March" Value="3" />
+                        <telerik:CategoricalDataPoint Category="April" Value="10" />
+                        <telerik:CategoricalDataPoint Category="May" Value="9" />
+                        <telerik:CategoricalDataPoint Category="June" Value="7" />
+                        <telerik:CategoricalDataPoint Category="July" Value="1" />
+                    </telerik:LineSeries.DataPoints>
+                </telerik:LineSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-series-cartesianchart-series-line-series-lineseries-example_1_declaring_a_lineseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-line-series-lineseries-example_3_specify_a_lineseries_in_xaml-xaml -->
+        <telerik:LineSeries ItemsSource="{Binding}" CategoryBinding="Category" ValueBinding="Value" />
+        <!-- << radchartview-series-cartesianchart-series-line-series-lineseries-example_3_specify_a_lineseries_in_xaml-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.Barcode.SupportedTypes2dBarcodesDataMatrixSettings"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SupportedTypes2dBarcodesDataMatrixSettings" Height="450" Width="800">
+    <Grid>
+
+        <!-- >> radbarcode-supported-types-2d-barcodes-datamatrix-settings-block_1-cs -->
+        <telerik:RadBarcode Value="https://www.telerik.com/wpf" Height="200" Width="200" x:Name="barcode" Foreground="Black"  VerticalAlignment="Top">
+            <telerik:RadBarcode.Symbology>
+                <telerik:DataMatrix  />
+            </telerik:RadBarcode.Symbology>
+        </telerik:RadBarcode>
+        <!-- << radbarcode-supported-types-2d-barcodes-datamatrix-settings-block_1-cs -->
+
+    </Grid>
+</Window>

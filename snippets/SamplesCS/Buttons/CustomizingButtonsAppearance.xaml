@@ -1,0 +1,89 @@
+<Window x:Class="WpfApplication.SamplesCS.Buttons.CustomizingButtonsAppearance"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="CustomizingButtonsAppearance" Height="450" Width="800">
+    <!-- >> radbuttons-customizing-buttons-appearance-implicit_styles_for_the_radbutton_elements-xaml -->
+    <Window.Resources>
+        <!-- In case you are using the NoXaml version of the Telerik dlls, you should also set the BasedOn property of the Style -->
+
+        <!-- <Style TargetType="telerik:RadButton" BasedOn="{StaticResource RadButtonStyle}">  -->
+        <Style TargetType="telerik:RadButton">
+            <Setter Property="Opacity" Value="0.5"/>
+            <Setter Property="BorderBrush" Value="Red"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="telerik:RadButton">
+                        <!-- customize the template if needed -->
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- <Style TargetType="telerik:RadDropDownButton" BasedOn="{StaticResource RadDropDownButtonStyle}">  -->
+        <Style TargetType="telerik:RadDropDownButton">
+            <Setter Property="Opacity" Value="0.5"/>
+            <Setter Property="BorderBrush" Value="Red"/>
+            <Setter Property="BorderThickness" Value="2"/>
+        </Style>
+
+        <!-- <Style TargetType="telerik:RadRadioButton" BasedOn="{StaticResource RadRadioButtonStyle}">  -->
+        <Style TargetType="telerik:RadRadioButton">
+            <Setter Property="Opacity" Value="0.5"/>
+            <Setter Property="Background" Value="Bisque"/>
+        </Style>
+
+        <!-- <Style TargetType="telerik:RadSplitButton" BasedOn="{StaticResource RadSplitButtonStyle}">  -->
+        <Style TargetType="telerik:RadSplitButton">
+            <Setter Property="Opacity" Value="0.5"/>
+            <Setter Property="Background" Value="Bisque"/>
+        </Style>
+
+        <!-- <Style TargetType="telerik:RadToggleButton" BasedOn="{StaticResource RadToggleButtonStyle}">  -->
+        <Style TargetType="telerik:RadToggleButton">
+            <Setter Property="Opacity" Value="0.5"/>
+            <Setter Property="Background" Value="Bisque"/>
+        </Style>
+
+        <!-- <Style TargetType="telerik:RadToggleSwitchButton" BasedOn="{StaticResource RadToggleSwitchButtonStyle}">  -->
+        <Style TargetType="telerik:RadToggleSwitchButton">
+            <Setter Property="Opacity" Value="0.5"/>
+            <Setter Property="Background" Value="Bisque"/>
+        </Style>
+
+        <!-- <Style TargetType="telerik:RadPathButton" BasedOn="{StaticResource RadPathButtonStyle}">  -->
+        <Style TargetType="telerik:RadPathButton">
+            <Setter Property="Opacity" Value="0.5"/>
+            <Setter Property="Background" Value="Bisque"/>
+        </Style>
+
+        <!-- <Style TargetType="telerik:RadHyperlinkButton" BasedOn="{StaticResource RadHyperlinkButtonStyle}">  -->
+        <Style TargetType="telerik:RadHyperlinkButton">
+            <Setter Property="Opacity" Value="0.5"/>
+            <Setter Property="Background" Value="Bisque"/>
+        </Style>
+    </Window.Resources>
+    <!-- << radbuttons-customizing-buttons-appearance-implicit_styles_for_the_radbutton_elements-xaml -->
+    <Grid>
+        <!-- >> radbuttons-customizing-buttons-appearance-an_explicit_style_for_assigned_to_a_radbutton_element-xaml -->
+        <Grid.Resources>
+            <!-- In case you are using the NoXaml version of the Telerik dlls, you should also set the BasedOn property of the Style -->
+            <!-- <Style x:Key="CustomButtonStyle" TargetType="telerik:RadButton" BasedOn="{StaticResource RadButtonStyle}">  -->
+            <Style x:Key="CustomButtonStyle" TargetType="telerik:RadButton">
+                <Setter Property="Opacity" Value="0.5"/>
+            </Style>
+        </Grid.Resources>
+        <!-- -->
+        <telerik:RadButton Style="{StaticResource CustomButtonStyle}" />
+        <!-- << radbuttons-customizing-buttons-appearance-an_explicit_style_for_assigned_to_a_radbutton_element-xaml -->
+
+        <!-- >> radbuttons-customizing-buttons-appearance-block_1-xaml -->
+        <telerik:RadButton CornerRadius="6"/>
+        <!-- << radbuttons-customizing-buttons-appearance-block_1-xaml -->
+
+        <!-- >> radbuttons-customizing-buttons-appearance-block_2-xaml -->
+        <telerik:RadButton IsBackgroundVisible="False"/>
+        <!-- << radbuttons-customizing-buttons-appearance-block_2-xaml -->
+    </Grid>
+</Window>

@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.StepProgressBar.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radstepprogressbar-getting-started-block_1-xaml -->
+        <telerik:RadStepProgressBar SelectedIndex="1">
+            <telerik:RadStepProgressBarItem Content="Step 1" />
+            <telerik:RadStepProgressBarItem Content="Step 2" />
+            <telerik:RadStepProgressBarItem Content="Step 3" />
+        </telerik:RadStepProgressBar>
+        <!-- << radstepprogressbar-getting-started-block_1-xaml -->
+
+    </Grid>
+</Window>

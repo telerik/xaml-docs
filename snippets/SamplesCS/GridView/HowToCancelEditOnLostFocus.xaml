@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.HowToCancelEditOnLostFocus"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToCancelEditOnLostFocus" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-how-to-cancel-edit-on-lost-focus-example_1_buttons_bound_to_radgridview_commands-xaml -->
+        <Button Content="Confirm" 
+                Command="telerik:RadGridViewCommands.CommitEdit"
+                CommandTarget="{Binding ElementName=GridView}"/>
+        <Button Content="Cancel" 
+                Command="telerik:RadGridViewCommands.CancelRowEdit"
+                CommandTarget="{Binding ElementName=GridView}"/>
+        <!-- << radgridview-how-to-cancel-edit-on-lost-focus-example_1_buttons_bound_to_radgridview_commands-xaml -->
+
+        <!-- >> radgridview-how-to-cancel-edit-on-lost-focus-example_2_set_actiononlostfocus_to_none-xaml -->
+        <telerik:RadGridView ActionOnLostFocus="None" />
+        <!-- << radgridview-how-to-cancel-edit-on-lost-focus-example_2_set_actiononlostfocus_to_none-xaml -->
+    </Grid>
+</Window>

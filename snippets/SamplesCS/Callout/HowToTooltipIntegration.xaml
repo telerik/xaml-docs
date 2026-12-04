@@ -1,0 +1,18 @@
+<Window x:Class="WpfApplication.SamplesCS.Callout.HowToTooltipIntegration"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToTooltipIntegration" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcallout-how-to-tooltip-integration-example_1_place_radcallout_inside_radtooltip-cs -->
+        <telerik:RadButton VerticalAlignment="Center" HorizontalAlignment="Center" Content="RadToolTip" Width="80"
+      						telerik:RadToolTipService.ToolTipContentTemplate="{x:Null}"
+      						telerik:RadToolTipService.Placement="Top"
+      						telerik:RadToolTipService.HorizontalOffset="-20">
+            <telerik:RadToolTipService.ToolTipContent>
+                <telerik:RadCallout Content="Callout in a tooltip" Width="120" Margin="0 0 0 10"/>
+            </telerik:RadToolTipService.ToolTipContent>
+        </telerik:RadButton>
+        <!-- << radcallout-how-to-tooltip-integration-example_1_place_radcallout_inside_radtooltip-cs -->
+    </Grid>
+</Window>

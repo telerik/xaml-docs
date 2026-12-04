@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.AutoCompleteBox.FeaturesFilteringbehavior"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesFilteringbehavior" Height="450" Width="800">
+    <Grid>
+        <!-- >> radautocompletebox-features-filteringbehavior-radautocompletebox_with_asyncfilteringbehavior-xaml -->
+        <telerik:RadAutoCompleteBox>
+            <telerik:RadAutoCompleteBox.FilteringBehavior>
+                <telerik:AsyncFilteringBehavior />
+            </telerik:RadAutoCompleteBox.FilteringBehavior>
+        </telerik:RadAutoCompleteBox>
+        <!-- << radautocompletebox-features-filteringbehavior-radautocompletebox_with_asyncfilteringbehavior-xaml -->
+
+        <!-- >> radautocompletebox-features-filteringbehavior-radautocompletebox_with_asyncfilteringbehavior-xaml -->
+        <telerik:RadAutoCompleteBox ItemsSource="{Binding Countries, Source={StaticResource ViewModel}}"
+        									DisplayMemberPath="Name" 
+        									TextSearchMode="StartsWith"
+        									WatermarkContent="Enter Country Name"
+        									FilteringBehavior="{StaticResource CustomFilteringBehavior}"/>
+        <!-- << radautocompletebox-features-filteringbehavior-radautocompletebox_with_asyncfilteringbehavior-xaml -->
+
+    </Grid>
+</Window>

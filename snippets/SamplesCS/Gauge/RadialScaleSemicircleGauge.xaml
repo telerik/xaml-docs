@@ -1,0 +1,52 @@
+<Window x:Class="WpfApplication.SamplesCS.Gauge.RadialScaleSemicircleGauge"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="RadialScaleSemicircleGauge" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgauge-radial-scale-semicircle-gauge-block_1-xaml -->
+        <telerik:RadSemicircleNorthGauge telerik:StyleManager.Theme="Windows8">
+            <telerik:SemicircleNorthScale>
+                <telerik:SemicircleNorthScale.Indicators>
+                    <telerik:Needle Value="20" />
+                    <telerik:Pinpoint />
+                </telerik:SemicircleNorthScale.Indicators>
+            </telerik:SemicircleNorthScale>
+        </telerik:RadSemicircleNorthGauge>
+        <!-- << radgauge-radial-scale-semicircle-gauge-block_1-xaml -->
+
+        <!-- >> radgauge-radial-scale-semicircle-gauge-block_2-xaml -->
+        <telerik:RadSemicircleSouthGauge telerik:StyleManager.Theme="Windows8">
+            <telerik:SemicircleSouthScale>
+                <telerik:SemicircleSouthScale.Indicators>
+                    <telerik:Needle Value="20" />
+                    <telerik:Pinpoint />
+                </telerik:SemicircleSouthScale.Indicators>
+            </telerik:SemicircleSouthScale>
+        </telerik:RadSemicircleSouthGauge>
+        <!-- << radgauge-radial-scale-semicircle-gauge-block_2-xaml -->
+
+        <!-- >> radgauge-radial-scale-semicircle-gauge-block_3-xaml -->
+        <telerik:RadSemicircleEastGauge telerik:StyleManager.Theme="Windows8">
+            <telerik:SemicircleEastScale>
+                <telerik:SemicircleEastScale.Indicators>
+                    <telerik:Needle Value="20" />
+                    <telerik:Pinpoint />
+                </telerik:SemicircleEastScale.Indicators>
+            </telerik:SemicircleEastScale>
+        </telerik:RadSemicircleEastGauge>
+        <!-- << radgauge-radial-scale-semicircle-gauge-block_3-xaml -->
+
+        <!-- >> radgauge-radial-scale-semicircle-gauge-block_4-xaml -->
+        <telerik:RadSemicircleWestGauge telerik:StyleManager.Theme="Windows8">
+            <telerik:SemicircleWestScale>
+                <telerik:SemicircleWestScale.Indicators>
+                    <telerik:Needle Value="20" />
+                    <telerik:Pinpoint />
+                </telerik:SemicircleWestScale.Indicators>
+            </telerik:SemicircleWestScale>
+        </telerik:RadSemicircleWestGauge>
+        <!-- << radgauge-radial-scale-semicircle-gauge-block_4-xaml -->
+
+    </Grid>
+</Window>

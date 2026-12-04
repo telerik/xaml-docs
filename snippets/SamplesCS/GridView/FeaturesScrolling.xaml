@@ -1,0 +1,56 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FeaturesScrolling"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesScrolling" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-features-scrolling-example_2_styling_scrollpositionindicator-xaml -->
+            <Style TargetType="telerik:ScrollPositionIndicator">
+                <Setter Property="Foreground" Value="Yellow" />
+                <Setter Property="Background" Value="Red" />
+                <Setter Property="Padding" Value="30" />
+            </Style>
+            <!-- << radgridview-features-scrolling-example_2_styling_scrollpositionindicator-xaml -->
+        </Grid.Resources>
+
+        <telerik:RadGridView>
+            <!-- >> radgridview-features-scrolling-example_1_defining_scrollpositionindicatortemplate-xaml -->
+            <telerik:RadGridView.ScrollPositionIndicatorTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="Contact Name: " />
+                            <TextBlock Text="{Binding Customer.ContactName}" />
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="Order ID: " />
+                            <TextBlock Text="{Binding OrderID}" />
+                        </StackPanel>
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadGridView.ScrollPositionIndicatorTemplate>
+            <!-- << radgridview-features-scrolling-example_1_defining_scrollpositionindicatortemplate-xaml -->
+        </telerik:RadGridView>
+
+        <!-- >> radgridview-features-scrolling-example_2_styling_scrollpositionindicator-xaml -->
+        <telerik:RadGridView telerik:ScrollingSettingsBehavior.IsEnabled="False"/>
+        <!-- << radgridview-features-scrolling-example_2_styling_scrollpositionindicator-xaml -->
+
+        <!-- >> radgridview-features-scrolling-example_2_styling_scrollpositionindicator-xaml -->
+        <telerik:RadGridView telerik:ScrollingSettingsBehavior.ScrollAreaPadding="5 20"/>
+        <!-- << radgridview-features-scrolling-example_2_styling_scrollpositionindicator-xaml -->
+
+        <!-- >> radgridview-features-scrolling-example_2_styling_scrollpositionindicator-xaml -->
+        <telerik:RadGridView telerik:ScrollingSettingsBehavior.ScrollStep="1.5"/>
+        <!-- << radgridview-features-scrolling-example_2_styling_scrollpositionindicator-xaml -->
+
+        <!-- >> radgridview-features-scrolling-example_2_styling_scrollpositionindicator-xaml -->
+        <telerik:RadGridView telerik:ScrollingSettingsBehavior.ScrollStepTime="00:00:00.5"/>
+        <!-- << radgridview-features-scrolling-example_2_styling_scrollpositionindicator-xaml -->
+
+        <!-- >> radgridview-features-scrolling-example_7_setting_mousewheelscrolldelta-xaml -->
+        <telerik:RadGridView MouseWheelScrollDelta="20" />
+        <!-- << radgridview-features-scrolling-example_7_setting_mousewheelscrolldelta-xaml -->
+    </Grid>
+</Window>

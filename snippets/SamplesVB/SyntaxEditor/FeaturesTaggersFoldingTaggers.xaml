@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.SyntaxEditor.FeaturesTaggersFoldingTaggers"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesTaggersFoldingTaggers" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+
+            <!-- >> radsyntaxeditor-features-taggers-folding-taggers-block_4-xaml -->
+            <!-- If you are using the NoXaml binaries, you will have to base the style on the default one for the theme like so: 
+    <Style TargetType="syntaxEditor:FoldingToggleButton" BasedOn="{StaticResource FoldingToggleButtonStyle}">-->
+            <Style xmlns:syntaxEditor="clr-namespace:Telerik.Windows.Controls.SyntaxEditor.UI;assembly=Telerik.Windows.Controls.SyntaxEditor" TargetType="syntaxEditor:FoldingToggleButton">
+                <Setter Property="Foreground" Value="Red" />
+            </Style>
+            <!-- << radsyntaxeditor-features-taggers-folding-taggers-block_4-xaml -->
+        </Grid.Resources>
+
+    </Grid>
+</Window>

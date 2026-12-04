@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.FilteringFaqPopupStays"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FilteringFaqPopupStays" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-filtering-faq-popup-stays-example_2_closing_the_filtering_popup_in_xaml-xaml -->
+        <telerik:RadGridView ShouldCloseFilteringPopupOnKeyboardFocusChanged="True" />
+        <!-- << radgridview-filtering-faq-popup-stays-example_2_closing_the_filtering_popup_in_xaml-xaml -->
+
+    </Grid>
+</Window>

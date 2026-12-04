@@ -1,0 +1,26 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+
+    <Border x:Key="UsingTheClearButtonStyleContainer">
+        <!-- >> raddaterangepicker-customizing-appearance-using_the_clearbuttonstyle_property-xaml -->
+        <Grid>
+            <!-- if you use the NoXaml dlls and the Implicit Styles theming mechanism you don't need this ResourceDictionary -->
+            <Grid.Resources>
+                <ResourceDictionary Source="/Telerik.Windows.Controls.Input;component/Themes/GenericWindows11.xaml"/>
+            </Grid.Resources>
+
+            <telerik:RadDateRangePicker>
+                <telerik:RadDateRangePicker.ClearButtonStyle>
+                    <Style TargetType="telerik:RadButton" BasedOn="{StaticResource DateRangeMaskedInputClearButtonStyle}">
+                        <Setter Property="Foreground" Value="White"/>
+                        <Setter Property="Background" Value="Purple"/>
+                        <Setter Property="Padding" Value="10"/>
+                    </Style>
+                </telerik:RadDateRangePicker.ClearButtonStyle>
+            </telerik:RadDateRangePicker>
+        </Grid>
+        <!-- << raddaterangepicker-customizing-appearance-using_the_clearbuttonstyle_property-xaml -->
+    </Border>
+
+</ResourceDictionary>

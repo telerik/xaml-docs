@@ -1,0 +1,13 @@
+<Window x:Class="WpfApplication.SamplesCS.CollectionNavigator.FeaturesCustomizeCommands"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCustomizeCommands" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcollectionnavigator-features-customize-commands-example_5_assigning_the_commandprovider-xaml -->
+        <telerik:RadCollectionNavigator x:Name="CollectionNavigator"
+                      			Source="{Binding Employees}"/>
+        <!-- << radcollectionnavigator-features-customize-commands-example_5_assigning_the_commandprovider-xaml -->
+
+    </Grid>
+</Window>

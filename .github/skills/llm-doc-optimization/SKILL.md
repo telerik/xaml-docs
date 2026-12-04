@@ -100,7 +100,7 @@ The rules below are designed to prevent those failure modes.
 | Check | Pass condition | Violation examples |
 |---|---|---|
 | Language tag on every fence | ` ```C# `, ` ```ts `, ` ```yaml `, etc. | ` ``` ` with no language |
-| Code is complete or clearly partial | Snippet either compiles/runs or is annotated as partial with `// ...` | Unannounced mid-function snippet that omits necessary context |
+| Code is complete or clearly partial | A complete example includes its context, or prose identifies a fragment, prerequisites, and insertion point | Unannounced mid-function snippet that omits necessary context |
 | Surrounding prose explains the code | At least one sentence before the block describes what it does | Code block dropped in with no introduction |
 | Identifiers match the prose | Variable/class names in code match the names discussed above the block | Prose says `UserService` but code uses `userSvc` without explanation |
 | Output or result shown when relevant | For CLI commands and queries, expected output is shown | `dotnet run` with no indication of expected result |
@@ -109,6 +109,8 @@ The rules below are designed to prevent those failure modes.
 - 5: All code blocks are labeled, introduced, and consistent with prose.
 - 3: Most blocks have language tags; occasional unlabeled or unexplained blocks.
 - 1: Code blocks lack tags, are unexplained, and conflict with prose terminology.
+
+For placeholder-backed examples, assess the verified marked region with its article, not the surrounding build harness as a recommended sample. Load [documentation-snippets](../documentation-snippets/SKILL.md) for this repository's source lookup. If the source is unresolved, report code-dependent checks as unverified. A fragment does not need to compile independently, and a project build alone does not establish runtime correctness.
 
 ---
 

@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.Carousel.CarouselGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="CarouselGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcarousel-carousel-getting-started-example_1_adding_radgridview_to_application-xaml -->
+        <telerik:RadCarousel x:Name="MyCarousel" Background="Black" Height="400" />
+        <!-- << radcarousel-carousel-getting-started-example_1_adding_radgridview_to_application-xaml -->
+
+    </Grid>
+</Window>

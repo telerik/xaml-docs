@@ -1,0 +1,123 @@
+<Window x:Class="WpfApplication.SamplesCS.TransitionControl.FeaturesRadtransitionIntegrationWithContentControls"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:controlsToolkit="clr-namespace:System.Windows.Controls;assembly=PresentationFramework"
+        xmlns:telerikTransitions="clr-namespace:Telerik.Windows.Controls.TransitionEffects;assembly=Telerik.Windows.Controls"
+        Title="FeaturesRadtransitionIntegrationWithContentControls" Height="450" Width="800">
+    <Grid>
+        <Grid>
+            <Grid.Resources>
+                <!-- >> radtransitioncontrol-features-radtransition-integration-with-content-controls-block_1-xaml -->
+                <ControlTemplate x:Key="HeaderedContentControlTemplate1" TargetType="controlsToolkit:HeaderedContentControl">
+                    <StackPanel>
+                        <ContentPresenter Cursor="{TemplateBinding Cursor}"
+	                    ContentTemplate="{TemplateBinding HeaderTemplate}"
+	                    Content="{TemplateBinding Header}"
+	                    HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+	                    Margin="{TemplateBinding Padding}"
+	                    VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+                        <ContentPresenter Cursor="{TemplateBinding Cursor}"
+	                    ContentTemplate="{TemplateBinding ContentTemplate}"
+	                    Content="{TemplateBinding Content}"
+	                    HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+	                    Margin="{TemplateBinding Padding}"
+	                    VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+                    </StackPanel>
+                </ControlTemplate>
+                <!-- << radtransitioncontrol-features-radtransition-integration-with-content-controls-block_1-xaml -->
+
+                <!-- >> radtransitioncontrol-features-radtransition-integration-with-content-controls-block_2-xaml -->
+                <ControlTemplate x:Key="HeaderedContentControlTemplate2" TargetType="HeaderedContentControl">
+                    <StackPanel>
+                        <ContentPresenter Cursor="{TemplateBinding Cursor}"
+	                    ContentTemplate="{TemplateBinding HeaderTemplate}"
+	                    Content="{TemplateBinding Header}"
+	                    HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+	                    Margin="{TemplateBinding Padding}"
+	                    VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+                        <ContentPresenter Cursor="{TemplateBinding Cursor}"
+	                    ContentTemplate="{TemplateBinding ContentTemplate}"
+	                    Content="{TemplateBinding Content}"
+	                    HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+	                    Margin="{TemplateBinding Padding}"
+	                    VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+                    </StackPanel>
+                </ControlTemplate>
+                <!-- << radtransitioncontrol-features-radtransition-integration-with-content-controls-block_2-xaml -->
+            </Grid.Resources>
+        </Grid>
+
+        <TextBlock Visibility="Collapsed">
+<!-- >> radtransitioncontrol-features-radtransition-integration-with-content-controls-block_3-xaml -->
+	xmlns:telerik="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls"
+<!-- << radtransitioncontrol-features-radtransition-integration-with-content-controls-block_3-xaml -->
+        </TextBlock>
+
+        <Grid>
+            <Grid.Resources>
+                <!-- >> radtransitioncontrol-features-radtransition-integration-with-content-controls-block_4-xaml -->
+                <ControlTemplate x:Key="HeaderedContentControlTemplate3" TargetType="controlsToolkit:HeaderedContentControl">
+                    <StackPanel>
+                        <ContentPresenter Cursor="{TemplateBinding Cursor}"
+	                    ContentTemplate="{TemplateBinding HeaderTemplate}"
+	                    Content="{TemplateBinding Header}"
+	                    HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+	                    Margin="{TemplateBinding Padding}"
+	                    VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+
+                        <telerik:RadTransitionControl Cursor="{TemplateBinding Cursor}"
+	                    ContentTemplate="{TemplateBinding ContentTemplate}"
+	                    Content="{TemplateBinding Content}"
+	                    HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+	                    Margin="{TemplateBinding Padding}"
+	                    VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+
+                    </StackPanel>
+                </ControlTemplate>
+                <!-- << radtransitioncontrol-features-radtransition-integration-with-content-controls-block_4-xaml -->
+
+                <!-- >> radtransitioncontrol-features-radtransition-integration-with-content-controls-block_5-xaml -->
+                <ControlTemplate x:Key="HeaderedContentControlTemplate" TargetType="HeaderedContentControl">
+                    <StackPanel>
+                        <ContentPresenter Cursor="{TemplateBinding Cursor}"
+	                    ContentTemplate="{TemplateBinding HeaderTemplate}"
+	                    Content="{TemplateBinding Header}"
+	                    HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+	                    Margin="{TemplateBinding Padding}"
+	                    VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+
+                        <telerik:RadTransitionControl Cursor="{TemplateBinding Cursor}"
+	                    ContentTemplate="{TemplateBinding ContentTemplate}"
+	                    Content="{TemplateBinding Content}"
+	                    HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+	                    Margin="{TemplateBinding Padding}"
+	                    VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+
+                    </StackPanel>
+                </ControlTemplate>
+                <!-- << radtransitioncontrol-features-radtransition-integration-with-content-controls-block_5-xaml -->
+            </Grid.Resources>
+        </Grid>
+
+        <Grid>
+            <Grid.Resources>
+                <ControlTemplate x:Key="Block6Template" TargetType="controlsToolkit:HeaderedContentControl">
+                    <!-- >> radtransitioncontrol-features-radtransition-integration-with-content-controls-block_6-xaml -->
+                    <telerik:RadTransitionControl Cursor="{TemplateBinding Cursor}"
+	                      ContentTemplate="{TemplateBinding ContentTemplate}"
+	                      Content="{TemplateBinding Content}"
+	                      HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+	                      Margin="{TemplateBinding Padding}"
+	                      VerticalAlignment="{TemplateBinding VerticalContentAlignment}">
+                        <telerik:RadTransitionControl.Transition>
+                            <telerikTransitions:MotionBlurredZoomTransition />
+                        </telerik:RadTransitionControl.Transition>
+                    </telerik:RadTransitionControl>
+                    <!-- << radtransitioncontrol-features-radtransition-integration-with-content-controls-block_6-xaml -->
+                </ControlTemplate>
+            </Grid.Resources>
+        </Grid>
+
+    </Grid>
+</Window>

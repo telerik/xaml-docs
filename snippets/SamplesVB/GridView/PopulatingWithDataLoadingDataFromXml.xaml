@@ -1,0 +1,63 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.PopulatingWithDataLoadingDataFromXml"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+         xmlns:local="clr-namespace:WpfApplication.SamplesCS.GridView"
+        Title="PopulatingWithDataLoadingDataFromXml" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-populating-with-data-loading-data-from-xml-block_5-xaml -->
+        <FrameworkElement.Resources>
+            <local:RadGridViewXmlDataSource x:Key="DataSource" Source="RadGridViewBindingToXml.xml"/>
+            <XmlDataProvider x:Key="loadingDataFromXml">
+                <x:XData>
+                    <!-- #region gridview-loading-data-from-xml_0 -->
+                    <Items>
+                        <XmlNodeItem Team="Barcelona" Country="Spain"/>
+                        <XmlNodeItem Team="Juventus" Country="Italy"/>
+                        <XmlNodeItem Team="Inter" Country="Italy"/>
+                        <XmlNodeItem Team="Ac Milan" Country="Italy"/>
+                        <XmlNodeItem Team="Real M" Country="Spain"/>
+                        <XmlNodeItem Team="Arsenal" Country="England"/>
+                        <XmlNodeItem Team="Manchester U" Country="England"/>
+                        <XmlNodeItem Team="Bayern" Country="Germany"/>
+                        <XmlNodeItem Team="Porto" Country="Portugal"/>
+                        <XmlNodeItem Team="Liverpool" Country="England"/>
+                        <XmlNodeItem Team="Ajax" Country="Holland"/>
+                        <XmlNodeItem Team="Olimpic M" Country="France"/>
+                    </Items>
+                </x:XData>
+            </XmlDataProvider>
+        </FrameworkElement.Resources>         
+        <!-- << radgridview-populating-with-data-loading-data-from-xml-block_5-xaml -->
+
+        <!-- >> radgridview-populating-with-data-loading-data-from-xml-block_6-xaml -->
+        <telerik:RadGridView x:Name="radGridView" ItemsSource="{Binding Source={StaticResource DataSource}}"/>
+        <!-- << radgridview-populating-with-data-loading-data-from-xml-block_6-xaml -->
+
+        <Grid>
+            <Grid.Resources>
+                <XmlDataProvider x:Key="dummyProvider">
+                    <x:XData>
+                        <!-- >> radgridview-populating-with-data-loading-data-from-xml-block_1-xaml -->
+                        <Items>
+                            <XmlNodeItem Team="Barcelona" Country="Spain"/>
+                            <XmlNodeItem Team="Juventus" Country="Italy"/>
+                            <XmlNodeItem Team="Inter" Country="Italy"/>
+                            <XmlNodeItem Team="Ac Milan" Country="Italy"/>
+                            <XmlNodeItem Team="Real M" Country="Spain"/>
+                            <XmlNodeItem Team="Arsenal" Country="England"/>
+                            <XmlNodeItem Team="Manchester U" Country="England"/>
+                            <XmlNodeItem Team="Bayern" Country="Germany"/>
+                            <XmlNodeItem Team="Porto" Country="Portugal"/>
+                            <XmlNodeItem Team="Liverpool" Country="England"/>
+                            <XmlNodeItem Team="Ajax" Country="Holland"/>
+                            <XmlNodeItem Team="Olimpic M" Country="France"/>
+                        </Items>
+                        <!-- << radgridview-populating-with-data-loading-data-from-xml-block_1-xaml -->
+                    </x:XData>
+                </XmlDataProvider>
+            </Grid.Resources>
+        </Grid>
+            
+    </Grid>
+</Window>

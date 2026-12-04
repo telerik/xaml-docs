@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.GettingStartedGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpropertygrid-getting-started-getting-started-block_1-xaml -->
+        <Grid xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+            <telerik:RadPropertyGrid x:Name="PropertyGrid1" />
+        </Grid>
+        <!-- << radpropertygrid-getting-started-getting-started-block_1-xaml -->
+
+        <!-- >> radpropertygrid-getting-started-getting-started-block_3-xaml -->
+        <telerik:RadButton x:Name="button1" Content="MyButton" />
+        <telerik:RadPropertyGrid Item="{Binding ElementName= button1}"/>
+        <!-- << radpropertygrid-getting-started-getting-started-block_3-xaml -->
+
+
+
+    </Grid>
+</Window>

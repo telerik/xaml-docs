@@ -1,0 +1,62 @@
+<Window x:Class="WpfApplication.SamplesCS.PersistenceFramework.PersistenceFrameworkGettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="PersistenceFrameworkGettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpersistenceframework-persistence-framework-getting-started-block_1-xaml -->
+        <telerik:RadTreeView x:Name="treeView" telerik:PersistenceManager.StorageId="treeView">
+            <telerik:RadTreeViewItem Header="Beverages">
+                <telerik:RadTreeViewItem Header="Chai" />
+                <telerik:RadTreeViewItem Header="Chang" />
+                <telerik:RadTreeViewItem Header="Ipoh Coffee" />
+                <telerik:RadTreeViewItem Header="Chartreuse verte" />
+                <telerik:RadTreeViewItem Header="Sasquatch Ale" />
+            </telerik:RadTreeViewItem>
+            <telerik:RadTreeViewItem Header="Condiments">
+                <telerik:RadTreeViewItem Header="Aniseed Syrup" />
+                <telerik:RadTreeViewItem Header="Genen Shouyu" />
+                <telerik:RadTreeViewItem Header="Gula Malacca" />
+                <telerik:RadTreeViewItem Header="Louisiana Hot Spiced Okra" />
+                <telerik:RadTreeViewItem Header="Louisiana Fiery Hot Pepper Sauce" />
+            </telerik:RadTreeViewItem>
+            <telerik:RadTreeViewItem Header="Confections">
+                <telerik:RadTreeViewItem Header="Teatime Chocolate Biscuits" />
+                <telerik:RadTreeViewItem Header="Sir Rodney's Marmalade" />
+                <telerik:RadTreeViewItem Header="Zaanse koeken" />
+                <telerik:RadTreeViewItem Header="Chocolade" />
+                <telerik:RadTreeViewItem Header="Maxilaku" />
+                <telerik:RadTreeViewItem Header="Valkoinen suklaa" />
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radpersistenceframework-persistence-framework-getting-started-block_1-xaml -->
+
+        <!-- >> radpersistenceframework-persistence-framework-getting-started-block_3-xaml -->
+        <telerik:RadTreeView>
+            <telerik:RadTreeViewItem Header="Beverages">
+                <telerik:RadTreeViewItem Header="Chai" />
+                <telerik:RadTreeViewItem Header="Chang" />
+                <telerik:RadTreeViewItem Header="Ipoh Coffee" />
+                <telerik:RadTreeViewItem Header="Chartreuse verte" />
+                <telerik:RadTreeViewItem Header="Sasquatch Ale" />
+            </telerik:RadTreeViewItem>
+            <telerik:RadTreeViewItem Header="Condiments">
+                <telerik:RadTreeViewItem Header="Aniseed Syrup" />
+                <telerik:RadTreeViewItem Header="Genen Shouyu" />
+                <telerik:RadTreeViewItem Header="Gula Malacca" />
+                <telerik:RadTreeViewItem Header="Louisiana Hot Spiced Okra" />
+                <telerik:RadTreeViewItem Header="Louisiana Fiery Hot Pepper Sauce" />
+            </telerik:RadTreeViewItem>
+            <telerik:RadTreeViewItem Header="Confections">
+                <telerik:RadTreeViewItem Header="Teatime Chocolate Biscuits" />
+                <telerik:RadTreeViewItem Header="Sir Rodney's Marmalade" />
+                <telerik:RadTreeViewItem Header="Zaanse koeken" />
+                <telerik:RadTreeViewItem Header="Chocolade" />
+                <telerik:RadTreeViewItem Header="Maxilaku" />
+                <telerik:RadTreeViewItem Header="Valkoinen suklaa" />
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radpersistenceframework-persistence-framework-getting-started-block_3-xaml -->
+
+    </Grid>
+</Window>

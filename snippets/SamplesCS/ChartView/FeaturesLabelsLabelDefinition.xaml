@@ -1,0 +1,98 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesLabelsLabelDefinition"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView"
+        Title="FeaturesLabelsLabelDefinition" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-labels-label-definition-example_1_enabling_labels-xaml -->
+        <telerik:BarSeries ShowLabels="True" />
+        <!-- << radchartview-features-labels-label-definition-example_1_enabling_labels-xaml -->
+
+        <!-- >> radchartview-features-labels-label-definition-example_4_defining_two_label_definitions_which_add_two_label_per_data_point-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:BarSeries ShowLabels="True" 
+        					   CategoryBinding="Category" 
+        					   ValueBinding="Value" 
+        					   ItemsSource="{Binding}">
+                <telerik:BarSeries.LabelDefinitions>
+
+                    <telerik:ChartSeriesLabelDefinition Binding="Label" HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <telerik:ChartSeriesLabelDefinition.DefaultVisualStyle>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="Foreground" Value="White" />
+                            </Style>
+                        </telerik:ChartSeriesLabelDefinition.DefaultVisualStyle>
+                    </telerik:ChartSeriesLabelDefinition>
+
+                    <telerik:ChartSeriesLabelDefinition HorizontalAlignment="Center" VerticalAlignment="Top">
+                        <telerik:ChartSeriesLabelDefinition.Template>
+                            <DataTemplate>
+                                <TextBlock Foreground="#5AA4D4" FontWeight="Bold" Text="{Binding DataItem.Value}" />
+                            </DataTemplate>
+                        </telerik:ChartSeriesLabelDefinition.Template>
+                    </telerik:ChartSeriesLabelDefinition>
+
+                </telerik:BarSeries.LabelDefinitions>
+            </telerik:BarSeries>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-labels-label-definition-example_4_defining_two_label_definitions_which_add_two_label_per_data_point-xaml -->
+
+        <!-- >> radchartview-features-labels-label-definition-example_8_adding_label_definition_with_an_attached_property-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8">
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.SeriesProvider>
+                <telerik:ChartSeriesProvider Source="{Binding}">
+                    <telerik:CategoricalSeriesDescriptor ValuePath="Value" CategoryPath="Category" ItemsSourcePath="Items">
+                        <telerik:CategoricalSeriesDescriptor.Style>
+                            <Style TargetType="telerik:BarSeries">
+                                <Setter Property="ShowLabels" Value="True"/>
+                                <Setter Property="local:ChartUtilities.LabelDefinition">
+                                    <Setter.Value>
+                                        <telerik:ChartSeriesLabelDefinition Binding="Value" Margin="0 0 0 10"
+                                                                                  HorizontalAlignment="Center" VerticalAlignment="Top"/>
+                                    </Setter.Value>
+                                </Setter>
+                            </Style>
+                        </telerik:CategoricalSeriesDescriptor.Style>
+                    </telerik:CategoricalSeriesDescriptor>
+                </telerik:ChartSeriesProvider>
+            </telerik:RadCartesianChart.SeriesProvider>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-labels-label-definition-example_8_adding_label_definition_with_an_attached_property-xaml -->
+
+        <!-- >> radchartview-features-labels-label-definition-example_9_adding_label_definition_using_the_seriescreated_event-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8">
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.SeriesProvider>
+                <telerik:ChartSeriesProvider Source="{Binding}" SeriesCreated="ChartSeriesProvider_SeriesCreated">
+                    <telerik:CategoricalSeriesDescriptor ValuePath="Value" CategoryPath="Category" ItemsSourcePath="Items">
+                        <telerik:CategoricalSeriesDescriptor.Style>
+                            <Style TargetType="telerik:BarSeries">
+                                <Setter Property="ShowLabels" Value="True"/>
+                            </Style>
+                        </telerik:CategoricalSeriesDescriptor.Style>
+                    </telerik:CategoricalSeriesDescriptor>
+                </telerik:ChartSeriesProvider>
+            </telerik:RadCartesianChart.SeriesProvider>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-labels-label-definition-example_9_adding_label_definition_using_the_seriescreated_event-xaml -->
+
+    </Grid>
+</Window>

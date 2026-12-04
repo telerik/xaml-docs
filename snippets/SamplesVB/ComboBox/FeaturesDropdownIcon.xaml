@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.ComboBox.FeaturesDropdownIcon"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDropdownIcon" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcombobox-features-dropdown-icon-example_1_setting_a_radglyph_as_drop_down_button_icon-xaml -->
+        <telerik:RadComboBox DropDownButtonIconContent="&#xe010;">
+            <telerik:RadComboBox.DropDownButtonIconTemplate>
+                <DataTemplate>
+                    <telerik:RadGlyph Glyph="{Binding}" />
+                </DataTemplate>
+            </telerik:RadComboBox.DropDownButtonIconTemplate>
+            <telerik:RadComboBoxItem Content="Item 1" />
+            <telerik:RadComboBoxItem Content="Item 2" />
+        </telerik:RadComboBox>
+        <!-- << radcombobox-features-dropdown-icon-example_1_setting_a_radglyph_as_drop_down_button_icon-xaml -->
+
+        <!-- >> radcombobox-features-dropdown-icon-example_1_setting_a_image_as_drop_down_button_icon-xaml -->
+        <telerik:RadComboBox DropDownButtonIconContent="myImage.png">
+            <telerik:RadComboBox.DropDownButtonIconTemplate>
+                <DataTemplate>
+                    <Image Source="{Binding}" />
+                </DataTemplate>
+            </telerik:RadComboBox.DropDownButtonIconTemplate>
+            <telerik:RadComboBoxItem Content="Item 1" />
+            <telerik:RadComboBoxItem Content="Item 2" />
+        </telerik:RadComboBox>
+        <!-- << radcombobox-features-dropdown-icon-example_1_setting_a_image_as_drop_down_button_icon-xaml -->
+
+    </Grid>
+</Window>

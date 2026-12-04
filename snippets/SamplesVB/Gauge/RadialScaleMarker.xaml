@@ -1,0 +1,18 @@
+<Window x:Class="WpfApplication.SamplesCS.Gauge.RadialScaleMarker"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="RadialScaleMarker" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgauge-radial-scale-marker-block_1-xaml -->
+        <telerik:RadRadialGauge Width="200" Height="200" telerik:StyleManager.Theme="Windows8">
+            <telerik:RadialScale>
+                <telerik:RadialScale.Indicators>
+                    <telerik:Marker Value="80" telerik:ScaleObject.Location="Outside"/>
+                </telerik:RadialScale.Indicators>
+            </telerik:RadialScale>
+        </telerik:RadRadialGauge>
+        <!-- << radgauge-radial-scale-marker-block_1-xaml -->
+
+    </Grid>
+</Window>

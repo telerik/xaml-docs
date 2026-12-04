@@ -1,0 +1,45 @@
+<Window x:Class="WpfApplication.SamplesCS.DataPager.FeaturesCurrentPage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:converters="clr-namespace:WpfApplication.SamplesCS.DataPager"
+        Title="FeaturesCurrentPage" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatapager-features-current-page-block_2-xaml -->
+
+        <Grid x:Name="LayoutRoot"
+                Background="White">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Grid.Resources>
+                <converters:IndexToNumberConverter x:Key="IndexToNumberConverter" />
+            </Grid.Resources>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Employees - Page "
+                            FontWeight="Bold" />
+                <TextBlock Text="{Binding PageIndex, ElementName=radDataPager, Converter={StaticResource IndexToNumberConverter}}"
+                            FontWeight="Bold" />
+            </StackPanel>
+            <telerik:RadGridView x:Name="radGridView"
+                                    ItemsSource="{Binding PagedSource, ElementName=radDataPager}"
+                                    AutoGenerateColumns="False"
+                                    Grid.Row="1">
+                <telerik:RadGridView.Columns>
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" />
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding CompanyName}" />
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding Title}" />
+                </telerik:RadGridView.Columns>
+            </telerik:RadGridView>
+            <telerik:RadDataPager x:Name="radDataPager"
+                                    Grid.Row="2"
+                                    DisplayMode="All"
+                                    PageSize="5"
+                                    Margin="0,10,0,0" />
+        </Grid>
+        <!-- << raddatapager-features-current-page-block_2-xaml -->
+
+    </Grid>
+</Window>

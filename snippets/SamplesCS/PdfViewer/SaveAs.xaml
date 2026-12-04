@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.PdfViewer.SaveAs"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SaveAs" Height="450" Width="800">
+    <Grid>
+<!-- >> radpdfviewer-save-as-block_1-xaml -->
+	<telerik:RadButton Command="{Binding SaveAsCommandDescriptor.Command}" Visibility="{Binding SaveAsCommandDescriptor.IsEnabled, Converter={StaticResource BoolToVisibilityConverter}}" >
+	    <ToolTipService.ToolTip>
+	        <TextBlock Text="Save As" />
+	    </ToolTipService.ToolTip>
+	    <Image Source="{telerik:IconResource IconRelativePath=save.png, IconSources={StaticResource IconPaths}}" Stretch="None" />
+	</telerik:RadButton>
+<!-- << radpdfviewer-save-as-block_1-xaml -->
+
+    </Grid>
+</Window>

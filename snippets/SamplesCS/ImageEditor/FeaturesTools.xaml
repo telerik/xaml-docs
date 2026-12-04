@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.ImageEditor.FeaturesTools"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:tools="clr-namespace:Telerik.Windows.Media.Imaging.Tools;assembly=Telerik.Windows.Controls.ImageEditor"
+        Title="FeaturesTools" Height="450" Width="800">
+    <Grid>
+        <!-- >> radimageeditor-features-tools-example_2_executing_a_tool_using_the_executetool_command-xaml -->
+        <Grid>
+            <telerik:RadImageEditor x:Name="radImageEditor" />
+            <telerik:RadButton Content="Blur Tool"  
+                                 Command="commands:ImageEditorRoutedCommands.ExecuteTool"
+                                 CommandTarget="{Binding ElementName=radImageEditor}">
+                <telerik:RadButton.CommandParameter>
+                    <tools:BlurTool />
+                </telerik:RadButton.CommandParameter>
+            </telerik:RadButton>
+        </Grid>
+        <!-- << radimageeditor-features-tools-example_2_executing_a_tool_using_the_executetool_command-xaml -->
+
+    </Grid>
+</Window>

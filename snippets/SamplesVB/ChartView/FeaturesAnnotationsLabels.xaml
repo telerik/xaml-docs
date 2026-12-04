@@ -1,0 +1,175 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesAnnotationsLabels"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesAnnotationsLabels" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-annotations-labels-example_1_setting_annotation_label-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis x:Name="verticalAxis"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries>
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="A" Value="10"/>
+                        <telerik:CategoricalDataPoint Category="B" Value="12"/>
+                        <telerik:CategoricalDataPoint Category="C" Value="5"/>
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+            <telerik:RadCartesianChart.Annotations>
+                <telerik:CartesianGridLineAnnotation Axis="{Binding ElementName=verticalAxis}" Value="8" Stroke="Green" StrokeThickness="2"
+        											 Label="Average Value" />
+            </telerik:RadCartesianChart.Annotations>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-annotations-labels-example_1_setting_annotation_label-xaml -->
+
+        <!-- >> radchartview-features-annotations-labels-example_2_setting_labeldefinition-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis x:Name="verticalAxis1"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries>
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="A" Value="10"/>
+                        <telerik:CategoricalDataPoint Category="B" Value="12"/>
+                        <telerik:CategoricalDataPoint Category="C" Value="5"/>
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+            <telerik:RadCartesianChart.Annotations>
+                <telerik:CartesianGridLineAnnotation Axis="{Binding ElementName=verticalAxis1}" 
+        											 Value="8"
+        											 Stroke="Green" 
+        											 StrokeThickness="2"
+        											 Label="AverageValue">
+                    <telerik:CartesianGridLineAnnotation.LabelDefinition>
+                        <telerik:ChartAnnotationLabelDefinition Location="Inside" HorizontalAlignment="Center"/>
+                    </telerik:CartesianGridLineAnnotation.LabelDefinition>
+                </telerik:CartesianGridLineAnnotation>
+            </telerik:RadCartesianChart.Annotations>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-annotations-labels-example_2_setting_labeldefinition-xaml -->
+
+        <!-- >> radchartview-features-annotations-labels-example_3_custom_positioned_label-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis x:Name="verticalAxis2"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries>
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="A" Value="10"/>
+                        <telerik:CategoricalDataPoint Category="B" Value="12"/>
+                        <telerik:CategoricalDataPoint Category="C" Value="5"/>
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+            <telerik:RadCartesianChart.Annotations>
+                <telerik:CartesianGridLineAnnotation Axis="{Binding ElementName=verticalAxis2}" 
+        											 Value="8"
+        											 Stroke="Green" 
+        											 StrokeThickness="2"
+        											 Label="AverageValue">
+                    <telerik:CartesianGridLineAnnotation.LabelDefinition>
+                        <telerik:ChartAnnotationLabelDefinition Location="Top"
+        														HorizontalAlignment="Center" 
+        														VerticalOffset="-30"
+        														HorizontalOffset="100"/>
+                    </telerik:CartesianGridLineAnnotation.LabelDefinition>
+                </telerik:CartesianGridLineAnnotation>
+            </telerik:RadCartesianChart.Annotations>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-annotations-labels-example_3_custom_positioned_label-xaml -->
+
+        <!-- >> radchartview-features-annotations-labels-example_4_setting_defaultvisualstyle-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis x:Name="verticalAxis3"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries>
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="A" Value="10"/>
+                        <telerik:CategoricalDataPoint Category="B" Value="12"/>
+                        <telerik:CategoricalDataPoint Category="C" Value="5"/>
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+            <telerik:RadCartesianChart.Annotations>
+                <telerik:CartesianGridLineAnnotation Axis="{Binding ElementName=verticalAxis3}" 
+        											 Value="8"
+        											 Stroke="Green" 
+        											 StrokeThickness="2"
+        											 Label="Average Value">
+                    <telerik:CartesianGridLineAnnotation.LabelDefinition>
+                        <telerik:ChartAnnotationLabelDefinition Location="Top" HorizontalAlignment="Center">
+                            <telerik:ChartAnnotationLabelDefinition.DefaultVisualStyle>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="Foreground" Value="Purple" />
+                                    <Setter Property="FontWeight" Value="Bold" />
+                                </Style>
+                            </telerik:ChartAnnotationLabelDefinition.DefaultVisualStyle>
+                        </telerik:ChartAnnotationLabelDefinition>
+                    </telerik:CartesianGridLineAnnotation.LabelDefinition>
+                </telerik:CartesianGridLineAnnotation>
+            </telerik:RadCartesianChart.Annotations>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-annotations-labels-example_4_setting_defaultvisualstyle-xaml -->
+
+        <!-- >> radchartview-features-annotations-labels-example_5_setting_custom_label_template-xaml -->
+        <telerik:RadCartesianChart>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis x:Name="verticalAxis4"/>
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:BarSeries>
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="A" Value="10"/>
+                        <telerik:CategoricalDataPoint Category="B" Value="12"/>
+                        <telerik:CategoricalDataPoint Category="C" Value="5"/>
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+            <telerik:RadCartesianChart.Annotations>
+                <telerik:CartesianGridLineAnnotation Axis="{Binding ElementName=verticalAxis4}" 
+                                                     Value="8"
+                                                     Stroke="Green" 
+                                                     StrokeThickness="2"
+                                                     Label="Average Value">
+                    <telerik:CartesianGridLineAnnotation.LabelDefinition>
+                        <telerik:ChartAnnotationLabelDefinition Location="Top" HorizontalOffset="5">
+                            <telerik:ChartAnnotationLabelDefinition.Template>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Rectangle Fill="#FFA03B" Width="10" Height="10" />
+                                        <TextBlock Text="{Binding}" Margin="5 0 0 0" FontStyle="Italic"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </telerik:ChartAnnotationLabelDefinition.Template>
+                        </telerik:ChartAnnotationLabelDefinition>
+                    </telerik:CartesianGridLineAnnotation.LabelDefinition>
+                </telerik:CartesianGridLineAnnotation>
+            </telerik:RadCartesianChart.Annotations>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-annotations-labels-example_5_setting_custom_label_template-xaml -->
+
+    </Grid>
+</Window>

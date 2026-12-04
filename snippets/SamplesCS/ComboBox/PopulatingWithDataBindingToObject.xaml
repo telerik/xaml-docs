@@ -1,0 +1,57 @@
+<Window x:Class="WpfApplication.SamplesCS.ComboBox.PopulatingWithDataBindingToObject"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:example="clr-namespace:WpfApplication.SamplesCS.ComboBox"
+        Title="PopulatingWithDataBindingToObject" Height="450" Width="800">
+    <Grid>
+        <UserControl>
+            <!-- >> radcombobox-populating-with-data-binding-to-object-initializing_the_view_model_as_a_resource-xaml -->
+            <UserControl.Resources>
+                <example:AgencyViewModel x:Key="DataSource"/>
+            </UserControl.Resources>
+            <!-- << radcombobox-populating-with-data-binding-to-object-initializing_the_view_model_as_a_resource-xaml -->
+        </UserControl>
+
+        <!-- >> radcombobox-populating-with-data-binding-to-object-setting_radcombobox_s_itemssource-xaml -->
+        <telerik:RadComboBox Width="200" x:Name="radComboBox" ItemsSource="{Binding Source={StaticResource DataSource}, Path=Agency}"/>
+        <!-- << radcombobox-populating-with-data-binding-to-object-setting_radcombobox_s_itemssource-xaml -->
+
+        <!-- >> radcombobox-populating-with-data-binding-to-object-set_displaymemberpath_property-xaml -->
+        <telerik:RadComboBox DisplayMemberPath="Name" Width="200" ItemsSource="{Binding Source={StaticResource DataSource}, Path=Agency}" />
+        <!-- << radcombobox-populating-with-data-binding-to-object-set_displaymemberpath_property-xaml -->
+
+        <UserControl>
+            <!-- >> radcombobox-populating-with-data-binding-to-object-define_the_custom_datatemplate-xaml -->
+            <UserControl.Resources>
+                <example:AgencyViewModel x:Key="DataSource"/>
+
+                <DataTemplate x:Key="ComboBoxCustomTemplate">
+                    <Grid Margin="5,5,5,5" Width="350">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition />
+                            <ColumnDefinition />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition />
+                            <RowDefinition />
+                        </Grid.RowDefinitions>
+                        <TextBlock FontWeight="Bold" Grid.ColumnSpan="2" Text="{Binding Name}" />
+                        <TextBlock Grid.Row="1" Text="Phone:" />
+                        <TextBlock Grid.Row="1" Foreground="Blue" Margin="40,0,0,0"
+                                Text="{Binding Phone}" />
+                        <TextBlock Grid.Row="1" Grid.Column="1" Text="Zip:" />
+                        <TextBlock Grid.Row="1" Foreground="Blue" Grid.Column="1" Margin="26,0,0,0"
+                                Text="{Binding Zip}" />
+                    </Grid>
+                </DataTemplate>
+            </UserControl.Resources>
+            <!-- << radcombobox-populating-with-data-binding-to-object-define_the_custom_datatemplate-xaml -->
+        </UserControl>
+
+        <!-- >> radcombobox-populating-with-data-binding-to-object-setting_the_radcombobox_s_itemtemplate_property-xaml -->
+        <telerik:RadComboBox ItemTemplate="{StaticResource ComboBoxCustomTemplate}" Width="200" ItemsSource="{Binding Source={StaticResource DataSource}, Path=Agency}" />
+        <!-- << radcombobox-populating-with-data-binding-to-object-setting_the_radcombobox_s_itemtemplate_property-xaml -->
+
+    </Grid>
+</Window>

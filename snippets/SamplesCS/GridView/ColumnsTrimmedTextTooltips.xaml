@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsTrimmedTextTooltips"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsTrimmedTextTooltips" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-trimmed-text-tooltips-example_1_setting_radgridview_s_showtooltipontrimmedtext-xaml -->
+        <telerik:RadGridView ShowToolTipOnTrimmedText="True" />
+        <!-- << radgridview-columns-trimmed-text-tooltips-example_1_setting_radgridview_s_showtooltipontrimmedtext-xaml -->
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-trimmed-text-tooltips-example_2_setting_a_column_s_showtooltipontrimmedtext-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" ShowToolTipOnTrimmedText="True" />
+                <!-- << radgridview-columns-trimmed-text-tooltips-example_2_setting_a_column_s_showtooltipontrimmedtext-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+        <!-- >> radgridview-columns-trimmed-text-tooltips-example_3_setting_radgridview_s_tooltipontrimmedtextshowduration_to_8_seconds-xaml -->
+        <telerik:RadGridView ShowToolTipOnTrimmedText="True" ToolTipOnTrimmedTextShowDuration="8000" />
+        <!-- << radgridview-columns-trimmed-text-tooltips-example_3_setting_radgridview_s_tooltipontrimmedtextshowduration_to_8_seconds-xaml -->
+
+    </Grid>
+</Window>

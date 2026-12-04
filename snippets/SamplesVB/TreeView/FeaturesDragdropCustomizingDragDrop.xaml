@@ -1,0 +1,35 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesDragdropCustomizingDragDrop"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDragdropCustomizingDragDrop" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-dragdrop-customizing-drag-drop-block_1-xaml -->
+        <telerik:RadTreeViewItem x:Name="radTreeViewItem" IsDropAllowed="False">
+        </telerik:RadTreeViewItem>
+        <!-- << radtreeview-features-dragdrop-customizing-drag-drop-block_1-xaml -->
+
+        <!-- >> radtreeview-features-dragdrop-customizing-drag-drop-block_4-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView" IsDragDropEnabled="True" IsDragPreviewEnabled="False">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-dragdrop-customizing-drag-drop-block_4-xaml -->
+
+        <!-- >> radtreeview-features-dragdrop-customizing-drag-drop-block_7-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView2" 
+						 IsDragDropEnabled="True"
+						 IsDragPreviewEnabled="False"
+						 IsDragTooltipEnabled="False">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-dragdrop-customizing-drag-drop-block_7-xaml -->
+
+        <!-- >> radtreeview-features-dragdrop-customizing-drag-drop-block_10-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView3" 
+						IsDragDropEnabled="True"
+						IsDragPreviewEnabled="False"
+						IsDragTooltipEnabled="False"
+						IsDropPreviewLineEnabled="False">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-dragdrop-customizing-drag-drop-block_10-xaml -->
+
+    </Grid>
+</Window>

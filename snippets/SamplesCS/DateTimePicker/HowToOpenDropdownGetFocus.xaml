@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.HowToOpenDropdownGetFocus"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToOpenDropdownGetFocus" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatetimepicker-how-to-open-dropdown-get-focus-example_1_set_the_opendropdownonfocus_property-xaml -->
+        <telerik:RadDateTimePicker OpenDropDownOnFocus="True"/>
+        <!-- << raddatetimepicker-how-to-open-dropdown-get-focus-example_1_set_the_opendropdownonfocus_property-xaml -->
+
+    </Grid>
+</Window>

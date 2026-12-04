@@ -1,0 +1,49 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesPlotArea"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesPlotArea" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-plot-area-example_1_setting_cliptoplotarea_of_a_chart_series-xaml -->
+        <telerik:PointSeries ClipToPlotArea="False" />
+        <!-- << radchartview-features-plot-area-example_1_setting_cliptoplotarea_of_a_chart_series-xaml -->
+
+        <telerik:RadCartesianChart>
+            <!-- >> radchartview-features-plot-area-example_2_setting_plotareastyle-xaml -->
+            <telerik:RadCartesianChart.PlotAreaStyle>
+                <Style TargetType="Border">
+                    <Setter Property="Background" Value="#FFFDB3" />
+                </Style>
+            </telerik:RadCartesianChart.PlotAreaStyle>
+            <!-- << radchartview-features-plot-area-example_2_setting_plotareastyle-xaml -->
+        </telerik:RadCartesianChart>
+        <!-- >> radchartview-features-plot-area-example_3_setting_the_zindex_property-xaml -->
+        <telerik:RadCartesianChart x:Name="chart" Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:CategoricalAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+
+            <telerik:RadCartesianChart.VerticalAxis >
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+
+            <telerik:RadCartesianChart.Series>
+                <telerik:LineSeries ZIndex="100">
+                    <telerik:LineSeries.DataPoints >
+                        <telerik:CategoricalDataPoint Category="January" Value="1" />
+                        <telerik:CategoricalDataPoint Category="February" Value="5" />
+                    </telerik:LineSeries.DataPoints>
+                </telerik:LineSeries>
+
+                <telerik:BarSeries>
+                    <telerik:BarSeries.DataPoints>
+                        <telerik:CategoricalDataPoint Category="January" Value="3" />
+                        <telerik:CategoricalDataPoint Category="February" Value="5" />
+                    </telerik:BarSeries.DataPoints>
+                </telerik:BarSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-features-plot-area-example_3_setting_the_zindex_property-xaml -->
+
+    </Grid>
+</Window>

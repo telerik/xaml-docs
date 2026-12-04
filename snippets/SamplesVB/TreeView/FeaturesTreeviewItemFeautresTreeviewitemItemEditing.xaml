@@ -1,0 +1,37 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesTreeviewItemFeautresTreeviewitemItemEditing"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesTreeviewItemFeautresTreeviewitemItemEditing" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-item-editing-block_1-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView">
+            <telerik:RadTreeViewItem Header="Sport Categories">
+                <telerik:RadTreeViewItem Header="Football">
+                    <telerik:RadTreeViewItem Header="Futsal"
+	        x:Name="radTreeViewItemFutsal"/>
+                    <telerik:RadTreeViewItem Header="Soccer"/>
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Tennis"/>
+                <telerik:RadTreeViewItem Header="Cycling"/>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-item-editing-block_1-xaml -->
+
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-item-editing-block_2-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView2" IsEditable="True">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-item-editing-block_2-xaml -->
+
+        <!-- >> radtreeview-features-treeview-item-feautres-treeviewitem-item-editing-block_13-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView3" IsEditable="True"
+	        PreviewEditStarted="radTreeView_PreviewEditStarted"
+	        EditStarted="radTreeView_EditStarted"
+	        PreviewEdited="radTreeView_PreviewEdited"
+	        EditCanceled="radTreeView_EditCanceled"
+	        Edited="radTreeView_Edited">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-treeview-item-feautres-treeviewitem-item-editing-block_13-xaml -->
+
+    </Grid>
+</Window>

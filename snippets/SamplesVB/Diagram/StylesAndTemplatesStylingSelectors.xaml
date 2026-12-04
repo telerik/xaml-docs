@@ -1,0 +1,126 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.StylesAndTemplatesStylingSelectors"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingSelectors" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-styles-and-templates-styling-selectors-block_1-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <Style TargetType="telerik:RadDiagramShape" x:Key="CustomShapeStyle">
+                    <Setter Property="Background" Value="LightGreen" />
+                    <Setter Property="FontWeight" Value="Bold" />
+                </Style>
+            </Grid.Resources>
+            <telerik:RadDiagram x:Name="xDiagram" ShapeStyle="{StaticResource CustomShapeStyle}">
+                <telerik:RadDiagramShape x:Name="shape1" Position="20,20" Content="Shape 1" />
+                <telerik:RadDiagramShape x:Name="shape2" Position="220,20" Content="Shape 2" />
+                <telerik:RadDiagramConnection Source="{Binding ElementName=shape1}"
+                        Target="{Binding ElementName=shape2}" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-styles-and-templates-styling-selectors-block_1-xaml -->
+
+        <!-- >> raddiagram-styles-and-templates-styling-selectors-block_2-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <Style TargetType="telerik:RadDiagramContainerShape" x:Key="CustomContainerShapeStyle">
+                    <Setter Property="Background" Value="LightBlue" />
+                    <Setter Property="FontWeight" Value="Bold" />
+                    <Setter Property="Foreground" Value="Blue" />
+                </Style>
+            </Grid.Resources>
+            <telerik:RadDiagram x:Name="xDiagram_2"
+                    ContainerShapeStyle="{StaticResource CustomContainerShapeStyle}">
+                <telerik:RadDiagramContainerShape Position="120,120" Content="Container Shape">
+                    <telerik:RadDiagramShape Content="Shape 1" Position="140,160"/>
+                    <telerik:RadDiagramShape Content="Shape 2" Position="240,160"/>
+                </telerik:RadDiagramContainerShape>
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-styles-and-templates-styling-selectors-block_2-xaml -->
+
+        <!-- >> raddiagram-styles-and-templates-styling-selectors-block_3-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <Style TargetType="telerik:RadDiagramConnection" x:Key="CustomConnectionStyle">
+                    <Setter Property="Stroke" Value="Red" />
+                    <Setter Property="StrokeThickness" Value="2" />
+                    <Setter Property="StrokeDashArray" Value="2 2" />
+                </Style>
+            </Grid.Resources>
+            <telerik:RadDiagram x:Name="xDiagram_3"
+                    ConnectionStyle="{StaticResource CustomConnectionStyle}">
+                <telerik:RadDiagramShape x:Name="shape1_3" Position="20,20" Content="Shape 1" />
+                <telerik:RadDiagramShape x:Name="shape2_3" Position="220,20" Content="Shape 2" />
+                <telerik:RadDiagramConnection Source="{Binding ElementName=shape1_3}"
+                        Target="{Binding ElementName=shape2_3}" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-styles-and-templates-styling-selectors-block_3-xaml -->
+
+        <!-- >> raddiagram-styles-and-templates-styling-selectors-block_4-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <Style TargetType="telerik:RadDiagramConnector" x:Key="CustomConnectorStyle">
+                    <Setter Property="Background" Value="Green" />
+                </Style>
+            </Grid.Resources>
+            <telerik:RadDiagram x:Name="xDiagram_4" ConnectorStyle="{StaticResource CustomConnectorStyle}">
+                <telerik:RadDiagramShape x:Name="shape1_4" Position="20,20" Content="Shape 1" />
+                <telerik:RadDiagramShape x:Name="shape2_4" Position="220,20" Content="Shape 2" />
+                <telerik:RadDiagramConnection Source="{Binding ElementName=shape1_4}"
+                        Target="{Binding ElementName=shape2_4}" />
+                <telerik:RadDiagramConnection Source="{Binding ElementName=shape2_4}"
+                        EndPoint="360,40" TargetCapType="Arrow1Filled"/>
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-styles-and-templates-styling-selectors-block_4-xaml -->
+
+        <!-- >> raddiagram-styles-and-templates-styling-selectors-block_5-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.Resources>
+                <Style TargetType="Rectangle" x:Key="CustomGroupStyle">
+                    <Setter Property="StrokeThickness" Value="3" />
+                    <Setter Property="Stroke" Value="Red" />
+                </Style>
+            </Grid.Resources>
+            <telerik:RadButton Content="Group" Click="Group" />
+            <telerik:RadDiagram Grid.Row="1" x:Name="xDiagram_5"
+                       GroupStyle="{StaticResource CustomGroupStyle}">
+                <telerik:RadDiagramShape x:Name="shape1_5" Position="20,20" Content="Shape 1" />
+                <telerik:RadDiagramShape x:Name="shape2_5" Position="220,20" Content="Shape 2" />
+                <telerik:RadDiagramConnection Source="{Binding ElementName=shape1_5}"
+                           Target="{Binding ElementName=shape2_5}" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-styles-and-templates-styling-selectors-block_5-xaml -->
+
+        <!-- >> raddiagram-styles-and-templates-styling-selectors-block_6-xaml -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.Resources>
+                <Style TargetType="Rectangle" x:Key="CustomSelectionRectangleStyle">
+                    <Setter Property="Stroke" Value="Red" />
+                </Style>
+            </Grid.Resources>
+            <telerik:RadButton Content="Group" Click="Group" />
+            <telerik:RadDiagram Grid.Row="1" x:Name="xDiagram_6" SelectionMode="Multiple"
+                    SelectionRectangleStyle="{StaticResource CustomSelectionRectangleStyle}">
+                <telerik:RadDiagramShape x:Name="shape1_6" Position="20,20" Content="Shape 1" />
+                <telerik:RadDiagramShape x:Name="shape2_6" Position="220,20" Content="Shape 2" />
+                <telerik:RadDiagramConnection Source="{Binding ElementName=shape1_6}"
+                        Target="{Binding ElementName=shape2_6}" />
+            </telerik:RadDiagram>
+        </Grid>
+        <!-- << raddiagram-styles-and-templates-styling-selectors-block_6-xaml -->
+
+    </Grid>
+</Window>

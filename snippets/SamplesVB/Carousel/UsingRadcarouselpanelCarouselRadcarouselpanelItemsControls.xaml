@@ -1,0 +1,28 @@
+<Window x:Class="WpfApplication.SamplesCS.Carousel.UsingRadcarouselpanelCarouselRadcarouselpanelItemsControls"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="UsingRadcarouselpanelCarouselRadcarouselpanelItemsControls" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcarousel-using-radcarouselpanel-carousel-radcarouselpanel-items-controls-block_1-xaml -->
+        <ListBox x:Name="HorizontalListBox">
+            <ListBox.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <StackPanel Orientation="Horizontal"></StackPanel>
+                </ItemsPanelTemplate>
+            </ListBox.ItemsPanel>
+        </ListBox>
+        <!-- << radcarousel-using-radcarouselpanel-carousel-radcarouselpanel-items-controls-block_1-xaml -->
+
+        <!-- >> radcarousel-using-radcarouselpanel-carousel-radcarouselpanel-items-controls-block_2-xaml -->
+        <ListView x:Name="ListView">
+            <ListView.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <telerik:RadCarouselPanel/>
+                </ItemsPanelTemplate>
+            </ListView.ItemsPanel>
+        </ListView>
+        <!-- << radcarousel-using-radcarouselpanel-carousel-radcarouselpanel-items-controls-block_2-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,58 @@
+<Window x:Class="WpfApplication.SamplesCS.EntityFrameworkDataSource.EntityframeworkMvvm"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.EntityFrameworkDataSource"
+        xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        Title="EntityframeworkMvvm" Height="450" Width="800">
+    <Grid>
+        <!-- >> radentityframeworkdatasource-entityframework-mvvm-example_3_seting_up_the_xaml-xaml -->
+        <Grid>
+            <Grid.DataContext>
+                <local:ViewModel />
+            </Grid.DataContext>
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <telerik:RadGridView GroupRenderMode="Flat" ItemsSource="{Binding PagedSource, ElementName=pager}" AutoGenerateColumns="False">
+                <telerik:RadGridView.Columns>
+                    <telerik:GridViewToggleRowDetailsColumn />
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding CustomerId}" />
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding FirstName}" />
+                    <telerik:GridViewDataColumn DataMemberBinding="{Binding LastName}" />
+                </telerik:RadGridView.Columns>
+                <telerik:RadGridView.RowDetailsTemplate>
+                    <DataTemplate>
+                        <telerik:RadGridView GroupRenderMode="Flat"  ItemsSource="{Binding Orders}" AutoGenerateColumns="False">
+                            <telerik:RadGridView.Columns>
+                                <telerik:GridViewDataColumn DataMemberBinding="{Binding Id}" />
+                                <telerik:GridViewDataColumn DataMemberBinding="{Binding Date}" />
+                                <telerik:GridViewDataColumn DataMemberBinding="{Binding CustomerId}" />
+                            </telerik:RadGridView.Columns>
+                        </telerik:RadGridView>
+                    </DataTemplate>
+                </telerik:RadGridView.RowDetailsTemplate>
+            </telerik:RadGridView>
+            <telerik:RadDataPager x:Name="pager" Source="{Binding EntityCollectionView}" PageSize="5"  Grid.Row="1" />
+            <Button Content="Save" Grid.Row="2">
+                <telerik:EventToCommandBehavior.EventBindings>
+                    <telerik:EventBinding EventName="Click" Command="{Binding SaveCommand}" />
+                </telerik:EventToCommandBehavior.EventBindings>
+            </Button>
+        </Grid>
+        <!-- << radentityframeworkdatasource-entityframework-mvvm-example_3_seting_up_the_xaml-xaml -->
+
+        <!-- >> radentityframeworkdatasource-entityframework-getting-started-using_the_relatedobjects-xaml -->
+        <telerik:RadEntityFrameworkDataSource x:Name="EntityFrameworkDataSource" QueryName="Customers">
+            <telerik:RadEntityFrameworkDataSource.RelatedObjects>
+                <sys:String>Orders</sys:String>
+            </telerik:RadEntityFrameworkDataSource.RelatedObjects>
+            <telerik:RadEntityFrameworkDataSource.DbContext>
+                <local:MyEntityModel/>
+            </telerik:RadEntityFrameworkDataSource.DbContext>
+        </telerik:RadEntityFrameworkDataSource>
+        <!-- << radentityframeworkdatasource-entityframework-getting-started-using_the_relatedobjects-xaml -->
+    </Grid>
+</Window>

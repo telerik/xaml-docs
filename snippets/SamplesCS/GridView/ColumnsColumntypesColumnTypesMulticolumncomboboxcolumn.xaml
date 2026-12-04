@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsColumntypesColumnTypesMulticolumncomboboxcolumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:my="clr-namespace:WpfApplication.SamplesCS.GridView"
+        Title="ColumnsColumntypesColumnTypesMulticolumncomboboxcolumn" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-columntypes-column-types-multicolumncomboboxcolumn-example_2_defining_the_xaml-xaml -->
+        <FrameworkElement.DataContext>
+        	<my:MyViewModel />
+        </FrameworkElement.DataContext>
+           <Grid>
+               <telerik:RadGridView Name="DepartmentsGrid"  
+                                ItemsSource="{Binding Departments}" 
+                                AutoGenerateColumns="False" 
+                                GroupRenderMode="Flat">
+                   <telerik:RadGridView.Columns>
+                       <telerik:GridViewMultiColumnComboBoxColumn AutoGenerateColumns="False" DataMemberBinding="{Binding EmployeeID}" ItemsSourceBinding="{Binding Employees}" DisplayMemberPath="Name" SelectedValuePath="ID" Width="325">
+                           <telerik:GridViewMultiColumnComboBoxColumn.Columns>
+                               <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" />
+                               <telerik:GridViewDataColumn DataMemberBinding="{Binding City}" />
+                               <telerik:GridViewDataColumn DataMemberBinding="{Binding Country}" />
+                           </telerik:GridViewMultiColumnComboBoxColumn.Columns>
+                       </telerik:GridViewMultiColumnComboBoxColumn>
+                       <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" />
+                   </telerik:RadGridView.Columns>
+               </telerik:RadGridView>
+           </Grid>
+        <!-- << radgridview-columns-columntypes-column-types-multicolumncomboboxcolumn-example_2_defining_the_xaml-xaml -->
+
+    </Grid>
+</Window>

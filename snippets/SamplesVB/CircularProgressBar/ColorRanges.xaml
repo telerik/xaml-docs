@@ -1,0 +1,30 @@
+<Window x:Class="WpfApplication.SamplesCS.CircularProgressBar.ColorRanges"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.CircularProgressBar"
+        Title="ColorRanges" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcircularprogressbar-color-ranges-radcircularprogressbar_with_multiple_color_ranges-xaml -->
+        <telerik:RadCircularProgressBar Value="0.4">
+            <telerik:RadCircularProgressBar.ColorRanges>
+                <telerik:ProgressBarColorRange Color="GreenYellow" Start="0" End="0.1"/>
+                <telerik:ProgressBarColorRange Color="LawnGreen" Start="0.1" End="0.2"/>
+                <telerik:ProgressBarColorRange Color="LimeGreen" Start="0.2" End="0.3"/>
+                <telerik:ProgressBarColorRange Color="Green" Start="0.3" End="0.4"/>
+            </telerik:RadCircularProgressBar.ColorRanges>
+        </telerik:RadCircularProgressBar>
+        <!-- << radcircularprogressbar-color-ranges-radcircularprogressbar_with_multiple_color_ranges-xaml -->
+
+        <telerik:RadCircularProgressBar>
+            <!-- >> radcircularprogressbar-color-ranges-setting_the_isgradient_property-xaml -->
+            <telerik:RadCircularProgressBar.ColorRanges>
+                <telerik:ProgressBarColorRange Color="GreenYellow" Start="0" End="0.1" IsGradient="True"/>
+                <telerik:ProgressBarColorRange Color="LawnGreen" Start="0.1" End="0.2" IsGradient="True"/>
+                <telerik:ProgressBarColorRange Color="LimeGreen" Start="0.2" End="0.3" IsGradient="True"/>
+                <telerik:ProgressBarColorRange Color="Green" Start="0.3" End="0.4" IsGradient="True"/>
+            </telerik:RadCircularProgressBar.ColorRanges>
+            <!-- << radcircularprogressbar-color-ranges-setting_the_isgradient_property-xaml -->
+        </telerik:RadCircularProgressBar>
+    </Grid>
+</Window>

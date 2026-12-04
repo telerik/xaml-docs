@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.Menu.FeaturesSeparatorItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesSeparatorItems" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmenu-features-separator-items-block_1-xaml -->
+        <telerik:RadMenu>
+            <!-- other items here -->
+            <telerik:RadMenuSeparatorItem />
+            <!-- other items here -->
+        </telerik:RadMenu>
+        <!-- << radmenu-features-separator-items-block_1-xaml -->
+
+    </Grid>
+</Window>

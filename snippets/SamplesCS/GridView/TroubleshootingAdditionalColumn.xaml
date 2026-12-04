@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.TroubleshootingAdditionalColumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="TroubleshootingAdditionalColumn" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-troubleshooting-additional-column-solution-xaml -->
+        <telerik:RadGridView ItemsSource="{Binding Clubs}" ColumnWidth="*" />
+        <!-- << radgridview-troubleshooting-additional-column-solution-xaml -->
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-troubleshooting-additional-column-solution-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding StadiumCapacity}"                     
+                                            Header="Stadium" 
+                                            Width="*"/>
+                <!-- << radgridview-troubleshooting-additional-column-solution-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+    </Grid>
+</Window>

@@ -1,0 +1,27 @@
+<Window x:Class="WpfApplication.SamplesCS.ContextMenu.HowToHandleItemClicks"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHandleItemClicks" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcontextmenu-how-to-handle-item-clicks-block_1-xaml -->
+        <telerik:RadContextMenu>
+            <telerik:RadMenuItem Header="Item 1"
+                                 Click="RadMenuItem_Click" />
+            <telerik:RadMenuItem Header="Item 2"
+                                 Click="RadMenuItem_Click" />
+            <telerik:RadMenuItem Header="Item 3"
+                                 Click="RadMenuItem_Click" />
+        </telerik:RadContextMenu>
+        <!-- << radcontextmenu-how-to-handle-item-clicks-block_1-xaml -->
+
+        <!-- >> radcontextmenu-how-to-handle-item-clicks-block_3-xaml -->
+        <telerik:RadContextMenu ItemClick="radContextMenu_ItemClick">
+            <telerik:RadMenuItem Header="Item 1" />
+            <telerik:RadMenuItem Header="Item 2" />
+            <telerik:RadMenuItem Header="Item 3" />
+        </telerik:RadContextMenu>
+        <!-- << radcontextmenu-how-to-handle-item-clicks-block_3-xaml -->
+
+    </Grid>
+</Window>

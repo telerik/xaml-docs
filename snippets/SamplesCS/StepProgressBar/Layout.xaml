@@ -1,0 +1,40 @@
+<Window x:Class="WpfApplication.SamplesCS.StepProgressBar.Layout"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Layout" Height="450" Width="800">
+    <Grid>
+        <!-- >> radstepprogressbar-layout-block_1-xaml -->
+        <telerik:RadStepProgressBar SelectedIndex="1" Orientation="Vertical">
+            <telerik:RadStepProgressBarItem Content="Step 1" />
+            <telerik:RadStepProgressBarItem Content="Step 2" />
+            <telerik:RadStepProgressBarItem Content="Step 3" />
+        </telerik:RadStepProgressBar>
+        <!-- << radstepprogressbar-layout-block_1-xaml -->
+
+        <!-- >> radstepprogressbar-layout-block_2-xaml -->
+        <telerik:RadStepProgressBar SelectedIndex="1" FlowDirection="RightToLeft">
+            <telerik:RadStepProgressBarItem Content="Step 1" />
+            <telerik:RadStepProgressBarItem Content="Step 2" />
+            <telerik:RadStepProgressBarItem Content="Step 3" />
+        </telerik:RadStepProgressBar>
+        <!-- << radstepprogressbar-layout-block_2-xaml -->
+
+        <!-- >> radstepprogressbar-layout-block_3-xaml -->
+        <telerik:RadStepProgressBar SelectedIndex="1" ReverseVerticalDirection="True" Orientation="Vertical">
+            <telerik:RadStepProgressBarItem Content="Step 1" />
+            <telerik:RadStepProgressBarItem Content="Step 2" />
+            <telerik:RadStepProgressBarItem Content="Step 3" />
+        </telerik:RadStepProgressBar>
+        <!-- << radstepprogressbar-layout-block_3-xaml -->
+
+        <!-- >> radstepprogressbar-layout-block_4-xaml -->
+        <telerik:RadStepProgressBar StepSpacing="250">
+            <telerik:RadStepProgressBarItem Content="Step 1" />
+            <telerik:RadStepProgressBarItem Content="Step 2" />
+            <telerik:RadStepProgressBarItem Content="Step 3" />
+        </telerik:RadStepProgressBar>
+        <!-- << radstepprogressbar-layout-block_4-xaml -->
+
+    </Grid>
+</Window>

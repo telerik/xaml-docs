@@ -1,0 +1,30 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.FeaturesFlyoutbehavior"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Docking"
+        Title="FeaturesFlyoutbehavior" Height="450" Width="800">
+    <Grid>
+        <telerik:RadDocking>
+            <!-- >> raddocking-features-flyoutbehavior-example_1_setting_flyout_behavior-xaml -->
+            <telerik:RadDocking.FlyoutBehavior>
+                <telerik:ClickFlyoutBehavior/>
+            </telerik:RadDocking.FlyoutBehavior>
+            <!-- << raddocking-features-flyoutbehavior-example_1_setting_flyout_behavior-xaml -->
+        </telerik:RadDocking>
+
+        <telerik:RadDocking>
+            <!-- >> raddocking-features-flyoutbehavior-example_3_setting_the_custom_flyout_behavior-xaml -->
+            <telerik:RadDocking.FlyoutBehavior>
+                <local:AnimatedFlyoutBehavior/>
+            </telerik:RadDocking.FlyoutBehavior>
+            <!-- << raddocking-features-flyoutbehavior-example_3_setting_the_custom_flyout_behavior-xaml -->
+        </telerik:RadDocking>
+
+        <!-- >> raddocking-features-flyoutbehavior-example_2_setting_the_minimum_size_of_the_flyout_popup-xaml -->
+        <telerik:RadDocking FlyoutMinLength="150">
+            <!-- << raddocking-features-flyoutbehavior-example_2_setting_the_minimum_size_of_the_flyout_popup-xaml -->
+        </telerik:RadDocking>
+
+    </Grid>
+</Window>

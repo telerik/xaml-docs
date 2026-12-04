@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.PropertyGrid.FeaturesGrouping"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesGrouping" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpropertygrid-features-grouping-block_1-xaml -->
+        <telerik:RadPropertyGrid Grid.Row="0" x:Name="PropertyGrid1"
+	                          RenderMode="Flat"
+	                          AutoGeneratePropertyDefinitions="False"
+	                          IsGrouped="True">
+            <telerik:RadPropertyGrid.PropertyDefinitions>
+                <telerik:PropertyDefinition Binding="{Binding FirstName}" GroupName="Group Name" DisplayName="First Name"/>
+                <telerik:PropertyDefinition Binding="{Binding LastName}" GroupName="Group Name" DisplayName="Last Name"/>
+                <telerik:PropertyDefinition Binding="{Binding Title}" GroupName="Group Title" DisplayName="Title"/>
+                <telerik:PropertyDefinition Binding="{Binding HomePhone}" GroupName="Group Phone" DisplayName="HomePhone"/>
+            </telerik:RadPropertyGrid.PropertyDefinitions>
+        </telerik:RadPropertyGrid>
+        <!-- << radpropertygrid-features-grouping-block_1-xaml -->
+
+    </Grid>
+</Window>

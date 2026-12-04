@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.ScheduleView.FeaturesFiltering"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesFiltering" Height="450" Width="800">
+    <Grid>
+        <!-- >> radscheduleview-features-filtering-block_2-xaml -->
+        <telerik:RadScheduleView x:Name="scheduleView">
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:WeekViewDefinition AppointmentFilter="{Binding DataContext.AppointmentFilter, ElementName=scheduleView}"/>
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-filtering-block_2-xaml -->
+
+        <!-- >> radscheduleview-features-filtering-block_4-xaml -->
+        <telerik:RadScheduleView>
+            <telerik:RadScheduleView.ViewDefinitions>
+                <telerik:WeekViewDefinition OccurrenceFilter="{Binding DataContext.OccurrenceFilter, ElementName=scheduleView}"/>
+            </telerik:RadScheduleView.ViewDefinitions>
+        </telerik:RadScheduleView>
+        <!-- << radscheduleview-features-filtering-block_4-xaml -->
+
+    </Grid>
+</Window>

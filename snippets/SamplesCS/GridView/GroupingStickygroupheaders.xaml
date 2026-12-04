@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.GroupingStickygroupheaders"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GroupingStickygroupheaders" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-grouping-stickygroupheaders-example_1_enable_sticky_group_headers-xaml -->
+        <telerik:RadGridView EnableStickyGroupHeaders="True" />
+        <!-- << radgridview-grouping-stickygroupheaders-example_1_enable_sticky_group_headers-xaml -->
+
+    </Grid>
+</Window>

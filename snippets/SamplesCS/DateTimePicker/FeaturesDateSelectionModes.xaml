@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.DateTimePicker.FeaturesDateSelectionModes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDateSelectionModes" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddatetimepicker-features-date-selection-modes-example_1_setting_the_dateselectionmode_property-xaml -->
+        <telerik:RadDateTimePicker x:Name="dateTimePicker" InputMode="DatePicker" DateSelectionMode="Month"/>
+        <!-- << raddatetimepicker-features-date-selection-modes-example_1_setting_the_dateselectionmode_property-xaml -->
+
+    </Grid>
+</Window>

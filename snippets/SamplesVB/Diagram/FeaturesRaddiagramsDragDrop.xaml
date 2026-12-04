@@ -1,0 +1,147 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.FeaturesRaddiagramsDragDrop"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DiagramCodeSnippets"
+        Title="FeaturesRaddiagramsDragDrop" Height="450" Width="800">
+    <!-- >> raddiagram-features-raddiagrams-drag-drop-block_9-xaml -->
+    <Window.DataContext>
+        <local:MainViewModel />
+    </Window.DataContext>
+    <!-- << raddiagram-features-raddiagrams-drag-drop-block_9-xaml -->
+    <!-- >> raddiagram-features-raddiagrams-drag-drop-block_12-xaml -->
+    <Window.Resources>
+        <DataTemplate x:Key="ApplicationTemplate">
+            <StackPanel Orientation="Horizontal">
+                <Image Source="{Binding IconPath}" Stretch="None" />
+                <TextBlock Margin="5"
+    					   VerticalAlignment="Center"
+    					   Text="{Binding Name}" />
+            </StackPanel>
+        </DataTemplate>
+    </Window.Resources>
+    <!-- << raddiagram-features-raddiagrams-drag-drop-block_12-xaml -->
+    <Grid>
+        <Grid.Resources>
+            <!-- >> raddiagram-features-raddiagrams-drag-drop-block_4-xaml -->
+            <Style TargetType="ListBoxItem">
+                <Setter Property="telerik:DragDropManager.AllowCapturedDrag" Value="True"/>
+            </Style>
+            <!-- << raddiagram-features-raddiagrams-drag-drop-block_4-xaml -->
+        </Grid.Resources>
+        <!-- >> raddiagram-features-raddiagrams-drag-drop-block_1-xaml -->
+        <telerik:RadDiagram x:Name="xDiagram" AllowDrop="True">
+
+        </telerik:RadDiagram>
+        <!-- << raddiagram-features-raddiagrams-drag-drop-block_1-xaml -->
+
+        <!-- >> raddiagram-features-raddiagrams-drag-drop-block_3-xaml -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <ListBox x:Name="xListBox">
+                <telerik:RadDiagramShape Width="120" 
+                                            Height="50"
+                                            Content="Shape 1" />
+                <telerik:RadDiagramShape Width="120"
+                                            Height="50"
+                                            Content="Shape 2"
+                                            Geometry="{telerik:CommonShape ShapeType=CloudShape}" />
+                <telerik:RadDiagramShape Width="120"
+                                            Height="50" 
+                                            Content="Shape 3"
+                                            Geometry="{telerik:CommonShape ShapeType=EllipseShape}" />
+                <telerik:RadDiagramShape Width="120"
+                                            Height="50" 
+                                            Content="Shape 4"
+                                            Geometry="{telerik:CommonShape ShapeType=PentagonShape}" />
+            </ListBox>
+            <telerik:RadDiagram x:Name="xDiagram2" Grid.Column="1" />
+        </Grid>
+        <!-- << raddiagram-features-raddiagrams-drag-drop-block_3-xaml -->
+
+
+
+        <!-- >> raddiagram-features-raddiagrams-drag-drop-block_6-xaml -->
+        <ListBox x:Name="xListBox2">
+            <ListBox.Resources>
+                <Style TargetType="telerik:RadDiagramShape" x:Key="DraggableShapeStyle">
+                    <Setter Property="telerik:DragDropManager.AllowCapturedDrag" Value="True"/>
+                </Style>
+            </ListBox.Resources>
+            <telerik:RadDiagramShape Width="120"
+                            Height="50"
+                            Content="Shape 1"
+                            Style="{StaticResource DraggableShapeStyle}" />
+            <telerik:RadDiagramShape Width="120"
+                            Height="50"
+                            Content="Shape 2"
+                            Geometry="{telerik:CommonShape ShapeType=CloudShape}"
+                            Style="{StaticResource DraggableShapeStyle}" />
+            <telerik:RadDiagramShape Width="120"
+                            Height="50"
+                            Content="Shape 3"
+                            Geometry="{telerik:CommonShape ShapeType=EllipseShape}"
+                            Style="{StaticResource DraggableShapeStyle}" />
+            <telerik:RadDiagramShape Width="120"
+                            Height="50"
+                            Content="Shape 4"
+                            Geometry="{telerik:CommonShape ShapeType=PentagonShape}"
+                            Style="{StaticResource DraggableShapeStyle}" />
+        </ListBox>
+        <!-- << raddiagram-features-raddiagrams-drag-drop-block_6-xaml -->
+
+        <!-- >> raddiagram-features-raddiagrams-drag-drop-block_10-xaml -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <ListBox x:Name="xListBox3"
+        				 Margin="0,0,3,0"
+        				 Background="Transparent"
+        				 BorderBrush="Transparent"
+        				 BorderThickness="0"
+        				 ItemsSource="{Binding AllApplications}"
+        				 telerik:StyleManager.Theme="Windows8">
+                <ListBox.ItemContainerStyle>
+                    <Style TargetType="ListBoxItem">
+                        <Setter Property="telerik:DragDropManager.AllowCapturedDrag" Value="True" />
+                    </Style>
+                </ListBox.ItemContainerStyle>
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Width="150">
+                            <Grid.RowDefinitions>
+                                <RowDefinition />
+                                <RowDefinition />
+                                <RowDefinition />
+                            </Grid.RowDefinitions>
+                            <Image Grid.Row="0"
+        							   Width="32"
+        							   Height="32"
+        							   Margin="0 0 5 0"
+        							   HorizontalAlignment="Center"
+        							   Source="{Binding IconPath}" />
+                            <TextBlock Grid.Row="1"
+        								   HorizontalAlignment="Center"
+        								   FontWeight="Bold"
+        								   Text="{Binding Name}" />
+                            <TextBlock Grid.Row="2"
+        								   HorizontalAlignment="Center"
+        								   Text="{Binding Author}" />
+                        </Grid>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+
+            <telerik:RadDiagram x:Name="xDiagram3"
+        							Grid.Column="2"
+        							AllowDrop="True" />
+        </Grid>
+        <!-- << raddiagram-features-raddiagrams-drag-drop-block_10-xaml -->
+
+    </Grid>
+</Window>

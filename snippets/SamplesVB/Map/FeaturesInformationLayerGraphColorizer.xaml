@@ -1,0 +1,29 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesInformationLayerGraphColorizer"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesInformationLayerGraphColorizer" Height="450" Width="800">
+    <Grid>
+        <telerik:RadMap>
+            <telerik:InformationLayer>
+
+                <!-- >> radmap-features-information-layer-graph-colorizer-block_1-xaml -->
+                <telerik:InformationLayer.Colorizer>
+                    <telerik:GraphColoriser>
+                        <telerik:GraphColoriser.ShapeFillCollection>
+                            <telerik:MapShapeFill Fill="Green" Stroke="#B1946D" StrokeThickness="1" />
+                            <telerik:MapShapeFill Fill="Blue" Stroke="#B1946D" StrokeThickness="1" />
+                            <telerik:MapShapeFill Fill="Yellow" Stroke="#B1946D" StrokeThickness="1" />
+                            <telerik:MapShapeFill Fill="Orange" Stroke="#B1946D" StrokeThickness="1" />
+                            <telerik:MapShapeFill Fill="Aqua" Stroke="#B1946D" StrokeThickness="1" />
+                        </telerik:GraphColoriser.ShapeFillCollection>
+                        <telerik:GraphColoriser.HighlightFillCollection>
+                            <telerik:MapShapeFill Fill="Red" Stroke="#B1946D" StrokeThickness="1" />
+                        </telerik:GraphColoriser.HighlightFillCollection>
+                    </telerik:GraphColoriser>
+                </telerik:InformationLayer.Colorizer>
+                <!-- << radmap-features-information-layer-graph-colorizer-block_1-xaml -->
+            </telerik:InformationLayer>
+        </telerik:RadMap>
+    </Grid>
+</Window>

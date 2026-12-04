@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.EventsExportEvents"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="EventsExportEvents" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-events-export-events-example_1_subscribe_to_events_declaratively-xaml -->
+        <telerik:RadGridView x:Name="RadGridView1"
+                     ElementExporting="RadGridView1_ElementExporting"
+                     ElementExported="RadGridView1_ElementExported" />
+        <!-- << radgridview-events-export-events-example_1_subscribe_to_events_declaratively-xaml -->
+
+    </Grid>
+</Window>

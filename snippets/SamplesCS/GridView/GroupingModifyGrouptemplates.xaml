@@ -1,0 +1,78 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.GroupingModifyGrouptemplates"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GroupingModifyGrouptemplates" Height="450" Width="800">
+    <Grid>
+        <Grid.Resources>
+            <!-- >> radgridview-grouping-modify-grouptemplates-hiding_the_aggregates_in_the_group_row-xaml -->
+            <!--If you are using the NoXaml binaries, you should based the style on the default one like so-->
+            <!-- <Style TargetType="telerik:GroupHeaderRow" BasedOn="{StaticResource GroupHeaderRowStyle}">-->
+            <Style TargetType="telerik:GroupHeaderRow">
+                <Setter Property="ShowHeaderAggregates" Value="False" />
+            </Style>
+            <!-- << radgridview-grouping-modify-grouptemplates-hiding_the_aggregates_in_the_group_row-xaml -->
+        </Grid.Resources>
+        
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn>
+                    <!-- >> radgridview-grouping-modify-grouptemplates-setting_the_gridviewdatacolumn_groupheadertemplate-xaml -->
+                    <telerik:GridViewDataColumn.GroupHeaderTemplate>
+                        <DataTemplate>
+                            <StackPanel>
+                                <TextBlock Foreground="#FFED7971" Text="Test Key" />
+                                <TextBlock Foreground="#FFED7971" Text="{Binding Column.Header}" />
+                                <TextBlock Foreground="#FFED7971" Text="{Binding Group.Key}" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </telerik:GridViewDataColumn.GroupHeaderTemplate>
+                    <!-- << radgridview-grouping-modify-grouptemplates-setting_the_gridviewdatacolumn_groupheadertemplate-xaml -->
+                </telerik:GridViewDataColumn>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <!-- >> radgridview-grouping-modify-grouptemplates-setting_the_radgridview_groupheadertemplate-xaml -->
+            <telerik:RadGridView.GroupHeaderTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <TextBlock Foreground="#FFED7971" Text="Test Key" />
+                        <TextBlock Foreground="#FFED7971" Text="{Binding Column.Header}" />
+                        <TextBlock Foreground="#FFED7971" Text="{Binding Group.Key}" />
+                    </StackPanel>
+                </DataTemplate>
+            </telerik:RadGridView.GroupHeaderTemplate>
+            <!-- << radgridview-grouping-modify-grouptemplates-setting_the_radgridview_groupheadertemplate-xaml -->
+        </telerik:RadGridView>
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn>
+                    <!-- >> radgridview-grouping-modify-grouptemplates-setting_the_gridviewdatacolumn_groupfootertemplate-xaml -->
+                    <telerik:GridViewDataColumn.GroupFooterTemplate>
+                        <DataTemplate>
+                            <telerik:AggregateResultsList ItemsSource="{Binding}">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <StackPanel Orientation="Horizontal"
+                  VerticalAlignment="Center" >
+                                            <TextBlock VerticalAlignment="Center" Text="{Binding Caption}" />
+                                            <TextBlock VerticalAlignment="Center" Text="{Binding FormattedValue, StringFormat=' {0:hh\\:mm}'}" />
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </telerik:AggregateResultsList>
+                        </DataTemplate>
+                    </telerik:GridViewDataColumn.GroupFooterTemplate>
+                    <!-- << radgridview-grouping-modify-grouptemplates-setting_the_gridviewdatacolumn_groupfootertemplate-xaml -->
+                </telerik:GridViewDataColumn>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        
+        <!-- >> radgridview-grouping-modify-grouptemplates-setting_the_groupheaderrowminheight_property-xaml -->
+        <telerik:RadGridView GroupHeaderRowMinHeight="20"/>
+        <!-- << radgridview-grouping-modify-grouptemplates-setting_the_groupheaderrowminheight_property-xaml -->
+
+    </Grid>
+</Window>

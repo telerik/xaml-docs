@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.RibbonView.StylingAndAppearanceStylingControllingAppearance"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylingAndAppearanceStylingControllingAppearance" Height="450" Width="800">
+    <Grid>
+        <!-- >> radribbonview-styling-and-appearance-styling-controlling-appearance-block_1-xaml -->
+        <telerik:RadRibbonView ContentHeight="120"
+						   Title="Document1"
+						   ApplicationName="Telerik Word">
+
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-styling-and-appearance-styling-controlling-appearance-block_1-xaml -->
+
+    </Grid>
+</Window>

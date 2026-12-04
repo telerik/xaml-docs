@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsColumntypesColumnTypesDynamicHyperlinkColumn"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsColumntypesColumnTypesDynamicHyperlinkColumn" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-columntypes-column-types-dynamic-hyperlink-column-example_1_define_gridviewdynamichyperlinkcolumn_in_xaml-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                         AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+        		<!-- The value of the MiddleUrlPart property will go to the {0} placeholder and the value of the EndUrlPart will go to the {1} placeholder-->
+                <telerik:GridViewDynamicHyperlinkColumn DataMemberBinding="{Binding Name}"
+                                 NavigateUrlMemberPaths="MiddleUrlPart, EndUrlPart"
+                                 NavigateUrlFormatString="{} http://oficialleaguesite.com/{0}/{1}"
+                                 TargetName="_blank" />
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-columntypes-column-types-dynamic-hyperlink-column-example_1_define_gridviewdynamichyperlinkcolumn_in_xaml-xaml -->
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-columntypes-column-types-dynamic-hyperlink-column-example_2_define_navigate_url_without_additional_format-xaml -->
+                <telerik:GridViewDynamicHyperlinkColumn 
+                 DataMemberBinding="{Binding Name}"
+                 NavigateUrlMemberPaths="TeamUrl"
+                 NavigateUrlFormatString="{} {0}"
+                 TargetName="_blank" />
+                <!-- << radgridview-columns-columntypes-column-types-dynamic-hyperlink-column-example_2_define_navigate_url_without_additional_format-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+
+    </Grid>
+</Window>

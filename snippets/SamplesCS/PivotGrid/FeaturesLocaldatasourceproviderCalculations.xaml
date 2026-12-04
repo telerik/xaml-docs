@@ -1,0 +1,136 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesLocaldatasourceproviderCalculations"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="FeaturesLocaldatasourceproviderCalculations" Height="450" Width="800">
+    <Grid>
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-calculations-block_1-xaml -->
+                        <pivot:PropertyAggregateDescription PropertyName="Price" AggregateFunction="Sum">
+                            <pivot:PropertyAggregateDescription.TotalFormat>
+                                <pivot:DifferenceFrom Axis="Rows" Level="0" GroupName="Pen"></pivot:DifferenceFrom>
+                            </pivot:PropertyAggregateDescription.TotalFormat>
+                        </pivot:PropertyAggregateDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-calculations-block_1-xaml -->
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-calculations-block_3-xaml -->
+                        <pivot:PropertyAggregateDescription PropertyName="Price" AggregateFunction="Sum">
+                            <pivot:PropertyAggregateDescription.TotalFormat>
+                                <pivot:DifferenceFromNext Axis="Rows" Level="0"/>
+                            </pivot:PropertyAggregateDescription.TotalFormat>
+                        </pivot:PropertyAggregateDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-calculations-block_3-xaml -->
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-calculations-block_5-xaml -->
+                        <pivot:PropertyAggregateDescription PropertyName="Price" AggregateFunction="Sum">
+                            <pivot:PropertyAggregateDescription.TotalFormat>
+                                <pivot:PercentDifferenceFrom Axis="Rows" Level="0" GroupName="Pen"/>
+                            </pivot:PropertyAggregateDescription.TotalFormat>
+                        </pivot:PropertyAggregateDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-calculations-block_5-xaml -->
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-calculations-block_7-xaml -->
+                        <pivot:PropertyAggregateDescription PropertyName="Price" AggregateFunction="Sum">
+                            <pivot:PropertyAggregateDescription.TotalFormat>
+                                <pivot:Index/>
+                            </pivot:PropertyAggregateDescription.TotalFormat>
+                        </pivot:PropertyAggregateDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-calculations-block_7-xaml -->
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-calculations-block_9-xaml -->
+                        <pivot:PropertyAggregateDescription PropertyName="Price" AggregateFunction="Sum">
+                            <pivot:PropertyAggregateDescription.TotalFormat>
+                                <pivot:RunningTotalsIn Axis="Rows" Level="0"/>
+                            </pivot:PropertyAggregateDescription.TotalFormat>
+                        </pivot:PropertyAggregateDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-calculations-block_9-xaml -->
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-calculations-block_11-xaml -->
+                        <pivot:PropertyAggregateDescription PropertyName="Price" AggregateFunction="Sum">
+                            <pivot:PropertyAggregateDescription.TotalFormat>
+                                <pivot:PercentRunningTotalsIn Axis="Rows" Level="0"/>
+                            </pivot:PropertyAggregateDescription.TotalFormat>
+                        </pivot:PropertyAggregateDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-calculations-block_11-xaml -->
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-calculations-block_13-xaml -->
+                        <pivot:PropertyAggregateDescription PropertyName="Price" AggregateFunction="Sum">
+                            <pivot:PropertyAggregateDescription.TotalFormat>
+                                <pivot:RankTotals Axis="Rows" Level="0"/>
+                            </pivot:PropertyAggregateDescription.TotalFormat>
+                        </pivot:PropertyAggregateDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-calculations-block_13-xaml -->
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+        <pivot:RadPivotGrid>
+            <pivot:RadPivotGrid.DataProvider>
+                <pivot:LocalDataSourceProvider>
+                    <pivot:LocalDataSourceProvider.AggregateDescriptions>
+                        <!-- >> radpivotgrid-features-localdatasourceprovider-calculations-block_15-xaml -->
+                        <pivot:PropertyAggregateDescription PropertyName="Price" AggregateFunction="Sum">
+                            <pivot:PropertyAggregateDescription.TotalFormat>
+                                <pivot:DifferenceFrom Axis="Rows" Level="0" GroupName="Pen"></pivot:DifferenceFrom>
+                            </pivot:PropertyAggregateDescription.TotalFormat>
+                        </pivot:PropertyAggregateDescription>
+                        <!-- << radpivotgrid-features-localdatasourceprovider-calculations-block_15-xaml -->
+                    </pivot:LocalDataSourceProvider.AggregateDescriptions>
+                </pivot:LocalDataSourceProvider>
+            </pivot:RadPivotGrid.DataProvider>
+        </pivot:RadPivotGrid>
+
+    </Grid>
+</Window>

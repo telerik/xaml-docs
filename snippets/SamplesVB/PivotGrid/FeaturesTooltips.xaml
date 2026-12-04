@@ -1,0 +1,91 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesTooltips"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="FeaturesTooltips" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpivotgrid-features-tooltips-block_1-xaml -->
+        <Grid.Resources>
+            <Style x:Key="CellToolTip" TargetType="ToolTip">
+                <Setter Property="ContentTemplate">
+                    <Setter.Value>
+                        <DataTemplate>
+                            <TextBlock  Text="This is CellToolTip"/>
+                        </DataTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+
+            <Style x:Key="RowToolTip" TargetType="ToolTip">
+                <Setter Property="ContentTemplate">
+                    <Setter.Value>
+                        <DataTemplate>
+                            <TextBlock  Text="This is RowToolTip"/>
+                        </DataTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+
+            <Style x:Key="ColumnToolTip" TargetType="ToolTip">
+                <Setter Property="ContentTemplate">
+                    <Setter.Value>
+                        <DataTemplate>
+                            <TextBlock  Text="This is ColumnToolTip"/>
+                        </DataTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+        </Grid.Resources>
+
+        <Grid>
+            <pivot:RadPivotGrid Name="radPivotGrid1"
+	                        RowGroupTooltipStyle="{StaticResource RowToolTip}"
+	                        CellTooltipStyle="{StaticResource CellToolTip}"
+	                        ColumnGroupTooltipStyle="{StaticResource ColumnToolTip}"/>
+        </Grid>
+        <!-- << radpivotgrid-features-tooltips-block_1-xaml -->
+
+        <!-- >> radpivotgrid-features-tooltips-block_2-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <Style x:Key="CellToolTip" TargetType="ToolTip">
+                    <Setter Property="ContentTemplate">
+                        <Setter.Value>
+                            <DataTemplate>
+                                <TextBlock  Text="This is CellToolTip"/>
+                            </DataTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+
+                <Style x:Key="RowToolTip" TargetType="ToolTip">
+                    <Setter Property="ContentTemplate">
+                        <Setter.Value>
+                            <DataTemplate>
+                                <TextBlock  Text="This is RowToolTip"/>
+                            </DataTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+
+                <Style x:Key="ColumnToolTip" TargetType="ToolTip">
+                    <Setter Property="ContentTemplate">
+                        <Setter.Value>
+                            <DataTemplate>
+                                <TextBlock  Text="This is ColumnToolTip"/>
+                            </DataTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </Grid.Resources>
+            <Grid>
+                <pivot:RadPivotGrid Name="radPivotGrid2"
+	                        RowGroupTooltipStyle="{StaticResource RowToolTip}"
+	                        CellTooltipStyle="{StaticResource CellToolTip}"
+	                        ColumnGroupTooltipStyle="{StaticResource ColumnToolTip}"/>
+            </Grid>
+        </Grid>
+        <!-- << radpivotgrid-features-tooltips-block_2-xaml -->
+
+    </Grid>
+</Window>

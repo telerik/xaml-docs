@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.FluidContentControl.Transitions"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Transitions" Height="450" Width="800">
+    <Grid>
+        <!-- >> radfluidcontentcontrol-transitions-example_1_setting_transition_in_xaml-xaml -->
+        <telerik:RadFluidContentControl x:Name="radFluidContentControl" 
+        							    TransitionDuration="0:0:0.500">
+            <telerik:RadFluidContentControl.Transition>
+                <telerik:MotionBlurredZoomTransition />
+            </telerik:RadFluidContentControl.Transition>
+        </telerik:RadFluidContentControl>
+        <!-- << radfluidcontentcontrol-transitions-example_1_setting_transition_in_xaml-xaml -->
+
+    </Grid>
+</Window>

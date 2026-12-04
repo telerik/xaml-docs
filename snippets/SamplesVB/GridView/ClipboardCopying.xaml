@@ -1,0 +1,12 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ClipboardCopying"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ClipboardCopying" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-clipboard-copying-example_2_setting_the_clipboardcopymode_in_xaml-xaml -->
+        <telerik:RadGridView ClipboardCopyMode="Cells, Header" />
+        <!-- << radgridview-clipboard-copying-example_2_setting_the_clipboardcopymode_in_xaml-xaml -->
+
+    </Grid>
+</Window>

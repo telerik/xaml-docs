@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.AutoSuggestBox.AppearanceCustomizeTextbox"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AppearanceCustomizeTextbox" Height="450" Width="800">
+    <Grid>
+        <!-- >> radautosuggestbox-appearance-customize-textbox-example_1_setting_textboxstyle-xaml -->
+        <telerik:RadAutoSuggestBox Foreground="Red">
+            <telerik:RadAutoSuggestBox.TextBoxStyle>
+                <!-- The BasedOn property is required when using NoXaml dlls. Otherwise, remove the setting. -->
+                <Style TargetType="telerik:RadWatermarkTextBox" BasedOn="{StaticResource RadWatermarkTextBoxStyle}">
+                    <Setter Property="Opacity" Value="0.5" />
+                    <Setter Property="FontWeight" Value="Bold" />
+                </Style>
+            </telerik:RadAutoSuggestBox.TextBoxStyle>
+        </telerik:RadAutoSuggestBox>
+        <!-- << radautosuggestbox-appearance-customize-textbox-example_1_setting_textboxstyle-xaml -->
+
+    </Grid>
+</Window>

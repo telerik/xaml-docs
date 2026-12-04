@@ -1,0 +1,16 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.SortingMultipleColumnSorting"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SortingMultipleColumnSorting" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-sorting-multiple-column-sorting-setting_the_modifier_key_to_the_ctrl_key_for_the_multi_column_sorting-xaml -->
+        <telerik:RadGridView ItemsSource="{Binding Clubs}" MultipleColumnSortModifiers="Ctrl"/>
+        <!-- << radgridview-sorting-multiple-column-sorting-setting_the_modifier_key_to_the_ctrl_key_for_the_multi_column_sorting-xaml -->
+
+        <!-- >> radgridview-sorting-multiple-column-sorting-setting_multiple_modifier_keys_to_the_multiplecolumnsortmodifiers_property-xaml -->
+        <telerik:RadGridView ItemsSource="{Binding Clubs}" MultipleColumnSortModifiers="Ctrl+Shift"/>
+        <!-- << radgridview-sorting-multiple-column-sorting-setting_multiple_modifier_keys_to_the_multiplecolumnsortmodifiers_property-xaml -->
+
+    </Grid>
+</Window>

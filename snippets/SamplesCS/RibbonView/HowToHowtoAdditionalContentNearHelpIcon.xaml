@@ -1,0 +1,20 @@
+<Window x:Class="WpfApplication.SamplesCS.RibbonView.HowToHowtoAdditionalContentNearHelpIcon"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="HowToHowtoAdditionalContentNearHelpIcon" Height="450" Width="800">
+    <Grid>
+        <!-- >> radribbonview-how-to-howto-additional-content-near-help-icon-block_1-xaml -->
+        <telerik:RadRibbonView x:Name="xRibbonView" HelpButtonVisibility="Visible">
+            <telerik:RadRibbonView.TabStripAdditionalContent>
+                <StackPanel Orientation="Horizontal">
+                    <Button Content="1"/>
+                    <Button Content="2"/>
+                    <Button Content="3"/>
+                </StackPanel>
+            </telerik:RadRibbonView.TabStripAdditionalContent>
+        </telerik:RadRibbonView>
+        <!-- << radribbonview-how-to-howto-additional-content-near-help-icon-block_1-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,42 @@
+<Window x:Class="WpfApplication.SamplesCS.ColorPicker.DataBinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="DataBinding" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcolorpicker-data-binding-data_binding_the_properties-xaml -->
+        <telerik:RadColorPicker SelectedColor="{Binding SelectedColor, Mode=TwoWay}"							
+        			HeaderPaletteItemsSource="{Binding HeaderPaletteColors}" 
+        			MainPaletteItemsSource="{Binding MainPaletteColors}"                             
+        			StandardPaletteItemsSource="{Binding StandardPaletteColors}"/>
+        <!-- << radcolorpicker-data-binding-data_binding_the_properties-xaml -->
+
+        <!-- >> radcolorpicker-data-binding-setting_the_colorpropertypath-xaml -->
+        <!-- this is required only if the palette items sources contain objects that are not of type System.Windows.Media.Color -->
+        <telerik:RadColorPicker ColorPropertyPath="MyColorProperty"/>
+        <!-- << radcolorpicker-data-binding-setting_the_colorpropertypath-xaml -->
+
+        <!-- >> radcolorpicker-data-binding-setting_the_paletteitemstemplate-xaml -->
+        <telerik:RadColorPicker SelectedColor="{Binding SelectedColor, Mode=TwoWay}"                         
+        			HeaderPaletteItemsSource="{Binding HeaderPaletteColors}" 
+        			MainPaletteItemsSource="{Binding MainPaletteColors}"                             
+        			StandardPaletteItemsSource="{Binding StandardPaletteColors}">
+            <telerik:RadColorPicker.PaletteItemsTemplate>
+                <DataTemplate>
+                    <Path Margin="2" 
+        				  Data="M8,6 C8.55,6 9,6.44 9,7 C9,7.55 8.55,8 8,8 
+        						C7.44,8 7,7.55 7,7 C7,6.44 7.44,6 8,6 z M3,0 
+        						L8,4 C6.34,4 5,5.34 5,7 C5,8.65 6.34,10 8,10 
+        						C9.65,10 11,8.65 11,7 C11,5.34 9.65,4 8,4 L13,0 
+        						L11,6 L16,10 L10,10 L8,16 L6,10 L0,10 L5,6 z ">
+                        <Path.Fill>
+                            <SolidColorBrush Color="{Binding}" />
+                        </Path.Fill>
+                    </Path>
+                </DataTemplate>
+            </telerik:RadColorPicker.PaletteItemsTemplate>
+        </telerik:RadColorPicker>
+        <!-- << radcolorpicker-data-binding-setting_the_paletteitemstemplate-xaml -->
+
+    </Grid>
+</Window>

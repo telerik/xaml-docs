@@ -1,0 +1,42 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.PopulatingWithDataDataBindingToXml"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:example="clr-namespace:WpfApplication.SamplesCS.TreeView"
+        Title="PopulatingWithDataDataBindingToXml" Height="450" Width="800">
+    <Grid>
+
+        <UserControl>
+            <!-- >> radtreeview-populating-with-data-data-binding-to-xml-block_8-xaml -->
+            <UserControl.Resources>
+
+                <example:RadTreeViewXmlDataSource x:Key="treeViewData"
+				Source="RadTreeViewBindingToXml.xml"/>
+
+                <!--Create HierarchicalDataTemplate-->
+
+            </UserControl.Resources>
+            <!-- << radtreeview-populating-with-data-data-binding-to-xml-block_8-xaml -->
+            <Grid/>
+        </UserControl>
+
+        <UserControl>
+            <!-- >> radtreeview-populating-with-data-data-binding-to-xml-block_9-xaml -->
+            <UserControl.Resources>
+                <example:RadTreeViewXmlDataSource x:Key="treeViewData"
+				Source="RadTreeViewBindingToXml.xml"/>
+                <HierarchicalDataTemplate x:Key="Item" ItemsSource="{Binding Items}">
+                    <TextBlock Text="{Binding Header}" />
+                </HierarchicalDataTemplate>
+            </UserControl.Resources>
+            <!-- << radtreeview-populating-with-data-data-binding-to-xml-block_9-xaml -->
+
+            <!-- >> radtreeview-populating-with-data-data-binding-to-xml-block_10-xaml -->
+            <telerik:RadTreeView
+			ItemTemplate="{StaticResource Item}"
+			ItemsSource="{Binding Source={StaticResource treeViewData}}"/>
+            <!-- << radtreeview-populating-with-data-data-binding-to-xml-block_10-xaml -->
+        </UserControl>
+
+    </Grid>
+</Window>

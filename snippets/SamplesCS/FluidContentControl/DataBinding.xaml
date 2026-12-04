@@ -1,0 +1,83 @@
+<Window x:Class="WpfApplication.SamplesCS.FluidContentControl.DataBinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="DataBinding" Height="450" Width="800">
+    <Grid>
+        <!-- >> radfluidcontentcontrol-data-binding-example_4_setting_up_the_control-xaml -->
+        <telerik:RadFluidContentControl x:Name="radFluidContentControl"
+        								ContentChangeMode="Manual"
+        								State="{Binding State}"
+        								SmallContent="{Binding SmallContent}"
+        								Content="{Binding NormalContent}" 
+        								LargeContent="{Binding LargeContent}">
+            <telerik:RadFluidContentControl.SmallContentTemplate>
+                <DataTemplate>
+                    <Border Background="Bisque">
+                        <TextBlock Text="{Binding}" VerticalAlignment="Center" TextAlignment="Center" />
+                    </Border>
+                </DataTemplate>
+            </telerik:RadFluidContentControl.SmallContentTemplate>
+            <telerik:RadFluidContentControl.ContentTemplate>
+                <DataTemplate>
+                    <Border Background="Olive">
+                        <TextBlock Text="{Binding}" VerticalAlignment="Center" TextAlignment="Center" />
+                    </Border>
+                </DataTemplate>
+            </telerik:RadFluidContentControl.ContentTemplate>
+            <telerik:RadFluidContentControl.LargeContentTemplate>
+                <DataTemplate>
+                    <Border Background="LightGoldenrodYellow">
+                        <TextBlock Text="{Binding}" VerticalAlignment="Center" TextAlignment="Center" />
+                    </Border>
+                </DataTemplate>
+            </telerik:RadFluidContentControl.LargeContentTemplate>
+        </telerik:RadFluidContentControl>
+        <!-- << radfluidcontentcontrol-data-binding-example_4_setting_up_the_control-xaml -->
+
+        <!-- >> radfluidcontentcontrol-data-binding-example_5_setting_up_the_control-xaml -->
+        <Grid x:Name="gridPanel">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition />
+            </Grid.ColumnDefinitions>
+            <ComboBox SelectedValue="{Binding State, Mode=TwoWay}" SelectedValuePath="Content" 
+        			  VerticalAlignment="Top" Margin="20 0 20 0">
+                <ComboBoxItem Content="{x:Static telerik:FluidContentControlState.Small}" />
+                <ComboBoxItem Content="{x:Static telerik:FluidContentControlState.Normal}" />
+                <ComboBoxItem Content="{x:Static telerik:FluidContentControlState.Large}" />
+            </ComboBox>
+            <telerik:RadFluidContentControl x:Name="contentControl"
+                                               Grid.Column="1"
+                                               ContentChangeMode="Manual"
+                                               State="{Binding State}"
+                                               SmallContent="{Binding SmallContent}"
+                                               Content="{Binding NormalContent}" 
+                                               LargeContent="{Binding LargeContent}">
+                <telerik:RadFluidContentControl.SmallContentTemplate>
+                    <DataTemplate>
+                        <Border Background="Bisque">
+                            <TextBlock Text="{Binding}" VerticalAlignment="Center" TextAlignment="Center" />
+                        </Border>
+                    </DataTemplate>
+                </telerik:RadFluidContentControl.SmallContentTemplate>
+                <telerik:RadFluidContentControl.ContentTemplate>
+                    <DataTemplate>
+                        <Border Background="Olive">
+                            <TextBlock Text="{Binding}" VerticalAlignment="Center" TextAlignment="Center" />
+                        </Border>
+                    </DataTemplate>
+                </telerik:RadFluidContentControl.ContentTemplate>
+                <telerik:RadFluidContentControl.LargeContentTemplate>
+                    <DataTemplate>
+                        <Border Background="LightGoldenrodYellow">
+                            <TextBlock Text="{Binding}" VerticalAlignment="Center" TextAlignment="Center" />
+                        </Border>
+                    </DataTemplate>
+                </telerik:RadFluidContentControl.LargeContentTemplate>
+            </telerik:RadFluidContentControl>
+        </Grid>
+        <!-- << radfluidcontentcontrol-data-binding-example_5_setting_up_the_control-xaml -->
+
+    </Grid>
+</Window>

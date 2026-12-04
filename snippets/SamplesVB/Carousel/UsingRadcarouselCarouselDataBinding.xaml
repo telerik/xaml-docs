@@ -1,0 +1,32 @@
+<Window x:Class="WpfApplication.SamplesCS.Carousel.UsingRadcarouselCarouselDataBinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="UsingRadcarouselCarouselDataBinding" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcarousel-using-radcarousel-carousel-data-binding-example_3_setting_itemssource_through_xaml-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <ObjectDataProvider x:Key="objectDataProvider" ObjectType="{x:Type sys:Object}" MethodName="ToString" />
+            </Grid.Resources>
+            <telerik:RadCarousel Name="RadCarousel1"
+        	      ItemsSource="{Binding Source={StaticResource objectDataProvider}}">
+            </telerik:RadCarousel>
+        </Grid>
+        <!-- << radcarousel-using-radcarousel-carousel-data-binding-example_3_setting_itemssource_through_xaml-xaml -->
+
+        <!-- >> radcarousel-using-radcarousel-carousel-data-binding-example_4_incorrectly_setting_itemssource_through_xaml-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <ObjectDataProvider x:Key="objectDataProviderIncorrect" ObjectType="{x:Type sys:Object}" MethodName="ToString" />
+            </Grid.Resources>
+            <telerik:RadCarousel Name="RadCarouselIncorrect"
+        	      ItemsSource="{StaticResource objectDataProviderIncorrect}">
+            </telerik:RadCarousel>
+        </Grid>
+        <!-- << radcarousel-using-radcarousel-carousel-data-binding-example_4_incorrectly_setting_itemssource_through_xaml-xaml -->
+
+
+    </Grid>
+</Window>

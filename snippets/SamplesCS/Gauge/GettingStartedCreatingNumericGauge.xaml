@@ -1,0 +1,62 @@
+<Window x:Class="WpfApplication.SamplesCS.Gauge.GettingStartedCreatingNumericGauge"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStartedCreatingNumericGauge" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgauge-getting-started-creating-numeric-gauge-example_1_creating_radhorizontallineargauge_with_a_numericscale-xaml -->
+        <telerik:RadHorizontalLinearGauge Width="200" Height="50">
+            <telerik:NumericScale Min="0" Max="999">
+            </telerik:NumericScale>
+        </telerik:RadHorizontalLinearGauge>
+        <!-- << radgauge-getting-started-creating-numeric-gauge-example_1_creating_radhorizontallineargauge_with_a_numericscale-xaml -->
+
+        <!-- >> radgauge-getting-started-creating-numeric-gauge-example_2_adding_indicators-xaml -->
+        <telerik:RadHorizontalLinearGauge Width="200" Height="50">
+            <telerik:NumericScale Min="0" Max="999">
+                <telerik:NumericScale.Indicators>
+                    <telerik:NumericIndicator telerik:ScaleObject.RelativeX="0.05"
+                                        telerik:ScaleObject.RelativeY="0.05"
+                                        telerik:ScaleObject.RelativeHeight="0.9*"
+                                        telerik:ScaleObject.RelativeWidth="0.9*"
+                                        FontSize="30">
+                        <telerik:NumericIndicator.Positions>
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                        </telerik:NumericIndicator.Positions>
+                    </telerik:NumericIndicator>
+                </telerik:NumericScale.Indicators>
+            </telerik:NumericScale>
+        </telerik:RadHorizontalLinearGauge>
+        <!-- << radgauge-getting-started-creating-numeric-gauge-example_2_adding_indicators-xaml -->
+
+        <!-- >> radgauge-getting-started-creating-numeric-gauge-example_3_setting_indicator_s_position-xaml -->
+        <telerik:RadHorizontalLinearGauge Width="200" Height="50">
+            <telerik:NumericScale Min="0" Max="999">
+                <telerik:NumericScale.Indicators>
+                    <telerik:NumericIndicator telerik:ScaleObject.RelativeX="0.05"
+                                        telerik:ScaleObject.RelativeY="0.05"
+                                        telerik:ScaleObject.RelativeHeight="0.9*"
+                                        telerik:ScaleObject.RelativeWidth="0.9*"
+                                        FontSize="30"
+                                        Value="100">
+                        <telerik:NumericIndicator.Positions>
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                            <telerik:FontNumberPosition Background="#FFD6D4D4" />
+                        </telerik:NumericIndicator.Positions>
+                    </telerik:NumericIndicator>
+                </telerik:NumericScale.Indicators>
+            </telerik:NumericScale>
+        </telerik:RadHorizontalLinearGauge>
+        <!-- << radgauge-getting-started-creating-numeric-gauge-example_3_setting_indicator_s_position-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,17 @@
+<Window x:Class="WpfApplication.SamplesCS.PivotGrid.FeaturesColumnResizing"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" xmlns:pivot="http://schemas.telerik.com/2008/xaml/presentation/pivot"
+        Title="FeaturesColumnResizing" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpivotgrid-features-column-resizing-block_1-xaml -->
+        <pivot:RadPivotGrid x:Name="pivotGrid" CanUserResizeColumns="True" />
+        <!-- << radpivotgrid-features-column-resizing-block_1-xaml -->
+
+        <!-- >> radpivotgrid-features-column-resizing-block_3-xaml -->
+        <pivot:RadPivotGrid x:Name="pivotGrid1" CanUserResizeColumns="True"
+                        MinimumResizeWidth="50" MaximumResizeWidth="150"  />
+        <!-- << radpivotgrid-features-column-resizing-block_3-xaml -->
+
+    </Grid>
+</Window>

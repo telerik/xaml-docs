@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.Webcam.FeaturesErrors"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesErrors" Height="450" Width="800">
+    <Grid>
+        <!-- >> radwebcam-features-errors-block_2-xaml -->
+        <telerik:RadWebCam>
+            <telerik:RadWebCam.CameraErrorContentTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding Message}" 
+						   Background="#5D6B99" 
+						   Foreground="White"
+						   Padding="10" />
+                </DataTemplate>
+            </telerik:RadWebCam.CameraErrorContentTemplate>
+        </telerik:RadWebCam>
+        <!-- << radwebcam-features-errors-block_2-xaml -->
+
+    </Grid>
+</Window>

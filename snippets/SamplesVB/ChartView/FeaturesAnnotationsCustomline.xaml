@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.FeaturesAnnotationsCustomline"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesAnnotationsCustomline" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-features-annotations-customline-block_1-xaml -->
+        <telerik:CartesianCustomLineAnnotation HorizontalFrom="0.5" VerticalFrom="1.5" 
+                                               HorizontalTo="1.5" VerticalTo="0.0"/>
+
+        <telerik:CartesianCustomLineAnnotation HorizontalFrom="0.0" VerticalFrom="2.25"
+                                               HorizontalTo="3.75" VerticalTo="2.25"
+                                               Stroke="CornflowerBlue" 
+                                               StrokeThickness="3"
+                                               DashArray="8 4 2 3"/>
+
+        <telerik:CartesianCustomLineAnnotation HorizontalFrom="3.5" VerticalFrom="0.25"
+                                               HorizontalTo="3.5"  VerticalTo="3.75"
+                                               Stroke="Orange"
+                                               StrokeThickness="2"
+                                               ZIndex="-200"/>
+        <!-- << radchartview-features-annotations-customline-block_1-xaml -->
+
+    </Grid>
+</Window>

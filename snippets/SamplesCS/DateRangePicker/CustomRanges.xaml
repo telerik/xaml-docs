@@ -1,0 +1,11 @@
+<Window x:Class="WpfApplication.SamplesCS.DateRangePicker.CustomRanges"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="CustomRanges" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddaterangepicker-custom-ranges-hiding_the_date_ranges_panel-cs -->
+        <telerik:RadDateRangePicker IsDefaultRangesPanelVisible="False" />
+        <!-- << raddaterangepicker-custom-ranges-hiding_the_date_ranges_panel-cs -->
+    </Grid>
+</Window>

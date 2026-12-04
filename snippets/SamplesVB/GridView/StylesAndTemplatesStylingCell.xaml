@@ -1,0 +1,31 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.StylesAndTemplatesStylingCell"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesStylingCell" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-styles-and-templates-styling-cell-setting_a_column_s_cellstyle-xaml -->
+        <Grid>
+               <Grid.Resources>
+                   <!-- If you use NoXaml dlls set the BasedOn property of the Style: BasedOn="{StaticResource GridViewCellStyle}" -->
+                   <Style x:Key="GridViewCellStyle" TargetType="telerik:GridViewCell">
+                       <Setter Property="VerticalContentAlignment" Value="Top"/>
+                       <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                       <Setter Property="Background" Value="#ffcc00"/>
+                   </Style>
+               </Grid.Resources>
+        
+               <telerik:RadGridView ItemsSource="{Binding Clubs}"
+                                    AutoGenerateColumns="False"
+                                    GroupRenderMode="Flat">
+                   <telerik:RadGridView.Columns>
+                       <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"
+                        Header="Name"
+                        CellStyle="{StaticResource GridViewCellStyle}" />
+                   </telerik:RadGridView.Columns>
+               </telerik:RadGridView>
+           </Grid>
+        <!-- << radgridview-styles-and-templates-styling-cell-setting_a_column_s_cellstyle-xaml -->
+
+    </Grid>
+</Window>

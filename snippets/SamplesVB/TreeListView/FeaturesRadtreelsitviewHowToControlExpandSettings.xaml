@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeListView.FeaturesRadtreelsitviewHowToControlExpandSettings"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRadtreelsitviewHowToControlExpandSettings" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreelistview-features-radtreelsitview-how-to-control-expand-settings-block_4-xaml -->
+        <telerik:RadTreeListView x:Name="radTreeListView"
+								 IsExpandedBinding="{Binding IsExpanded, Mode=TwoWay}"
+								 AutoGenerateColumns="False">
+            <telerik:RadTreeListView.ChildTableDefinitions>
+                <telerik:TreeListViewTableDefinition ItemsSource="{Binding Items}" />
+            </telerik:RadTreeListView.ChildTableDefinitions>
+            <telerik:RadTreeListView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}"
+									Header="Name" />
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding IsExpanded}" 
+									Header="Is Expanded" />
+            </telerik:RadTreeListView.Columns>
+        </telerik:RadTreeListView>
+        <!-- << radtreelistview-features-radtreelsitview-how-to-control-expand-settings-block_4-xaml -->
+
+    </Grid>
+</Window>

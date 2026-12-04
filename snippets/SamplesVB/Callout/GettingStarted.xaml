@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.Callout.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcallout-getting-started-example_1_defining_in_xaml-xaml -->
+        <Grid>
+            <telerik:RadButton Content="My Button" VerticalAlignment="Center" HorizontalAlignment="Center" />
+            <telerik:RadCallout Margin="0 0 0 100" Content="Click on the button" />
+        </Grid>
+        <!-- << radcallout-getting-started-example_1_defining_in_xaml-xaml -->
+
+        <!-- >> radcallout-getting-started-example_2_defining_radbutton-xaml -->
+        <Grid>
+            <telerik:RadButton Content="My Button" VerticalAlignment="Center" HorizontalAlignment="Center" Click="RadButton_Click" />
+        </Grid>
+        <!-- << radcallout-getting-started-example_2_defining_radbutton-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,68 @@
+<Window x:Class="WpfApplication.SamplesCS.DiagramCodeSnippets.ExtensionsToolbox"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DiagramCodeSnippets"
+        Title="ExtensionsToolbox" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddiagram-extensions-toolbox-raddiagramtoolbox_overview-xaml -->
+        <Grid>
+            <Grid.DataContext>
+                <telerik:HierarchicalGalleryItemsCollection />
+            </Grid.DataContext>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <telerik:RadDiagramToolbox x:Name="toolbox"
+        								Title="Gallery"
+        								Width="330"
+        								HorizontalAlignment="Right"
+        								Header="{Binding SelectedItem.Header, RelativeSource={RelativeSource Self}}"
+        								ItemsSource="{Binding}"/>
+        </Grid>
+        <!-- << raddiagram-extensions-toolbox-raddiagramtoolbox_overview-xaml -->
+
+        <!-- >> raddiagram-extensions-toolbox-raddiagramtoolbox_overview-xaml -->
+        <Grid>
+            <Grid.DataContext>
+                <!-- local is an alias pointing to your local namespace where the MainViewModel class is defined-->
+                <local:MainViewModel />
+            </Grid.DataContext>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <telerik:RadDiagramToolbox x:Name="toolbox2"
+        							   Title="Gallery"
+        							   Width="330"
+        							   HorizontalAlignment="Right"
+        							   Header="{Binding SelectedItem.Header, RelativeSource={RelativeSource Self}}"
+        							   ItemsSource="{Binding GalleryItems}"/>
+        </Grid>
+        <!-- << raddiagram-extensions-toolbox-raddiagramtoolbox_overview-xaml -->
+
+        <!-- >> raddiagram-extensions-toolbox-raddiagramtoolbox_with_basic_shapes_gallery-xaml -->
+        <Grid>
+            <Grid.DataContext>
+                <local:MainViewModel />
+            </Grid.DataContext>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <telerik:RadDiagramToolbox x:Name="toolbox3"
+        							   Title="Gallery"
+        							   Width="330"
+        							   HorizontalAlignment="Right"
+        							   Header="{Binding SelectedItem.Header,
+        												RelativeSource={RelativeSource Self}}"
+        							   ItemsSource="{Binding Items}"/>
+        </Grid>
+        <!-- << raddiagram-extensions-toolbox-raddiagramtoolbox_with_basic_shapes_gallery-xaml -->
+
+    </Grid>
+</Window>

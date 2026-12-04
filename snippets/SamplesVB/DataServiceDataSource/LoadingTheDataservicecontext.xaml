@@ -1,0 +1,18 @@
+<Window x:Class="WpfApplication.SamplesCS.DataServiceDataSource.LoadingTheDataservicecontext"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.DataServiceDataSource"
+        Title="LoadingTheDataservicecontext" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddataservicedatasource-loading-the-dataservicecontext-block_4-xaml -->
+
+        <telerik:RadDataServiceDataSource Name="customersDataSource" QueryName="Customers" AutoLoad="True">
+            <telerik:RadDataServiceDataSource.DataServiceContext>
+                <local:MyNorthwindContext/>
+            </telerik:RadDataServiceDataSource.DataServiceContext>
+        </telerik:RadDataServiceDataSource>
+        <!-- << raddataservicedatasource-loading-the-dataservicecontext-block_4-xaml -->
+
+    </Grid>
+</Window>

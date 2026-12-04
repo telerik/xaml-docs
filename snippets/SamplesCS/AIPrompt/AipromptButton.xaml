@@ -1,0 +1,22 @@
+<Window x:Class="WpfApplication.SamplesCS.AIPrompt.AipromptButton"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="AipromptButton" Height="450" Width="800">
+    <Grid>
+        <!-- >> radaiprompt-aiprompt-button-creating_a_radaipromptbutton-xaml -->
+        <telerik:RadAIPromptButton x:Name="aiPromptButton">
+            <telerik:RadAIPromptButton.AIPrompt>
+                <telerik:RadAIPrompt x:Name="aiPrompt" 
+                                         Commands="{Binding MyCommands}"
+                                         Suggestions="{Binding MySuggestions}">
+                    <telerik:RadAIPromptInputItem />
+                    <telerik:RadAIPromptOutputItem />
+                    <telerik:RadAIPromptCommandsItem />
+                </telerik:RadAIPrompt>
+            </telerik:RadAIPromptButton.AIPrompt>
+        </telerik:RadAIPromptButton>
+        <!-- << radaiprompt-aiprompt-button-creating_a_radaipromptbutton-xaml -->
+
+    </Grid>
+</Window>

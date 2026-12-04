@@ -1,0 +1,56 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsCelltemplateAndCelledittemplate"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsCelltemplateAndCelledittemplate" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-celltemplate-and-celledittemplate-example_1_setting_columns_celltemplate_and_celledittemplate-xaml -->
+        <telerik:RadGridView AutoGenerateColumns="False" ItemsSource="{Binding Employees}">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding FirstName}" />
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding LastName}" />
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding StartingDate}">
+                    <telerik:GridViewDataColumn.CellEditTemplate>
+                        <DataTemplate>
+                            <telerik:RadDateTimePicker SelectedDate="{Binding StartingDate}" IsTooltipEnabled="False"/>
+                        </DataTemplate>
+                    </telerik:GridViewDataColumn.CellEditTemplate>
+                </telerik:GridViewDataColumn>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Salary}">
+                    <telerik:GridViewDataColumn.CellTemplate>
+                        <DataTemplate>
+                            <telerik:RadNumericUpDown Value="{Binding Salary}" />
+                        </DataTemplate>
+                    </telerik:GridViewDataColumn.CellTemplate>
+                </telerik:GridViewDataColumn>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-celltemplate-and-celledittemplate-example_1_setting_columns_celltemplate_and_celledittemplate-xaml -->
+
+        <!-- >> radgridview-columns-celltemplate-and-celledittemplate-example_2_setting_the_celltemplate_and_celledittemplate_of_a_single_column-xaml -->
+        <telerik:RadGridView x:Name="EmployeesGrid" AutoGenerateColumns="False" ItemsSource="{Binding Employees}">
+        	<telerik:RadGridView.Columns>
+        		<telerik:GridViewDataColumn DataMemberBinding="{Binding FirstName}" />
+        		<telerik:GridViewDataColumn DataMemberBinding="{Binding LastName}" />
+        		<telerik:GridViewDataColumn DataMemberBinding="{Binding StartingDate}" />
+        		<telerik:GridViewDataColumn DataMemberBinding="{Binding Salary}">
+        			<telerik:GridViewDataColumn.CellTemplate>
+        				<DataTemplate>
+        					<StackPanel Orientation="Horizontal">
+        						<TextBlock Text="$" />
+        						<TextBlock Text="{Binding Salary}" Foreground="Green" />
+        					</StackPanel>
+        				</DataTemplate>
+        			</telerik:GridViewDataColumn.CellTemplate>
+        			<telerik:GridViewDataColumn.CellEditTemplate>
+        				<DataTemplate>
+        					<telerik:RadNumericUpDown Value="{Binding Salary}" />
+        				</DataTemplate>
+        			</telerik:GridViewDataColumn.CellEditTemplate>
+        		</telerik:GridViewDataColumn>
+        	</telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-columns-celltemplate-and-celledittemplate-example_2_setting_the_celltemplate_and_celledittemplate_of_a_single_column-xaml -->
+
+    </Grid>
+</Window>

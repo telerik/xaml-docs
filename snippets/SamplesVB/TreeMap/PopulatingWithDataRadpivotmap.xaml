@@ -1,0 +1,33 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeMap.PopulatingWithDataRadpivotmap"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" 
+        xmlns:pivotMap="clr-namespace:Telerik.Windows.Controls.TreeMap;assembly=Telerik.Windows.Controls.DataVisualization"
+        Title="PopulatingWithDataRadpivotmap" Height="450" Width="800">
+    <!-- >> radtreemap-populating-with-data-radpivotmap-block_4-xaml -->
+    <Window.Resources>
+        <telerik:PaletteBrushes x:Key="PivotMapBrushes">
+            <SolidColorBrush Color="#69C7D3" />
+            <SolidColorBrush Color="#B1E292" />
+            <SolidColorBrush Color="#D2B4E2" />
+            <SolidColorBrush Color="#A2D7F0" />
+            <SolidColorBrush Color="#E8D982" />
+            <SolidColorBrush Color="#BBDBC6" />
+            <SolidColorBrush Color="#B0BADB" />
+        </telerik:PaletteBrushes>
+    </Window.Resources>
+    <telerik:RadPivotMap Name="treeMap1" 
+							ValuePath="Value" 
+							ItemsSource="{Binding}">
+        <telerik:RadPivotMap.GroupDefinitions>
+            <pivotMap:GroupDefinition Member="Category">
+                <pivotMap:GroupDefinition.Mappings>
+                    <pivotMap:PaletteColorizer Brushes="{StaticResource PivotMapBrushes}" />
+                </pivotMap:GroupDefinition.Mappings>
+            </pivotMap:GroupDefinition>
+            <pivotMap:GroupDefinition Member="SubCategory" />
+        </telerik:RadPivotMap.GroupDefinitions>
+    </telerik:RadPivotMap>
+    <!-- << radtreemap-populating-with-data-radpivotmap-block_4-xaml -->
+
+</Window>

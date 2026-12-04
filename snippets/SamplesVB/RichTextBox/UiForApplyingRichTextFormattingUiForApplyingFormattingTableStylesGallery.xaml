@@ -1,0 +1,14 @@
+<Window x:Class="WpfApplication.SamplesCS.RichTextBox.UiForApplyingRichTextFormattingUiForApplyingFormattingTableStylesGallery"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="UiForApplyingRichTextFormattingUiForApplyingFormattingTableStylesGallery" Height="450" Width="800">
+    <Grid>
+<!-- >> radrichtextbox-ui-for-applying-rich-text-formatting-ui-for-applying-formatting-table-styles-gallery-block_1-xaml -->
+    <telerik:TableStylesGallery
+        AssociatedRichTextBox="{Binding ElementName=radRichTextBox, Mode=OneWay}"
+        BuiltInStylesVersion="Office2013"/>
+<!-- << radrichtextbox-ui-for-applying-rich-text-formatting-ui-for-applying-formatting-table-styles-gallery-block_1-xaml -->
+
+    </Grid>
+</Window>

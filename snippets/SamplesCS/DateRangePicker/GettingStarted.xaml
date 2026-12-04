@@ -1,0 +1,21 @@
+<Window x:Class="WpfApplication.SamplesCS.DateRangePicker.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddaterangepicker-getting-started-adding_raddaterangepicker_in_xaml-xaml -->
+        <telerik:RadDateRangePicker />
+        <!-- << raddaterangepicker-getting-started-adding_raddaterangepicker_in_xaml-xaml -->
+
+        <!-- >> raddaterangepicker-getting-started-setting_the_selection-xaml -->
+        <telerik:RadDateRangePicker StartDate="2024/1/19" EndDate="2024/2/5" />
+        <!-- << raddaterangepicker-getting-started-setting_the_selection-xaml -->
+
+        <!-- >> raddaterangepicker-getting-started-making_the_text_area_read_only-cs -->
+        <telerik:RadDateRangePicker IsReadOnly="True" />
+        <!-- << raddaterangepicker-getting-started-making_the_text_area_read_only-cs -->
+
+
+    </Grid>
+</Window>

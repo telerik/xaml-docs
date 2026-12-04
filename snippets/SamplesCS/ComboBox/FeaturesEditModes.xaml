@@ -1,0 +1,24 @@
+<Window x:Class="WpfApplication.SamplesCS.ComboBox.FeaturesEditModes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesEditModes" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcombobox-features-edit-modes-block_1-xaml -->
+        <telerik:RadComboBox x:Name="radComboBox" IsEditable="True"/>
+        <!-- << radcombobox-features-edit-modes-block_1-xaml -->
+
+        <!-- >> radcombobox-features-edit-modes-example_1_setting_the_iseditable_and_isreadonly_to_true-xaml -->
+        <telerik:RadComboBox IsEditable="True" IsReadOnly="True"/>
+        <!-- << radcombobox-features-edit-modes-example_1_setting_the_iseditable_and_isreadonly_to_true-xaml -->
+
+        <!-- >> radcombobox-features-edit-modes-example_2_setting_the_staysopenonedit_to_true-xaml -->
+        <telerik:RadComboBox IsEditable="True" StaysOpenOnEdit="True"/>
+        <!-- << radcombobox-features-edit-modes-example_2_setting_the_staysopenonedit_to_true-xaml -->
+
+        <!-- >> radcombobox-features-edit-modes-example_3_setting_the_cankeyboardnavigationselectitems_to_false-xaml -->
+        <telerik:RadComboBox IsEditable="True" CanKeyboardNavigationSelectItems="False"/>
+        <!-- << radcombobox-features-edit-modes-example_3_setting_the_cankeyboardnavigationselectitems_to_false-xaml -->
+
+    </Grid>
+</Window>

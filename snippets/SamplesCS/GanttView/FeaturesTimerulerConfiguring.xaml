@@ -1,0 +1,81 @@
+<Window x:Class="WpfApplication.SamplesCS.GanttView.FeaturesTimerulerConfiguring"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesTimerulerConfiguring" Height="450" Width="800">
+    <Grid>
+        <!-- >> radganttview-features-timeruler-configuring-example_1_default_settings_without_auto_sizing_or_pixellength_settings-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}" BorderBrush="Black" BorderThickness="1"/>
+        <!-- << radganttview-features-timeruler-configuring-example_1_default_settings_without_auto_sizing_or_pixellength_settings-xaml -->
+
+        <!-- >> radganttview-features-timeruler-configuring-example_2_setting_pixellength_to_15_minutes-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}" PixelLength="00:15:00" BorderBrush="Black" BorderThickness="1"/>
+        <!-- << radganttview-features-timeruler-configuring-example_2_setting_pixellength_to_15_minutes-xaml -->
+
+        <!-- >> radganttview-features-timeruler-configuring-example_3_setting_pixellength_to_1_hour-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}" PixelLength="01:00:00" BorderBrush="Black" BorderThickness="1"/>
+        <!-- << radganttview-features-timeruler-configuring-example_3_setting_pixellength_to_1_hour-xaml -->
+
+        <!-- >> radganttview-features-timeruler-configuring-example_4_setting_autosizetimeline-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}" AutoSizeTimeline="True" BorderBrush="Black" BorderThickness="1"/>
+        <!-- << radganttview-features-timeruler-configuring-example_4_setting_autosizetimeline-xaml -->
+
+        <!-- >> radganttview-features-timeruler-configuring-example_5_setting_timerulerlines-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}">
+            <telerik:RadGanttView.TimeRulerLines>
+                <telerik:GroupTickLine>
+                    <telerik:TickInterval Interval="OneWeek" />
+                </telerik:GroupTickLine>
+                <telerik:MajorTickLine>
+                    <telerik:TickInterval Interval="OneDay" />
+                </telerik:MajorTickLine>
+                <telerik:MinorTickLine>
+                    <telerik:TickInterval Interval="ThreeHours" />
+                </telerik:MinorTickLine>
+            </telerik:RadGanttView.TimeRulerLines>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-timeruler-configuring-example_5_setting_timerulerlines-xaml -->
+
+        <!-- >> radganttview-features-timeruler-configuring-example_6_customizing_intervals-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}" >
+            <telerik:RadGanttView.TimeRulerLines>
+                <telerik:GroupTickLine>
+                    <telerik:TickInterval Interval="OneMonth" FormatString="{}{0:MMMM, yyyy}" />
+                </telerik:GroupTickLine>
+                <telerik:MajorTickLine>
+                    <telerik:TickInterval Interval="OneDay" FormatString="Day {0:dd}" />
+                </telerik:MajorTickLine>
+            </telerik:RadGanttView.TimeRulerLines>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-timeruler-configuring-example_6_customizing_intervals-xaml -->
+
+        <!-- >> radganttview-features-timeruler-configuring-example_7_adding_multiple_tickinterval_objects_20_minutes_pixel_length-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}" PixelLength="00:20:00">
+            <telerik:RadGanttView.TimeRulerLines>
+                <telerik:GroupTickLine>
+                    <telerik:TickInterval Interval="OneMonth" FormatString="{}{0:MMMM, yyyy}" />
+                </telerik:GroupTickLine>
+                <telerik:MajorTickLine>
+                    <telerik:TickInterval Interval="OneDay" FormatString="Day {0:dd}" MinLength="45" />
+                    <telerik:TickInterval Interval="OneWeek"  />
+                </telerik:MajorTickLine>
+            </telerik:RadGanttView.TimeRulerLines>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-timeruler-configuring-example_7_adding_multiple_tickinterval_objects_20_minutes_pixel_length-xaml -->
+
+        <!-- >> radganttview-features-timeruler-configuring-example_8_adding_multiple_tickinterval_objects_40_minutes_pixel_length-xaml -->
+        <telerik:RadGanttView TasksSource="{Binding Tasks}" PixelLength="00:40:00">
+            <telerik:RadGanttView.TimeRulerLines>
+                <telerik:GroupTickLine>
+                    <telerik:TickInterval Interval="OneMonth" FormatString="{}{0:MMMM, yyyy}" />
+                </telerik:GroupTickLine>
+                <telerik:MajorTickLine>
+                    <telerik:TickInterval Interval="OneDay" FormatString="Day {0:dd}" MinLength="45" />
+                    <telerik:TickInterval Interval="OneWeek"  />
+                </telerik:MajorTickLine>
+            </telerik:RadGanttView.TimeRulerLines>
+        </telerik:RadGanttView>
+        <!-- << radganttview-features-timeruler-configuring-example_8_adding_multiple_tickinterval_objects_40_minutes_pixel_length-xaml -->
+
+    </Grid>
+</Window>

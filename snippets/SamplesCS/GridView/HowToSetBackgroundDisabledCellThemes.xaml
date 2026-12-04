@@ -1,0 +1,19 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- >> radgridview-how-to-set-background-disabled-cell-example_1_styling_disabled_gridviewcells-xaml -->
+    <Application.Resources>
+           <!--If you are using the NoXaml dlls, you will have to base the style on the default one like so-->
+           <!--<Style TargetType="telerik:GridViewCell" BasedOn="{StaticResource GridViewCellStyle}">-->
+    
+           <Style TargetType="telerik:GridViewCell">
+               <Style.Triggers>
+                   <Trigger Property="IsEnabled" Value="False">
+                       <Setter Property="Background" Value="Red" />
+                   </Trigger>
+               </Style.Triggers>
+           </Style>
+       </Application.Resources>
+    <!-- << radgridview-how-to-set-background-disabled-cell-example_1_styling_disabled_gridviewcells-xaml -->
+
+</ResourceDictionary>

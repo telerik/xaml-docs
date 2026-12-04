@@ -1,0 +1,44 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView.SeriesCartesianchartSeriesLineSeriesScattersplineseries"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SeriesCartesianchartSeriesLineSeriesScattersplineseries" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview-series-cartesianchart-series-line-series-scattersplineseries-example_1_declaring_a_scattersplineseries_in_xaml-xaml -->
+        <telerik:RadCartesianChart Palette="Windows8">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis />
+            </telerik:RadCartesianChart.VerticalAxis>
+            <telerik:RadCartesianChart.Series>
+                <telerik:ScatterSplineSeries>
+                    <!--<telerik:ScatterSplineSeries.DataPoints>
+        			<telerik:ScatterDataPoint XValue="0" YValue="2" />
+        			<telerik:ScatterDataPoint XValue="1" YValue="5" />
+        			<telerik:ScatterDataPoint XValue="2" YValue="3" />
+        			<telerik:ScatterDataPoint XValue="3" YValue="10" />
+        			<telerik:ScatterDataPoint XValue="4" YValue="9" />
+        			<telerik:ScatterDataPoint XValue="5" YValue="7" />
+        			<telerik:ScatterDataPoint XValue="6" YValue="1" />
+        		</telerik:ScatterSplineSeries.DataPoints>-->
+                </telerik:ScatterSplineSeries>
+            </telerik:RadCartesianChart.Series>
+        </telerik:RadCartesianChart>
+        <!-- << radchartview-series-cartesianchart-series-line-series-scattersplineseries-example_1_declaring_a_scattersplineseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-line-series-scattersplineseries-example_3_specify_a_scattersplineseries_in_xaml-xaml -->
+        <telerik:ScatterSplineSeries ItemsSource="{Binding}" YValueBinding="YValue" XValueBinding="XValue"/>
+        <!-- << radchartview-series-cartesianchart-series-line-series-scattersplineseries-example_3_specify_a_scattersplineseries_in_xaml-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-line-series-scattersplineseries-example_4_setting_splinetension-xaml -->
+        <telerik:ScatterSplineSeries SplineTension="0.4" />
+        <!-- << radchartview-series-cartesianchart-series-line-series-scattersplineseries-example_4_setting_splinetension-xaml -->
+
+        <!-- >> radchartview-series-cartesianchart-series-line-series-scattersplineseries-example_5_setting_splinepointsdistancefactor-xaml -->
+        <telerik:ScatterSplineSeries SplinePointsDistanceFactor="0.18" />
+        <!-- << radchartview-series-cartesianchart-series-line-series-scattersplineseries-example_5_setting_splinepointsdistancefactor-xaml -->
+
+    </Grid>
+</Window>

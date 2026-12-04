@@ -1,0 +1,67 @@
+<Window x:Class="WpfApplication.SamplesCS.Virtualkeyboard.AppearanceCustomizeKeys"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Virtualkeyboard"
+        Title="AppearanceCustomizeKeys" Height="450" Width="800">
+    <Grid>
+        <!-- >> radvirtualkeyboard-appearance-customize-keys-block_4-xaml -->
+        <Grid.Resources>
+            <telerik:BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter" />
+            <telerik:VirtualKeyboardTemplateSelector x:Key="KeyTemplateSelector">
+                <telerik:VirtualKeyboardTemplateSelector.RegularTemplate>
+                    <DataTemplate>
+                        <telerik:RadButton Command="{Binding KeyCommand}" VerticalContentAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="0"
+                                       Background="{Binding Background}" Foreground="{Binding Foreground}">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition/>
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Text="{Binding ShiftText}" 
+                                       Margin="3 0 0 0" 
+                                       Visibility="{Binding ShowSecondaryText, Converter={StaticResource BooleanToVisibilityConverter}}"/>
+                                <TextBlock Text="{Binding DisplayText}" Grid.RowSpan="2" Grid.ColumnSpan="2" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Grid>
+                        </telerik:RadButton>
+                    </DataTemplate>
+                </telerik:VirtualKeyboardTemplateSelector.RegularTemplate>
+                <telerik:VirtualKeyboardTemplateSelector.SpecialTemplate>
+                    <DataTemplate>
+                        <telerik:RadButton Content="{Binding DisplayText}" Command="{Binding KeyCommand}" Padding="0"
+                                       Background="{Binding Background}" Foreground="{Binding Foreground}"/>
+                    </DataTemplate>
+                </telerik:VirtualKeyboardTemplateSelector.SpecialTemplate>
+                <telerik:VirtualKeyboardTemplateSelector.NumpadTemplate>
+                    <DataTemplate>
+                        <telerik:RadButton Content="{Binding DisplayText}" Command="{Binding KeyCommand}" Padding="0"
+                                       Background="{Binding Background}" Foreground="{Binding Foreground}"/>
+                    </DataTemplate>
+                </telerik:VirtualKeyboardTemplateSelector.NumpadTemplate>
+                <telerik:VirtualKeyboardTemplateSelector.LockTemplate>
+                    <DataTemplate>
+                        <telerik:RadToggleButton Content="{Binding DisplayText}" Command="{Binding KeyCommand}" IsChecked="{Binding IsChecked}" 
+                                             Background="{Binding Background}" Foreground="{Binding Foreground}"/>
+                    </DataTemplate>
+                </telerik:VirtualKeyboardTemplateSelector.LockTemplate>
+            </telerik:VirtualKeyboardTemplateSelector>
+        </Grid.Resources>
+        <!-- << radvirtualkeyboard-appearance-customize-keys-block_4-xaml -->
+
+        <!-- >> radvirtualkeyboard-appearance-customize-keys-block_5-xaml -->
+        <telerik:RadVirtualKeyboard VirtualKeyboardTemplateSelector="{StaticResource KeyTemplateSelector}">
+            <telerik:RadVirtualKeyboard.KeyFactory>
+                <local:CustomKeyFactory />
+            </telerik:RadVirtualKeyboard.KeyFactory>
+        </telerik:RadVirtualKeyboard>
+        <!-- << radvirtualkeyboard-appearance-customize-keys-block_5-xaml -->
+
+        <!-- >> radvirtualkeyboard-appearance-customize-keys-block_1-xaml -->
+        <telerik:RadVirtualKeyboard VirtualKeyboardTemplateSelector="{StaticResource KeyTemplateSelector}" />
+        <!-- << radvirtualkeyboard-appearance-customize-keys-block_1-xaml -->
+    </Grid>
+</Window>

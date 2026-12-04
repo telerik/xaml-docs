@@ -1,0 +1,40 @@
+<Window x:Class="WpfApplication.SamplesCS.TreeView.FeaturesCheckBoxSupport"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesCheckBoxSupport" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtreeview-features-check-box-support-block_1-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView">
+            <telerik:RadTreeViewItem Header="Sport Categories">
+                <telerik:RadTreeViewItem Header="Football">
+                    <telerik:RadTreeViewItem Header="Futsal"/>
+                    <telerik:RadTreeViewItem Header="Soccer"/>
+                </telerik:RadTreeViewItem>
+                <telerik:RadTreeViewItem Header="Tennis"/>
+                <telerik:RadTreeViewItem Header="Cycling"/>
+            </telerik:RadTreeViewItem>
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-check-box-support-block_1-xaml -->
+
+        <!-- >> radtreeview-features-check-box-support-block_2-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView2" IsOptionElementsEnabled="True">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-check-box-support-block_2-xaml -->
+
+        <!-- >> radtreeview-features-check-box-support-block_5-xaml -->
+        <telerik:RadTreeView x:Name="radTreeView3" IsOptionElementsEnabled="True" IsTriStateMode="True">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-check-box-support-block_5-xaml -->
+
+        <!-- >> radtreeview-features-check-box-support-block_9-xaml -->
+        <telerik:RadTreeView Margin="8" x:Name="radTreeView4" IsOptionElementsEnabled="True"
+	        PreviewChecked="radTreeView_PreviewChecked"
+	        Checked="radTreeView_Checked"
+	        PreviewUnchecked="radTreeView_PreviewUnchecked"
+	        Unchecked="radTreeView_Unchecked">
+        </telerik:RadTreeView>
+        <!-- << radtreeview-features-check-box-support-block_9-xaml -->
+
+    </Grid>
+</Window>

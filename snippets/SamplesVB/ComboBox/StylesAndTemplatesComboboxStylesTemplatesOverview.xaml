@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.ComboBox.StylesAndTemplatesComboboxStylesTemplatesOverview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="StylesAndTemplatesComboboxStylesTemplatesOverview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcombobox-styles-and-templates-combobox-styles-templates-overview-example_1_customize_empty_text-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <DataTemplate x:Key="EmptyTemplate">
+                    <TextBlock FontWeight="Bold" FontFamily="Comic Sans" FontStyle="Italic" Text="{Binding}" />
+                </DataTemplate>
+            </Grid.Resources>
+            <telerik:RadComboBox ItemsSource="{Binding Agency}" DisplayMemberPath="Name" 
+        							IsEditable="True" VerticalAlignment="Center" HorizontalAlignment="Center"
+        							EmptyText="Some empty text"                            
+        							EmptySelectionBoxTemplate="{StaticResource EmptyTemplate}">
+            </telerik:RadComboBox>
+        </Grid>
+        <!-- << radcombobox-styles-and-templates-combobox-styles-templates-overview-example_1_customize_empty_text-xaml -->
+
+    </Grid>
+</Window>

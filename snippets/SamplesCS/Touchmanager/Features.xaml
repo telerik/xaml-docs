@@ -1,0 +1,26 @@
+<Window x:Class="WpfApplication.SamplesCS.Touchmanager.Features"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="Features" Height="450" Width="800">
+    <Grid>
+        <Window>
+            <Grid>
+                <!-- >> touchmanager-features-block_3-xaml -->
+                <ListBox telerik:TouchManager.ScrollViewerSwipeMode="Parent">
+                    <!-- << touchmanager-features-block_3-xaml -->
+                </ListBox>
+            </Grid>
+        </Window>
+
+        <Window>
+            <Grid>
+                <!-- >> touchmanager-features-block_6-xaml -->
+                <Border telerik:TouchManager.DragStartTrigger="TapHoldAndMove">
+                    <!-- << touchmanager-features-block_6-xaml -->
+                </Border>
+            </Grid>
+        </Window>
+
+    </Grid>
+</Window>

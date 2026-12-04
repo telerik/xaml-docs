@@ -1,0 +1,46 @@
+<Window x:Class="WpfApplication.SamplesCS.Docking.FeaturesPanesPanesource"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.Docking"
+        Title="FeaturesPanesPanesource" Height="450" Width="800">
+    <Grid>
+        <!-- >> raddocking-features-panes-panesource-block_3-xaml -->
+        <telerik:RadDocking PanesSource="{Binding Panes}">
+            <telerik:RadDocking.DockingPanesFactory>
+                <telerik:DockingPanesFactory/>
+            </telerik:RadDocking.DockingPanesFactory>
+        </telerik:RadDocking>
+        <!-- << raddocking-features-panes-panesource-block_3-xaml -->
+
+        <!-- >> raddocking-features-panes-panesource-block_5-xaml -->
+        <telerik:RadDocking PanesSource="{Binding Panes}">
+            <telerik:RadSplitContainer InitialPosition="DockedLeft">
+                <telerik:RadPaneGroup  x:Name="LeftPaneGroup">
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+            <telerik:RadSplitContainer InitialPosition="DockedBottom">
+                <telerik:RadPaneGroup x:Name="BottomPaneGroup">
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+        </telerik:RadDocking>
+        <!-- << raddocking-features-panes-panesource-block_5-xaml -->
+
+        <!-- >> raddocking-features-panes-panesource-block_8-xaml -->
+        <telerik:RadDocking PanesSource="{Binding Panes}">
+            <telerik:RadSplitContainer InitialPosition="DockedLeft">
+                <telerik:RadPaneGroup  x:Name="LeftPaneGroup1">
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+            <telerik:RadSplitContainer InitialPosition="DockedBottom">
+                <telerik:RadPaneGroup x:Name="BottomPaneGroup1">
+                </telerik:RadPaneGroup>
+            </telerik:RadSplitContainer>
+            <telerik:RadDocking.DockingPanesFactory>
+                <local:CustomDockingPanesFactory />
+            </telerik:RadDocking.DockingPanesFactory>
+        </telerik:RadDocking>
+        <!-- << raddocking-features-panes-panesource-block_8-xaml -->
+
+    </Grid>
+</Window>

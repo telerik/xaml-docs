@@ -1,0 +1,13 @@
+<Application xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:fileDialogs="clr-namespace:Telerik.Windows.Controls.FileDialogs.DragDrop;assembly=Telerik.Windows.Controls.FileDialogs">
+
+    <!-- >> radfiledialogs-features-drag-drop-customize-drag-visual-example_1_setting_the_drag_visual_properties-xaml -->
+    <Application.Resources>
+        <Style TargetType="fileDialogs:FileBrowserDragVisual">
+            <Setter Property="DragVisualOffset" Value="50, 0" />
+        </Style>
+    </Application.Resources>
+    <!-- << radfiledialogs-features-drag-drop-customize-drag-visual-example_1_setting_the_drag_visual_properties-xaml -->
+
+</Application>

@@ -1,0 +1,84 @@
+<Window x:Class="WpfApplication.SamplesCS.ToolBar2.FeaturesRadtoolbartrayOverview"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ToolBar2"
+        Title="FeaturesRadtoolbartrayOverview" Height="450" Width="800">
+    <Grid>
+        <!-- >> radtoolbar-features-radtoolbartray-overview-block_1-xaml -->
+        <telerik:RadToolBarTray VerticalAlignment="Center" Width="460">
+            <telerik:RadToolBar>
+                <telerik:RadButton Content="Button 1" />
+                <telerik:RadButton Content="Button 2 " />
+                <telerik:RadButton Content="Button 3" />
+            </telerik:RadToolBar>
+            <telerik:RadToolBar>
+                <telerik:RadButton Content="Button 1" />
+                <telerik:RadButton Content="Button 2 " />
+            </telerik:RadToolBar>
+        </telerik:RadToolBarTray>
+        <!-- << radtoolbar-features-radtoolbartray-overview-block_1-xaml -->
+
+        <!-- >> radtoolbar-features-radtoolbartray-overview-block_2-xaml -->
+        <telerik:RadToolBarTray>
+            <telerik:RadToolBar BandIndex="1">
+                <telerik:RadButton Content="Button 1" />
+                <telerik:RadButton Content="Button 2 " />
+                <telerik:RadButton Content="Button 3" />
+            </telerik:RadToolBar>
+            <telerik:RadToolBar BandIndex="0">
+                <telerik:RadButton Content="Button 4" />
+                <telerik:RadButton Content="Button 5 " />
+                <telerik:RadButton Content="Button 6" />
+            </telerik:RadToolBar>
+            <telerik:RadToolBar Band="2">
+                <telerik:RadButton Content="Button 7" />
+                <telerik:RadButton Content="Button 8 " />
+            </telerik:RadToolBar>
+            <telerik:RadToolBar Band="1">
+                <telerik:RadButton Content="Button 9" />
+                <telerik:RadButton Content="Button 10 " />
+            </telerik:RadToolBar>
+        </telerik:RadToolBarTray>
+        <!-- << radtoolbar-features-radtoolbartray-overview-block_2-xaml -->
+
+        <!-- >> radtoolbar-features-radtoolbartray-overview-block_3-xaml -->
+        <telerik:RadToolBarTray Orientation="Vertical" VerticalAlignment="Center" Width="460">
+            <telerik:RadToolBar>
+                <telerik:RadButton Content="B1" />
+                <telerik:RadButton Content="B2 " />
+                <telerik:RadButton Content="B3" />
+            </telerik:RadToolBar>
+            <telerik:RadToolBar>
+                <telerik:RadButton Content="B4" />
+                <telerik:RadButton Content="B5 " />
+                <telerik:RadButton Content="B6" />
+            </telerik:RadToolBar>
+        </telerik:RadToolBarTray>
+        <!-- << radtoolbar-features-radtoolbartray-overview-block_3-xaml -->
+
+        <!-- >> radtoolbar-features-radtoolbartray-overview-block_6-xaml -->
+        <Grid>
+            <Grid.Resources>
+                <DataTemplate DataType="{x:Type local:ToolBarButtonViewModel}">
+                    <telerik:RadButton Content="{Binding Content}" />
+                </DataTemplate>
+
+                <!-- If you are using the NoXaml dlls, you should base you style on the default one like so-->
+                <!--<Style x:Key="ToolBarStyle" TargetType="telerik:RadToolBar" BasedOn="{StaticResource RadToolBarStyle}">-->
+                <Style x:Key="ToolBarStyle" TargetType="telerik:RadToolBar" >
+                    <Setter Property="ItemsSource" Value="{Binding ItemModels}" />
+                    <Setter Property="Band" Value="{Binding Band}" />
+                    <Setter Property="BandIndex" Value="{Binding BandIndex}" />
+                </Style>
+            </Grid.Resources>
+            <Grid.DataContext>
+                <local:MainViewModel />
+            </Grid.DataContext>
+
+            <telerik:RadToolBarTray ItemsSource="{Binding ToolBarModels}" ItemContainerStyle="{StaticResource ToolBarStyle}" />
+        </Grid>
+        <!-- << radtoolbar-features-radtoolbartray-overview-block_6-xaml -->
+
+    </Grid>
+</Window>

@@ -1,0 +1,27 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.RowsCustomizingRows"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="RowsCustomizingRows" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-rows-customizing-rows-example_1_hiding_the_row_indicator-xaml -->
+        <telerik:RadGridView RowIndicatorVisibility="Collapsed" />
+        <!-- << radgridview-rows-customizing-rows-example_1_hiding_the_row_indicator-xaml -->
+
+        <!-- >> radgridview-rows-customizing-rows-example_2_setting_rowheight-xaml -->
+        <telerik:RadGridView RowHeight="50" />
+        <!-- << radgridview-rows-customizing-rows-example_2_setting_rowheight-xaml -->
+
+        <!-- >> radgridview-rows-customizing-rows-example_3_setting_row_s_maxheight-xaml -->
+        <telerik:RadGridView>
+        	<telerik:RadGridView.RowStyle>
+        		<!-- If you use NoXaml dlls set the BasedOn property of the Style: BasedOn="{StaticResource GridViewRowStyle}" -->
+        		<Style TargetType="telerik:GridViewRow">
+        			<Setter Property="MaxHeight" Value="36" />
+        		</Style>
+        	</telerik:RadGridView.RowStyle>
+        </telerik:RadGridView>
+        <!-- << radgridview-rows-customizing-rows-example_3_setting_row_s_maxheight-xaml -->
+
+    </Grid>
+</Window>

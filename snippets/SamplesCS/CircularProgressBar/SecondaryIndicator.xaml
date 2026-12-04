@@ -1,0 +1,47 @@
+<Window x:Class="WpfApplication.SamplesCS.CircularProgressBar.SecondaryIndicator"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.CircularProgressBar"
+        Title="SecondaryIndicator" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcircularprogressbar-secondary-indicator-setting_the_secondaryvalue_property-xaml -->
+        <telerik:RadCircularProgressBar Name="radCircularProgressBar"
+                                        Minimum="0"
+                                        Maximum="100" 
+                                        Value="50"
+                                        SecondaryValue="75">
+            <telerik:RadCircularProgressBar.Content>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="Buffering:"
+                                   Foreground="{Binding ElementName=radCircularProgressBar, Path=SecondaryIndicatorFill}"/>
+                        <TextBlock Text="{Binding ElementName=radCircularProgressBar, Path=SecondaryValue, StringFormat={}{0}%}" 
+                                   Foreground="{Binding ElementName=radCircularProgressBar, Path=SecondaryIndicatorFill}" Margin="5 0 0 0"/>
+                    </StackPanel>
+                    <StackPanel Grid.Row="1" Orientation="Horizontal">
+                        <TextBlock Text="Current:"
+                                   Foreground="{Binding ElementName=radCircularProgressBar, Path=IndicatorFill}"/>
+                        <TextBlock Text="{Binding ElementName=radCircularProgressBar, Path=Value, StringFormat={}{0}%}" 
+                                   Foreground="{Binding ElementName=radCircularProgressBar, Path=IndicatorFill}" Margin="5 0 0 0"/>
+                    </StackPanel>
+                </Grid>
+            </telerik:RadCircularProgressBar.Content>
+        </telerik:RadCircularProgressBar>
+        <!-- << radcircularprogressbar-secondary-indicator-setting_the_secondaryvalue_property-xaml -->
+
+        <!-- >> radcircularprogressbar-secondary-indicator-setting_the_indicatorfill_and_secondaryindicatorfill_properties-xaml -->
+        <telerik:RadCircularProgressBar Minimum="0"
+                                        Maximum="100" 
+                                        Value="50"
+                                        SecondaryValue="75"
+                                        IndicatorFill="Green" 
+                                        SecondaryIndicatorFill="LimeGreen"/>
+        <!-- << radcircularprogressbar-secondary-indicator-setting_the_indicatorfill_and_secondaryindicatorfill_properties-xaml -->
+
+    </Grid>
+</Window>

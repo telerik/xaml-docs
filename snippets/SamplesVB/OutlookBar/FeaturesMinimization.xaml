@@ -1,0 +1,80 @@
+<Window x:Class="WpfApplication.SamplesCS.OutlookBar.FeaturesMinimization"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesMinimization" Height="450" Width="800">
+    <Grid>
+        <!-- >> radoutlookbar-features-minimization-block_1-xaml -->
+        <telerik:RadOutlookBar Width="250"
+	                       Height="390">
+            <telerik:RadOutlookBarItem Header="Contact 1" Icon="../Images/OutlookBar/contactsBig.png">
+                <TextBlock Text="Contact 1 Information" />
+            </telerik:RadOutlookBarItem>
+            <telerik:RadOutlookBarItem Header="Contact 2" 
+	                               Icon="../Images/OutlookBar/contactsBig.png"
+	                               IsSelected="True">
+                <TextBlock Text="Contact 2 Information" />
+            </telerik:RadOutlookBarItem>
+            <telerik:RadOutlookBarItem Header="Contact 3" Icon="../Images/OutlookBar/contactsBig.png">
+                <TextBlock Text="Contact 3 Information" />
+            </telerik:RadOutlookBarItem>
+        </telerik:RadOutlookBar>
+        <!-- << radoutlookbar-features-minimization-block_1-xaml -->
+
+        <!-- >> radoutlookbar-features-minimization-block_2-xaml -->
+        <telerik:RadOutlookBar Width="250"
+	                       Height="390"
+	                       IsMinimizable="False">
+            <telerik:RadOutlookBarItem Header="Contact 1" Icon="../Images/OutlookBar/contactsBig.png">
+                <TextBlock Text="Contact 1 Information" />
+            </telerik:RadOutlookBarItem>
+            <telerik:RadOutlookBarItem Header="Contact 2" 
+	                               Icon="../Images/OutlookBar/contactsBig.png"
+	                               IsSelected="True">
+                <TextBlock Text="Contact 2 Information" />
+            </telerik:RadOutlookBarItem>
+            <telerik:RadOutlookBarItem Header="Contact 3" Icon="../Images/OutlookBar/contactsBig.png">
+                <TextBlock Text="Contact 3 Information" />
+            </telerik:RadOutlookBarItem>
+        </telerik:RadOutlookBar>
+        <!-- << radoutlookbar-features-minimization-block_2-xaml -->
+
+        <!-- >> radoutlookbar-features-minimization-block_3-xaml -->
+        <telerik:RadOutlookBar Width="250"
+	                       Height="390"
+	                       IsMinimized="True">
+            <telerik:RadOutlookBarItem Header="Contact 1" Icon="../Images/OutlookBar/contactsBig.png">
+                <TextBlock Text="Contact 1 Information" />
+            </telerik:RadOutlookBarItem>
+            <telerik:RadOutlookBarItem Header="Contact 2" 
+	                               Icon="../Images/OutlookBar/contactsBig.png"
+	                               IsSelected="True">
+                <TextBlock Text="Contact 2 Information" />
+            </telerik:RadOutlookBarItem>
+            <telerik:RadOutlookBarItem Header="Contact 3" Icon="../Images/OutlookBar/contactsBig.png">
+                <TextBlock Text="Contact 3 Information" />
+            </telerik:RadOutlookBarItem>
+        </telerik:RadOutlookBar>
+        <!-- << radoutlookbar-features-minimization-block_3-xaml -->
+
+        <!-- >> radoutlookbar-features-minimization-block_4-xaml -->
+        <telerik:RadOutlookBar Width="250"
+	                       Height="390"
+	                       IsMinimized="True"
+	                       MinimizedWidth="60">
+            <telerik:RadOutlookBarItem Header="Contact 1" Icon="../Images/OutlookBar/contactsBig.png">
+                <TextBlock Text="Contact 1 Information" />
+            </telerik:RadOutlookBarItem>
+            <telerik:RadOutlookBarItem Header="Contact 2" 
+	                               Icon="../Images/OutlookBar/contactsBig.png"
+	                               IsSelected="True">
+                <TextBlock Text="Contact 2 Information" />
+            </telerik:RadOutlookBarItem>
+            <telerik:RadOutlookBarItem Header="Contact 3" Icon="../Images/OutlookBar/contactsBig.png">
+                <TextBlock Text="Contact 3 Information" />
+            </telerik:RadOutlookBarItem>
+        </telerik:RadOutlookBar>
+        <!-- << radoutlookbar-features-minimization-block_4-xaml -->
+
+    </Grid>
+</Window>

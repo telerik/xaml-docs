@@ -1,0 +1,44 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.SelectionHowToViaCheckbox"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="SelectionHowToViaCheckbox" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-selection-how-to-via-checkbox-block_1-xaml -->
+        <telerik:RadGridView x:Name="radGridView"
+                         IsReadOnly="False"
+                         AutoGenerateColumns="False">
+            <telerik:RadGridView.Columns>
+                <telerik:GridViewSelectColumn />
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Id}"
+                                        Header="ID"/>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding OrderNO, Mode=TwoWay}"
+                                        Header="Order No">
+                </telerik:GridViewDataColumn>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding OrderDate, Mode=TwoWay}"
+                                        Header="Order Date">
+                </telerik:GridViewDataColumn>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Country, Mode=TwoWay}"
+                                        Header="Country">
+                </telerik:GridViewDataColumn>
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Shipped, Mode=TwoWay}"
+                                        Header="Shipped?">
+                </telerik:GridViewDataColumn>
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-selection-how-to-via-checkbox-block_1-xaml -->
+
+        <!-- >> radgridview-selection-how-to-via-checkbox-block_2-xaml -->
+        <telerik:RadGridView SelectionMode="Extended">
+        <!-- << radgridview-selection-how-to-via-checkbox-block_2-xaml -->
+
+        <!-- >> radgridview-selection-how-to-via-checkbox-block_3-xaml -->
+        <telerik:RadGridView.Columns>
+            <telerik:GridViewSelectColumn/>
+            <!--...-->
+        </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+        <!-- << radgridview-selection-how-to-via-checkbox-block_3-xaml -->
+
+    </Grid>
+</Window>

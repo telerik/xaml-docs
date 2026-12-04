@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.PasswordBox.GettingStarted"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="GettingStarted" Height="450" Width="800">
+    <Grid>
+        <!-- >> radpasswordbox-getting-started-block_1-xaml -->
+        <telerik:RadPasswordBox Width="150" />
+        <!-- << radpasswordbox-getting-started-block_1-xaml -->
+
+        <!-- >> radpasswordbox-getting-started-block_2-xaml -->
+        <telerik:RadPasswordBox Width="150" WatermarkContent="enter a password" />
+        <!-- << radpasswordbox-getting-started-block_2-xaml -->
+
+        <!-- >> radpasswordbox-getting-started-block_3-xaml -->
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center" >
+            <telerik:RadPasswordBox x:Name="passwordBox" WatermarkContent="enter a password" Width="150" Margin="0 0 10 0" />
+            <telerik:RadButton Content="Log in" Command="{Binding LoginCommand}" CommandParameter="{Binding ElementName=passwordBox}"/>
+        </StackPanel>
+        <!-- << radpasswordbox-getting-started-block_3-xaml -->
+
+    </Grid>
+</Window>

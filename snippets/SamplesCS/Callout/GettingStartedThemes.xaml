@@ -1,0 +1,11 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- >> radcallout-getting-started-example_3_setting_radcallout_in_code_behind-xaml -->
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/Telerik.Windows.Themes.Fluent;component/Themes/System.Windows.xaml"/>
+        <ResourceDictionary Source="/Telerik.Windows.Themes.Fluent;component/Themes/Telerik.Windows.Controls.xaml"/>
+    </ResourceDictionary.MergedDictionaries>
+    <!-- << radcallout-getting-started-example_3_setting_radcallout_in_code_behind-xaml -->
+
+</ResourceDictionary>

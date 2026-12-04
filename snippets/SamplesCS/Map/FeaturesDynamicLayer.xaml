@@ -1,0 +1,25 @@
+<Window x:Class="WpfApplication.SamplesCS.Map.FeaturesDynamicLayer"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesDynamicLayer" Height="450" Width="800">
+    <Grid>
+        <!-- >> radmap-features-dynamic-layer-block_1-xaml -->
+        <telerik:RadMap x:Name="radMap"
+	                Width="600"
+	                Height="480">
+            <telerik:DynamicLayer x:Name="dynamicLayer">
+                <telerik:DynamicLayer.ZoomGridList>
+                    <telerik:ZoomGrid LatitudesCount="2"
+	                                LongitudesCount="2"
+	                                MinZoom="3" />
+                    <telerik:ZoomGrid LatitudesCount="4"
+	                                LongitudesCount="4"
+	                                MinZoom="6" />
+                </telerik:DynamicLayer.ZoomGridList>
+            </telerik:DynamicLayer>
+        </telerik:RadMap>
+        <!-- << radmap-features-dynamic-layer-block_1-xaml -->
+
+    </Grid>
+</Window>

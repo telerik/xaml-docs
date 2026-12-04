@@ -1,0 +1,36 @@
+<Window x:Class="WpfApplication.SamplesCS.ColorPicker.FeaturesRadcolorselectorColorselectorPopulating"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="FeaturesRadcolorselectorColorselectorPopulating" Height="450" Width="800">
+    <Grid>
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-populating-block_1-xaml -->
+        <telerik:RadColorSelector SelectedColor="Red" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-populating-block_1-xaml -->
+
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-populating-block_4-xaml -->
+        <telerik:RadColorSelector MainPalette="Grayscale" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-populating-block_4-xaml -->
+
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-populating-block_6-xaml -->
+        <telerik:RadColorSelector HeaderPalette="Office" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-populating-block_6-xaml -->
+
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-populating-block_8-xaml -->
+        <telerik:RadColorSelector StandardPalette="Standard" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-populating-block_8-xaml -->
+
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-populating-block_10-xaml -->
+        <telerik:RadColorSelector StandardPaletteItemsSource="{Binding Source={StaticResource ColorList}}" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-populating-block_10-xaml -->
+
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-populating-block_12-xaml -->
+        <telerik:RadColorSelector HeaderPaletteItemsSource="{Binding Source={StaticResource ColorList}}" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-populating-block_12-xaml -->
+
+        <!-- >> radcolorpicker-features-radcolorselector-colorselector-populating-block_14-xaml -->
+        <telerik:RadColorSelector MainPaletteItemsSource="{Binding Source={StaticResource ColorList}}" />
+        <!-- << radcolorpicker-features-radcolorselector-colorselector-populating-block_14-xaml -->
+
+    </Grid>
+</Window>

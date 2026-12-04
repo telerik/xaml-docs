@@ -1,0 +1,23 @@
+<Window x:Class="WpfApplication.SamplesCS.ChartView3D.PopulatingDataSampling"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        xmlns:local="clr-namespace:WpfApplication.SamplesCS.ChartView3D"
+        Title="PopulatingDataSampling" Height="450" Width="800">
+    <Grid>
+        <!-- >> radchartview3d-populating-data-sampling-example_1_setting_chartdatasource-xaml -->
+        <Grid>
+            <telerik:ChartDataSource x:Name="chartDataSource" ItemsSource="{Binding Items}" SamplingThreshold="10" />
+            <telerik:RadCartesianChart3D>
+                <telerik:RadCartesianChart3D.Series>
+                    <telerik:BarSeries3D XValueBinding="XValue"                              
+        								 YValueBinding="YValue"                              
+        								 ZValueBinding="ZValue"
+        								 ItemsSource="{Binding ElementName=chartDataSource}"/>
+                </telerik:RadCartesianChart3D.Series>
+            </telerik:RadCartesianChart3D>
+        </Grid>
+        <!-- << radchartview3d-populating-data-sampling-example_1_setting_chartdatasource-xaml -->
+
+    </Grid>
+</Window>

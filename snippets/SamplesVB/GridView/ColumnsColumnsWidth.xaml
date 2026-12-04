@@ -1,0 +1,19 @@
+<Window x:Class="WpfApplication.SamplesCS.GridView.ColumnsColumnsWidth"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="ColumnsColumnsWidth" Height="450" Width="800">
+    <Grid>
+        <!-- >> radgridview-columns-columns-width-block_1-xaml -->
+        <telerik:RadGridView ItemsSource="{Binding Clubs}" ColumnWidth="*"/>
+        <!-- << radgridview-columns-columns-width-block_1-xaml -->
+
+        <telerik:RadGridView>
+            <telerik:RadGridView.Columns>
+                <!-- >> radgridview-columns-columns-width-block_3-xaml -->
+                <telerik:GridViewDataColumn DataMemberBinding="{Binding Name}" Width="Auto" />
+                <!-- << radgridview-columns-columns-width-block_3-xaml -->
+            </telerik:RadGridView.Columns>
+        </telerik:RadGridView>
+    </Grid>
+</Window>

@@ -12,11 +12,11 @@ position: 1
 
 You can install Telerik UI for WPF NuGet packages from three different sources:
 
-* [Download Telerik UI for WPF packages from NuGet.org (Recommended)](#download-from-nugetorg) (**Recommended for Q3 2026 and later**) — The packages are available on the default NuGet source. No configuration or authentication needed.
-* [Download Telerik UI for WPF packages from the Telerik NuGet server](#download-from-the-telerik-nuget-server) — An online private Telerik NuGet feed available for all releases.
+* [Download Telerik UI for WPF packages from NuGet.org (Recommended)](#download-from-nugetorg) (**Recommended for Q3 2026 and later**) — The packages are available on the default NuGet source without authentication to the Telerik NuGet server.
+* [Download Telerik UI for WPF packages from the Telerik NuGet server](#download-from-the-telerik-nuget-server) — An online private Telerik NuGet feed that requires authentication.
 * [Download Telerik UI for WPF packages from a local NuGet feed](#manually-download-nuget-packages-from-a-local-nuget-feed) — Download `.nupkg` files from the [Telerik product download page](https://www.telerik.com/account/product-download?product=RCWPF) and configure a local package source.
 
-You are free to choose the installation method that best fits your preferences and project requirements.
+Choose the package source that contains the versions you need. You do not need to configure all three sources.
 
 ## How to Choose the NuGet Installation Source
 
@@ -30,7 +30,9 @@ All three installation methods are fully supported. The following guidance can h
 
 ## Automated Setup with Telerik CLI
 
-The easiest way to setup the Telerik package source is to use the [Telerik CLI setup tool]({%slug telerik-cli%}).
+The [Telerik CLI setup tool]({%slug telerik-cli%}) is an optional way to configure the private Telerik NuGet server. Alternatively, you can [configure the source manually in Visual Studio](#download-from-the-telerik-nuget-server). Neither method is required to use NuGet.org or a local feed.
+
+The CLI requires .NET SDK 6.0 or later and a Telerik account with an active subscription or trial license.
 
 1. Open any command line terminal.
 
@@ -46,7 +48,7 @@ The easiest way to setup the Telerik package source is to use the [Telerik CLI s
    telerik nuget config
    ```
 
->tip Telerik CLI uses NuGet.org to download Telerik UI for Wpf packages.
+By default, the command configures the Telerik feed in your user-level `NuGet.Config` and can generate a Telerik NuGet API key. For other scopes and options, see [Telerik CLI feed configuration]({%slug telerik-cli%}#set-up-telerik-nuget-feed).
 
 ## Download from NuGet.org
 
@@ -92,7 +94,7 @@ Using the Telerik package source gives access to versions starting from __2016.3
 
 ### Telerik NuGet Server Authentication
 
-When you select the Telerik feed for the first time, Visual Studio prompts you for credentials.
+Visual Studio can prompt you for credentials when it accesses the Telerik feed and valid credentials are not available.
 
 Use the following values:
 
@@ -103,9 +105,24 @@ Generate the key from the [Telerik account API key management page](https://www.
 
 >warning If [single sign-on for Telerik accounts](https://www.telerik.com/blogs/sso-telerik-kendo-ui-simpler-more-secure-access-account) (SSO) is enabled for your Telerik account, do not enter your Telerik account email and password in this prompt. Even if you use SSO to sign in to telerik.com, Visual Studio requires `api-key` as the user name and a Telerik NuGet API key as the password for Telerik NuGet feed access. The account must also have an active trial or commercial license.
 
+### Troubleshooting Repeated Credential Prompts
+
+If Visual Studio asks for Telerik feed credentials each time you reopen it, check the following before resetting saved credentials:
+
+1. Check the source named in the prompt. NuGet operations can access multiple configured sources, including private feeds that require authentication.
+1. For the Telerik feed, verify that you use `api-key` as the user name and a valid Telerik NuGet API key as the password. Generate a new key if the current key has expired.
+1. Check the applicable `NuGet.Config` files and the `NuGetPackageSourceCredentials_{name}` environment variable for the source. NuGet checks that environment variable before credentials in configuration files, so an expired value can override updated credentials. See [NuGet credential precedence](https://learn.microsoft.com/en-us/nuget/consume-packages/consuming-packages-authenticated-feeds) and [configuration file locations](https://learn.microsoft.com/en-us/nuget/consume-packages/configuring-nuget-behavior). Do not share or commit credential values.
+1. If you use encrypted credentials in `NuGet.Config`, use the same Windows account and machine that encrypted them. Encrypted NuGet passwords cannot be decrypted by another user or on another machine.
+1. As an alternative to manual configuration, use `telerik nuget config` to configure the feed in your user-level `NuGet.Config`. To replace existing Telerik credentials in that file, the command supports `--force`. See the [CLI options]({%slug telerik-cli%}#set-up-telerik-nuget-feed) before overwriting credentials.
+1. Restart Visual Studio and restore or install a package to check whether the prompt returns. If it persists, check your organization's NuGet configuration or contact Telerik support.
+
 ### Reset Stored Credentials
 
-If you previously stored credentials for the Telerik NuGet server, you need to reset them to be able to authenticate with your new API key. Here are the steps you need to follow:
+If the targeted checks do not resolve the issue, you can reset the stored credentials and configure the Telerik source again.
+
+>warning The following procedure removes saved credentials and can reset Visual Studio user data. Back up any settings you need before proceeding.
+
+To reset the stored credentials:
 
 1. Remove the saved credentials in the [Windows Credential Manager](https://support.microsoft.com/en-us/windows/credential-manager-in-windows-1b5c916a-6a16-889f-8581-fc16e8165ac0). These credentials will appear as `nuget.telerik.com` or `VSCredentials_nuget.telerik.com` entries.
 1. Remove the Telerik NuGet package source from Visual Studio.
@@ -158,7 +175,7 @@ Once you created the package source as described in the previous sections of thi
 
 1. Search and install a package.
 
-Selecting the Telerik source as the __Package source__ in Visual Studio will prompt you to enter your Telerik NuGet feed credentials.
+Visual Studio can prompt for Telerik NuGet feed credentials if valid credentials are not already available.
 
 ## Additional Resources
 

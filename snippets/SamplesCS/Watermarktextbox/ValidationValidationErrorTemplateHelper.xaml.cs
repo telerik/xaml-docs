@@ -7,7 +7,7 @@ namespace WpfApplication.SamplesCS.Watermarktextbox
     {
         public ValidationValidationErrorTemplateHelper()
         {
-            this.InitializeComponent();
+            this.InitializeComponent();            
         }
 
     }

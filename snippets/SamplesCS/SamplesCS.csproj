@@ -80,6 +80,6 @@
     <PackageReference Include="EntityFramework" Version="6.5.1" />
     <PackageReference Include="Microsoft.OData.Client" Version="7.8.3" />
     <PackageReference Include="Prism.Wpf" Version="9.0.537" />
-    <PackageReference Include="Telerik.UI.for.Wpf.AllControls.NoXaml" Version="2026.3.812" />
+    <PackageReference Include="Telerik.UI.for.Wpf.AllControls.NoXaml" Version="*" />
   </ItemGroup>
 </Project>

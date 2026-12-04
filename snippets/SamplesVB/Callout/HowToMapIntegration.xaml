@@ -25,7 +25,7 @@
         		ZoomLevel="7" 
         		Center="42.7957539183824, 25.3427663758679">
             <telerik:RadMap.Provider>
-                <telerik:BingRestMapProvider ApplicationId="Your Application Key" Mode="Aerial" />
+                <telerik:ArcGisMapProvider />
             </telerik:RadMap.Provider>
             <telerik:VisualizationLayer x:Name="visualizationLayer"                                        
         								ItemSelectionMode="MouseClick"

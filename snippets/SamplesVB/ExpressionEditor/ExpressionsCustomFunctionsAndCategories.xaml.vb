@@ -81,14 +81,34 @@ Namespace WpfApplication.SamplesCS.ExpressionEditor
 
             Public Class CustomExpressionFunctionContext
                 Inherits ExpressionFunctionContext
-                <Description("Increase the value by 1")>
-                Public Function OnePlus(input As Integer) As Integer
-                    Return Threading.Interlocked.Increment(input)
+
+                Public Sub New()
+                    MyBase.New(CreateRegistry())
+                End Sub
+
+                Private Shared Function CreateRegistry() As ExpressionFunctionRegistry
+                    Dim registry As ExpressionFunctionRegistry =
+            ExpressionFunctionRegistry.CreateWithBuiltInFunctions()
+
+                    registry.AddGlobalFunction(
+            GetType(CustomExpressionFunctionContext),
+            NameOf(Discount),
+            New Type() {GetType(Double), GetType(Double)})
+
+                    registry.AddGlobalFunction(
+            GetType(CustomExpressionFunctionContext),
+            NameOf(Surcharge),
+            New Type() {GetType(Double), GetType(Double)})
+
+                    Return registry
                 End Function
 
-                <Description("Increase the value with 2")>
-                Public Function TwoPlus(input As Integer) As Integer
-                    Return input + 2
+                Public Function Discount(price As Double, rate As Double) As Double
+                    Return price * (1.0R - rate)
+                End Function
+
+                Public Function Surcharge(price As Double, rate As Double) As Double
+                    Return price * (1.0R + rate)
                 End Function
             End Class
             ' << radexpressioneditor-expressions-custom-functions-and-categories-custom_functions_context_class-vb

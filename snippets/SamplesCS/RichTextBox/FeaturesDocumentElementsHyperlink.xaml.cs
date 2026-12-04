@@ -145,7 +145,7 @@ this.radRichTextBox.InsertHyperlink(info, "UI for WPF");
     // >> radrichtextbox-features-document-elements-hyperlink-block_10-cs
     private void RadRichTextBox_HyperlinkClicked(object sender, HyperlinkClickedEventArgs e)
     {
-        var link = e.URL;
+        var link = e.Url;
         if (link.EndsWith("exe"))
         {
             e.Handled = true;

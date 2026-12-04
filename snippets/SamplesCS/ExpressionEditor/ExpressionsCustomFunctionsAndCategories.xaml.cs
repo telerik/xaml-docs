@@ -92,16 +92,33 @@ namespace WpfApplication.SamplesCS.ExpressionEditor
 
             public class CustomExpressionFunctionContext : ExpressionFunctionContext
             {
-                [Description("Increase the value by 1")]
-                public int OnePlus(int input)
+                public CustomExpressionFunctionContext()
+        : base(CreateRegistry())
                 {
-                    return ++input;
                 }
 
-                [Description("Increase the value with 2")]
-                public int TwoPlus(int input)
+                private static ExpressionFunctionRegistry CreateRegistry()
                 {
-                    return input + 2;
+                    ExpressionFunctionRegistry registry = ExpressionFunctionRegistry.CreateWithBuiltInFunctions();
+                    registry.AddGlobalFunction(
+                        typeof(CustomExpressionFunctionContext),
+                        nameof(Discount),
+                        new[] { typeof(double), typeof(double) });
+                    registry.AddGlobalFunction(
+                        typeof(CustomExpressionFunctionContext),
+                        nameof(Surcharge),
+                        new[] { typeof(double), typeof(double) });
+                    return registry;
+                }
+
+                public double Discount(double price, double rate)
+                {
+                    return price * (1d - rate);
+                }
+
+                public double Surcharge(double price, double rate)
+                {
+                    return price * (1d + rate);
                 }
             }
             // << radexpressioneditor-expressions-custom-functions-and-categories-custom_functions_context_class-cs
@@ -109,7 +126,6 @@ namespace WpfApplication.SamplesCS.ExpressionEditor
             private void SetExpressionFunctionContext()
             {
                 // >> radexpressioneditor-expressions-custom-functions-and-categories-custom_functions_set_context-cs
-
                 ExpressionFunctionContext.Context = new CustomExpressionFunctionContext();
                 // << radexpressioneditor-expressions-custom-functions-and-categories-custom_functions_set_context-cs
             }

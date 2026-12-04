@@ -15,7 +15,7 @@ namespace WpfApplication.SamplesCS.RichTextBox
         // >> radrichtextbox-events-overview-block_1-cs
         private void RadRichTextBox_HyperlinkClicked(object sender, HyperlinkClickedEventArgs e)
         {
-            var link = e.URL;
+            var link = e.Url;
             if (link.EndsWith("exe"))
             {
                 e.Handled = true;
